@@ -39,10 +39,13 @@ LIST_SCOPE = (
     "one numbered item; each identity needs its own item. Every product family the "
     "biological context declares by name must be carried in Products: give each "
     "declared branch its own numbered product item. A class name on its own does "
-    "not carry the family, and one item must not hold two branches. If the declared "
-    "branches would exceed the product limit, free slots by merging cell-state and "
-    "tissue-output product items, never by deleting or re-merging a molecular-identity "
-    "branch. Do not rank or omit branches by expected importance."
+    "not carry the family, and one item must not hold two branches. A surface receptor "
+    "or surface marker is not a released output: do not list the same identity once as "
+    "a released form and again as a surface form. Carry the change in cell-surface "
+    "composition as one tissue-output item instead of one item per molecule. If the "
+    "declared branches would exceed the product limit, free slots by merging cell-state "
+    "and tissue-output product items, never by deleting or re-merging a "
+    "molecular-identity branch. Do not rank or omit branches by expected importance."
 )
 
 CARD_COLUMNS = (
@@ -177,11 +180,38 @@ _BRANCH_SPLIT_RE = re.compile(r"[,;/]")
 _WORD_RE = re.compile(r"[A-Za-z][A-Za-z-]+")
 _IDENTITY_MIN_CHARS = 2
 
+# The same molecular identity can sit in two compartments: released into the
+# extracellular space, or displayed on the cell surface. Listing it once per
+# compartment doubles one branch in the list all five rounds read, and a surface
+# receptor is not a released output. Two compartments for one identity can be a
+# real distinction, so a single case is tolerated; a run of them means the whole
+# family was duplicated by compartment, which is the shape this rejects. Pure
+# shape over the placement word: no molecule, target, or disease is named.
+_SECRETED_WORDS = {"secreted", "released", "soluble", "circulating", "extracellular"}
+_SURFACE_WORDS = {"surface", "membrane", "membrane-bound", "cell-surface", "cellsurface"}
+COMPARTMENT_DUP_LIMIT = 3
+
+
+_GLUE_WORDS = {
+    "class",
+    "subclass",
+    "family",
+    "type",
+    "group",
+    "category",
+    "members",
+    "branch",
+    "branches",
+}
+
 
 def _class_before(text: str) -> str:
     """The class word a parenthesised branch list is attached to."""
     words = _WORD_RE.findall(text[-80:])
-    return words[-1].lower() if words else ""
+    for word in reversed(words):
+        if word.casefold() not in _GLUE_WORDS:
+            return word.lower()
+    return ""
 
 
 def declared_branches(context: str) -> list[tuple[str, list[str]]]:
@@ -219,6 +249,30 @@ def _names_word(text: str, name: str) -> bool:
     return re.search(pattern, text, flags=re.IGNORECASE) is not None
 
 
+def _split_placement(text: str) -> tuple[str, str]:
+    """Split a product item into its compartment word and the identity behind it."""
+    words = re.findall(r"[A-Za-z][A-Za-z-]*", text)
+    if len(words) < 2:
+        return "", ""
+    head = words[0].casefold()
+    identity = " ".join(word.casefold() for word in words[1:])
+    if head in _SECRETED_WORDS:
+        return "secreted", identity
+    if head in _SURFACE_WORDS:
+        return "surface", identity
+    return "", ""
+
+
+def _doubled_compartments(product_texts: list[str]) -> list[str]:
+    """Identities that occupy both a released-form and a surface-form item."""
+    placed: dict[str, set[str]] = {}
+    for text in product_texts:
+        placement, identity = _split_placement(text)
+        if placement:
+            placed.setdefault(identity, set()).add(placement)
+    return sorted(identity for identity, kinds in placed.items() if len(kinds) == 2)
+
+
 def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]:
     """Check the structural integrity of the three shared lists.
 
@@ -227,14 +281,17 @@ def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]
 
     Rejected: an action or process list longer than LIST_ITEM_LIMIT, a product
     list longer than PRODUCT_ITEM_LIMIT, a product item that bundles several
-    distinct product identities into one numbered item, and a product family the
-    biological context declared by name that the product list then dropped,
-    reduced to one member, or carried only as a bare class name. The family check
-    requires each declared branch to occupy its own numbered item, so a class
-    name cannot stand in for the branches the context named. That is what stops a
-    declared branch (an isotype, a family member, a receptor subtype, a splice
-    variant) from silently disappearing between the context and the five rounds
-    that all read this list.
+    distinct product identities into one numbered item, a whole family of
+    identities repeated once per compartment (released form and surface form),
+    and a product family the biological context declared by name that the product
+    list then dropped, reduced to one member, or carried only as a bare class
+    name. The family check requires each declared branch to occupy its own
+    numbered item, so a class name cannot stand in for the branches the context
+    named. That is what stops a declared branch (an isotype, a family member, a
+    receptor subtype, a splice variant) from silently disappearing between the
+    context and the five rounds that all read this list. The compartment check
+    stops a branch from being counted twice: a surface receptor is not a released
+    output, and duplicates spend product slots the rounds need for real branches.
     """
     problems: list[str] = []
     numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
@@ -287,6 +344,15 @@ def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]
                 "into one numbered item; give each identity its own item"
             )
     product_texts = [text for _, text in product_items]
+    doubled = _doubled_compartments(product_texts)
+    if len(doubled) >= COMPARTMENT_DUP_LIMIT:
+        problems.append(
+            f"Products lists {len(doubled)} identities twice, once as a released form "
+            f"and once as a surface form ({', '.join(doubled[:5])}): a surface receptor "
+            "or surface marker is not a released output and must not repeat the released "
+            "branch; carry the change in cell-surface composition as one tissue-output "
+            "item instead of one item per molecule"
+        )
     for cls, members in declared_branches(context):
         missing: list[str] = []
         for member in members:
@@ -345,7 +411,10 @@ def lists_fix_feedback(problems: list[str], previous: str = "") -> str:
         "item; if that would exceed the product limit, merge several cell-state or "
         "tissue-output product items into one to free slots, and never delete or "
         "re-merge any molecular-identity item. A class name on its own does not carry "
-        "a family, and one item must not hold two branches. "
+        "a family, and one item must not hold two branches. When an identity is listed "
+        "once as a released form and again as a surface form, keep the released item, "
+        "drop the surface duplicate, and carry the change in cell-surface composition "
+        "as a single tissue-output item. "
         f"Keep Actions and Processes at no more than {LIST_ITEM_LIMIT} items each and "
         f"Products at no more than {PRODUCT_ITEM_LIMIT}, renumbering each list 1..N "
         "and keeping them aligned. Stop after the third list."
@@ -545,6 +614,7 @@ def _self_check() -> None:
     assert LIST_SCOPE_MARK == "<<<LIST_SCOPE>>>"
     assert "every round" in LIST_SCOPE and PRODUCT_ITEM_LIMIT > LIST_ITEM_LIMIT
     assert "every action branch needs at least one product" in LIST_SCOPE
+    assert "surface receptor" in LIST_SCOPE and "cell-surface" in LIST_SCOPE
     for named in ("IgA", "IgG", "Kv1.3", "nephropathy", "psoriasis", "myasthenia"):
         assert named.lower() not in LIST_SCOPE.lower()
     # Scope rules may divide the range only; they must never name a disease,
@@ -696,6 +766,25 @@ def _self_check() -> None:
     feedback = lists_fix_feedback(problems, keep)
     assert "verbatim" in feedback and "AbC_draft_marker" in feedback
     assert "one class item" not in feedback
+    doubled = good.replace(
+        "## Products\n1. x\n2. y",
+        "## Products\n1. Secreted AbA\n2. Surface AbA\n3. Secreted AbB\n"
+        "4. Surface AbB\n5. Secreted AbC\n6. Surface AbC",
+    )
+    ok, problems = audit_list_coverage(doubled)
+    assert not ok and any("twice" in p for p in problems), problems
+    assert "surface form" in lists_fix_feedback(problems)
+    single_compartment = good.replace(
+        "## Products\n1. x\n2. y", "## Products\n1. Secreted AbA\n2. Surface AbA"
+    )
+    ok, problems = audit_list_coverage(single_compartment)
+    assert ok, problems
+    released_only = good.replace(
+        "## Products\n1. x\n2. y",
+        "## Products\n1. Secreted AbA\n2. Secreted AbB\n3. Secreted AbC",
+    )
+    ok, problems = audit_list_coverage(released_only, declared)
+    assert ok, problems
     print("self_check_ok")
 
 

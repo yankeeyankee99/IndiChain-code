@@ -13,6 +13,7 @@ from rounds import (  # noqa: E402
     LIST_ITEM_LIMIT,
     PRODUCT_ITEM_LIMIT,
     audit_list_coverage,
+    declared_branches,
     lists_fix_feedback,
 )
 
@@ -199,6 +200,46 @@ def test_parenthesised_prose_passes() -> None:
     )
     ok, problems = audit_list_coverage(text)
     assert ok, problems
+
+
+def test_family_repeated_per_compartment_fails() -> None:
+    # Listing each identity once as released and once as surface spends the
+    # product budget twice on one branch; a surface receptor is not a release.
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2",
+        "## Products\n1. Secreted AbA\n2. Surface AbA\n3. Secreted AbB\n"
+        "4. Surface AbB\n5. Secreted AbC\n6. Surface AbC",
+    )
+    ok, problems = audit_list_coverage(text)
+    assert not ok
+    assert any("twice" in item for item in problems)
+    assert "surface" in lists_fix_feedback(problems)
+
+
+def test_single_compartment_pair_is_tolerated() -> None:
+    # One identity can legitimately differ between its released and surface form.
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2", "## Products\n1. Secreted AbA\n2. Surface AbA"
+    )
+    ok, problems = audit_list_coverage(text)
+    assert ok, problems
+
+
+def test_released_only_family_passes() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2",
+        "## Products\n1. Secreted AbA\n2. Secreted AbB\n3. Secreted AbC",
+    )
+    ok, problems = audit_list_coverage(text, _declared())
+    assert ok, problems
+
+
+def test_class_name_skips_glue_words() -> None:
+    # "immunoglobulin class (AbA, AbB, AbC)" must name the family, not the word
+    # "class", or the fix feedback cannot say which family is short.
+    assert declared_branches("immunoglobulin class (AbA, AbB, AbC)") == [
+        ("immunoglobulin", ["AbA", "AbB", "AbC"])
+    ]
 
 
 def test_bundling_flagged_only_in_products() -> None:
