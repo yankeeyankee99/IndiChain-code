@@ -238,6 +238,33 @@ def test_released_only_family_passes() -> None:
     assert ok, problems
 
 
+def test_family_budget_never_exceeds_a_round() -> None:
+    lines = []
+    number = 1
+    for prefix, stem in (("Secreted", "Ab"), ("Bound", "Cd"), ("Free", "Ef")):
+        for suffix in "ABCD":
+            lines.append(f"{number}. {prefix} {stem}{suffix}")
+            number += 1
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2", "## Products\n" + "\n".join(lines) + "\n"
+    )
+    families = product_families(text)
+    assert 0 < sum(len(branches) for _, branches in families) <= 10
+    assert len(families) == 2
+
+
+def test_heterogeneous_branch_list_is_not_a_family() -> None:
+    assert declared_branches("Cytokines (AbA, CdB, EfG)") == []
+    ok, problems = audit_list_coverage(_lists(), "Cytokines (AbA, CdB, EfG)")
+    assert ok, problems
+
+
+def test_shared_stem_family_is_declared() -> None:
+    assert declared_branches("Isotypes (AbA, AbB, AbC)") == [
+        ("isotypes", ["AbA", "AbB", "AbC"])
+    ]
+
+
 def test_class_name_skips_glue_words() -> None:
     # "immunoglobulin class (AbA, AbB, AbC)" must name the family, not the word
     # "class", or the fix feedback cannot say which family is short.

@@ -232,7 +232,7 @@ def declared_branches(context: str) -> list[tuple[str, list[str]]]:
         if len(parts) < 3 or any(not _short_identity(part) for part in parts):
             continue
         members = [part for part in parts if len(part) >= _IDENTITY_MIN_CHARS]
-        if len(members) < 3:
+        if len(members) < 3 or not _shares_stem(members):
             continue
         cls = _class_before(context[: match.start()])
         if not cls:
@@ -248,6 +248,39 @@ def declared_branches(context: str) -> list[tuple[str, list[str]]]:
 def _names_word(text: str, name: str) -> bool:
     pattern = r"(?<![A-Za-z0-9])" + re.escape(name) + r"(?![A-Za-z0-9])"
     return re.search(pattern, text, flags=re.IGNORECASE) is not None
+
+
+# Branches of one family share a naming stem: isotypes, family members,
+# receptor subtypes, splice variants. A heterogeneous list of unrelated
+# released molecules shares no stem and is a class written with examples, not a
+# family with branches, so it must not be walked branch by branch. Pure shape:
+# no molecule, target, or disease is named.
+FAMILY_STEM_MIN = 2
+# A round has 15 diseases; a family requirement that ate most of them would
+# crowd out every other mechanism. Whole families are enforced until this
+# budget is spent, largest first, so the rule stays feasible for any target.
+FAMILY_BRANCH_BUDGET = 10
+
+
+def _common_stem(members: list[str]) -> str:
+    folded = [member.casefold() for member in members if member]
+    if not folded:
+        return ""
+    prefix = folded[0]
+    for word in folded[1:]:
+        index = 0
+        limit = min(len(prefix), len(word))
+        while index < limit and prefix[index] == word[index]:
+            index += 1
+        prefix = prefix[:index]
+        if not prefix:
+            return ""
+    return prefix
+
+
+def _shares_stem(members: list[str]) -> bool:
+    stem = _common_stem(members)
+    return len(stem) >= FAMILY_STEM_MIN and stem.isalpha()
 
 
 def _split_placement(text: str) -> tuple[str, str]:
@@ -443,6 +476,8 @@ def _shape_families(items: list[tuple[int, str]]) -> Families:
             continue
         if any(not _short_identity(member) for member in members):
             continue
+        if not _shares_stem(list(members)):
+            continue
         label = key.split(":", 1)[1]
         candidates.append((label, sorted(entries)))
     candidates.sort(key=lambda item: (-len(item[1]), item[0]))
@@ -479,7 +514,15 @@ def product_families(lists: str, context: str = "") -> Families:
             continue
         families.append((label, branches))
         taken.append(key)
-    return families
+    families.sort(key=lambda item: (-len(item[1]), item[0]))
+    enforced: Families = []
+    spent = 0
+    for label, branches in families:
+        if spent + len(branches) > FAMILY_BRANCH_BUDGET:
+            continue
+        enforced.append((label, branches))
+        spent += len(branches)
+    return enforced
 
 
 def family_requirements(families: Families) -> str:
