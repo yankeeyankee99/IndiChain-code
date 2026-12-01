@@ -16,6 +16,9 @@ Prior candidate cards
 Closed mechanism lists
 <<<CLOSED_LISTS>>>
 
+Product families with distinct molecular branches
+<<<PRODUCT_FAMILIES>>>
+
 How to read the mechanism
 The three lists are one mechanism. Start from the target-dependent state or process, follow it through the listed process, and end at the listed output. A disease is eligible when its ongoing injury follows that connected mechanism and changing the target-dependent step is expected to lessen that injury. A product may be a released molecule, a change in cell state, or a structural or functional tissue output; all three are equally eligible.
 
@@ -37,6 +40,6 @@ Return exactly one Markdown table and no prose before or after it. Use exactly t
 
 Propose 10 to 15 distinct specific diseases for this round. Do not rank them; row order has no meaning. Do not use repetition, familiarity, or frequency as evidence. Do not use a pipe character inside any cell. Do not add a notes section or a second table.
 
-Walk every chain in the closed lists that ends in a distinct product branch: give each branch at least one disease, and at most three diseases may cite the same branch. Do not fill a branch's place with a disease whose ongoing injury does not follow that branch. If fewer than 10 distinct diseases follow the branches, keep only those that do.
+Across the five rounds, walk the branches of the closed lists and do not let one branch stand in for another. In this round, every branch of a product family listed above must receive at least one disease, and at most three diseases may cite the same branch. Do not fill a branch's place with a disease whose ongoing injury does not follow that branch. If fewer than 10 distinct diseases follow the branches, keep only those that do.
 
 Before returning the table, check every row: the target-dependent mechanism uses the closed lists, the injury belongs to that disease, the direction would reduce the injury, and the rationale does not depend on a post-freeze fact.

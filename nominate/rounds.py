@@ -15,6 +15,7 @@ from pathlib import Path
 ROUND_MARK = "<<<ROUND_INSTRUCTIONS>>>"
 PRIOR_MARK = "<<<PRIOR_CARDS>>>"
 LIST_SCOPE_MARK = "<<<LIST_SCOPE>>>"
+FAMILY_MARK = "<<<PRODUCT_FAMILIES>>>"
 
 # One mechanism space per batch, derived once and read by all five rounds.
 # It must not name a target, a molecule, or a disease: it only divides the
@@ -273,6 +274,22 @@ def _doubled_compartments(product_texts: list[str]) -> list[str]:
     return sorted(identity for identity, kinds in placed.items() if len(kinds) == 2)
 
 
+def section_items(lists: str) -> dict[str, list[tuple[int, str]]]:
+    """Numbered items of each shared list, in the order they were written."""
+    items: dict[str, list[tuple[int, str]]] = {name: [] for name in _LIST_SECTIONS}
+    current = ""
+    for line in (lists or "").splitlines():
+        stripped = line.strip()
+        if stripped.startswith("## "):
+            heading = stripped[3:].strip()
+            current = heading if heading in items else ""
+            continue
+        match = re.match(r"(\d+)\.\s+(.+)", stripped)
+        if current and match:
+            items[current].append((int(match.group(1)), match.group(2).strip()))
+    return items
+
+
 def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]:
     """Check the structural integrity of the three shared lists.
 
@@ -294,21 +311,11 @@ def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]
     output, and duplicates spend product slots the rounds need for real branches.
     """
     problems: list[str] = []
-    numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
-    product_items: list[tuple[int, str]] = []
-    current = ""
-    for line in lists.splitlines():
-        stripped = line.strip()
-        if stripped.startswith("## "):
-            heading = stripped[3:].strip()
-            current = heading if heading in numbers else ""
-            continue
-        match = re.match(r"(\d+)\.\s+", stripped)
-        if current and match:
-            number = int(match.group(1))
-            numbers[current].append(number)
-            if current == "Products":
-                product_items.append((number, stripped[match.end():]))
+    parsed = section_items(lists)
+    numbers: dict[str, list[int]] = {
+        name: [number for number, _ in parsed[name]] for name in _LIST_SECTIONS
+    }
+    product_items = parsed["Products"]
     for name in _LIST_SECTIONS:
         seen = numbers[name]
         if not seen:
@@ -384,6 +391,159 @@ def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]
                 "branches, give each declared branch its own numbered item"
             )
     return (not problems), problems
+
+
+_ITEM_WORD_RE = re.compile(r"[A-Za-z][A-Za-z-]*")
+_PRODUCT_CITE_RE = re.compile(r"\bProducts?\s+(\d+)\b", re.I)
+FAMILY_MIN_BRANCHES = 3
+# label -> [(product number, branch member, whole item text), ...]
+Families = list[tuple[str, list[tuple[int, str, str]]]]
+
+
+def _paren_member(text: str) -> str:
+    """A product item's short branch label when it carries one in parentheses."""
+    groups = _PAREN_GROUP_RE.findall(text)
+    if len(groups) == 1:
+        parts = [part.strip() for part in _BRANCH_SPLIT_RE.split(groups[0])]
+        if len(parts) == 1 and _short_identity(parts[0]):
+            return parts[0]
+    return ""
+
+
+def _shape_families(items: list[tuple[int, str]]) -> Families:
+    """Families read from the product list itself, independent of the context.
+
+    A family is a run of at least three items sharing one qualifier (the same
+    words before or after the branch token) whose branch tokens are distinct
+    short names. Reading the list as well as the context means the round-level
+    coverage rule cannot be switched off by leaving branches unnamed in the
+    background; whatever the list actually carries is what the rounds must walk.
+    """
+    groups: dict[str, list[tuple[int, str, str]]] = {}
+    for number, text in items:
+        words = _ITEM_WORD_RE.findall(_PAREN_GROUP_RE.sub(" ", text))
+        if len(words) < 2:
+            continue
+        member = _paren_member(text)
+        prefix = " ".join(words[:-1])
+        suffix = " ".join(words[1:])
+        if prefix.strip():
+            groups.setdefault("prefix:" + prefix.casefold(), []).append(
+                (number, member or words[-1], text)
+            )
+        if suffix.strip():
+            groups.setdefault("suffix:" + suffix.casefold(), []).append(
+                (number, member or words[0], text)
+            )
+    candidates: Families = []
+    for key, entries in groups.items():
+        numbers = {number for number, _, _ in entries}
+        members = {member for _, member, _ in entries}
+        if len(numbers) < FAMILY_MIN_BRANCHES or len(members) < FAMILY_MIN_BRANCHES:
+            continue
+        if any(not _short_identity(member) for member in members):
+            continue
+        label = key.split(":", 1)[1]
+        candidates.append((label, sorted(entries)))
+    candidates.sort(key=lambda item: (-len(item[1]), item[0]))
+    return candidates
+
+
+def product_families(lists: str, context: str = "") -> Families:
+    """Molecular-identity families that every nomination round must walk."""
+    items = section_items(lists)["Products"]
+    families: Families = []
+    taken: list[frozenset[int]] = []
+    for cls, members in declared_branches(context):
+        branches: list[tuple[int, str, str]] = []
+        for member in members:
+            own = [
+                (number, text)
+                for number, text in items
+                if _names_word(text, member)
+                and not any(
+                    _names_word(text, other) for other in members if other != member
+                )
+            ]
+            if len(own) == 1:
+                branches.append((own[0][0], member, own[0][1]))
+        if len(branches) >= FAMILY_MIN_BRANCHES:
+            key = frozenset(number for number, _, _ in branches)
+            if any(len(key & used) >= FAMILY_MIN_BRANCHES for used in taken):
+                continue
+            families.append((cls, sorted(branches)))
+            taken.append(key)
+    for label, branches in _shape_families(items):
+        key = frozenset(number for number, _, _ in branches)
+        if any(len(key & used) >= FAMILY_MIN_BRANCHES for used in taken):
+            continue
+        families.append((label, branches))
+        taken.append(key)
+    return families
+
+
+def family_requirements(families: Families) -> str:
+    """The block injected into every round prompt, naming no target or disease."""
+    if not families:
+        return "No product family in this mechanism space has three or more distinct molecular branches."
+    lines = [
+        "### Product families with distinct molecular branches",
+        "",
+        "The items below are separate molecular branches of one family. In this round, "
+        "give each branch at least one disease, and at most three diseases may cite the "
+        "same branch. A disease must end at the branch it cites: one branch does not "
+        "stand in for a sibling. Keep the rest of the mechanism space covered too; do "
+        "not spend the whole round on one family. Cite the product number in the "
+        "target-dependent mechanism of the row that walks that branch.",
+        "",
+    ]
+    for label, branches in families:
+        lines.append(
+            f"- {label}: "
+            + "; ".join(f"Product {number} ({member})" for number, member, _ in branches)
+        )
+    return "\n".join(lines)
+
+
+def _member_in(text: str, member: str) -> bool:
+    """The branch token as a word, allowing a numeric suffix (IgA, IgA1)."""
+    pattern = r"(?<![A-Za-z])" + re.escape(member) + r"(?![A-Za-z])"
+    return re.search(pattern, text or "", flags=re.IGNORECASE) is not None
+
+
+def family_gaps(families: Families, content: str) -> list[str]:
+    """Branches this round's table left without any disease of its own.
+
+    A row walks a branch when it cites that product number, quotes the item, or
+    names the branch token. Rounds that cite numbers are exact; rounds written
+    in prose are still read on the branch they name, so a missing branch is a
+    real gap and not a citation-style difference.
+    """
+    cited = {int(number) for number in _PRODUCT_CITE_RE.findall(content or "")}
+    lowered = (content or "").casefold()
+    gaps: list[str] = []
+    for label, branches in families:
+        for number, member, text in branches:
+            if number in cited or text.casefold() in lowered or _member_in(content, member):
+                continue
+            gap = f"Product {number} ({member}) of the family '{label}'"
+            if gap not in gaps:
+                gaps.append(gap)
+    return gaps
+
+
+def family_fix_feedback(gaps: list[str]) -> str:
+    """One request to repair the missing branches, without rewriting the table."""
+    return (
+        "\n\n## Branch coverage feedback on the previous table\n"
+        "No row gave a disease to these product branches: " + "; ".join(gaps) + ".\n\n"
+        "Keep every row that already stands. Add rows, or extend an existing row's "
+        "target-dependent mechanism, so each listed branch is cited by at least one "
+        "disease whose ongoing injury follows that branch. Cite the product number. "
+        "A sibling branch does not stand in for a missing one, and no branch may be "
+        "cited by more than three diseases. Return the complete table again, with the "
+        "same columns and no prose outside the table."
+    )
 
 
 def lists_fix_feedback(problems: list[str], previous: str = "") -> str:
@@ -785,6 +945,21 @@ def _self_check() -> None:
     )
     ok, problems = audit_list_coverage(released_only, declared)
     assert ok, problems
+    family_lists = good.replace(
+        "## Products\n1. x\n2. y",
+        "## Products\n1. Secreted AbA\n2. Secreted AbB\n3. Secreted AbC",
+    )
+    families = product_families(family_lists)
+    assert len(families) == 1 and families[0][0] == "secreted"
+    assert [number for number, _, _ in families[0][1]] == [1, 2, 3]
+    assert families == product_families(family_lists, "")
+    requirements = family_requirements(families)
+    assert "Product 2 (AbB)" in requirements and "at least one disease" in requirements
+    assert family_gaps(families, "| a | Product 1 |\n| b | Product 2 |") == [
+        "Product 3 (AbC) of the family 'secreted'"
+    ]
+    assert family_gaps(families, "| a | Product 1 |\n| b | Product 2 |\n| c | Product 3 |") == []
+    assert "Keep every row" in family_fix_feedback(family_gaps(families, "| a | Product 1 |"))
     print("self_check_ok")
 
 

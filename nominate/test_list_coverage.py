@@ -14,7 +14,11 @@ from rounds import (  # noqa: E402
     PRODUCT_ITEM_LIMIT,
     audit_list_coverage,
     declared_branches,
+    family_fix_feedback,
+    family_gaps,
+    family_requirements,
     lists_fix_feedback,
+    product_families,
 )
 
 
@@ -249,6 +253,74 @@ def test_bundling_flagged_only_in_products() -> None:
     )
     ok, problems = audit_list_coverage(text)
     assert ok, problems
+
+
+def _family_lists() -> str:
+    return _lists().replace(
+        "## Products\n1. r1\n2. r2",
+        "## Products\n1. Secreted Ab class M (AbA)\n"
+        "2. Secreted Ab class G (AbB)\n3. Secreted Ab class A (AbC)\n4. r4",
+    )
+
+
+def test_family_read_from_list_shape() -> None:
+    families = product_families(_family_lists())
+    assert len(families) == 1
+    label, branches = families[0]
+    assert label == "secreted ab class"
+    assert [number for number, _, _ in branches] == [1, 2, 3]
+    assert [member for _, member, _ in branches] == ["AbA", "AbB", "AbC"]
+
+
+def test_family_survives_missing_context_declaration() -> None:
+    # The round-level rule must not be switchable off by leaving the branches
+    # unnamed in the background: the list's own shape is enough.
+    assert product_families(_family_lists(), "") == product_families(_family_lists())
+
+
+def test_declared_family_is_not_duplicated_by_shape() -> None:
+    families = product_families(_family_lists(), _declared())
+    assert len(families) == 1
+    assert families[0][0] == "immunoglobulins"
+
+
+def test_two_branches_are_not_a_family() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2", "## Products\n1. Secreted AbA\n2. Secreted AbB"
+    )
+    assert product_families(text) == []
+
+
+def test_requirements_name_every_branch() -> None:
+    requirements = family_requirements(product_families(_family_lists()))
+    assert "Product 1 (AbA)" in requirements
+    assert "Product 3 (AbC)" in requirements
+    assert "at least one disease" in requirements
+    assert "No product family" in family_requirements([])
+
+
+def test_gaps_report_the_branch_no_row_walked() -> None:
+    families = product_families(_family_lists())
+    gaps = family_gaps(
+        families,
+        "| Disease | MeSH | frontier | mechanism | injury | direction | rationale | c |\n"
+        "|---|---|---|---|---|---|---|---|\n"
+        "| One | D000001 | x | Product 1 and Product 2 | y | inhibit | z | low |",
+    )
+    assert len(gaps) == 1 and "Product 3 (AbC)" in gaps[0]
+
+
+def test_gaps_accept_a_quoted_item() -> None:
+    families = product_families(_family_lists())
+    content = "| One | secreted ab class a (AbC) | Product 1 | Product 2 |"
+    assert family_gaps(families, content) == []
+
+
+def test_family_fix_feedback_keeps_the_table() -> None:
+    feedback = family_fix_feedback(["Product 3 (AbC) of the family 'secreted ab class'"])
+    assert "Keep every row" in feedback
+    assert "Product 3 (AbC)" in feedback
+    assert "three diseases" in feedback
 
 
 if __name__ == "__main__":

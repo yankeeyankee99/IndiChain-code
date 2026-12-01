@@ -19,8 +19,13 @@ from rounds import (
     render_prompt,
     LIST_SCOPE,
     LIST_SCOPE_MARK,
+    FAMILY_MARK,
     audit_list_coverage,
     lists_fix_feedback,
+    product_families,
+    family_requirements,
+    family_gaps,
+    family_fix_feedback,
 )
 
 ROOT = Path(__file__).resolve().parent
@@ -169,11 +174,12 @@ def render_lists_scope(template: str) -> str:
 
 
 CONTEXT_HEADER = "Biological context\n"
-CONTEXT_END = "\nMechanism space"
+# The lists prompt and the round prompt end their context section differently.
+CONTEXT_ENDS = ("\nMechanism space", "\n\nThis round", "\nProduct families")
 
 
 def context_block(template: str) -> str:
-    """The biological context already placed in the lists prompt.
+    """The biological context already placed in a prompt.
 
     The coverage check reads the same paragraph the model read, so the families
     it declares are the ones the product list must carry.
@@ -182,7 +188,9 @@ def context_block(template: str) -> str:
     if start < 0:
         return ""
     start += len(CONTEXT_HEADER)
-    end = template.find(CONTEXT_END, start)
+    ends = [template.find(mark, start) for mark in CONTEXT_ENDS]
+    ends = [end for end in ends if end >= 0]
+    end = min(ends) if ends else -1
     return (template[start:end] if end >= 0 else template[start:]).strip()
 
 
@@ -319,18 +327,37 @@ def self_check() -> None:
     assert "<<<BIOLOGICAL_CONTEXT>>>" in prompt4
     assert "clinical_trials" not in prompt4
     assert "structural branches" in prompt_lists and "each branch" in prompt_lists
-    assert "Walk every chain" in prompt4 and "at most three" in prompt4
+    assert "Across the five rounds" in prompt4 and "at most three" in prompt4
+    assert FAMILY_MARK in prompt4 and "every branch of a product family" in prompt4
     scoped = render_lists_scope(prompt_lists)
     assert "every round" in scoped and "IgA" not in scoped
     block = context_block("Biological context\nAb class (AbA, AbB, AbC)\n\nMechanism space\nX")
     assert block == "Ab class (AbA, AbB, AbC)"
+    assert context_block("Biological context\nAb class (AbA, AbB, AbC)\n\nThis round\nX") == (
+        "Ab class (AbA, AbB, AbC)"
+    )
     assert context_block("no header") == ""
     shared = shared_lists_path(ROOT / "campaigns" / "x" / "nominate" / "run-3")
     assert shared.name == "closed_lists.md" and shared.parent.name == "nominate"
     assert _prompt_tools(prompt4) == [MESH_TOOL]
     assert _prompt_tools(render_prompt(prompt4, 1)) == [MESH_TOOL]
+    family_lists = (
+        "## Actions\n1. a\n2. b\n## Processes\n1. p\n2. q\n## Products\n"
+        "1. Secreted Ab class M (AbA)\n2. Secreted Ab class G (AbB)\n"
+        "3. Secreted Ab class A (AbC)\n4. Barrier loss\n"
+    )
     assert "Round 1" in render_prompt(prompt4, 1)
     assert "Round 5" in render_prompt(prompt4, 5, "- r1-01 | Asthma")
+    fams = product_families(family_lists, "Ab class (AbA, AbB, AbC)")
+    assert len(fams) == 1 and [n for n, _, _ in fams[0][1]] == [1, 2, 3]
+    req = family_requirements(fams)
+    assert "Product 3 (AbC)" in req and "at least one disease" in req
+    gaps = family_gaps(fams, "| X | D000001 | y | Product 1 | z | inhibit | r | low |")
+    assert len(gaps) == 2 and "Product 3" in gaps[1]
+    assert family_gaps(fams, "| X | Product 1 |\n| Y | Product 2 |\n| Z | Product 3 |") == []
+    assert "Product 3 (AbC)" in family_fix_feedback(gaps)
+    assert "Keep every row" in family_fix_feedback(gaps)
+    assert product_families(family_lists, "") and "IgA" not in family_requirements(fams)
     try:
         render_prompt(prompt4, 5)
         raise AssertionError("round 5 needs prior cards")
@@ -1190,8 +1217,51 @@ def main() -> None:
                 lists_text = fixed_text
             shared.write_text(lists_text + "\n", encoding="utf-8")
         judge_template = judge_template.replace(LISTS_MARK, lists_text)
+    # The family map comes from both the context declaration and the product
+    # list's own shape, so a round cannot be excused from a branch simply
+    # because the background left that family unnamed.
+    families = product_families(lists_text, context_block(judge_template)) if two_step else []
+    judge_template = judge_template.replace(FAMILY_MARK, family_requirements(families))
+    if FAMILY_MARK in judge_template:
+        raise SystemExit("product family block was not rendered")
     judge_template = prepare_judge_prompt(judge_template)
     payload, content, _, _ = run_once(judge_template, stem, prompt_path)
+    if two_step and families:
+        gaps = family_gaps(families, content)
+        if gaps:
+            (raw_dir / f"{stem}_family_coverage.json").write_text(
+                json.dumps(
+                    {"round": run_idx, "first_gaps": gaps, "families": [
+                        {"label": label, "branches": [n for n, _, _ in branches]}
+                        for label, branches in families
+                    ]},
+                    ensure_ascii=False,
+                    indent=2,
+                ) + "\n",
+                encoding="utf-8",
+            )
+            _, fixed_content, _, fixed_finish = run_once(
+                judge_template + family_fix_feedback(gaps),
+                f"{stem}_covfix",
+                prompt_path,
+            )
+            fixed_gaps = family_gaps(families, fixed_content)
+            (raw_dir / f"{stem}_family_coverage.json").write_text(
+                json.dumps(
+                    {"round": run_idx, "first_gaps": gaps, "fixed_gaps": fixed_gaps},
+                    ensure_ascii=False,
+                    indent=2,
+                ) + "\n",
+                encoding="utf-8",
+            )
+            if fixed_finish != "stop" or fixed_gaps:
+                raise SystemExit(
+                    "family branch coverage incomplete: " + "; ".join(fixed_gaps or gaps)
+                )
+            # Downstream reads the canonical answer of this round, so the
+            # repaired table is the one that becomes the round's cards.
+            (raw_dir / f"{stem}.md").write_text(fixed_content, encoding="utf-8")
+            content = fixed_content
     if two_step:
         counted, outside = part_a_rows(content, lists_text)
         count_path = raw_dir / f"{stem}_count.json"
