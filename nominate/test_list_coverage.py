@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rounds import audit_list_coverage, lists_fix_feedback  # noqa: E402
+from rounds import LIST_ITEM_LIMIT, audit_list_coverage, lists_fix_feedback  # noqa: E402
 
 
 def _block(heading: str, n: int, prefix: str) -> str:
@@ -70,6 +70,31 @@ def test_fix_feedback_carries_every_problem() -> None:
     feedback = lists_fix_feedback(problems)
     assert all(problem in feedback for problem in problems)
     assert "keeping them aligned" in feedback
+
+
+def test_over_item_limit_fails() -> None:
+    over = LIST_ITEM_LIMIT + 1
+    ok, problems = audit_list_coverage(_lists(over, over, over))
+    assert not ok
+    assert any("limit" in item for item in problems)
+    feedback = lists_fix_feedback(problems)
+    assert str(LIST_ITEM_LIMIT) in feedback
+
+
+def test_at_item_limit_passes() -> None:
+    ok, problems = audit_list_coverage(
+        _lists(LIST_ITEM_LIMIT, LIST_ITEM_LIMIT, LIST_ITEM_LIMIT)
+    )
+    assert ok, problems
+    assert problems == []
+
+
+def test_over_limit_on_one_section_fails() -> None:
+    ok, problems = audit_list_coverage(
+        _lists(LIST_ITEM_LIMIT + 1, LIST_ITEM_LIMIT, LIST_ITEM_LIMIT)
+    )
+    assert not ok
+    assert any("limit" in item for item in problems)
 
 
 if __name__ == "__main__":

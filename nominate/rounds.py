@@ -25,10 +25,13 @@ LIST_SCOPE = (
     "by every round, so do not bias them toward any single round's starting point and "
     "do not use prior candidate cards to decide what to include. Divide the space by "
     "structure: released molecules, changes in cell state, and functional or structural "
-    "tissue outputs must all be represented. When a class has countable structural "
-    "branches (isotypes, family members, receptor subtypes, splice variants), give each "
-    "branch its own action, its own process, and its own product. Do not rank or omit "
-    "branches by expected importance."
+    "tissue outputs must all be represented. Each list holds at most 15 numbered items. "
+    "When the structural branches would exceed that limit, merge cell-state branches "
+    "that are structurally isomorphic - the same state described at different depths - "
+    "but keep every branch whose released product differs in molecular identity "
+    "(isotypes, family members, receptor subtypes, splice variants) as its own separate "
+    "action, process, and product. Never merge two branches only because their products "
+    "are both released molecules. Do not rank or omit branches by expected importance."
 )
 
 CARD_COLUMNS = (
@@ -128,13 +131,17 @@ def disease_cap(run: int) -> int:
 
 
 _LIST_SECTIONS = ("Actions", "Processes", "Products")
+LIST_ITEM_LIMIT = 15
 
 
 def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
     """Check the structural integrity of the three shared lists.
 
     Scope is enforced by the prompts; this only rejects a malformed draft so a
-    broken list never becomes the one mechanism space all five rounds read.
+    broken list never becomes the one mechanism space all five rounds read. A
+    list longer than LIST_ITEM_LIMIT is rejected: five rounds cannot walk more
+    branches than their per-round disease budget, so an oversized list dilutes
+    every candidate instead of covering it.
     """
     problems: list[str] = []
     numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
@@ -154,6 +161,12 @@ def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
             problems.append(f"{name}: no numbered items")
         elif seen != list(range(1, len(seen) + 1)):
             problems.append(f"{name}: numbering is not 1..{len(seen)}")
+        elif len(seen) > LIST_ITEM_LIMIT:
+            problems.append(
+                f"{name} has {len(seen)} items, above the {LIST_ITEM_LIMIT}-item limit: "
+                "merge structurally isomorphic cell-state branches, keep each "
+                "molecularly distinct product branch separate"
+            )
     if len({len(numbers[name]) for name in _LIST_SECTIONS}) != 1:
         problems.append(
             "the three lists are not aligned: "
@@ -168,7 +181,8 @@ def lists_fix_feedback(problems: list[str]) -> str:
         "\n\n## Structural feedback on the previous draft\n"
         + "; ".join(problems)
         + ". Return the complete three lists again with every gap filled, "
-        "keeping them aligned, and stop after the third list."
+        f"no list longer than {LIST_ITEM_LIMIT} items, keeping them aligned, "
+        "and stop after the third list."
     )
 
 
@@ -383,9 +397,14 @@ def _self_check() -> None:
     context_text = scope_files[0].read_text(encoding="utf-8")
     assert "every category" in context_text and "not a judgement of importance" in context_text
     assert "<<<AS_OF>>>" in context_text and "<<<TARGET>>>" in context_text
+    assert "differentiation trajectories" in context_text and "two short sections" in context_text
+    assert "terminal effector state" in context_text
     lists_text = scope_files[1].read_text(encoding="utf-8")
     assert "scope to be covered, not a relevance filter" in lists_text
     assert "add the missing branches to all three lists" in lists_text
+    assert f"at most {LIST_ITEM_LIMIT} numbered items" in lists_text
+    assert "molecular identity" in lists_text and "structurally isomorphic" in lists_text
+    assert "at most 15 numbered items" in LIST_SCOPE and "molecular identity" in LIST_SCOPE
     assert len({round_instructions(n) for n in range(1, 6)}) == 5
     assert "non-secretory" not in three.lower()
     try:
@@ -427,6 +446,21 @@ def _self_check() -> None:
     assert not ok and any("no numbered items" in p for p in problems)
     feedback = lists_fix_feedback(problems)
     assert all(p in feedback for p in problems) and "keeping them aligned" in feedback
+    over = (
+        "## Actions\n" + "".join(f"{i}. a\n" for i in range(1, LIST_ITEM_LIMIT + 2))
+        + "## Processes\n" + "".join(f"{i}. p\n" for i in range(1, LIST_ITEM_LIMIT + 2))
+        + "## Products\n" + "".join(f"{i}. r\n" for i in range(1, LIST_ITEM_LIMIT + 2))
+    )
+    ok, problems = audit_list_coverage(over)
+    assert not ok and any("limit" in p for p in problems)
+    assert str(LIST_ITEM_LIMIT) in lists_fix_feedback(problems)
+    at_limit = (
+        "## Actions\n" + "".join(f"{i}. a\n" for i in range(1, LIST_ITEM_LIMIT + 1))
+        + "## Processes\n" + "".join(f"{i}. p\n" for i in range(1, LIST_ITEM_LIMIT + 1))
+        + "## Products\n" + "".join(f"{i}. r\n" for i in range(1, LIST_ITEM_LIMIT + 1))
+    )
+    ok, problems = audit_list_coverage(at_limit)
+    assert ok and problems == []
     print("self_check_ok")
 
 
