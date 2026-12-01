@@ -581,6 +581,9 @@ def _self_check() -> None:
     assert "one class item" not in lists_text
     assert "own numbered product item" in LIST_SCOPE and "own numbered item" in lists_text
     assert "Give every lineage the same structural depth" in context_text
+    assert "its own list item on its own line" in context_text
+    assert "never join the states" in context_text
+    assert "switches the class" in context_text
     assert "never pack several distinct product identities" in lists_text
     assert len({round_instructions(n) for n in range(1, 6)}) == 5
     assert "non-secretory" not in three.lower()

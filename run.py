@@ -208,6 +208,7 @@ def fill_context(batch: Path, target: str) -> None:
     # visible context is written only after that reasoning. The budget must leave
     # room for both; a truncated turn has finish="length" and an empty content.
     paragraph = ""
+    base_ask = ask
     for _attempt in range(CONTEXT_MAX_TRIES):
         body = run_agent_plan.request_body(MODEL, ask, CONTEXT_MAX_TOKENS, False, "enabled", None)
         payload, error, _elapsed = run_agent_plan.post(body, False)
@@ -215,10 +216,11 @@ def fill_context(batch: Path, target: str) -> None:
             raise SystemExit(error or "biological context failed")
         content, _reasoning, finish = run_agent_plan.message_parts(payload)
         paragraph = content.strip()
-        if context_turn_ok(content, finish):
+        if context_turn_ok(content, finish) and context_shape_ok(content):
             break
+        ask = base_ask + CONTEXT_SHAPE_FEEDBACK
     else:
-        raise SystemExit("biological context not generated")
+        raise SystemExit("biological context not generated or still compressed into arrow lines")
     for path in (prompt_path, lists_path):
         text = path.read_text(encoding="utf-8")
         path.write_text(text.replace("<<<BIOLOGICAL_CONTEXT>>>", paragraph), encoding="utf-8")
@@ -228,6 +230,29 @@ def fill_context(batch: Path, target: str) -> None:
 def context_turn_ok(content: str, finish: str) -> bool:
     """A background turn is usable only when it finished cleanly with text."""
     return finish == "stop" and bool(content.strip())
+
+
+ARROW_LINE_LIMIT = 3
+CONTEXT_SHAPE_FEEDBACK = (
+    "\n\nYour previous draft joined a lineage into one arrow line. Write each state "
+    "on its own line as a separate item, with its target dependence and its product "
+    "class on that line."
+)
+
+
+def context_shape_ok(content: str) -> bool:
+    """Reject a background that joins a whole lineage into one arrow line.
+
+    The prompt asks for one item per state; a lineage written as a single
+    arrow-joined sentence reports every state at once, so a downstream reader
+    can no longer treat a state as a branch. This is a pure shape test: it names
+    no target, molecule, or lineage, and applies to every batch alike.
+    """
+    arrow = "\u2192"
+    for line in content.splitlines():
+        if line.count(arrow) >= ARROW_LINE_LIMIT or line.count("->") >= ARROW_LINE_LIMIT:
+            return False
+    return bool(content.strip())
 
 
 def _context_pending(prompt: Path, batch: Path) -> bool:
@@ -835,6 +860,12 @@ def _self_check() -> None:
     assert not context_turn_ok("a context paragraph", "length")
     assert not context_turn_ok("   ", "stop")
     assert not context_turn_ok("", "length")
+    assert not context_shape_ok("B lineage. naive \u2192 activated \u2192 memory \u2192 plasma cell")
+    assert not context_shape_ok("B lineage. a -> b -> c -> d")
+    assert context_shape_ok("B lineage.\n- naive\n- activated\n- memory\n- plasma cell")
+    assert context_shape_ok("dependence rises \u2192 terminal state")
+    assert not context_shape_ok("   ")
+    assert "own line" in CONTEXT_SHAPE_FEEDBACK
     assert CONTEXT_MAX_TOKENS >= 32000 and CONTEXT_MAX_TRIES >= 2
     print("self_check ok")
 
