@@ -27,6 +27,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PYTHON = sys.executable
 MODEL = "deepseek-v4-pro"
+# Background generation carries a long reasoning trace on this gateway; the
+# budget must cover the trace plus the visible paragraph, and a truncated turn
+# is retried rather than failing the whole batch.
+CONTEXT_MAX_TOKENS = 32000
+CONTEXT_MAX_TRIES = 3
 
 
 def _check_date(value: str) -> str:
@@ -183,17 +188,29 @@ def fill_context(batch: Path, target: str) -> None:
 
     meta = json.loads((batch / "batch.json").read_text(encoding="utf-8"))
     ask = build_context_prompt(target, str(meta.get("as_of") or ""))
-    body = run_agent_plan.request_body(MODEL, ask, 16000, False, "enabled", None)
-    payload, error, _elapsed = run_agent_plan.post(body, False)
-    if payload is None:
-        raise SystemExit(error or "biological context failed")
-    content, _reasoning, finish = run_agent_plan.message_parts(payload)
-    paragraph = content.strip()
-    if finish != "stop" or not paragraph:
+    # This gateway emits reasoning_content even when thinking is disabled, so the
+    # visible context is written only after that reasoning. The budget must leave
+    # room for both; a truncated turn has finish="length" and an empty content.
+    paragraph = ""
+    for _attempt in range(CONTEXT_MAX_TRIES):
+        body = run_agent_plan.request_body(MODEL, ask, CONTEXT_MAX_TOKENS, False, "enabled", None)
+        payload, error, _elapsed = run_agent_plan.post(body, False)
+        if payload is None:
+            raise SystemExit(error or "biological context failed")
+        content, _reasoning, finish = run_agent_plan.message_parts(payload)
+        paragraph = content.strip()
+        if context_turn_ok(content, finish):
+            break
+    else:
         raise SystemExit("biological context not generated")
     for path in (prompt_path, lists_path):
         text = path.read_text(encoding="utf-8")
         path.write_text(text.replace("<<<BIOLOGICAL_CONTEXT>>>", paragraph), encoding="utf-8")
+
+
+def context_turn_ok(content: str, finish: str) -> bool:
+    """A background turn is usable only when it finished cleanly with text."""
+    return finish == "stop" and bool(content.strip())
 
 
 def _context_pending(prompt: Path, batch: Path) -> bool:
@@ -772,6 +789,14 @@ def _self_check() -> None:
         raise AssertionError("context prompt needs a freeze date")
     except SystemExit:
         pass
+    # A truncated background turn (finish="length", empty content) must be
+    # retried; a clean stop with text is accepted. The budget covers the long
+    # reasoning trace this gateway emits before the visible paragraph.
+    assert context_turn_ok("a context paragraph", "stop")
+    assert not context_turn_ok("a context paragraph", "length")
+    assert not context_turn_ok("   ", "stop")
+    assert not context_turn_ok("", "length")
+    assert CONTEXT_MAX_TOKENS >= 32000 and CONTEXT_MAX_TRIES >= 2
     print("self_check ok")
 
 
