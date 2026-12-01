@@ -10,3 +10,4 @@ runs/
 batch-*/
 data/
 *.log
+.gateway.txt
