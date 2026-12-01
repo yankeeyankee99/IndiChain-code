@@ -195,7 +195,11 @@ def _http_body(
         return hit
     req = Request(url, data=data, headers=headers or {"User-Agent": "Indicator3"})
     last: Exception | None = None
-    for attempt in range(3):
+    # A whole batch runs for hours; a gateway hiccup must not end it. Retry
+    # server-side failures with exponential backoff that outlasts a short-lived
+    # 5xx window instead of the old fixed 1.5/3/4.5 s. Client errors (4xx other
+    # than 429) still fail fast: retrying them cannot help.
+    for attempt in range(6):
         try:
             with urlopen(req, timeout=timeout) as resp:
                 body = resp.read()
@@ -214,7 +218,7 @@ def _http_body(
             ssl.SSLError,
         ) as exc:
             last = exc
-        time.sleep(1.5 * (attempt + 1))
+        time.sleep(min(5 * (2 ** attempt), 60))
     assert last is not None
     raise last
 
