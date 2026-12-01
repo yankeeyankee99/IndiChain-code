@@ -31,11 +31,14 @@ from rounds import (
 ROOT = Path(__file__).resolve().parent
 PROMPT_PATH = ROOT / "prompt4.md"
 ENV_PATH = ROOT / ".env.txt"
-BASE = "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions"
-GATEWAY = "https://open.bohrium.com/openapi/model-gateway/v1/chat/completions"
-GATEWAY_MODEL = "deepseek-v4-pro-0813"
-DEFAULT_MODEL = "deepseek-v4-pro"
-KEY_NAMES = ("ARK_API_KEY", "TIDE_LLM_API_KEY")
+# Nomination uses the dedicated TokenHub endpoint. The mechanism-chain line
+# keeps the Bohrium gateway through its own HTTP layer, so the two long runs
+# never compete for one gateway quota.
+NOMINATE_ENDPOINT = "https://tokenhub.tencentmaas.com/v1/chat/completions"
+TOKENHUB_KEY_NAME = "TOKENHUB_API_KEY"
+DEFAULT_MODEL = "deepseek-v4-pro-0813"
+GATEWAY_MODEL = DEFAULT_MODEL  # kept as an alias: verify/agents.py binds to this name
+KEY_NAMES = ("TOKENHUB_API_KEY",)
 THINKING_TYPES = {"enabled", "disabled", "auto"}
 EFFORTS = {"none", "minimal", "low", "medium", "high", "xhigh", "max"}
 LISTS_MARK = "<<<CLOSED_LISTS>>>"
@@ -394,21 +397,18 @@ def _env_file() -> dict[str, str]:
 
 
 def chat_url(model: str) -> str:
-    return GATEWAY if model == GATEWAY_MODEL else BASE
+    return NOMINATE_ENDPOINT
 
 
 def chat_auth(model: str) -> tuple[str, str]:
     """Return the bearer token and the provider name stored on the call record."""
-    if model == GATEWAY_MODEL:
-        key = (
-            os.environ.get("Accesskey", "").strip()
-            or os.environ.get("BOHR_ACCESS_KEY", "").strip()
-            or _env_file().get("Accesskey", "")
-        )
-        if not key:
-            raise RuntimeError("Accesskey missing in .env.txt")
-        return key, "bohrium-model-gateway"
-    return load_key(), "volcengine-coding-plan"
+    key = (
+        os.environ.get(TOKENHUB_KEY_NAME, "").strip()
+        or _env_file().get(TOKENHUB_KEY_NAME, "")
+    ).strip()
+    if not key:
+        raise RuntimeError(f"{TOKENHUB_KEY_NAME} missing in .env.txt")
+    return key, "tokenhub-deepseek-v4-pro-0813"
 
 
 def model_for_batch(batch) -> str:
@@ -447,7 +447,11 @@ def post(body: dict, stream: bool, timeout: float | None = None) -> tuple[dict |
     last_error = ""
     payload = None
     socket_timeout = timeout or (600 if stream else 3600)
-    for attempt in range(1, 4):
+    # A full nominate set runs for hours; a transient gateway 5xx must not end
+    # one round. Mirror the shared chain HTTP exit: six attempts with a backoff
+    # that outlasts a short 5xx window. Client errors (4xx other than 429) fail
+    # fast, because retrying them cannot help.
+    for attempt in range(6):
         try:
             with urllib.request.urlopen(req, timeout=socket_timeout) as resp:
                 if stream:
@@ -457,9 +461,11 @@ def post(body: dict, stream: bool, timeout: float | None = None) -> tuple[dict |
             break
         except urllib.error.HTTPError as exc:
             last_error = f"HTTP {exc.code}: {exc.read().decode()[:500]}"
+            if exc.code != 429 and 400 <= exc.code < 500:
+                break
         except Exception as exc:
             last_error = f"{type(exc).__name__}: {exc}"
-        time.sleep(2 * attempt)
+        time.sleep(min(5 * (2 ** attempt), 60))
     return payload, last_error, round(time.time() - started, 3)
 
 

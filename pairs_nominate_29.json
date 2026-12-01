@@ -1,0 +1,419 @@
+{
+  "version": "v12-tokenhub-29",
+  "frozen_at": "2026-12-01",
+  "gateway": "tokenhub.tencentmaas.com",
+  "model": "deepseek-v4-pro-0813",
+  "note": "Known-only denominator. Kv1.3 (2026-04-30, IgA nephropathy) is reported separately, not in the denominator. IL17A-HS freeze date 2015-04-13 per user ruling; A-tier freeze dates re-derived from ClinicalTrials.gov first interventional patient trial, pending independent audit.",
+  "pairs": [
+    {
+      "slug": "pcsk9-hc",
+      "target": "PCSK9",
+      "disease": "Hypercholesterolemia",
+      "mesh": "D006937",
+      "as_of": "2009-11-01",
+      "aliases": [
+        "hypercholesterolemia",
+        "familial hypercholesterolemia",
+        "high cholesterol"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "cyp11b1-cushing",
+      "target": "CYP11B1",
+      "disease": "Cushing Syndrome",
+      "mesh": "D003480",
+      "as_of": "2011-03-23",
+      "aliases": [
+        "cushing syndrome",
+        "cushing disease",
+        "hypercortisolism"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "hao1-ph",
+      "target": "HAO1",
+      "disease": "Hyperoxaluria, Primary",
+      "mesh": "D006960",
+      "as_of": "2016-03-08",
+      "aliases": [
+        "primary hyperoxaluria",
+        "hyperoxaluria"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "ttr-fap",
+      "target": "TTR",
+      "disease": "Amyloidosis, Familial",
+      "mesh": "D028226",
+      "as_of": "2006-05-01",
+      "aliases": [
+        "familial amyloidosis",
+        "transthyretin amyloidosis",
+        "fap",
+        "amyloidosis"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "ghr-acromegaly",
+      "target": "GHR",
+      "disease": "Acromegaly",
+      "mesh": "D000172",
+      "as_of": "1997-01-01",
+      "aliases": [
+        "acromegaly"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "c5-pnh",
+      "target": "C5",
+      "disease": "Hemoglobinuria, Paroxysmal",
+      "mesh": "D006457",
+      "as_of": "2002-05-01",
+      "aliases": [
+        "paroxysmal nocturnal hemoglobinuria",
+        "pnh",
+        "hemoglobinuria, paroxysmal"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "alas1-aip",
+      "target": "ALAS1",
+      "disease": "Porphyria, Acute Intermittent",
+      "mesh": "D017118",
+      "as_of": "2015-05-06",
+      "aliases": [
+        "acute intermittent porphyria",
+        "aip",
+        "acute hepatic porphyria",
+        "porphyria"
+      ],
+      "source": "known-pairs/chain",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il17a-hs",
+      "target": "IL17A",
+      "disease": "Hidradenitis Suppurativa",
+      "mesh": "D017497",
+      "as_of": "2015-04-13",
+      "aliases": [
+        "hidradenitis suppurativa",
+        "hs",
+        "acne inversa"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il4r-eoe",
+      "target": "IL4R",
+      "disease": "Eosinophilic Esophagitis",
+      "mesh": "D057765",
+      "as_of": "2015-05-12",
+      "aliases": [
+        "eosinophilic esophagitis",
+        "eoe"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il4r-bp",
+      "target": "IL4R",
+      "disease": "Pemphigoid, Bullous",
+      "mesh": "D010391",
+      "as_of": "2020-10-28",
+      "aliases": [
+        "bullous pemphigoid",
+        "pemphigoid, bullous",
+        "bp"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "cfb-igan",
+      "target": "CFB",
+      "disease": "Glomerulonephritis, IGA",
+      "mesh": "D005922",
+      "as_of": "2018-02-07",
+      "aliases": [
+        "iga nephropathy",
+        "iga glomerulonephritis",
+        "glomerulonephritis, iga",
+        "berger disease",
+        "igan"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "c5-mg",
+      "target": "C5",
+      "disease": "Myasthenia Gravis",
+      "mesh": "D009157",
+      "as_of": "2008-10-01",
+      "aliases": [
+        "myasthenia gravis",
+        "mg"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il5ra-css",
+      "target": "IL5RA",
+      "disease": "Churg-Strauss Syndrome",
+      "mesh": "D015267",
+      "as_of": "2017-04-15",
+      "aliases": [
+        "churg-strauss syndrome",
+        "eosinophilic granulomatosis with polyangiitis",
+        "egpa",
+        "css"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "tslp-np",
+      "target": "TSLP",
+      "disease": "Nasal Polyps",
+      "mesh": "D009298",
+      "as_of": "2021-04-22",
+      "aliases": [
+        "nasal polyps",
+        "chronic rhinosinusitis with nasal polyps",
+        "crswnp",
+        "nasal polyposis"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "sglt2-hfref",
+      "target": "SGLT2",
+      "disease": "Heart Failure",
+      "mesh": "D006333",
+      "as_of": "2017-02-08",
+      "aliases": [
+        "heart failure",
+        "hfrEF",
+        "heart failure with reduced ejection fraction",
+        "congestive heart failure"
+      ],
+      "source": "docx/6-candidates",
+      "stage": "nominate"
+    },
+    {
+      "slug": "fcrn-mg",
+      "target": "FcRn",
+      "disease": "Myasthenia Gravis",
+      "mesh": "D009157",
+      "as_of": "2016-12-30",
+      "aliases": [
+        "myasthenia gravis",
+        "mg"
+      ],
+      "source": "docx/6-candidates",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il36r-gpp",
+      "target": "IL-36 receptor",
+      "disease": "Generalized Pustular Psoriasis",
+      "mesh": "D011565",
+      "as_of": "2016-12-19",
+      "aliases": [
+        "generalized pustular psoriasis",
+        "gpp",
+        "pustular psoriasis",
+        "psoriasis"
+      ],
+      "source": "docx/6-candidates",
+      "stage": "nominate"
+    },
+    {
+      "slug": "btk-csu",
+      "target": "BTK",
+      "disease": "Chronic Spontaneous Urticaria",
+      "mesh": "D014581",
+      "as_of": "2019-10-24",
+      "aliases": [
+        "chronic spontaneous urticaria",
+        "csu",
+        "chronic idiopathic urticaria",
+        "urticaria"
+      ],
+      "source": "docx/6-candidates",
+      "stage": "nominate"
+    },
+    {
+      "slug": "igf1r-ted",
+      "target": "IGF-1R",
+      "disease": "Thyroid Eye Disease",
+      "mesh": "D006111",
+      "as_of": "2013-07-01",
+      "aliases": [
+        "thyroid eye disease",
+        "ted",
+        "graves ophthalmopathy",
+        "graves orbitopathy",
+        "thyroid-associated ophthalmopathy"
+      ],
+      "source": "docx/6-candidates",
+      "stage": "nominate"
+    },
+    {
+      "slug": "ifnar1-sle",
+      "target": "IFNAR1",
+      "disease": "Lupus Erythematosus, Systemic",
+      "mesh": "D008180",
+      "as_of": "2012-01-01",
+      "aliases": [
+        "systemic lupus erythematosus",
+        "sle",
+        "lupus"
+      ],
+      "source": "A-tier/anifrolumab",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il13-ad",
+      "target": "IL13",
+      "disease": "Dermatitis, Atopic",
+      "mesh": "D003876",
+      "as_of": "2015-05-01",
+      "aliases": [
+        "atopic dermatitis",
+        "ad",
+        "eczema"
+      ],
+      "source": "A-tier/lebrikizumab",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il23a-uc",
+      "target": "IL23A",
+      "disease": "Colitis, Ulcerative",
+      "mesh": "D003093",
+      "as_of": "2015-12-09",
+      "aliases": [
+        "ulcerative colitis",
+        "uc",
+        " colitis, ulcerative"
+      ],
+      "source": "A-tier/mirikizumab",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il23a-pso",
+      "target": "IL23A",
+      "disease": "Psoriasis",
+      "mesh": "D011565",
+      "as_of": "2012-04-01",
+      "aliases": [
+        "psoriasis",
+        "plaque psoriasis",
+        "psoriasis vulgaris"
+      ],
+      "source": "A-tier/risankizumab",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il5ra-asthma",
+      "target": "IL5RA",
+      "disease": "Asthma",
+      "mesh": "D001249",
+      "as_of": "2006-11-01",
+      "aliases": [
+        "asthma",
+        "severe eosinophilic asthma",
+        "eosinophilic asthma"
+      ],
+      "source": "A-tier/benralizumab",
+      "stage": "nominate"
+    },
+    {
+      "slug": "c5ar1-anca",
+      "target": "C5AR1",
+      "disease": "Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis",
+      "mesh": "",
+      "as_of": "2011-09-01",
+      "aliases": [
+        "anca-associated vasculitis",
+        "anca vasculitis",
+        "aav",
+        "granulomatosis with polyangiitis"
+      ],
+      "source": "A-tier/avacopan",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il17a-pso",
+      "target": "IL17A",
+      "disease": "Psoriasis",
+      "mesh": "D011565",
+      "as_of": "2010-04-01",
+      "aliases": [
+        "psoriasis",
+        "plaque psoriasis"
+      ],
+      "source": "A-tier/ixekizumab",
+      "stage": "nominate"
+    },
+    {
+      "slug": "ahr-pso",
+      "target": "AHR",
+      "disease": "Psoriasis",
+      "mesh": "D011565",
+      "as_of": "2010-01-01",
+      "aliases": [
+        "psoriasis",
+        "plaque psoriasis"
+      ],
+      "source": "A-tier/tapinarof",
+      "stage": "nominate"
+    },
+    {
+      "slug": "ppia-ln",
+      "target": "PPIA",
+      "disease": "Lupus Nephritis",
+      "mesh": "D008181",
+      "as_of": "2014-06-01",
+      "aliases": [
+        "lupus nephritis",
+        "ln"
+      ],
+      "source": "A-tier/voclosporin",
+      "stage": "nominate"
+    },
+    {
+      "slug": "nr1h4-pbc",
+      "target": "NR1H4",
+      "disease": "Liver Cirrhosis, Biliary",
+      "mesh": "D008103",
+      "as_of": "2008-01-17",
+      "aliases": [
+        "primary biliary cholangitis",
+        "primary biliary cirrhosis",
+        "pbc",
+        "liver cirrhosis, biliary"
+      ],
+      "source": "A-tier/obeticholic-acid",
+      "stage": "nominate"
+    }
+  ]
+}
