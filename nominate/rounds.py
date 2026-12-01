@@ -31,7 +31,10 @@ LIST_SCOPE = (
     "but keep every branch whose released product differs in molecular identity "
     "(isotypes, family members, receptor subtypes, splice variants) as its own separate "
     "action, process, and product. Never merge two branches only because their products "
-    "are both released molecules. Do not rank or omit branches by expected importance."
+    "are both released molecules, and never pack several distinct product identities into "
+    "one numbered item; each identity needs its own item. When the limit forces a choice, "
+    "keep molecularly distinct product branches and merge structurally isomorphic "
+    "cell-state branches instead. Do not rank or omit branches by expected importance."
 )
 
 CARD_COLUMNS = (
@@ -133,18 +136,42 @@ def disease_cap(run: int) -> int:
 _LIST_SECTIONS = ("Actions", "Processes", "Products")
 LIST_ITEM_LIMIT = 15
 
+# A numbered product item that packs several distinct product identities into
+# one parenthesised list has collapsed several structural branches into one.
+# This is a pure shape test: it names no molecule and applies to every target
+# alike. Scope text alone did not stop the model from bundling, so the check
+# makes the existing retry fire when it happens.
+_PAREN_GROUP_RE = re.compile(r"\(([^)]*)\)")
+
+
+def _short_identity(part: str) -> bool:
+    """A short proper-name-like token, not ordinary prose."""
+    token = part.strip()
+    if not token or len(token) > 12 or " " in token:
+        return False
+    return any(ch.isupper() or ch.isdigit() or ord(ch) > 127 for ch in token)
+
+
+def _bundles_identities(text: str) -> bool:
+    for group in _PAREN_GROUP_RE.findall(text):
+        parts = [p.strip() for p in group.split(",")]
+        if len(parts) >= 3 and sum(1 for p in parts if _short_identity(p)) >= 3:
+            return True
+    return False
+
 
 def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
     """Check the structural integrity of the three shared lists.
 
     Scope is enforced by the prompts; this only rejects a malformed draft so a
-    broken list never becomes the one mechanism space all five rounds read. A
-    list longer than LIST_ITEM_LIMIT is rejected: five rounds cannot walk more
-    branches than their per-round disease budget, so an oversized list dilutes
-    every candidate instead of covering it.
+    broken list never becomes the one mechanism space all five rounds read.
+    Rejected: a list longer than LIST_ITEM_LIMIT (five rounds cannot walk more
+    branches than their per-round disease budget), and a product item that
+    bundles several distinct product identities into one numbered item.
     """
     problems: list[str] = []
     numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
+    product_items: list[tuple[int, str]] = []
     current = ""
     for line in lists.splitlines():
         stripped = line.strip()
@@ -154,7 +181,10 @@ def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
             continue
         match = re.match(r"(\d+)\.\s+", stripped)
         if current and match:
-            numbers[current].append(int(match.group(1)))
+            number = int(match.group(1))
+            numbers[current].append(number)
+            if current == "Products":
+                product_items.append((number, stripped[match.end():]))
     for name in _LIST_SECTIONS:
         seen = numbers[name]
         if not seen:
@@ -172,6 +202,12 @@ def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
             "the three lists are not aligned: "
             + ", ".join(f"{name}={len(numbers[name])}" for name in _LIST_SECTIONS)
         )
+    for number, text in product_items:
+        if _bundles_identities(text):
+            problems.append(
+                f"Products item {number} bundles several distinct product identities "
+                "into one numbered item; give each identity its own item"
+            )
     return (not problems), problems
 
 
@@ -181,8 +217,11 @@ def lists_fix_feedback(problems: list[str]) -> str:
         "\n\n## Structural feedback on the previous draft\n"
         + "; ".join(problems)
         + ". Return the complete three lists again with every gap filled, "
-        f"no list longer than {LIST_ITEM_LIMIT} items, keeping them aligned, "
-        "and stop after the third list."
+        f"no list longer than {LIST_ITEM_LIMIT} items, keeping them aligned. "
+        "Split any item that packs several distinct product identities so each "
+        "identity has its own item; free the slots by merging structurally "
+        "isomorphic cell-state branches, never by re-merging product identities. "
+        "Stop after the third list."
     )
 
 
@@ -405,6 +444,9 @@ def _self_check() -> None:
     assert f"at most {LIST_ITEM_LIMIT} numbered items" in lists_text
     assert "molecular identity" in lists_text and "structurally isomorphic" in lists_text
     assert "at most 15 numbered items" in LIST_SCOPE and "molecular identity" in LIST_SCOPE
+    assert "never pack several distinct product identities" in LIST_SCOPE
+    assert "Give every lineage the same structural depth" in context_text
+    assert "never pack several distinct product identities" in lists_text
     assert len({round_instructions(n) for n in range(1, 6)}) == 5
     assert "non-secretory" not in three.lower()
     try:
@@ -461,6 +503,19 @@ def _self_check() -> None:
     )
     ok, problems = audit_list_coverage(at_limit)
     assert ok and problems == []
+    bundled = good.replace(
+        "## Products\n1. x\n2. y",
+        "## Products\n1. Released molecules (AbA, AbB, AbC, AbD)\n2. y",
+    )
+    ok, problems = audit_list_coverage(bundled)
+    assert not ok and any("bundles" in p for p in problems)
+    assert "own item" in lists_fix_feedback(problems)
+    labelled = good.replace(
+        "## Products\n1. x\n2. y",
+        "## Products\n1. change in cell state (activated, migrating)\n2. y",
+    )
+    ok, problems = audit_list_coverage(labelled)
+    assert ok, problems
     print("self_check_ok")
 
 

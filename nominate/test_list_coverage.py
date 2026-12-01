@@ -97,6 +97,35 @@ def test_over_limit_on_one_section_fails() -> None:
     assert any("limit" in item for item in problems)
 
 
+def test_bundled_product_identities_fail() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2",
+        "## Products\n1. Released molecules (AbA, AbB, AbC, AbD)\n2. r2",
+    )
+    ok, problems = audit_list_coverage(text)
+    assert not ok
+    assert any("bundles" in item for item in problems)
+    assert "own item" in lists_fix_feedback(problems)
+
+
+def test_parenthesised_prose_passes() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2",
+        "## Products\n1. change in cell state (activated, migrating)\n2. r2",
+    )
+    ok, problems = audit_list_coverage(text)
+    assert ok, problems
+
+
+def test_bundling_flagged_only_in_products() -> None:
+    text = _lists().replace(
+        "## Actions\n1. a1\n2. a2",
+        "## Actions\n1. states (AbA, AbB, AbC, AbD)\n2. a2",
+    )
+    ok, problems = audit_list_coverage(text)
+    assert ok, problems
+
+
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
         if name.startswith("test_") and callable(fn):
