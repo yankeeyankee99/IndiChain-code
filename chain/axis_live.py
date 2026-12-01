@@ -684,6 +684,24 @@ def traceable(row: object) -> bool:
     return bool(str(row.get("doi") or "").strip() or str(row.get("pmid") or "").strip())
 
 
+def save_ends(path: Path, target: list[dict], disease: list[dict]) -> None:
+    """Persist an end table as final for this run.
+
+    `judged` records that every row went through identity judgement. A resume reads
+    it and skips judging again, on purpose: re-judging returns fresh rows that no
+    longer carry their `verify` record, and canonical_ends then treats an already
+    settled name as an unexamined candidate and rewrites it. Measured on a
+    same-input replay this turned "ACh Receptor" into "acetylcholine receptors
+    (AChR)", so the resumed run walked from a different start set than the run it
+    resumed. Rows that keep `verify` are skipped by canonical_ends, so saving the
+    flag is enough for a resume to reproduce the saved table unchanged.
+    """
+    path.write_text(
+        json.dumps({"target": target, "disease": disease, "judged": True}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+
 def drop_untraceable(rows: list[dict], *, side: str, audit: list[dict]) -> list[dict]:
     """An end whose own sentence cannot be cited is dropped; the walk uses the next candidate.
 
@@ -1097,6 +1115,46 @@ def _cap_forms(names: list[str]) -> list[str]:
     return forms
 
 
+REPLY_RETRIES = 2
+
+IDENTITY_RETRY = """上一条回复没有按格式写，程序读不出来。请只写下面三种之一，不要解释，不要加前后文字：
+MESH 检索式
+UNIPROT 检索式
+IDENTITY
+{"groups":[{"names":[1],"display":1,"role":"node"}]}
+"""
+
+RECORD_RETRY = """上一条回复没有按格式写，程序读不出来。请只写下面三种之一，不要解释，不要加前后文字：
+MESH 检索式
+UNIPROT 检索式
+RECORD
+{"mesh":"","uniprot":"","names":[]}
+"""
+
+
+def _bare_json(reply: str, *keys: str) -> str:
+    """The payload of a reply that carries the right object but dropped the command word.
+
+    Models sometimes answer with the object alone, or wrap it in a code fence, or put a
+    stray brace in the prose first. The object is still the answer; refusing it throws away
+    a whole judgment over formatting. Every brace is tried in turn and the first object that
+    holds every requested key wins, so filler text around the payload cannot hide it and
+    cannot pass for it either.
+    """
+    text = reply or ""
+    decoder = json.JSONDecoder()
+    start = text.find("{")
+    while start >= 0:
+        try:
+            data, end = decoder.raw_decode(text[start:])
+        except (json.JSONDecodeError, ValueError):
+            data, end = None, 0
+        if isinstance(data, dict) and all(key in data for key in keys):
+            return text[start:start + end].strip()
+        start = text.find("{", start + 1)
+    return ""
+
+
 IDENTITY_TASK = """本对靶点：{target}
 本对疾病：{disease}
 本对疾病的 MeSH：{mesh}
@@ -1132,13 +1190,16 @@ def _identity_command(reply: str) -> tuple[str, str]:
     if not lines:
         return "", ""
     head, _, rest = lines[0].partition(" ")
-    if head.upper() != "IDENTITY":
-        return "", ""
-    parts = []
-    if rest.strip() and rest.strip() != "检索式":
-        parts.append(rest.strip())
-    parts.extend(lines[1:])
-    return "IDENTITY", "\n".join(parts).strip()
+    if head.upper() == "IDENTITY":
+        parts = []
+        if rest.strip() and rest.strip() != "检索式":
+            parts.append(rest.strip())
+        parts.extend(lines[1:])
+        return "IDENTITY", "\n".join(parts).strip()
+    bare = _bare_json(reply, "groups")
+    if bare:
+        return "IDENTITY", bare
+    return "", ""
 
 
 def _group_records(members: list[dict]) -> list[dict]:
@@ -1371,6 +1432,7 @@ def judge_identity(
             listed=pending_text or "(none)",
         ),
     }]
+    malformed = 0
     for _ in range(ROUNDS):
         reply = ask(messages)
         messages.append({"role": "assistant", "content": reply})
@@ -1385,13 +1447,25 @@ def judge_identity(
                 groups = data.get("groups") if isinstance(data, dict) else data
                 if not isinstance(groups, list):
                     raise ValueError("groups")
-                return apply_identity(ends, _resolve_groups(groups, shown_names), locked)
+                merged, report = apply_identity(ends, _resolve_groups(groups, shown_names), locked)
+                report["malformed"] = malformed
+                return merged, report
             except (ValueError, json.JSONDecodeError, TypeError):
-                break
+                malformed += 1
+                if malformed > REPLY_RETRIES:
+                    break
+                messages.append({"role": "user", "content": IDENTITY_RETRY})
+                continue
         else:
-            break
+            malformed += 1
+            if malformed > REPLY_RETRIES:
+                break
+            messages.append({"role": "user", "content": IDENTITY_RETRY})
+            continue
         messages.append({"role": "user", "content": json.dumps(result, ensure_ascii=False)})
-    return apply_identity(ends, None, locked)
+    merged, report = apply_identity(ends, None, locked)
+    report["malformed"] = malformed
+    return merged, report
 
 
 TARGET_RECORD_TASK = """靶点字符串：{target}
@@ -1420,13 +1494,16 @@ def _record_command(reply: str) -> tuple[str, str]:
     if not lines:
         return "", ""
     head, _, rest = lines[0].partition(" ")
-    if head.upper() != "RECORD":
-        return "", ""
-    parts = []
-    if rest.strip() and rest.strip() != "检索式":
-        parts.append(rest.strip())
-    parts.extend(lines[1:])
-    return "RECORD", "\n".join(parts).strip()
+    if head.upper() == "RECORD":
+        parts = []
+        if rest.strip() and rest.strip() != "检索式":
+            parts.append(rest.strip())
+        parts.extend(lines[1:])
+        return "RECORD", "\n".join(parts).strip()
+    bare = _bare_json(reply, "mesh", "uniprot")
+    if bare:
+        return "RECORD", bare
+    return "", ""
 
 
 def _returned_ids(result: dict) -> tuple[set[str], set[str]]:
@@ -1476,6 +1553,7 @@ def ask_target_ids(ask, target: str, mesh_search, uniprot_search) -> dict:
     seen_uniprot: set[str] = set()
     queries = []
     returned: list[str] = []
+    malformed = 0
     for _ in range(ROUNDS):
         reply = ask(messages)
         messages.append({"role": "assistant", "content": reply})
@@ -1508,11 +1586,20 @@ def ask_target_ids(ask, target: str, mesh_search, uniprot_search) -> dict:
                     "rejected_mesh": mesh_id if mesh_id and mesh_id not in seen_mesh else "",
                     "rejected_uniprot": uniprot_id if uniprot_id and uniprot_id not in seen_uniprot else "",
                     "missing": False,
+                    "malformed": malformed,
                 }
             except (ValueError, json.JSONDecodeError, TypeError):
-                break
+                malformed += 1
+                if malformed > REPLY_RETRIES:
+                    break
+                messages.append({"role": "user", "content": RECORD_RETRY})
+                continue
         else:
-            break
+            malformed += 1
+            if malformed > REPLY_RETRIES:
+                break
+            messages.append({"role": "user", "content": RECORD_RETRY})
+            continue
         messages.append({"role": "user", "content": json.dumps(result, ensure_ascii=False)})
     return {
         "mesh": "",
@@ -1523,6 +1610,7 @@ def ask_target_ids(ask, target: str, mesh_search, uniprot_search) -> dict:
         "rejected_mesh": "",
         "rejected_uniprot": "",
         "missing": True,
+        "malformed": malformed,
     }
 
 
@@ -3278,10 +3366,7 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
         target_ends = drop_untraceable(target_ends, side="target", audit=trace_audit)
         disease_ends = drop_untraceable(disease_ends, side="disease", audit=trace_audit)
         write_trace_audit()
-        ends_path.write_text(
-            json.dumps({"target": target_ends, "disease": disease_ends}, ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
+        save_ends(ends_path, target_ends, disease_ends)
         (out_dir / "identity.json").write_text(
             json.dumps({"target": target_report, "disease": disease_report}, ensure_ascii=False, indent=2),
             encoding="utf-8",

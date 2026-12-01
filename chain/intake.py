@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import json
 from urllib.parse import urlencode
-from urllib.request import urlopen
 
 # ponytail: eight replies then stop. A longer investigation needs a higher ceiling, not a scripted search.
 ROUNDS = 8
@@ -25,8 +24,17 @@ names 里放你要交给 chain 的写法。
 
 
 def _get(url: str) -> dict:
-    with urlopen(url, timeout=60) as response:
-        return json.load(response)
+    """The identity card's lookups are ordinary GETs and must share the HTTP layer.
+
+    These two calls (MeSH, UniProt) used to open their own connection, so they were
+    the only outbound requests a saved response could not answer. A replayed run
+    repeated them against the live services: measured on a same-input replay, that
+    stage alone cost minutes while the cached stages took seconds. The key is the
+    URL, and a miss is a normal response, so both are cached like every other call.
+    """
+    from libraries import _http_json
+
+    return _http_json(url, timeout=60)
 
 
 def live_mesh(term: str) -> dict:
