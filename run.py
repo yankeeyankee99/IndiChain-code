@@ -177,11 +177,27 @@ def build_context_prompt(target: str, as_of: str) -> str:
     return ask
 
 
+def _fill_from_stored(prompt_path: Path, lists_path: Path) -> bool:
+    """Reuse one stored context so a later stage reads exactly the text it checked."""
+    stored = prompt_path.parent / "biological_context.md"
+    if not stored.is_file():
+        return False
+    paragraph = stored.read_text(encoding="utf-8").strip()
+    if not paragraph:
+        return False
+    for path in (prompt_path, lists_path):
+        text = path.read_text(encoding="utf-8")
+        path.write_text(text.replace("<<<BIOLOGICAL_CONTEXT>>>", paragraph), encoding="utf-8")
+    return True
+
+
 def fill_context(batch: Path, target: str) -> None:
     """Every batch leaves the context marker for one model call to fill both prompts."""
     prompt_path = batch / "nominate" / "prompt4.md"
     lists_path = prompt_path.with_name("prompt4_lists.md")
     if "<<<BIOLOGICAL_CONTEXT>>>" not in prompt_path.read_text(encoding="utf-8"):
+        return
+    if _fill_from_stored(prompt_path, lists_path):
         return
     sys.path.insert(0, str(ROOT / "nominate"))
     import run_agent_plan
@@ -206,6 +222,7 @@ def fill_context(batch: Path, target: str) -> None:
     for path in (prompt_path, lists_path):
         text = path.read_text(encoding="utf-8")
         path.write_text(text.replace("<<<BIOLOGICAL_CONTEXT>>>", paragraph), encoding="utf-8")
+    (prompt_path.parent / "biological_context.md").write_text(paragraph + "\n", encoding="utf-8")
 
 
 def context_turn_ok(content: str, finish: str) -> bool:
@@ -245,6 +262,17 @@ def bind_as_of(batch: Path, typed: str) -> None:
     if typed and not stored:
         meta["as_of"] = typed
         meta_path.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+
+
+def stage_context(batch: Path, source: Path | None = None) -> None:
+    """Generate the biological context only; no mechanism list and no round runs."""
+    target = str(json.loads((batch / "batch.json").read_text(encoding="utf-8")).get("target") or "")
+    prompt = nominate_prompt(batch, target, source)
+    fill_context(batch, target)
+    stored = prompt.parent / "biological_context.md"
+    if not stored.is_file():
+        raise SystemExit("biological context was not written")
+    print(stored, flush=True)
 
 
 def stage_nominate(batch: Path, run_idx: int, source: Path | None = None) -> None:
@@ -578,7 +606,7 @@ def main() -> None:
     parser.add_argument("--batch", default="", help="existing campaign directory")
     parser.add_argument(
         "--stage",
-        choices=("nominate", "merge", "mesh", "chain", "verify", "audit", "score"),
+        choices=("context", "nominate", "merge", "mesh", "chain", "verify", "audit", "score"),
         default="score",
     )
     parser.add_argument("--run", type=int, default=None, help="one round 1-5; omit to run all five rounds")
@@ -592,7 +620,7 @@ def main() -> None:
     args = parser.parse_args()
     if args.model:
         MODEL = args.model
-    if not args.target and not args.batch and args.stage in {"nominate", "chain"}:
+    if not args.target and not args.batch and args.stage in {"context", "nominate", "chain"}:
         args.target = "Kv1.3"
     if args.batch:
         batch = resolve_batch(args.batch)
@@ -611,7 +639,10 @@ def main() -> None:
         batch = open_batch(args.target, args.as_of)
         print(batch, flush=True)
     bind_as_of(batch, args.as_of)
-    if args.stage == "nominate":
+    if args.stage == "context":
+        source = bind_nominate_prompt(batch, args.prompt)
+        stage_context(batch, source)
+    elif args.stage == "nominate":
         source = bind_nominate_prompt(batch, args.prompt)
         if args.run is None:
             stage_nominate_round(batch, source)
@@ -696,6 +727,14 @@ def _self_check() -> None:
         source = (ROOT / "nominate" / "prompt4.md").read_text(encoding="utf-8")
         assert "<<<AS_OF>>>" in source and "<<<BIOLOGICAL_CONTEXT>>>" in source
         assert bind_nominate_prompt(batch, "prompt4.md") == ROOT / "nominate" / "prompt4.md"
+        # A stored context is reused so a later stage reads exactly what was checked.
+        assert not _fill_from_stored(kept, kept.with_name("prompt4_lists.md"))
+        (batch / "nominate" / "biological_context.md").write_text(
+            "stored context\n", encoding="utf-8"
+        )
+        assert _fill_from_stored(kept, kept.with_name("prompt4_lists.md"))
+        assert "<<<BIOLOGICAL_CONTEXT>>>" not in kept.read_text(encoding="utf-8")
+        assert "stored context" in kept.with_name("prompt4_lists.md").read_text(encoding="utf-8")
     with tempfile.TemporaryDirectory() as tmp:
         batch = Path(tmp)
         (batch / "batch.json").write_text(

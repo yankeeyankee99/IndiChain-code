@@ -25,16 +25,22 @@ LIST_SCOPE = (
     "by every round, so do not bias them toward any single round's starting point and "
     "do not use prior candidate cards to decide what to include. Divide the space by "
     "structure: released molecules, changes in cell state, and functional or structural "
-    "tissue outputs must all be represented. Each list holds at most 15 numbered items. "
-    "When the structural branches would exceed that limit, merge cell-state branches "
-    "that are structurally isomorphic - the same state described at different depths - "
-    "but keep every branch whose released product differs in molecular identity "
-    "(isotypes, family members, receptor subtypes, splice variants) as its own separate "
-    "action, process, and product. Never merge two branches only because their products "
-    "are both released molecules, and never pack several distinct product identities into "
-    "one numbered item; each identity needs its own item. When the limit forces a choice, "
-    "keep molecularly distinct product branches and merge structurally isomorphic "
-    "cell-state branches instead. Do not rank or omit branches by expected importance."
+    "tissue outputs must all be represented. Actions and Processes hold at most 15 "
+    "numbered items each. One action or process branch may carry several molecularly "
+    "distinct products, so Products holds at most 30 items; it may be longer than "
+    "Actions, but never shorter, because every action branch needs at least one "
+    "product. When the action or process branches would exceed the limit, merge "
+    "cell-state branches that are structurally isomorphic - the same state described "
+    "at different depths - but keep every branch whose released product differs in "
+    "molecular identity (isotypes, family members, receptor subtypes, splice variants) "
+    "as its own separate product item, and as its own action and process item wherever "
+    "the skeleton has room. Never merge two branches only because their products are "
+    "both released molecules, and never pack several distinct product identities into "
+    "one numbered item; each identity needs its own item. Every product family the "
+    "biological context declares by name must be carried in Products: name each declared "
+    "branch in its own numbered item, or carry the whole family as one class item, never "
+    "one branch standing for the family. Do not rank or omit branches by expected "
+    "importance."
 )
 
 CARD_COLUMNS = (
@@ -135,6 +141,11 @@ def disease_cap(run: int) -> int:
 
 _LIST_SECTIONS = ("Actions", "Processes", "Products")
 LIST_ITEM_LIMIT = 15
+# One action or process branch can carry several molecularly distinct products,
+# so the product list may be longer than the action/process skeleton. The
+# skeleton stays capped: five rounds divide their per-round disease budget
+# across its branches, and a longer skeleton dilutes every branch.
+PRODUCT_ITEM_LIMIT = 2 * LIST_ITEM_LIMIT
 
 # A numbered product item that packs several distinct product identities into
 # one parenthesised list has collapsed several structural branches into one.
@@ -160,14 +171,65 @@ def _bundles_identities(text: str) -> bool:
     return False
 
 
-def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
+_BRANCH_SPLIT_RE = re.compile(r"[,;/]")
+_WORD_RE = re.compile(r"[A-Za-z][A-Za-z-]+")
+_IDENTITY_MIN_CHARS = 2
+
+
+def _class_before(text: str) -> str:
+    """The class word a parenthesised branch list is attached to."""
+    words = _WORD_RE.findall(text[-80:])
+    return words[-1].lower() if words else ""
+
+
+def declared_branches(context: str) -> list[tuple[str, list[str]]]:
+    """Countable product families the biological context declares by name.
+
+    The shape is the mirror image of the bundling test: a class word followed by
+    a parenthesised list of at least three short proper-name-like tokens. In the
+    context that shape is a declaration that the class has named branches; inside
+    one product item the same shape is the collapse of those branches into one
+    item. Pure shape: it names no molecule, target, or disease, so it applies to
+    every target alike, and it only reads the context the model already wrote.
+    """
+    families: list[tuple[str, list[str]]] = []
+    seen: set[tuple[str, tuple[str, ...]]] = set()
+    for match in _PAREN_GROUP_RE.finditer(context or ""):
+        parts = [part.strip() for part in _BRANCH_SPLIT_RE.split(match.group(1))]
+        if len(parts) < 3 or any(not _short_identity(part) for part in parts):
+            continue
+        members = [part for part in parts if len(part) >= _IDENTITY_MIN_CHARS]
+        if len(members) < 3:
+            continue
+        cls = _class_before(context[: match.start()])
+        if not cls:
+            continue
+        key = (cls, tuple(member.casefold() for member in members))
+        if key in seen:
+            continue
+        seen.add(key)
+        families.append((cls, members))
+    return families
+
+
+def _names_word(text: str, name: str) -> bool:
+    pattern = r"(?<![A-Za-z0-9])" + re.escape(name) + r"(?![A-Za-z0-9])"
+    return re.search(pattern, text, flags=re.IGNORECASE) is not None
+
+
+def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]:
     """Check the structural integrity of the three shared lists.
 
     Scope is enforced by the prompts; this only rejects a malformed draft so a
     broken list never becomes the one mechanism space all five rounds read.
-    Rejected: a list longer than LIST_ITEM_LIMIT (five rounds cannot walk more
-    branches than their per-round disease budget), and a product item that
-    bundles several distinct product identities into one numbered item.
+
+    Rejected: an action or process list longer than LIST_ITEM_LIMIT, a product
+    list longer than PRODUCT_ITEM_LIMIT, a product item that bundles several
+    distinct product identities into one numbered item, and a product family the
+    biological context declared by name that the product list then dropped or
+    reduced to one member. The last check is what stops a declared branch (an
+    isotype, a family member, a receptor subtype, a splice variant) from silently
+    disappearing between the context and the five rounds that all read this list.
     """
     problems: list[str] = []
     numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
@@ -189,24 +251,53 @@ def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
         seen = numbers[name]
         if not seen:
             problems.append(f"{name}: no numbered items")
-        elif seen != list(range(1, len(seen) + 1)):
+            continue
+        if seen != list(range(1, len(seen) + 1)):
             problems.append(f"{name}: numbering is not 1..{len(seen)}")
-        elif len(seen) > LIST_ITEM_LIMIT:
+            continue
+        limit = PRODUCT_ITEM_LIMIT if name == "Products" else LIST_ITEM_LIMIT
+        if len(seen) > limit:
             problems.append(
-                f"{name} has {len(seen)} items, above the {LIST_ITEM_LIMIT}-item limit: "
+                f"{name} has {len(seen)} items, above the {limit}-item limit: "
                 "merge structurally isomorphic cell-state branches, keep each "
                 "molecularly distinct product branch separate"
             )
-    if len({len(numbers[name]) for name in _LIST_SECTIONS}) != 1:
-        problems.append(
-            "the three lists are not aligned: "
-            + ", ".join(f"{name}={len(numbers[name])}" for name in _LIST_SECTIONS)
-        )
+    if numbers["Actions"] and numbers["Processes"]:
+        if len(numbers["Actions"]) != len(numbers["Processes"]):
+            problems.append(
+                "Actions and Processes are not aligned: "
+                + ", ".join(f"{name}={len(numbers[name])}" for name in _LIST_SECTIONS)
+            )
+    if numbers["Actions"] and numbers["Products"]:
+        if len(numbers["Products"]) < len(numbers["Actions"]):
+            problems.append(
+                f"Products has {len(numbers['Products'])} items against "
+                f"{len(numbers['Actions'])} Actions: every action branch needs at "
+                "least one product, so Products may be longer but never shorter"
+            )
     for number, text in product_items:
         if _bundles_identities(text):
             problems.append(
                 f"Products item {number} bundles several distinct product identities "
                 "into one numbered item; give each identity its own item"
+            )
+    blob = " ".join(text for _, text in product_items)
+    for cls, members in declared_branches(context):
+        if _names_word(blob, cls):
+            continue
+        present = [member for member in members if _names_word(blob, member)]
+        if not present:
+            problems.append(
+                f"Products does not carry the product family the context declares as "
+                f"'{cls}': carry the class as one item or name every declared branch "
+                "in its own numbered item"
+            )
+        elif len(present) < len(members):
+            missing = [member for member in members if member not in present]
+            problems.append(
+                f"Products carries only part of the product family the context declares "
+                f"as '{cls}': missing {', '.join(missing)}; one branch must not stand "
+                "for the family, name every declared branch in its own numbered item"
             )
     return (not problems), problems
 
@@ -216,12 +307,15 @@ def lists_fix_feedback(problems: list[str]) -> str:
     return (
         "\n\n## Structural feedback on the previous draft\n"
         + "; ".join(problems)
-        + ". Return the complete three lists again with every gap filled, "
-        f"no list longer than {LIST_ITEM_LIMIT} items, keeping them aligned. "
-        "Split any item that packs several distinct product identities so each "
-        "identity has its own item; free the slots by merging structurally "
-        "isomorphic cell-state branches, never by re-merging product identities. "
-        "Stop after the third list."
+        + ". Return the complete three lists again with every gap filled. "
+        f"Keep Actions and Processes at no more than {LIST_ITEM_LIMIT} items each and "
+        f"Products at no more than {PRODUCT_ITEM_LIMIT}, with the same numbered action "
+        f"and process skeleton, keeping them aligned. Every product family the "
+        "biological context declares by name must be carried: name each declared "
+        "branch in its own numbered product, or carry the whole family as one class "
+        "item; never let one branch stand for the family. Never merge product "
+        "identities back together; free slots by merging structurally isomorphic "
+        "cell-state branches. Stop after the third list."
     )
 
 
@@ -416,7 +510,8 @@ def _self_check() -> None:
     assert "Do not lead with secreted products" not in one
     # The shared mechanism space divides by structure and names no target or molecule.
     assert LIST_SCOPE_MARK == "<<<LIST_SCOPE>>>"
-    assert "every round" in LIST_SCOPE and "structural branches" in LIST_SCOPE
+    assert "every round" in LIST_SCOPE and PRODUCT_ITEM_LIMIT > LIST_ITEM_LIMIT
+    assert "every action branch needs at least one product" in LIST_SCOPE
     for named in ("IgA", "IgG", "Kv1.3", "nephropathy", "psoriasis", "myasthenia"):
         assert named.lower() not in LIST_SCOPE.lower()
     # Scope rules may divide the range only; they must never name a disease,
@@ -440,7 +535,9 @@ def _self_check() -> None:
     assert "terminal effector state" in context_text
     lists_text = scope_files[1].read_text(encoding="utf-8")
     assert "scope to be covered, not a relevance filter" in lists_text
-    assert "add the missing branches to all three lists" in lists_text
+    assert "add the missing branches within the limits above" in lists_text
+    assert "Products holds at most 30" in lists_text
+    assert "every named branch must appear as its own product" in lists_text
     assert f"at most {LIST_ITEM_LIMIT} numbered items" in lists_text
     assert "molecular identity" in lists_text and "structurally isomorphic" in lists_text
     assert "at most 15 numbered items" in LIST_SCOPE and "molecular identity" in LIST_SCOPE
@@ -479,7 +576,10 @@ def _self_check() -> None:
     assert ok and problems == []
     short = good.replace("## Products\n1. x\n2. y", "## Products\n1. x")
     ok, problems = audit_list_coverage(short)
-    assert not ok and any("aligned" in p for p in problems)
+    assert not ok and any("never shorter" in p for p in problems)
+    longer = good.replace("## Products\n1. x\n2. y", "## Products\n1. x\n2. y\n3. z")
+    ok, problems = audit_list_coverage(longer)
+    assert ok, problems
     gapped = good.replace("2. q", "3. q")
     ok, problems = audit_list_coverage(gapped)
     assert not ok and any("numbering" in p for p in problems)
@@ -503,6 +603,19 @@ def _self_check() -> None:
     )
     ok, problems = audit_list_coverage(at_limit)
     assert ok and problems == []
+    product_at_limit = (
+        "## Actions\n" + "".join(f"{i}. a\n" for i in range(1, LIST_ITEM_LIMIT + 1))
+        + "## Processes\n" + "".join(f"{i}. p\n" for i in range(1, LIST_ITEM_LIMIT + 1))
+        + "## Products\n" + "".join(f"{i}. r\n" for i in range(1, PRODUCT_ITEM_LIMIT + 1))
+    )
+    ok, problems = audit_list_coverage(product_at_limit)
+    assert ok, problems
+    product_over = product_at_limit.replace(
+        f"{PRODUCT_ITEM_LIMIT}. r\n",
+        f"{PRODUCT_ITEM_LIMIT}. r\n{PRODUCT_ITEM_LIMIT + 1}. r\n",
+    )
+    ok, problems = audit_list_coverage(product_over)
+    assert not ok and any("limit" in p for p in problems)
     bundled = good.replace(
         "## Products\n1. x\n2. y",
         "## Products\n1. Released molecules (AbA, AbB, AbC, AbD)\n2. y",
@@ -515,6 +628,23 @@ def _self_check() -> None:
         "## Products\n1. change in cell state (activated, migrating)\n2. y",
     )
     ok, problems = audit_list_coverage(labelled)
+    assert ok, problems
+    declared = "B cell lineage\nImmunoglobulins (AbA, AbB, AbC)."
+    assert declared_branches(declared) == [("immunoglobulins", ["AbA", "AbB", "AbC"])]
+    assert declared_branches("Proteases (long name a, long name b, long name c)") == []
+    assert declared_branches("Pairs (A, B)") == []
+    dropped = good.replace("## Products\n1. x\n2. y", "## Products\n1. AbA\n2. y")
+    ok, problems = audit_list_coverage(dropped, declared)
+    assert not ok and any("only part" in p for p in problems)
+    complete = good.replace(
+        "## Products\n1. x\n2. y", "## Products\n1. AbA\n2. AbB\n3. AbC"
+    )
+    ok, problems = audit_list_coverage(complete, declared)
+    assert ok, problems
+    as_class = good.replace(
+        "## Products\n1. x\n2. y", "## Products\n1. Immunoglobulins\n2. y"
+    )
+    ok, problems = audit_list_coverage(as_class, declared)
     assert ok, problems
     print("self_check_ok")
 

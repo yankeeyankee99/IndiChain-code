@@ -168,6 +168,24 @@ def render_lists_scope(template: str) -> str:
     return text
 
 
+CONTEXT_HEADER = "Biological context\n"
+CONTEXT_END = "\nMechanism space"
+
+
+def context_block(template: str) -> str:
+    """The biological context already placed in the lists prompt.
+
+    The coverage check reads the same paragraph the model read, so the families
+    it declares are the ones the product list must carry.
+    """
+    start = template.find(CONTEXT_HEADER)
+    if start < 0:
+        return ""
+    start += len(CONTEXT_HEADER)
+    end = template.find(CONTEXT_END, start)
+    return (template[start:end] if end >= 0 else template[start:]).strip()
+
+
 def item_labels(lists: str) -> set[str]:
     labels: set[str] = set()
     section = ""
@@ -304,6 +322,9 @@ def self_check() -> None:
     assert "Walk every chain" in prompt4 and "at most three" in prompt4
     scoped = render_lists_scope(prompt_lists)
     assert "every round" in scoped and "IgA" not in scoped
+    block = context_block("Biological context\nAb class (AbA, AbB, AbC)\n\nMechanism space\nX")
+    assert block == "Ab class (AbA, AbB, AbC)"
+    assert context_block("no header") == ""
     shared = shared_lists_path(ROOT / "campaigns" / "x" / "nominate" / "run-3")
     assert shared.name == "closed_lists.md" and shared.parent.name == "nominate"
     assert _prompt_tools(prompt4) == [MESH_TOOL]
@@ -1151,7 +1172,8 @@ def main() -> None:
             lists_text = extract_lists(lists_content) or ""
             if lists_finish != "stop" or not lists_text:
                 raise SystemExit("closed lists not found; second request not sent")
-            ok, problems = audit_list_coverage(lists_text)
+            context = context_block(lists_template)
+            ok, problems = audit_list_coverage(lists_text, context)
             if not ok:
                 _, fixed_content, _, fixed_finish = run_once(
                     lists_template + lists_fix_feedback(problems),
@@ -1159,7 +1181,7 @@ def main() -> None:
                     lists_path,
                 )
                 fixed_text = extract_lists(fixed_content) or ""
-                fixed_ok, fixed_problems = audit_list_coverage(fixed_text)
+                fixed_ok, fixed_problems = audit_list_coverage(fixed_text, context)
                 if fixed_finish != "stop" or not fixed_ok:
                     raise SystemExit(
                         "closed lists coverage incomplete: "

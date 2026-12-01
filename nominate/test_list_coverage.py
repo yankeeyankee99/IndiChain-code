@@ -9,7 +9,12 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rounds import LIST_ITEM_LIMIT, audit_list_coverage, lists_fix_feedback  # noqa: E402
+from rounds import (  # noqa: E402
+    LIST_ITEM_LIMIT,
+    PRODUCT_ITEM_LIMIT,
+    audit_list_coverage,
+    lists_fix_feedback,
+)
 
 
 def _block(heading: str, n: int, prefix: str) -> str:
@@ -44,7 +49,64 @@ def test_unequal_section_lengths_fail() -> None:
     for a, p, r in ((2, 2, 1), (1, 2, 2), (3, 2, 2)):
         ok, problems = audit_list_coverage(_lists(a, p, r))
         assert not ok
-        assert any("aligned" in item for item in problems)
+        assert any("aligned" in item or "shorter" in item for item in problems)
+
+
+def test_products_may_exceed_skeleton() -> None:
+    ok, problems = audit_list_coverage(_lists(2, 2, 4))
+    assert ok, problems
+
+
+def test_product_limit_is_wider_than_skeleton() -> None:
+    assert PRODUCT_ITEM_LIMIT > LIST_ITEM_LIMIT
+    ok, problems = audit_list_coverage(
+        _lists(LIST_ITEM_LIMIT, LIST_ITEM_LIMIT, PRODUCT_ITEM_LIMIT)
+    )
+    assert ok, problems
+    ok, problems = audit_list_coverage(
+        _lists(LIST_ITEM_LIMIT, LIST_ITEM_LIMIT, PRODUCT_ITEM_LIMIT + 1)
+    )
+    assert not ok
+    assert any("limit" in item for item in problems)
+
+
+def _declared() -> str:
+    return "B cell lineage\nImmunoglobulins (AbA, AbB, AbC)."
+
+
+def test_declared_family_dropped_entirely_fails() -> None:
+    ok, problems = audit_list_coverage(_lists(), _declared())
+    assert not ok
+    assert any("does not carry" in item for item in problems)
+
+
+def test_declared_family_must_be_carried_in_full() -> None:
+    text = _lists().replace("## Products\n1. r1\n2. r2", "## Products\n1. AbA\n2. r2")
+    ok, problems = audit_list_coverage(text, _declared())
+    assert not ok
+    assert any("only part" in item for item in problems)
+
+
+def test_declared_family_fully_named_passes() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2", "## Products\n1. AbA\n2. AbB\n3. AbC"
+    )
+    ok, problems = audit_list_coverage(text, _declared())
+    assert ok, problems
+
+
+def test_declared_family_as_one_class_item_passes() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2", "## Products\n1. Immunoglobulins\n2. r2"
+    )
+    ok, problems = audit_list_coverage(text, _declared())
+    assert ok, problems
+
+
+def test_shapeless_branch_lists_are_ignored() -> None:
+    context = "Proteases (long name a, long name b, long name c). Pairs (A, B)."
+    ok, problems = audit_list_coverage(_lists(), context)
+    assert ok, problems
 
 
 def test_broken_numbering_fails() -> None:
