@@ -1,0 +1,989 @@
+{
+ "intervention": "ZILUCOPLAN",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ZILUCOPLAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=ZILUCOPLAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03078582",
+       "briefTitle": "Phase 2 Safety and Efficacy Study of Zilucoplan (RA101495) to Treat PNH Patients",
+       "officialTitle": "Phase 2 Multicenter, Open-Label, Uncontrolled Study to Evaluate the Safety, Tolerability, Efficacy, Pharmacokinetics, and Pharmacodynamics of RA101495 in Subjects With Paroxysmal Nocturnal Hemoglobinuria"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-03-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan (RA101495)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03030183",
+       "briefTitle": "Phase 2 Safety and Efficacy Study of Zilucoplan (RA101495) to Treat PNH Patients Who Have an Inadequate Response to Eculizumab",
+       "officialTitle": "A Phase 2 Multicenter, Open-Label, Uncontrolled Study to Evaluate the Safety, Tolerability, Efficacy, Pharmacokinetics, and Pharmacodynamics of RA101495 in Subjects With Paroxysmal Nocturnal Hemoglobinuria Who Have an Inadequate Response to Eculizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-04-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan (RA101495)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03225287",
+       "briefTitle": "Extension Study of RA101495 for Patients With PNH Who Have Completed a Zilucoplan (RA101495) Clinical Study",
+       "officialTitle": "A Multicenter, Open-label, Uncontrolled, Extension Study of RA101495 in Subjects With Paroxysmal Nocturnal Hemoglobinuria Who Have Completed a RA101495 Clinical Study"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2017-07-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan (RA101495)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03315130",
+       "briefTitle": "Safety and Efficacy Study of RA101495 in Subjects With Generalized Myasthenia Gravis",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of RA101495 in Subjects With Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-10-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "zilucoplan (RA101495)"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04115293",
+       "briefTitle": "Safety, Tolerability, and Efficacy of Zilucoplan in Subjects With Generalized Myasthenia Gravis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double Blind, Placebo-Controlled Study to Confirm the Safety, Tolerability, and Efficacy of Zilucoplan in Subjects With Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-09-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis, Generalized"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "zilucoplan (RA101495)"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04025632",
+       "briefTitle": "Safety and Efficacy Study of Zilucoplan in Subjects With Immune-Mediated Necrotizing Myopathy",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety, Tolerability, and Efficacy of Zilucoplan in Subjects With Immune-Mediated Necrotizing Myopathy"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-11-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Immune Mediated Necrotizing Myopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "zilucoplan"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04225871",
+       "briefTitle": "Open-Label Extension of Zilucoplan in Subjects With Generalized Myasthenia Gravis",
+       "officialTitle": "A Phase 3, Multicenter, Open-Label Extension Study of Zilucoplan in Subjects With Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-12-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "zilucoplan (RA101495)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04382755",
+       "briefTitle": "Zilucoplan® in Improving Oxygenation, Short-, Longterm Outcome of COVID19 Patients With Acute Hypoxic Respiratory Failure",
+       "officialTitle": "A Prospective Randomized Open-label Interventional Study to Investigate the Efficacy of Complement C5 Inhibition With Zilucoplan® in Improving Oxygenation and Short-and Longterm Outcome of COVID19 Patients With Acute Hypoxic Respiratory Failure"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-05-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COVID-19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan®"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        },
+        {
+         "id": "D055371",
+         "term": "Acute Lung Injury"
+        },
+        {
+         "id": "D000860",
+         "term": "Hypoxia"
+        },
+        {
+         "id": "D045169",
+         "term": "Severe Acute Respiratory Syndrome"
+        },
+        {
+         "id": "D012128",
+         "term": "Respiratory Distress Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04297683",
+       "briefTitle": "HEALEY ALS Platform Trial - Master Protocol",
+       "officialTitle": "HEALEY ALS Platform Trial"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-06-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        },
+        {
+         "name": "Verdiperstat"
+        },
+        {
+         "name": "CNM-Au8"
+        },
+        {
+         "name": "Pridopidine"
+        },
+        {
+         "name": "SLS-005 Trehalose"
+        },
+        {
+         "name": "ABBV-CLS-7262"
+        },
+        {
+         "name": "DNL343"
+        },
+        {
+         "name": "NUZ-001"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000690",
+         "term": "Amyotrophic Lateral Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04436497",
+       "briefTitle": "HEALEY ALS Platform Trial - Regimen A Zilucoplan",
+       "officialTitle": "HEALEY ALS Platform Trial - Regimen A Zilucoplan"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        },
+        {
+         "name": "Matching Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000690",
+         "term": "Amyotrophic Lateral Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04590586",
+       "briefTitle": "Study of Multiple Candidate Agents for the Treatment of COVID-19 in Hospitalized Patients",
+       "officialTitle": "Industry Alliance Platform Trial to Assess the Efficacy and Safety of Multiple Candidate Agents for the Treatment of COVID-19 in Hospitalized Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-11-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COVID-19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Standard of care"
+        },
+        {
+         "name": "Apremilast"
+        },
+        {
+         "name": "Apremilast placebo"
+        },
+        {
+         "name": "Lanadelumab"
+        },
+        {
+         "name": "Lanadelumab placebo"
+        },
+        {
+         "name": "Zilucoplan"
+        },
+        {
+         "name": "Zilucoplan placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05514873",
+       "briefTitle": "An Open-label Study to Evaluate the Safety, Tolerability, and Efficacy of Subcutaneous Zilucoplan in Participants With Generalized Myasthenia Gravis Who Were Previously Receiving Intravenous Complement Component 5 Inhibitors",
+       "officialTitle": "A Phase 3b, Multicenter, Open-Label, Single-Arm Study to Evaluate the Safety, Tolerability, and Efficacy of Zilucoplan in Participants With Generalized Myasthenia Gravis Switching From Intravenous Complement Component 5 Inhibitors to Subcutaneous Zilucoplan"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-10-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "zilucoplan (RA101495)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06511076",
+       "briefTitle": "A Study to Evaluate Zilucoplan Injected Subcutaneously Either by a Prefilled Syringe or an Auto-injector in Healthy Adult Participants",
+       "officialTitle": "An Open-Label, Single Center, Randomized, 2-Way Crossover, Single-Dose, Bioequivalence Study of Zilucoplan Injected Subcutaneously Either by a Prefilled Syringe or an Auto-Injector in Healthy Adult Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-08-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06471361",
+       "briefTitle": "A Study to Evaluate the Safe and Effective Use of a Zilucoplan Auto-injector by Study Participants With Generalized Myasthenia Gravis",
+       "officialTitle": "A Multicenter, Open-Label, Outpatient Study to Evaluate the Safe And Effective Use of a Zilucoplan Auto-Injector Combination Product for Subcutaneous Self-Administration by Study Participants With Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-08-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06055959",
+       "briefTitle": "A Study to Evaluate Subcutaneous Zilucoplan in Pediatric Participants With Generalized Myasthenia Gravis",
+       "officialTitle": "A Multicenter Open-Label, Uncontrolled Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Tolerability, and Activity of Zilucoplan in Pediatric Study Participants From 2 to Less Than 18 Years of Age With Acetylcholine Receptor Antibody Positive Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06435312",
+       "briefTitle": "An Open-label Extension Study to Evaluate Subcutaneous Zilucoplan in Pediatric Participants With Generalized Myasthenia Gravis",
+       "officialTitle": "An Open-Label Extension Study to Evaluate the Long-Term Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Activity of Zilucoplan in Pediatric Study Participants With Acetylcholine Receptor Antibody Positive Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "ENROLLING_BY_INVITATION",
+       "startDateStruct": {
+        "date": "2024-11-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06815133",
+       "briefTitle": "Effectiveness and Safety of Zilucoplan Treatment for French Patients With Myasthenia Gravis Over 3 Months",
+       "officialTitle": "Multicenter Retrospective Study on the Short- and Medium-Term Efficacy and Tolerance of Zilucoplan Therapy in a Cohort of French Patients With Anti-AChR Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilbrysq"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06961747",
+       "briefTitle": "A Study to Assess Zilucoplan Concentration in Breast Milk of Healthy Lactating Women",
+       "officialTitle": "An Open-Label, Repeated-Dose Assessment of Zilucoplan Concentration in Breast Milk of Healthy Lactating Women"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Participants"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07215949",
+       "briefTitle": "Zilucoplan for Severe gMG Exacerbations",
+       "officialTitle": "Zilucoplan Treatment of Severe MG Exacerbations Leading to Hospitalization of Participants With Acetylcholine Receptor Antibody Positive gMG"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis (gMG)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zilucoplan®"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 19,
+ "total_count": 19,
+ "truncated": false
+}

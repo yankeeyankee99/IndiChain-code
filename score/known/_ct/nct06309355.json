@@ -1,0 +1,67 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06309355",
+      "briefTitle": "Topical YR001 Ointment in Adult With Mild to Moderate Atopic Dermatitis",
+      "officialTitle": "A Randomized, Placebo-controlled, Double-blind, Multi Center, Phase IIa Trial Investigating the Safety, Tolerability, Pharmacokinetics and Efficacy of Topical Ointment YR001 in Adult Patients With Mild to Moderate Atopic Dermatitis"
+    },
+    "statusModule": {
+      "startDateStruct": {
+        "date": "2024-06-19"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is to evaluate the safety, tolerability, and pharmacokinetics of YR001 topical ointment in adult patients with mild to moderate atopic dermatitis"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Atopic Dermatitis"
+      ],
+      "keywords": [
+        "YR001",
+        "KV1.3"
+      ]
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Active dose",
+          "type": "EXPERIMENTAL",
+          "description": "The intervention is YR001 ointment on a range of body surface area for multiple topical administration",
+          "interventionNames": [
+            "Drug: YR001 ointment"
+          ]
+        },
+        {
+          "label": "Placebo dose",
+          "type": "EXPERIMENTAL",
+          "description": "The intervention is Placebo on a range of body surface area for multiple topical administration",
+          "interventionNames": [
+            "Other: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "YR001 ointment",
+          "description": "The intervention is YR001 ointment on a range of body surface area for multiple topical administration",
+          "armGroupLabels": [
+            "Active dose"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo",
+          "description": "The intervention is Placebo on a range of body surface area for multiple topical administration",
+          "armGroupLabels": [
+            "Placebo dose"
+          ]
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "healthyVolunteers": false
+    }
+  }
+}

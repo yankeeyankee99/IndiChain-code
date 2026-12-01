@@ -1,0 +1,131 @@
+{
+  "target": "Kv1.3",
+  "symbol": "KCNA3",
+  "approved_name": "potassium voltage-gated channel subfamily A member 3",
+  "ensembl": "ENSG00000177272",
+  "uniprot": "P22001",
+  "as_of": "2026-04-30",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:47:05Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 6,
+      "chembl": 6,
+      "seed": 2,
+      "excluded": 6,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\KCNA3-2026-04-30"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "DALAZATIDE",
+      "queried": "DALAZATIDE",
+      "studies": 2,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "seed"
+      ],
+      "stage": null
+    },
+    {
+      "name": "YR001",
+      "queried": "YR001",
+      "studies": 3,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "seed"
+      ],
+      "stage": null
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "AMIFAMPRIDINE",
+      "reason": "3,4-diaminopyridine blocks Kv1 channels broadly; it is not a Kv1.3-selective agent, so its Lambert-Eaton trials do not establish prior use of this target"
+    },
+    {
+      "name": "AMIFAMPRIDINE PHOSPHATE",
+      "reason": "the phosphate salt of 3,4-diaminopyridine, a broad Kv1 blocker rather than a Kv1.3-selective agent"
+    },
+    {
+      "name": "TEDISAMIL",
+      "reason": "blocks several potassium currents including Kv1.3 and was developed as an antiarrhythmic, not as a Kv1.3-selective agent"
+    },
+    {
+      "name": "GUANIDINE HYDROCHLORIDE",
+      "reason": "a non-selective potassium-channel blocker used in Lambert-Eaton syndrome; not Kv1.3-selective"
+    },
+    {
+      "name": "DALFAMPRIDINE",
+      "reason": "4-aminopyridine blocks Kv1 channels broadly; its multiple-sclerosis trials test remyelination, not Kv1.3 blockade"
+    },
+    {
+      "name": "NERISPIRDINE",
+      "reason": "a broad potassium-channel blocker trialled in multiple sclerosis; not Kv1.3-selective"
+    }
+  ],
+  "known": [
+    {
+      "name": "Psoriasis",
+      "mesh": "D011565",
+      "basis": "named in title",
+      "start": "2014-10",
+      "nct": [
+        "NCT02435342"
+      ],
+      "evidence": [
+        "NCT02435342; interventional; start 2014-10 before 2026-04-30; named in title: 'Psoriasis' (D011565)"
+      ]
+    },
+    {
+      "name": "Dermatitis, Atopic",
+      "mesh": "D003876",
+      "basis": "named in title",
+      "start": "2024-06-19",
+      "nct": [
+        "NCT06309355"
+      ],
+      "evidence": [
+        "NCT06309355; interventional; start 2024-06-19 before 2026-04-30; named in title: 'Dermatitis, Atopic' (D003876)"
+      ]
+    }
+  ],
+  "condition_only": [],
+  "compare": {
+    "manual": "score\\known\\Kv1.3.json",
+    "audit_only": [],
+    "manual_only": [],
+    "shared": 2,
+    "shared_rows": [
+      {
+        "manual": "Psoriasis",
+        "audit": "Psoriasis",
+        "start": "2014-10"
+      },
+      {
+        "manual": "Dermatitis, Atopic",
+        "audit": "Dermatitis, Atopic",
+        "start": "2024-06-19"
+      }
+    ],
+    "audit_count": 2,
+    "manual_count": 2
+  },
+  "excluded": {
+    "healthy_volunteers": 2,
+    "started_on_or_after_freeze": 1
+  },
+  "notes": [],
+  "failures": []
+}

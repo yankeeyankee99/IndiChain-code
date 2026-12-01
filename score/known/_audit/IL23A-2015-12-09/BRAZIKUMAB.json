@@ -1,0 +1,409 @@
+{
+ "intervention": "BRAZIKUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BRAZIKUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=BRAZIKUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02574637",
+       "briefTitle": "Evaluation of Efficacy and Safety of Brazikumab (MEDI2070) in Participants With Active, Moderate to Severe Crohn's Disease",
+       "officialTitle": "A Phase 2b Double-Blind, Multi-Dose, Placebo-Controlled Study to Evaluate the Efficacy and Safety of MEDI2070 in Subjects With Moderate to Severe Crohn's Disease Who Have Failed or Are Intolerant to Anti-tumor Necrosis Factor-alpha Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2016-01-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brazikumab IV Infusion"
+        },
+        {
+         "name": "Brazikumab SC Injection"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03616821",
+       "briefTitle": "Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A 54-Week, Multicenter, Randomized, Double-blind, Placebo Controlled, Parallel-group Phase 2 Study to Assess the Efficacy and Safety of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis (Expedition Lead-in)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2018-08-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis",
+        "IBD"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brazikumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03759288",
+       "briefTitle": "An Active and Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A 52-Week, Multicenter, Randomized, Double-blind, Placebo and Active-Controlled, Operationally Seamless Phase 2b/3, Parallel-group Study to Assess the Efficacy and Safety of Brazikumab in Participants With Moderately to Severely Active Crohn's Disease (INTREPID Lead-In)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2018-12-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "IBD"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brazikumab low dose"
+        },
+        {
+         "name": "Brazikumab high dose"
+        },
+        {
+         "name": "Humira®"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03961815",
+       "briefTitle": "Open-label Extension Study of Brazikumab in Crohn's Disease",
+       "officialTitle": "An Open-label, Long-term Extension Study of Brazikumab in Participants With Moderately to Severely Active Crohn's Disease (INTREPID OLE)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-01-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "IBD"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brazikumab Induction Dose"
+        },
+        {
+         "name": "Brazikumab Maintenance Dose"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04277546",
+       "briefTitle": "Open-label Extension Study of Brazikumab in Ulcerative Colitis",
+       "officialTitle": "A Phase 2 Open-label, Long-term Extension Safety Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis (EXPEDITION OLE)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-03-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brazikumab Maintenance Dose"
+        },
+        {
+         "name": "Brazikumab Induction Dose"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05033431",
+       "briefTitle": "Study to Evaluate the Pharmacokinetics (Movement of Drugs Within the Body), Safety and Tolerability of Brazikumab in Healthy Chinese and White Participants",
+       "officialTitle": "An Open-label Study to Evaluate the Pharmacokinetics, Safety and Tolerability of a Single Dose of Brazikumab Administered by IV Infusion and SC Injection in Healthy Chinese and White Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-10-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Participants"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brazikumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06089590",
+       "briefTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)",
+       "officialTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IBD",
+        "Ulcerative Colitis",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Non-interventional"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 7,
+ "total_count": 7,
+ "truncated": false
+}

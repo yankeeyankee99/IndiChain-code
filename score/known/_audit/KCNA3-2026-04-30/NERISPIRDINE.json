@@ -1,0 +1,174 @@
+{
+ "intervention": "NERISPIRDINE",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NERISPIRDINE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=NERISPIRDINE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00093275",
+       "briefTitle": "HP184 in Chronic Spinal Cord Injury Subjects",
+       "officialTitle": "A Phase II, Double-Blind, Placebo-Controlled, Multicenter Study to Assess the Efficacy and Safety of HP184 Administered Orally Once Daily for Twenty-Four Weeks in Adult Subjects With Chronic Spinal Cord Injury (CSCI)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "HP184"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00772525",
+       "briefTitle": "Single Oral Doses Study of Nerispirdine on Visual Function in Patients With Multiple Sclerosis",
+       "officialTitle": "A Double-blind, Placebo-controlled, Randomized Crossover, Activity Study of Single Oral Doses of 50 mg and 400 mg Nerispirdine on Visual Function in Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Optic Nerve",
+        "Neuritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Nerispirdine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D009443",
+         "term": "Neuritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00811902",
+       "briefTitle": "Efficacy, Safety, and Tolerability of Nerispirdine in Patients With Multiple Sclerosis",
+       "officialTitle": "A 14-Week, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy, Safety, and Tolerability of Nerispirdine 50 mg, 100 mg, and 200 mg in Patients With Multiple Sclerosis."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Nerispirdine"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 3,
+ "total_count": 3,
+ "truncated": false
+}

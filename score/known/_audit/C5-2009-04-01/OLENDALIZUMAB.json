@@ -1,0 +1,185 @@
+{
+ "intervention": "ALXN-1007",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ALXN-1007&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=ALXN-1007&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01454986",
+       "briefTitle": "Study to Evaluate Safety, Tolerability, PK and PD of ALXN1007 in Healthy Subjects",
+       "officialTitle": "A Phase 1, Randomized, Blinded, Placebo-Controlled, Single-Administration, Sequential-Cohort Dose-Escalation Study to Evaluate the Safety, Tolerability, Pharmacokinetics (PK) and Pharmacodynamics (PD) of ALXN1007 in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1007"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01883544",
+       "briefTitle": "Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ALXN1007 in Healthy Male and Female Subjects",
+       "officialTitle": "A Phase 1, Randomized, Blinded, Placebo-Controlled, Multiple IV Administration, Sequential-Cohort, Dose-Escalation Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ALXN1007 in Healthy Male and Female Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Subjects"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1007"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02128269",
+       "briefTitle": "Phase IIa Trial of ALXN1007 for the Treatment of Non-criteria Manifestations of Antiphospholipid Syndrome",
+       "officialTitle": "An Open-Label Proof of Concept Phase IIa Trial of ALXN1007 for the Treatment of Non-criteria Manifestations of Antiphospholipid Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2014-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Antiphospholipid (aPL)-Positive"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Study Drug- ALXN1007"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02245412",
+       "briefTitle": "A Phase 2A Study of ALXN1007 in Participants With Newly Diagnosed Acute Lower Gastrointestinal Graft-Versus-Host Disease",
+       "officialTitle": "A Phase 2A Study of ALXN1007 in Subjects With Newly Diagnosed Acute Graft-Versus-Host Disease Involving the Lower Gastrointestinal Tract"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2014-11-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Acute Graft-Versus-Host Disease",
+        "GIGVHD"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1007 10 mg/kg once weekly"
+        },
+        {
+         "name": "ALXN1007 20 mg/kg once weekly"
+        },
+        {
+         "name": "ALXN1007 20 mg/kg twice weekly"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 4,
+ "total_count": 4,
+ "truncated": false
+}

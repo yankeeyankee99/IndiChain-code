@@ -1,0 +1,110 @@
+{
+ "intervention": "DALAZATIDE",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DALAZATIDE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=DALAZATIDE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02446340",
+       "briefTitle": "Multiple Ascending Dose Safety Study of ShK-186 (Dalazatide) in Healthy Volunteers",
+       "officialTitle": "A Double-Blind, Placebo-Controlled Multiple Ascending Dose Study of the Safety, Tolerability, and Pharmacokinetics of ShK-186"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalazatide"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02435342",
+       "briefTitle": "A 4 Week Study of the Safety, Tolerability, and Pharmacodynamics of ShK-186 (Dalazatide) in Active Plaque Psoriasis",
+       "officialTitle": "A 4 Week Study of the Safety, Tolerability, and Pharmacodynamics of ShK-186 in Active Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalazatide"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 2,
+ "total_count": 2,
+ "truncated": false
+}

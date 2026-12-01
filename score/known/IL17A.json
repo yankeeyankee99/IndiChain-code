@@ -1,0 +1,552 @@
+{
+  "target": "IL17A",
+  "symbol": "IL17A",
+  "approved_name": "interleukin 17A",
+  "ensembl": "ENSG00000112115",
+  "uniprot": "Q16552",
+  "as_of": "2015-04-13",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T07:33:32Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 11,
+      "chembl": 11,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\IL17A-2015-04-13"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "PERAKIZUMAB",
+      "queried": "RO-5310074",
+      "studies": 1,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "TIBULIZUMAB",
+      "queried": "TIBULIZUMAB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2_3"
+    },
+    {
+      "name": "M-1095",
+      "queried": "M-1095",
+      "studies": 4,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "REMTOLUMAB",
+      "queried": "REMTOLUMAB",
+      "studies": 2,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "IXEKIZUMAB",
+      "queried": "IXEKIZUMAB",
+      "studies": 76,
+      "pages": 1,
+      "counted": 13,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "SECUKINUMAB",
+      "queried": "SECUKINUMAB",
+      "studies": 267,
+      "pages": 2,
+      "counted": 56,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "BIMEKIZUMAB",
+      "queried": "BIMEKIZUMAB",
+      "studies": 62,
+      "pages": 1,
+      "counted": 3,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "AFASEVIKUMAB",
+      "queried": "MCAF-5352A",
+      "studies": 2,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "VUNAKIZUMAB",
+      "queried": "VUNAKIZUMAB",
+      "studies": 9,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "IZOKIBEP",
+      "queried": "IZOKIBEP",
+      "studies": 6,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "CJM-112",
+      "queried": "CJM-112",
+      "studies": 6,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Arthritis, Rheumatoid",
+      "mesh": "D001172",
+      "basis": "named in title",
+      "start": "2005-12",
+      "nct": [
+        "NCT02433340",
+        "NCT00966875",
+        "NCT01253265",
+        "NCT01236118",
+        "NCT00669942",
+        "NCT01426789",
+        "NCT01377012",
+        "NCT01350804",
+        "NCT01359943",
+        "NCT01770379",
+        "NCT02430909"
+      ],
+      "evidence": [
+        "NCT02433340; interventional; start 2015-04 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT00966875; interventional; start 2009-08 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01253265; interventional; start 2010-05 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01236118; interventional; start 2010-12 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT00669942; interventional; start 2005-12 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01426789; interventional; start 2011-08 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01377012; interventional; start 2011-08-30 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01350804; interventional; start 2011-09 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01359943; interventional; start 2011-10 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01770379; interventional; start 2012-10 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT02430909; interventional; start 2015-04 before 2015-04-13; named in title: 'Arthritis, Rheumatoid' (D001172)"
+      ]
+    },
+    {
+      "name": "Plaque Psoriasis",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2007-02",
+      "nct": [
+        "NCT01777191",
+        "NCT00669916"
+      ],
+      "evidence": [
+        "NCT01777191; interventional; start 2013-03 before 2015-04-13; condition named in title, no descriptor match: 'Plaque Psoriasis'",
+        "NCT00669916; interventional; start 2007-02 before 2015-04-13; condition named in title, no descriptor match: 'Plaque Psoriasis'"
+      ]
+    },
+    {
+      "name": "Uveitis",
+      "mesh": "D014605",
+      "basis": "named in title",
+      "start": "2008-06",
+      "nct": [
+        "NCT00685399",
+        "NCT01032915",
+        "NCT01095250",
+        "NCT01090310",
+        "NCT01103024",
+        "NCT01327664"
+      ],
+      "evidence": [
+        "NCT00685399; interventional; start 2008-06 before 2015-04-13; named in title: 'Uveitis' (D014605)",
+        "NCT01032915; interventional; start 2010-02 before 2015-04-13; named in title: 'Uveitis' (D014605)",
+        "NCT01095250; interventional; start 2010-04 before 2015-04-13; named in title: 'Uveitis' (D014605)",
+        "NCT01090310; interventional; start 2010-08 before 2015-04-13; named in title: 'Uveitis' (D014605)",
+        "NCT01103024; interventional; start 2010-12 before 2015-04-13; named in title: 'Uveitis' (D014605)",
+        "NCT01327664; interventional; start 2011-03 before 2015-04-13; named in title: 'Uveitis' (D014605)"
+      ]
+    },
+    {
+      "name": "Crohn Disease",
+      "mesh": "D003424",
+      "basis": "named in title",
+      "start": "2008-08",
+      "nct": [
+        "NCT00584740",
+        "NCT01009281"
+      ],
+      "evidence": [
+        "NCT00584740; interventional; start 2008-08 before 2015-04-13; named in title: 'Crohn Disease' (D003424)",
+        "NCT01009281; interventional; start 2009-10-30 before 2015-04-13; named in title: 'Crohn Disease' (D003424)"
+      ]
+    },
+    {
+      "name": "Chronic Plaque Psoriasis",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2008-09-10",
+      "nct": [
+        "NCT00770965"
+      ],
+      "evidence": [
+        "NCT00770965; interventional; start 2008-09-10 before 2015-04-13; condition named in title, no descriptor match: 'Chronic Plaque Psoriasis'"
+      ]
+    },
+    {
+      "name": "Psoriasis",
+      "mesh": "D011565",
+      "basis": "named in title",
+      "start": "2008-12",
+      "nct": [
+        "NCT01107457",
+        "NCT01474512",
+        "NCT01597245",
+        "NCT01624233",
+        "NCT01646177",
+        "NCT02387801",
+        "NCT00805480",
+        "NCT01365455",
+        "NCT01358578",
+        "NCT01406938",
+        "NCT01412944",
+        "NCT01537432",
+        "NCT01555125",
+        "NCT01544595",
+        "NCT01640951",
+        "NCT01636687",
+        "NCT01828086",
+        "NCT01807520",
+        "NCT01952015",
+        "NCT01961609",
+        "NCT02008890",
+        "NCT02559622",
+        "NCT02267135",
+        "NCT02362789",
+        "NCT02474082",
+        "NCT02529956"
+      ],
+      "evidence": [
+        "NCT01107457; interventional; start 2010-04 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01474512; interventional; start 2011-11-16 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01597245; interventional; start 2012-05-18 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01624233; interventional; start 2012-06 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01646177; interventional; start 2012-07-28 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02387801; interventional; start 2015-04 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT00805480; interventional; start 2008-12 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01365455; interventional; start 2011-06 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01358578; interventional; start 2011-06 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01406938; interventional; start 2011-08 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01412944; interventional; start 2011-12 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01537432; interventional; start 2012-01 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01555125; interventional; start 2012-05-08 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01544595; interventional; start 2012-06-19 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01640951; interventional; start 2012-09-16 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01636687; interventional; start 2012-10-17 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01828086; interventional; start 2013-06 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01807520; interventional; start 2013-06-20 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01952015; interventional; start 2013-08-21 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT01961609; interventional; start 2013-10-09 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02008890; interventional; start 2013-12-26 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02559622; interventional; start 2014-04 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02267135; interventional; start 2014-09-29 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02362789; interventional; start 2015-01-04 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02474082; interventional; start 2015-04 before 2015-04-13; named in title: 'Psoriasis' (D011565)",
+        "NCT02529956; interventional; start 2012-11 before 2015-04-13; named in title: 'Psoriasis' (D011565)"
+      ]
+    },
+    {
+      "name": "Arthritis, Psoriatic",
+      "mesh": "D015535",
+      "basis": "named in title",
+      "start": "2009-03",
+      "nct": [
+        "NCT01199809",
+        "NCT01695239",
+        "NCT02349295",
+        "NCT00809614",
+        "NCT01169844",
+        "NCT01392326",
+        "NCT01752634",
+        "NCT01892436",
+        "NCT01989468",
+        "NCT02141763"
+      ],
+      "evidence": [
+        "NCT01199809; interventional; start 2011-02 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT01695239; interventional; start 2012-12 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT02349295; interventional; start 2014-12-31 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT00809614; interventional; start 2009-03 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT01169844; interventional; start 2010-06 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT01392326; interventional; start 2011-09 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT01752634; interventional; start 2013-04-14 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT01892436; interventional; start 2013-09-30 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT01989468; interventional; start 2014-04-10 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)",
+        "NCT02141763; interventional; start 2014-05 before 2015-04-13; named in title: 'Arthritis, Psoriatic' (D015535)"
+      ]
+    },
+    {
+      "name": "Spondylitis, Ankylosing",
+      "mesh": "D013167",
+      "basis": "named in title",
+      "start": "2009-03",
+      "nct": [
+        "NCT01870284",
+        "NCT00809159",
+        "NCT01358175",
+        "NCT01649375",
+        "NCT02008916"
+      ],
+      "evidence": [
+        "NCT01870284; interventional; start 2014-07 before 2015-04-13; named in title: 'Spondylitis, Ankylosing' (D013167)",
+        "NCT00809159; interventional; start 2009-03 before 2015-04-13; named in title: 'Spondylitis, Ankylosing' (D013167)",
+        "NCT01358175; interventional; start 2011-10 before 2015-04-13; named in title: 'Spondylitis, Ankylosing' (D013167)",
+        "NCT01649375; interventional; start 2012-10-18 before 2015-04-13; named in title: 'Spondylitis, Ankylosing' (D013167)",
+        "NCT02008916; interventional; start 2014-01-14 before 2015-04-13; named in title: 'Spondylitis, Ankylosing' (D013167)"
+      ]
+    },
+    {
+      "name": "Behcet Disease",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2009-10",
+      "nct": [
+        "NCT00995709"
+      ],
+      "evidence": [
+        "NCT00995709; interventional; start 2009-10 before 2015-04-13; condition named in title, no descriptor match: 'Behcet Disease'"
+      ]
+    },
+    {
+      "name": "Multiple Sclerosis, Relapsing-Remitting",
+      "mesh": "D020529",
+      "basis": "named in title",
+      "start": "2009-12",
+      "nct": [
+        "NCT01051817"
+      ],
+      "evidence": [
+        "NCT01051817; interventional; start 2009-12 before 2015-04-13; named in title: 'Multiple Sclerosis, Relapsing-Remitting' (D020529)"
+      ]
+    },
+    {
+      "name": "Chronic Plaque-type Psoriasis",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2010-03",
+      "nct": [
+        "NCT01071252"
+      ],
+      "evidence": [
+        "NCT01071252; interventional; start 2010-03 before 2015-04-13; condition named in title, no descriptor match: 'Chronic Plaque-type Psoriasis'"
+      ]
+    },
+    {
+      "name": "Dry Eye",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2010-11",
+      "nct": [
+        "NCT01250171"
+      ],
+      "evidence": [
+        "NCT01250171; interventional; start 2010-11 before 2015-04-13; condition named in title, no descriptor match: 'Dry Eye'"
+      ]
+    },
+    {
+      "name": "Polymyalgia Rheumatica",
+      "mesh": "D011111",
+      "basis": "named in title",
+      "start": "2011-02-14",
+      "nct": [
+        "NCT01364389"
+      ],
+      "evidence": [
+        "NCT01364389; interventional; start 2011-02-14 before 2015-04-13; named in title: 'Polymyalgia Rheumatica' (D011111)"
+      ]
+    },
+    {
+      "name": "Multiple Sclerosis",
+      "mesh": "D009103",
+      "basis": "named in title",
+      "start": "2012-02",
+      "nct": [
+        "NCT01433250",
+        "NCT01874340"
+      ],
+      "evidence": [
+        "NCT01433250; interventional; start 2012-02 before 2015-04-13; named in title: 'Multiple Sclerosis' (D009103)",
+        "NCT01874340; interventional; start 2013-06 before 2015-04-13; named in title: 'Multiple Sclerosis' (D009103)"
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2012-03",
+      "nct": [
+        "NCT01478360"
+      ],
+      "evidence": [
+        "NCT01478360; interventional; start 2012-03 before 2015-04-13; named in title: 'Asthma' (D001249)"
+      ]
+    },
+    {
+      "name": "Moderate to Severe Palmoplantar Psoriasis",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2013-06-19",
+      "nct": [
+        "NCT01806597"
+      ],
+      "evidence": [
+        "NCT01806597; interventional; start 2013-06-19 before 2015-04-13; condition named in title, no descriptor match: 'Moderate to Severe Palmoplantar Psoriasis'"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 1",
+      "mesh": "D003922",
+      "basis": "named in title",
+      "start": "2014-02",
+      "nct": [
+        "NCT02044848"
+      ],
+      "evidence": [
+        "NCT02044848; interventional; start 2014-02 before 2015-04-13; named in title: 'Diabetes Mellitus, Type 1' (D003922)"
+      ]
+    },
+    {
+      "name": "Moderate to Severe Plaque-type Psoriasis",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2015-02-08",
+      "nct": [
+        "NCT02474069"
+      ],
+      "evidence": [
+        "NCT02474069; interventional; start 2015-02-08 before 2015-04-13; condition named in title, no descriptor match: 'Moderate to Severe Plaque-type Psoriasis'"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00941031",
+      "condition": "Chronic Plaque-type Psoriasis",
+      "title": "AIN457 Regimen Finding Study in Patients With Moderate to Severe Psoriasis",
+      "drug": "SECUKINUMAB"
+    },
+    {
+      "nct": "NCT01093846",
+      "condition": "Uveitis",
+      "title": "38 Week Extension Study to CAIN457C2303",
+      "drug": "SECUKINUMAB"
+    },
+    {
+      "nct": "NCT01132612",
+      "condition": "Plaque-type Psoriasis",
+      "title": "AIN457 Regimen Finding Extension Study in Participants With Moderate to Severe Psoriasis",
+      "drug": "SECUKINUMAB"
+    },
+    {
+      "nct": "NCT01863732",
+      "condition": "Spondylitis, Ankylosing",
+      "title": "Extension in AS: Sustainability of Benefits, Safety and Tolerability",
+      "drug": "SECUKINUMAB"
+    },
+    {
+      "nct": "NCT02074982",
+      "condition": "Chronic Plaque Type Psoriasis",
+      "title": "Efficacy of Secukinumab Compared to Ustekinumab in Patients With Plaque-type Psoriasis",
+      "drug": "SECUKINUMAB"
+    },
+    {
+      "nct": "NCT03358134",
+      "condition": "Spondylarthropathies",
+      "title": "Mechanism of Action of Anti-IL17 Therapy in Peripheral Spondyloarthritis",
+      "drug": "SECUKINUMAB"
+    },
+    {
+      "nct": "NCT02394561",
+      "condition": "Plaque Type Psorisis",
+      "title": "A 24-week, Multicenter, proSpective stUdy to Evaluate the PASI 90 Clinical Response Rate and the Safety PRofile of sEcukinuMab 300 mg in Cw6-negativE and Cw6-positive Patients With Moderate to Severe Chronic Plaque-type Psoriasis (SUPREME)",
+      "drug": "SECUKINUMAB"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 260,
+    "drug_not_in_interventions": 3,
+    "not_interventional": 60,
+    "healthy_volunteers": 5,
+    "condition_only": 7
+  },
+  "notes": [],
+  "failures": []
+}

@@ -1,0 +1,67 @@
+{
+ "intervention": "RO-5310074",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=RO-5310074&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=RO-5310074&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01199809",
+       "briefTitle": "A Study of RO5310074 in Patients With Psoriatic Arthritis",
+       "officialTitle": "A Multi-center, Randomized, Observer-blinded, Multiple-Ascending-Dose, Placebo-controlled Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO5310074 Following Multiple Intravenous Administrations in Subjects With Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "RO5310074"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 1,
+ "total_count": 1,
+ "truncated": false
+}

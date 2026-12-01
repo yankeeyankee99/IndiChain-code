@@ -1,0 +1,398 @@
+{
+ "intervention": "CJM-112",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CJM-112&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=CJM-112&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01828086",
+       "briefTitle": "Single and Multiple Dose Escalation Study to Assess the Safety and Tolerability of CJM112 in Psoriasis",
+       "officialTitle": "A Randomized, Double-blind, Placebo and Positive Controlled, Single and Multiple Dose Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of CJM112 in Chronic Plaque-type Psoriasis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Plaque-type Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CJM112"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02421172",
+       "briefTitle": "Efficacy, Safety, and Pharmacokinetics Study of CJM112 in Hidradenitis Suppurativa Patients",
+       "officialTitle": "A Randomized, Double-blind, Placebo Controlled, Multiple Dose Study to Evaluate the Clinical Efficacy, Safety, Tolerability, Dose Relation, Pharmacokinetics and Pharmacodynamics of CJM112 in Moderate to Severe Chronic Hidradenitis Suppurativa Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-04-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa (Acne Inversa)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CJM112"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02900664",
+       "briefTitle": "A Study of PDR001 in Combination With CJM112, EGF816, Ilaris® (Canakinumab) or Mekinist® (Trametinib)",
+       "officialTitle": "Phase Ib, Open-label, Multi-center Study to Characterize the Safety, Tolerability and Pharmacodynamics (PD) of PDR001 in Combination With CJM112, EGF816, Ilaris® (Canakinumab) or Mekinist® (Trametinib)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-08-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colorectal Cancer, Triple Negative Breast Cancer, NSCLC - Adenocarcinoma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "PDR001"
+        },
+        {
+         "name": "ACZ885"
+        },
+        {
+         "name": "CJM112"
+        },
+        {
+         "name": "TMT212"
+        },
+        {
+         "name": "EGF816"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015179",
+         "term": "Colorectal Neoplasms"
+        },
+        {
+         "id": "D064726",
+         "term": "Triple Negative Breast Neoplasms"
+        },
+        {
+         "id": "D002289",
+         "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+         "id": "D000230",
+         "term": "Adenocarcinoma"
+        },
+        {
+         "id": "D012004",
+         "term": "Rectal Neoplasms"
+        },
+        {
+         "id": "D003110",
+         "term": "Colonic Neoplasms"
+        },
+        {
+         "id": "D007414",
+         "term": "Intestinal Neoplasms"
+        },
+        {
+         "id": "D009369",
+         "term": "Neoplasms"
+        },
+        {
+         "id": "D044584",
+         "term": "Carcinoma, Ductal"
+        },
+        {
+         "id": "D001943",
+         "term": "Breast Neoplasms"
+        },
+        {
+         "id": "D008175",
+         "term": "Lung Neoplasms"
+        },
+        {
+         "id": "D000077192",
+         "term": "Adenocarcinoma of Lung"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02998671",
+       "briefTitle": "Study of Efficacy and Safety of CJM112 in Patients With Moderate to Severe Inflammatory Acne",
+       "officialTitle": "A Randomized, Subject and Investigator Blinded, Placebo-controlled, Multi-center Study in Parallel Groups to Assess the Efficacy and Safety of CJM112 in Patients With Moderate to Severe Inflammatory Acne"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Acne Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CJM112"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000152",
+         "term": "Acne Vulgaris"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03299686",
+       "briefTitle": "Study to Assess the Efficacy and Safety of CJM112 in Patients With Inadequately Controlled Severe Asthma",
+       "officialTitle": "A Randomized, Subject- and Investigator-blinded, Placebo Controlled, Multi-center, Multiple Dose Study to Assess the Efficacy and Safety of CJM112 in Patients With Inadequately Controlled Moderate to Severe Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-11-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CJM112"
+        },
+        {
+         "name": "Placebo to CJM112"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D004417",
+         "term": "Dyspnea"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03111992",
+       "briefTitle": "Study of Single Agent CJM112, and PDR001 in Combination With LCL161 or CJM112 in Patients With Multiple Myeloma",
+       "officialTitle": "Phase I/Ib, Multi-center, Open-label, Study of Single Agent CJM112, and PDR001 in Combination With LCL161 or CJM112 in Patients With Relapsed and/or Refractory Multiple Myeloma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-12-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Myeloma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "PDR001"
+        },
+        {
+         "name": "CJM112"
+        },
+        {
+         "name": "LCL161"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009101",
+         "term": "Multiple Myeloma"
+        },
+        {
+         "id": "D054219",
+         "term": "Neoplasms, Plasma Cell"
+        },
+        {
+         "id": "D006402",
+         "term": "Hematologic Diseases"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 6,
+ "total_count": 6,
+ "truncated": false
+}

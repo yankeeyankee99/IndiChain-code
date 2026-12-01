@@ -1,0 +1,229 @@
+{
+  "target": "IL4R",
+  "symbol": "IL4R",
+  "approved_name": "interleukin 4 receptor",
+  "ensembl": "ENSG00000077238",
+  "uniprot": "P24394",
+  "as_of": "2015-05-12",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:48:53Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 2,
+      "chembl": 2,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\IL4R-2015-05-12"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "CINTREDEKIN BESUDOTOX",
+      "queried": "CINTREDEKIN BESUDOTOX",
+      "studies": 11,
+      "pages": 1,
+      "counted": 9,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "DUPILUMAB",
+      "queried": "DUPILUMAB",
+      "studies": 313,
+      "pages": 2,
+      "counted": 18,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [],
+  "known": [
+    {
+      "name": "Glioma",
+      "mesh": "D005910",
+      "basis": "named in title",
+      "start": "2000-10",
+      "nct": [
+        "NCT00006268",
+        "NCT00024570",
+        "NCT00024557",
+        "NCT00036972",
+        "NCT00041587",
+        "NCT00064779",
+        "NCT00089427",
+        "NCT00880061"
+      ],
+      "evidence": [
+        "NCT00006268; interventional; start 2000-10 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00024570; interventional; start 2000-11 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00024557; interventional; start 2001-06 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00036972; interventional; start 2001-11 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00041587; interventional; start 2002-07 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00064779; interventional; start 2003-07 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00089427; interventional; start 2004-07 before 2015-05-12; named in title: 'Glioma' (D005910)",
+        "NCT00880061; interventional; start 2009-04-07 before 2015-05-12; named in title: 'Glioma' (D005910)"
+      ]
+    },
+    {
+      "name": "Glioblastoma",
+      "mesh": "D005909",
+      "basis": "named in title",
+      "start": "2004-02",
+      "nct": [
+        "NCT00076986"
+      ],
+      "evidence": [
+        "NCT00076986; interventional; start 2004-02 before 2015-05-12; named in title: 'Glioblastoma' (D005909)"
+      ]
+    },
+    {
+      "name": "Dermatitis",
+      "mesh": "D003872",
+      "basis": "named in title",
+      "start": "2010-12",
+      "nct": [
+        "NCT01259323"
+      ],
+      "evidence": [
+        "NCT01259323; interventional; start 2010-12 before 2015-05-12; named in title: 'Dermatitis' (D003872)"
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2011-03",
+      "nct": [
+        "NCT01312961",
+        "NCT01854047",
+        "NCT02134028",
+        "NCT02414854"
+      ],
+      "evidence": [
+        "NCT01312961; interventional; start 2011-03 before 2015-05-12; named in title: 'Asthma' (D001249)",
+        "NCT01854047; interventional; start 2013-06 before 2015-05-12; named in title: 'Asthma' (D001249)",
+        "NCT02134028; interventional; start 2014-08-05 before 2015-05-12; named in title: 'Asthma' (D001249)",
+        "NCT02414854; interventional; start 2015-04-27 before 2015-05-12; named in title: 'Asthma' (D001249)"
+      ]
+    },
+    {
+      "name": "Dermatitis, Atopic",
+      "mesh": "D003876",
+      "basis": "named in title",
+      "start": "2011-07-31",
+      "nct": [
+        "NCT01385657",
+        "NCT01548404",
+        "NCT01639040",
+        "NCT01859988",
+        "NCT01949311",
+        "NCT01979016",
+        "NCT02210780",
+        "NCT02260986",
+        "NCT02277743",
+        "NCT02277769",
+        "NCT02395133",
+        "NCT02407756"
+      ],
+      "evidence": [
+        "NCT01385657; interventional; start 2011-07-31 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01548404; interventional; start 2012-04 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01639040; interventional; start 2012-07 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01859988; interventional; start 2013-05 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01949311; interventional; start 2013-10-10 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01979016; interventional; start 2013-12-31 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02210780; interventional; start 2014-08-05 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02260986; interventional; start 2014-09 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02277743; interventional; start 2014-10 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02277769; interventional; start 2014-11-30 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02395133; interventional; start 2015-03-25 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02407756; interventional; start 2015-03-31 before 2015-05-12; named in title: 'Dermatitis, Atopic' (D003876)"
+      ]
+    },
+    {
+      "name": "Nasal Polyps",
+      "mesh": "D009298",
+      "basis": "named in title",
+      "start": "2013-08",
+      "nct": [
+        "NCT01920893"
+      ],
+      "evidence": [
+        "NCT01920893; interventional; start 2013-08 before 2015-05-12; named in title: 'Nasal Polyps' (D009298)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00053040",
+      "condition": "Brain and Central Nervous System Tumors",
+      "title": "Immunotoxin Therapy in Treating Children With Recurrent Malignant Gliomas",
+      "drug": "CINTREDEKIN BESUDOTOX"
+    }
+  ],
+  "compare": {
+    "manual": "score\\known\\IL4R-2015-05-12.json",
+    "audit_only": [
+      {
+        "name": "Glioma",
+        "start": "2000-10",
+        "mesh": "D005910"
+      },
+      {
+        "name": "Glioblastoma",
+        "start": "2004-02",
+        "mesh": "D005909"
+      },
+      {
+        "name": "Dermatitis, Atopic",
+        "start": "2011-07-31",
+        "mesh": "D003876"
+      }
+    ],
+    "manual_only": [],
+    "shared": 3,
+    "shared_rows": [
+      {
+        "manual": "Dermatitis, Atopic",
+        "audit": "Dermatitis",
+        "start": "2010-12"
+      },
+      {
+        "manual": "Asthma",
+        "audit": "Asthma",
+        "start": "2011-03"
+      },
+      {
+        "manual": "Nasal Polyps",
+        "audit": "Nasal Polyps",
+        "start": "2013-08"
+      }
+    ],
+    "audit_count": 6,
+    "manual_count": 3
+  },
+  "excluded": {
+    "condition_only": 1,
+    "no_start_date": 1,
+    "healthy_volunteers": 5,
+    "started_on_or_after_freeze": 199,
+    "not_interventional": 91
+  },
+  "notes": [],
+  "failures": []
+}

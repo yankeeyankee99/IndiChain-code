@@ -1,0 +1,14 @@
+{
+  "totalCount": 38,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03425877",
+          "briefTitle": "Arousal Response Tool for Neurological Disease"
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lpySsCopL7umpOQJJxtYfSl1fIW"
+}

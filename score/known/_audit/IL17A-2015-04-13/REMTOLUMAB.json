@@ -1,0 +1,116 @@
+{
+ "intervention": "REMTOLUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=REMTOLUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=REMTOLUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02433340",
+       "briefTitle": "Phase 2, Multicenter, Open-Label Extension Study With ABT-122 in Rheumatoid Arthritis Subjects Who Have Completed the Preceding M12-963 Study",
+       "officialTitle": "Phase 2, Multicenter, Open-Label Extension (OLE) Study With ABT-122 in Rheumatoid Arthritis Subjects Who Have Completed the Preceding M12-963 Phase 2 Randomized Controlled Trial (RCT)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatoid Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABT-122"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02349451",
+       "briefTitle": "A Phase 2 Study to Investigate the Safety, Tolerability and Efficacy of ABT-122 in Subjects With Active Psoriatic Arthritis (PsA) Who Have an Inadequate Response to Methotrexate (MTX)",
+       "officialTitle": "A Phase 2 Study to Investigate the Safety, Tolerability and Efficacy of ABT-122 in Subjects With Active Psoriatic Arthritis Who Have an Inadequate Response to Methotrexate"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-04-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "adalimumab"
+        },
+        {
+         "name": "ABT-122"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 2,
+ "total_count": 2,
+ "truncated": false
+}

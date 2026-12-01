@@ -1,0 +1,178 @@
+{
+  "target": "TSLP",
+  "symbol": "TSLP",
+  "approved_name": "thymic stromal lymphopoietin",
+  "ensembl": "ENSG00000145777",
+  "uniprot": "Q969D9",
+  "as_of": "2021-04-22",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:48:29Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 1,
+      "chembl": 2,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\TSLP-2021-04-22"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "TEZEPELUMAB",
+      "queried": "TEZEPELUMAB",
+      "studies": 73,
+      "pages": 1,
+      "counted": 16,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [],
+  "known": [
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2011-10-31",
+      "nct": [
+        "NCT01405963",
+        "NCT02054130",
+        "NCT02512900",
+        "NCT02698501",
+        "NCT03347279",
+        "NCT03406078",
+        "NCT03688074",
+        "NCT03706079",
+        "NCT04048343",
+        "NCT03927157",
+        "NCT04673630"
+      ],
+      "evidence": [
+        "NCT01405963; interventional; start 2011-10-31 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT02054130; interventional; start 2013-12-13 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT02512900; interventional; start 2015-09-10 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT02698501; interventional; start 2016-08 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT03347279; interventional; start 2017-11-23 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT03406078; interventional; start 2018-03-05 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT03688074; interventional; start 2018-11-02 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT03706079; interventional; start 2019-01-07 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT04048343; interventional; start 2019-06-10 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT03927157; interventional; start 2019-06-14 before 2021-04-22; named in title: 'Asthma' (D001249)",
+        "NCT04673630; interventional; start 2021-02-23 before 2021-04-22; named in title: 'Asthma' (D001249)"
+      ]
+    },
+    {
+      "name": "Cat Allergy",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2015-03-03",
+      "nct": [
+        "NCT02237196"
+      ],
+      "evidence": [
+        "NCT02237196; interventional; start 2015-03-03 before 2021-04-22; condition named in title, no descriptor match: 'Cat Allergy'"
+      ]
+    },
+    {
+      "name": "Dermatitis, Atopic",
+      "mesh": "D003876",
+      "basis": "named in title",
+      "start": "2015-08-15",
+      "nct": [
+        "NCT02525094",
+        "NCT03809663"
+      ],
+      "evidence": [
+        "NCT02525094; interventional; start 2015-08-15 before 2021-04-22; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03809663; interventional; start 2019-03-15 before 2021-04-22; named in title: 'Dermatitis, Atopic' (D003876)"
+      ]
+    },
+    {
+      "name": "Pulmonary Disease, Chronic Obstructive",
+      "mesh": "D029424",
+      "basis": "named in title",
+      "start": "2019-07-30",
+      "nct": [
+        "NCT04039113"
+      ],
+      "evidence": [
+        "NCT04039113; interventional; start 2019-07-30 before 2021-04-22; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)"
+      ]
+    },
+    {
+      "name": "Chronic Urticaria",
+      "mesh": "D000080223",
+      "basis": "named in title",
+      "start": "2021-04-15",
+      "nct": [
+        "NCT04833855"
+      ],
+      "evidence": [
+        "NCT04833855; interventional; start 2021-04-15 before 2021-04-22; named in title: 'Chronic Urticaria' (D000080223)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT03968978",
+      "condition": "Asthma",
+      "title": "Tezepelumab Home Use Study",
+      "drug": "TEZEPELUMAB"
+    }
+  ],
+  "compare": {
+    "manual": "score\\known\\TSLP.json",
+    "audit_only": [],
+    "manual_only": [],
+    "shared": 5,
+    "shared_rows": [
+      {
+        "manual": "Dermatitis, Atopic",
+        "audit": "Dermatitis, Atopic",
+        "start": "2015-08-15"
+      },
+      {
+        "manual": "Asthma",
+        "audit": "Asthma",
+        "start": "2011-10-31"
+      },
+      {
+        "manual": "Cat Allergy",
+        "audit": "Cat Allergy",
+        "start": "2015-03-03"
+      },
+      {
+        "manual": "Pulmonary Disease, Chronic Obstructive",
+        "audit": "Pulmonary Disease, Chronic Obstructive",
+        "start": "2019-07-30"
+      },
+      {
+        "manual": "Chronic Urticaria",
+        "audit": "Chronic Urticaria",
+        "start": "2021-04-15"
+      }
+    ],
+    "audit_count": 5,
+    "manual_count": 5
+  },
+  "excluded": {
+    "healthy_volunteers": 5,
+    "condition_only": 1,
+    "started_on_or_after_freeze": 29,
+    "not_interventional": 22
+  },
+  "notes": [],
+  "failures": []
+}

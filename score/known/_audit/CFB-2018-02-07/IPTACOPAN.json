@@ -1,0 +1,2000 @@
+{
+ "intervention": "IPTACOPAN",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IPTACOPAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=IPTACOPAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03439839",
+       "briefTitle": "Study of Safety, Efficacy, Tolerability, Pharmacokinetics and Pharmacodynamics of LNP023 in in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+       "officialTitle": "An Open Label, Single Arm, Multiple Dose Study to Assess Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of LNP023 When Administered in Addition to Standard of Care (SoC) in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) With Signs of Active Hemolysis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-04-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH) With Signs of Active Hemolysis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "iptacopan"
+        },
+        {
+         "name": "Standard of Care"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03896152",
+       "briefTitle": "Efficacy, Safety, Pharmacokinetics and Pharmacodynamics Study, Assessing Multiple LNP023 Doses in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "A Multi-center, Randomized, Open-label, Efficacy, Safety, Pharmacokinetics and Pharmacodynamics Study, Assessing Multiple LNP023 Doses in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria and Active Hemolysis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-04-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03955445",
+       "briefTitle": "Long-term Efficacy, Safety and Tolerability of Iptacopan in C3G or IC-MPGN",
+       "officialTitle": "An Open-label, Non-randomized Extension Study to Evaluate the Long-term Efficacy, Safety and Tolerability of Iptacopan (LNP023) in C3 Glomerulopathy or Idiopathic Immune-complex-membranoproliferative Glomerulonephritis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2019-10-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "C3 Glomerulopathy",
+        "Immune-complex-membranoproliferative Glomerulonephritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015432",
+         "term": "Glomerulonephritis, Membranoproliferative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04578834",
+       "briefTitle": "Study of Efficacy and Safety of LNP023 in Primary IgA Nephropathy Patients",
+       "officialTitle": "A Multi-center, Randomized, Double-blind, Placebo-controlled, Parallel Group, Phase III Study to Evaluate the Efficacy and Safety of LNP023 in Primary IgA Nephropathy Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IgA Nephropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04558918",
+       "briefTitle": "Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment",
+       "officialTitle": "A Randomized, Multicenter, Active-comparator Controlled, Open-label Trial to Evaluate Efficacy and Safety of Oral, Twice Daily LNP023 in Adult Patients With PNH and Residual Anemia, Despite Treatment With an Intravenous Anti-C5 Antibody."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        },
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D000740",
+         "term": "Anemia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04820530",
+       "briefTitle": "Study of Efficacy and Safety of Twice Daily Oral Iptacopan (LNP023) in Adult PNH Patients Who Are Naive to Complement Inhibitor Therapy",
+       "officialTitle": "A Multicenter, Single-arm, Open-label Trial to Evaluate Efficacy and Safety of Oral, Twice Daily Iptacopan in Adult PNH Patients Who Are Naive to Complement Inhibitor Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-07-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan (LNP023)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D000740",
+         "term": "Anemia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04747613",
+       "briefTitle": "Long-term Safety and Tolerability of Iptacopan in Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "An Open Label, Multicenter Roll-over Extension Program (REP) to Characterize the Long-term Safety and Tolerability of Iptacopan (LNP023) in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Who Have Completed PNH Phase 2 and Phase3 Studies With Iptacopan"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-07-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D000740",
+         "term": "Anemia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04817618",
+       "briefTitle": "Study of Efficacy and Safety of Iptacopan in Patients With C3 Glomerulopathy.",
+       "officialTitle": "A Multicenter, Randomized, Double-blind, Parallel Group, Placebo-controlled Study to Evaluate the Efficacy and Safety of Iptacopan (LNP023) in Complement 3 Glomerulopathy."
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2021-07-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "C3G"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04557462",
+       "briefTitle": "A Rollover Extension Program (REP) to Evaluate the Long-term Safety and Tolerability of Open Label Iptacopan/LNP023 in Participants With Primary IgA Nephropathy",
+       "officialTitle": "A Multicenter Rollover Extension Program (REP) to Evaluate the Long-term Safety and Tolerability of Open Label Iptacopan in Adult Participants With Primary IgA Nephropathy Who Have Completed Study CLNP023X2203 or CLNP023A2301"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2021-09-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Primary IgA Nephropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D051436",
+         "term": "Renal Insufficiency, Chronic"
+        },
+        {
+         "id": "D005921",
+         "term": "Glomerulonephritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05078580",
+       "briefTitle": "Pharmacokinetic (PK) and Safety Study of Iptacopan (LNP023) in Participants With Mild, Moderate, and Severe Hepatic Impairment Compared to Matched Control Healthy Participants With Normal Hepatic Function.",
+       "officialTitle": "A Phase 1, Single Dose, Open-label Study to Investigate the Pharmacokinetics and Safety of Iptacopan (LNP023) in Participants With Mild, Moderate, and Severe Hepatic Impairment Compared to Matched Control Healthy Participants With Normal Hepatic Function"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-11-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hepatic Impairment"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        },
+        {
+         "name": "Iptacopan"
+        },
+        {
+         "name": "Iptacopan"
+        },
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05086744",
+       "briefTitle": "Basket Study to Assess Efficacy, Safety and PK of Iptacopan (LNP023) in Autoimmune Benign Hematological Disorders",
+       "officialTitle": "An Open-label, Multi-center, Phase 2 Basket Study to Assess Efficacy, Safety and Pharmacokinetics of Iptacopan (LNP023) in Participants With Autoimmune Benign Hematological Disorders"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-12-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Immune Thrombocytopenia (ITP)",
+        "Cold Agglutinin Disease (CAD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016553",
+         "term": "Purpura, Thrombocytopenic, Idiopathic"
+        },
+        {
+         "id": "D000744",
+         "term": "Anemia, Hemolytic, Autoimmune"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04889430",
+       "briefTitle": "Efficacy and Safety of Iptacopan (LNP023) in Adult Patients With Atypical Hemolytic Uremic Syndrome Naive to Complement Inhibitor Therapy",
+       "officialTitle": "A Multicenter, Single-arm, Open Label Trial to Evaluate Efficacy and Safety of Oral, Twice Daily LNP023 in Adult aHUS Patients Who Are Naive to Complement Inhibitor Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-01-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        },
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05230537",
+       "briefTitle": "A Masked, Placebo-controlled Study to Assess Iptacopan in Age-related Macular Degeneration",
+       "officialTitle": "A Randomized, Participant and Investigator Masked, Placebo-controlled, Multicenter, Proof-of-concept Study to Assess the Safety and Efficacy of LNP023 (Iptacopan) in Patients With Early and Intermediate Age-related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-02-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Age-Related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan (LNP023)"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        },
+        {
+         "id": "D014786",
+         "term": "Vision Disorders"
+        },
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        },
+        {
+         "id": "D057135",
+         "term": "Wet Macular Degeneration"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05268289",
+       "briefTitle": "Study of Efficacy and Safety of LNP023 in Participants With Active Lupus Nephritis Class III-IV, +/- V",
+       "officialTitle": "An Adaptive, Randomized, Double-blind, Dose Exploration, Parallel Group, Placebo Controlled, Multicenter Phase 2 Trial to Evaluate the Efficacy, Safety and Tolerability of LNP023 in Combination With Standard-of-care With and Without Oral Corticosteroids in Patients With Active Lupus Nephritis Class III-IV, +/- V"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-08-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lupus Nephritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan (part 1)"
+        },
+        {
+         "name": "Iptacopan (part 2)"
+        },
+        {
+         "name": "Placebo + standard of care"
+        },
+        {
+         "name": "Iptacopan + placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008181",
+         "term": "Lupus Nephritis"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        },
+        {
+         "id": "D008180",
+         "term": "Lupus Erythematosus, Systemic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05842486",
+       "briefTitle": "Hematological Response in Patients With Paroxysmal Nocturnal Hemoglobinuria Treated With Anti-C5 Antibody: an External Control Arm Study for Iptacopan Use in Anti-C5 naïve Patients",
+       "officialTitle": "Hematological Response in Patients With Paroxysmal Nocturnal Hemoglobinuria Treated With Anti-C5 Antibody: an External Control Arm Study for Iptacopan Use in Anti-C5 naïve Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-01-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Anti-C5 antibody treatment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05630001",
+       "briefTitle": "Single Arm, Open Label Trial With Iptacopan Treatment for 24 Weeks, in Patients on Stable Regimen of Anti-C5 Who Switch to Iptacopan.",
+       "officialTitle": "A Multicenter, Single Arm, Open-label Trial to Evaluate Efficacy and Safety of Oral, Twice Daily Iptacopan in Adult PNH Patients Who Have Hb≥10 g/dL in Response to Anti-C5 Antibody and Switch to Iptacopan"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-04-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05755386",
+       "briefTitle": "Study of Efficacy and Safety of Iptacopan in Participants With IC-MPGN",
+       "officialTitle": "A Multicenter, Randomized, Double-blind, Parallel Group, Placebo-controlled Study to Evaluate the Efficacy and Safety of Iptacopan (LNP023) in Idiopathic Immune-complex-mediated Membranoproliferative Glomerulonephritis (IC-MPGN)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-10-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IC-MPGN"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05935215",
+       "briefTitle": "Efficacy and Safety of Switching From Anti-C5 Antibody Treatment to Iptacopan Treatment in Study Participants With Atypical Hemolytic Uremic Syndrome (aHUS)",
+       "officialTitle": "A Multicenter, Single Arm, Open-label Study to Evaluate Efficacy and Safety of Switching From Anti-C5 Antibody Treatment to Iptacopan Treatment in Study Participants With aHUS"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-02-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        },
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05795140",
+       "briefTitle": "Evaluate Long-term Safety, Tolerability and Efficacy of Iptacopan in Study Participants With aHUS",
+       "officialTitle": "A Multi-center, Single Arm, Open-label Extension Study to Evaluate the Long-term Safety, Tolerability and Efficacy of Iptacopan in Participants With Atypical Hemolytic Uremic Syndrome (aHUS) Who Have Completed a Preceding Iptacopan Phase 3 Study in aHUS"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-05-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptcaopan 200 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        },
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        },
+        {
+         "id": "D015432",
+         "term": "Glomerulonephritis, Membranoproliferative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06411626",
+       "briefTitle": "Home Reported Outcomes in PNH",
+       "officialTitle": "Home Reported Outcomes in PNH: A Mobile App-Based, Prospective, Observational Program to Evaluate Disease Burden and Treatment Patterns in Paroxysmal Nocturnal Hemoglobinuria in the US"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-06-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "PNH-relevant therapies"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06517758",
+       "briefTitle": "A Phase III Study to Investigate Efficacy, Safety and Tolerability of Iptacopan Compared With Placebo in Participants Aged 18 to 85 Years With gMG.",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled Phase III Study to Evaluate the Efficacy, Safety, and Tolerability of Iptacopan in Patients With Generalized Myasthenia Gravis, Followed by an Open-label Extension Phase"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-07-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        },
+        {
+         "name": "Matching Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06388941",
+       "briefTitle": "Iptacopan in Patients With ANCA Associated Vasculitis",
+       "officialTitle": "A Randomized, Controlled Study to Evaluate LNP023 (Iptacopan) in Patients With Active ANCA-associated Vasculitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-08-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Anti-Neutrophil Cytoplasm Antibodies (ANCA) Associated Vasculitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Rituximab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D056648",
+         "term": "Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis"
+        },
+        {
+         "id": "D014890",
+         "term": "Granulomatosis with Polyangiitis"
+        },
+        {
+         "id": "D055953",
+         "term": "Microscopic Polyangiitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06797518",
+       "briefTitle": "Study to Evaluate the Impact of Iptacopan on Top of SOC on Biopsy Changes in Kidneys of Adult Patients With IgAN",
+       "officialTitle": "A Multicenter, Single Arm, Open Label Biopsy Study to Evaluate Structural and Functional Changes in Kidneys of Adult Patients With IgA Nephropathy Receiving Iptacopan on Top of Supportive Care"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Glomerulonephritis, IGA",
+        "Immunoglobulin A Nephropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06847607",
+       "briefTitle": "A Multicenter Prospective Study of Iptacopan in the Treatment of Refractory/Relapsed Autoimmune Hemolytic Anemia (AIHA)",
+       "officialTitle": "A Multicenter Prospective Study of Iptacopan in the Treatment of Refractory/Relapsed Autoimmune Hemolytic Anemia (AIHA)"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "AIHA - Warm Autoimmune Hemolytic Anemia",
+        "AIHA - Cold Autoimmune Hemolytic Anemia"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000744",
+         "term": "Anemia, Hemolytic, Autoimmune"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06952426",
+       "briefTitle": "A Mobile App-Based Study to Evaluate Disease Burden and Treatment Patterns in Immunoglobulin A Nephropathy (IgAN) in the US",
+       "officialTitle": "A Mobile App-Based, Prospective, Observational Study to Evaluate Disease Burden and Treatment Patterns in Immunoglobulin A Nephropathy (IgAN) in the US"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Immunoglobulin A Nephropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "No intervention"
+        },
+        {
+         "name": "Other treatment"
+        },
+        {
+         "name": "Iptacopan"
+        },
+        {
+         "name": "Atrasentan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06903234",
+       "briefTitle": "Post-authorization Safety Study of Iptacopan in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Using Data From the IPIG PNH Registry",
+       "officialTitle": "Post-authorization Safety Study of Iptacopan in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Using Data From the Non-interventional IPIG PNH Registry"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hemoglobinuria, Paroxysmal"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06931691",
+       "briefTitle": "A Multi-center, Ambispective Cohort Study to Evaluate the Impact of Iptacopan for Adult Patients With PNH in China",
+       "officialTitle": "A Multi-center, Ambispective Cohort Study to Evaluate the Impact of Iptacopan on Disease Management, Treatment-Related Outcomes and Healthcare Resource Utilization for Adult Patients With Paroxysmal Nocturnal Hemoglobinuria in China"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07036718",
+       "briefTitle": "NIS PDC the Efficacy and Safety of Iptacopan in Adults in Routine Clinical Practice",
+       "officialTitle": "A Prospective, Non-interventional Study to Evaluate the Efficacy and Safety of Iptacopan in Adults With Paroxysmal Nocturnal Hemoglobinuria (PNH) in Routine Clinical Practice in the Russian Federation"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2025-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07156149",
+       "briefTitle": "Fabhalta Capsules Specified Drug-use Survey",
+       "officialTitle": "Fabhalta Capsules Specified Drug-use Survey(C3 Glomerulopathy, CLNP023B11401)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "C3 Glomerulopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06934967",
+       "briefTitle": "Study to Assess the Pharmacokinetics, Safety, and Tolerability of Iptacopan in Pediatric PNH Patients",
+       "officialTitle": "An Open-label, Single-arm, Multicenter, Phase 3 Study to Assess Pharmacokinetics, Safety and Tolerability of Iptacopan in Pediatric PNH Patients 2 to <18 Years of Age"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D000740",
+         "term": "Anemia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06994845",
+       "briefTitle": "Study to Assess the Efficacy, Pharmacokinetics, Safety and Tolerability of Iptacopan in Pediatric Patients With Primary IgAN",
+       "officialTitle": "A Single-arm, Multicenter, Phase III Study to Assess Efficacy, Pharmacokinetics, Safety and Tolerability of Iptacopan in Pediatric Patients of 2 to <18 Years of Age With Primary Immunoglobulin A Nephropathy (IgAN)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Primary Immunoglobulin A Nephropathy (IgAN)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07331259",
+       "briefTitle": "CHART-C3G/CLNP023B12011",
+       "officialTitle": "C3 Glomerulopathy Patient Characteristics and Treatment Response to Iptacopan in Routine Care: Analysis of Medical Charts (CHART-C3G)"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "C3 Glomerulopathy",
+        "Complement-mediated Kidney Disease",
+        "Proteinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07229235",
+       "briefTitle": "REAL-CARE: Real-world Effectiveness of Iptacopan in Italian Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "REAL-CARE: Real-world Effectiveness of iptacopAn in itaLian Patients With Paroxysmal noCturnAl HemoglobinuRia: an Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07416162",
+       "briefTitle": "A Study of Iptacopan in Korean Patients With Paroxysmal Nocturnal Hemoglobinuria or C3 Glomerulopathy",
+       "officialTitle": "A Post-marketing Surveillance of Fabhalta® (Iptacopan) in Korean Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) or C3 Glomerulopathy (C3G)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "C3 Glomerulopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        },
+        {
+         "id": "D015432",
+         "term": "Glomerulonephritis, Membranoproliferative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07347990",
+       "briefTitle": "Safety and Efficacy of Iptacopan in Patients With High-Risk Transplantation-Associated Thrombotic Microangiopathy",
+       "officialTitle": "A Prospective, Multicenter, Single-Arm Study: Safety and Efficacy of Iptacopan in the Treatment of High-Risk Hematopoietic Stem Cell Transplantation-Associated Thrombotic Microangiopathy (TA-TMA)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Thrombotic Microangiopathy",
+        "Hematopoietic Stem Cell Transplantation (HSCT)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07598448",
+       "briefTitle": "A Study of Complement 3 Glomerulopathy (C3G) Patients Treated With Iptacopan Through an Early Access Program in Spain",
+       "officialTitle": "Clinical Experience With Iptacopan in Adult Patients With Complement 3 Glomerulopathy (C3G): A Multicenter, Observational, Retrospective Study of Patients Treated Through an Early Access Program in Spain"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-09-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Complement 3 Glomerulopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015432",
+         "term": "Glomerulonephritis, Membranoproliferative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07951190",
+       "briefTitle": "An Open-label Study to Evaluate the Long-Term Safety and Tolerability of Iptacopan in Patients With Complement Mediated Diseases.",
+       "officialTitle": "An Open-label, Single-arm, Multicenter Roll-over Extension Program (REP) to Characterize the Long-term Safety and Tolerability of Iptacopan (LNP023) in Patients Who Have Completed a Clinical Trial (Parent Study) in the Iptacopan Pediatric Program"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Complement Mediated Diseases e.g. PNH, IgAN"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D000740",
+         "term": "Anemia"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07481084",
+       "briefTitle": "IgA Nephropathy Insights From Treatment Experience Among Patients Receiving Iptacopan and/or Atrasentan Using Primary Data Collection",
+       "officialTitle": "China IgNITE - Umbrella Protocol: IgA Nephropathy Insights From Treatment Experience Among Patients Receiving Iptacopan and/or Atrasentan Using Primary Data Collection"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IgA Nephropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05222412",
+       "briefTitle": "Managed Access Programs for LNP023, Iptacopan",
+       "officialTitle": "Managed Access Programs for LNP023, Iptacopan"
+      },
+      "statusModule": {
+       "overallStatus": "AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "C3 Glomerulopathy (C3G)",
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Iptacopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 39,
+ "total_count": 39,
+ "truncated": false
+}

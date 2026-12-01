@@ -1,0 +1,101 @@
+{
+ "intervention": "MCAF-5352A",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MCAF-5352A&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=MCAF-5352A&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01480310",
+       "briefTitle": "Study to Investigate the Safety, Pharmacokinetics, and Immunogenicity of Subcutaneous MCAF5352A in Healthy Volunteers",
+       "officialTitle": "A Phase Ia, Single-Center, Randomized, Placebo-Controlled, Double-Blind, Single Ascending-Dose Study to Investigate the Safety, Pharmacokinetics, and Immunogenicity of Subcutaneous MCAF5352A in Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MCAF5352A"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01540760",
+       "briefTitle": "A Study of MCAF5352A in Healthy Volunteers",
+       "officialTitle": "A Phase Ib, Single-Center, Randomized, Placebo-Controlled, Double-Blind Multiple Ascending-Dose Study to Investigate the Safety, Pharmacokinetics, and Immunogenicity of Subcutaneous MCAF5352A in Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MCAF5352A"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 2,
+ "total_count": 2,
+ "truncated": false
+}

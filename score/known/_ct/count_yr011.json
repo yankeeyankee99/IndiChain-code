@@ -1,0 +1,31 @@
+{
+  "totalCount": 2,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07285967",
+          "briefTitle": "A First-in-Human SAD and MAD Study in Healthy Participants to Evaluate Oral YR011 Tablet"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2027-04-01"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07878481",
+          "briefTitle": "A First-in-Human SAD and MAD Study in HV to Evaluate Oral YR011 Tablet"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2027-01-01"
+          }
+        }
+      }
+    }
+  ]
+}

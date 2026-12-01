@@ -1,0 +1,2377 @@
+{
+ "intervention": "TILDRAKIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TILDRAKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=TILDRAKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01848028",
+       "briefTitle": "PsoBest - The German Psoriasis Registry",
+       "officialTitle": "Long-Term Benefits and Safety of Systemic Psoriasis Therapy: German Registry on the Treatment of Psoriasis With Biologics and Systemic Therapeutics"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2008-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic-arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01225731",
+       "briefTitle": "A Study to Determine the Optimal Dose of Tildrakizumab (SCH 900222/MK-3222) for the Treatment of Moderate-to-severe Chronic Plaque Psoriasis (P05495) (MK-3222-003)",
+       "officialTitle": "Randomized, Double-Blinded, Placebo-Controlled, Parallel-Design, Dose-Range Finding Study of Subcutaneous Tildrakizumab (SCH 900222/MK-3222) in Subjects With Moderate-to-Severe Chronic Plaque Psoriasis (Study P05495)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-10-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "tildrakizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07041112",
+       "briefTitle": "Ten-Year Biologic Drug Survival in Psoriasis: Role of Genetic and Cardiometabolic Predictors",
+       "officialTitle": "Pharmacogenetic Observational Study Evaluating the Influence of Genetic Variants and Cardiometabolic Risk Factors on 10-Year Survival of Biologic Therapies in Patients With Cutaneous Psoriasis With or Without Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic Arthritis (PsA)",
+        "Cardiovascular Risk Factors",
+        "Metabolic Syndrome (MetS)",
+        "Drug Survival",
+        "Pharmacogenetics"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic therapy for psoriasis"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D024821",
+         "term": "Metabolic Syndrome"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01722331",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety of Subcutaneous MK-3222, Followed by an Optional Long-Term Safety Extension Study, in Participants With Moderate-to-Severe Chronic Plaque Psoriasis (MK-3222-010)",
+       "officialTitle": "A 64-Week, Phase 3, Randomized, Placebo-Controlled, Parallel Design Study to Evaluate the Efficacy and Safety/Tolerability of Subcutaneous Tildrakizumab (SCH 900222/MK-3222), Followed by an Optional Long-Term Safety Extension Study, in Subjects With Moderate-to-Severe Chronic Plaque Psoriasis (Protocol No. MK-3222-010)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-12-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab 200 mg"
+        },
+        {
+         "name": "Tildrakizumab 100 mg"
+        },
+        {
+         "name": "Matching Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01729754",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety/Tolerability of Subcutaneous Tildrakizumab (SCH 900222/MK-3222) in Participants With Moderate-to-Severe Chronic Plaque Psoriasis Followed by a Long-term Extension Study (MK-3222-011)",
+       "officialTitle": "A 52-Week, Phase 3, Randomized, Active Comparator and Placebo-Controlled, Parallel Design Study to Evaluate the Efficacy and Safety/Tolerability of Subcutaneous Tildrakizumab (SCH 900222/MK-3222), Followed by an Optional Long-Term Safety Extension Study, in Subjects With Moderate-to-Severe Chronic Plaque Psoriasis (Protocol No. MK-3222-011)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-02-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab 200 mg"
+        },
+        {
+         "name": "Tildrakizumab 100 mg"
+        },
+        {
+         "name": "Tildrakizumab Placebo"
+        },
+        {
+         "name": "Etanercept Placebo"
+        },
+        {
+         "name": "Etanercept 50 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01936688",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety/Tolerability of Subcutaneous MK-3222 in Participants With Moderate-to-Severe Chronic Plaque Psoriasis (MK-3222-012)",
+       "officialTitle": "A 28-Week, Phase 3, Randomized, Active Comparator and Placebo-Controlled, Parallel Design Study to Evaluate the Efficacy and Safety/Tolerability of Subcutaneous SCH 900222 / MK-3222, Followed by an Optional Long-Term Safety Extension Study, in Subjects With Moderate-to-Severe Chronic Plaque Psoriasis (Protocol No. MK-3222-012)"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2013-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque-type Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MK-3222 200 mg"
+        },
+        {
+         "name": "MK-3222 100 mg"
+        },
+        {
+         "name": "Placebo to MK-3222"
+        },
+        {
+         "name": "Placebo to Etanercept"
+        },
+        {
+         "name": "Etanercept 50 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02980692",
+       "briefTitle": "Efficacy and Safety Study of SUNPG1623",
+       "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Multiple-Dose, Phase 2b Study to Demonstrate the Safety and Efficacy of Tildrakizumab in Subjects With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-04-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Active Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "SUNPG1623 I"
+        },
+        {
+         "name": "SUNPG1623 II"
+        },
+        {
+         "name": "SUNPG1623 III"
+        },
+        {
+         "name": "SUNPG1623 IV"
+        },
+        {
+         "name": "PLACEBO"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02980705",
+       "briefTitle": "Efficacy and Safety Study of SUNPG1622",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled Phase 2a Study to Evaluate the Efficacy and Safety of Tildrakizumab in Subjects With Active Ankylosing Spondylitis or Non-radiographic Axial Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2017-11-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Active Ankylosing Spondylitis or Non-Radiographic Axial Spondyloarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "SUNPG1622 I dose"
+        },
+        {
+         "name": "Placebo dose"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000089202",
+         "term": "Non-Radiographic Axial Spondyloarthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03552276",
+       "briefTitle": "Long-Term Extension Trial of Tildrakizumab to Prove Its Safety in Subjects With Psoriatic Arthritis Who Have Previously Completed Study With Tildrakizumab.",
+       "officialTitle": "A Long-Term Extension Study to Demonstrate Safety of Tildrakizumab in Subjects With Psoriatic Arthritis Who Have Previously Completed Study With Tildrakizumab."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-07-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "SUNPG18_07 I (Tildrakizumab 200 mg)"
+        },
+        {
+         "name": "SUNPG18_07 II (Tildrakizumab 100 mg)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03897088",
+       "briefTitle": "Efficacy and Safety of Tildrakizumab in the Treatment of Scalp Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Double Blind, Placebo Controlled Clinical Study to Assess the Efficacy and Safety of Tildrakizumab in the Treatment of Moderate to Severe Plaque Psoriasis of the Scalp"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-03-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Scalp Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "PART 1: Double-blind Placebo-controlled"
+        },
+        {
+         "name": "PART 2: Double-blind Active Treatment Extension"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03718299",
+       "briefTitle": "A Real World Study Evaluating the Long-Term Quality of Life of Tildrakizumab in Adult Patients With Psoriasis",
+       "officialTitle": "An Open-Label, Real World Study Evaluating the Long-Term Quality of Life of Tildrakizumab in Adult Patients With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-07-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Injections of tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03992729",
+       "briefTitle": "Safety Study for Prospective Assessment of Pregnancy Outcomes in Patients Treated With Tildrakizumab",
+       "officialTitle": "Post-authorization Safety Study for Assessment of Pregnancy Outcomes in Patients Treated With Tildrakizumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2019-08-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pregnancy Related"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pregnant women exposed to tildrakizumab"
+        },
+        {
+         "name": "Pregnant women not exposed to tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04263610",
+       "briefTitle": "Efficacy and Safety of Tildrakizumab in Participants With Moderate-to-Severe Chronic Plaque Psoriasis Who Are Non-Responders to Dimethyl Fumarate Therapy",
+       "officialTitle": "An Open-Label, Randomised, Phase IV Study, to Assess the Efficacy and Safety of Tildrakizumab in Patients With Moderate-to-Severe Chronic Plaque Psoriasis Who Are Non-Responders to Dimethyl Fumarate Therapy (TRANSITION)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-09-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dimethyl fumarate (DMF) standard scheme"
+        },
+        {
+         "name": "Dimethyl fumarate (DMF) simplified scheme"
+        },
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04203693",
+       "briefTitle": "Observational Study of Tildrakizumab in Patients With Moderate to Severe Plaque Psoriasis in Routine Clinical Practice",
+       "officialTitle": "Observational Study to Assess the Effectiveness, Safety Profile and Real-life Prescribing and Utilization Patterns of Tildrakizumab (Ilumetri®) in Patients With Moderate to Severe Plaque Psoriasis in Routine Clinical Practice. (SAIL)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-10-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04229836",
+       "briefTitle": "Efficacy and Safety of Tildrakizumab 100 Milligrams (mg) in Participants With Moderate-Severe Chronic Plaque Psoriasis and Its Impact on Their Quality of Life (TRIBUTE)",
+       "officialTitle": "An International, Multicentre, Open- Label, Interventional Phase IV Clinical Study to Investigate the Efficacy and Safety of Tildrakizumab 100 mg in Patients With Moderate- Severe Chronic Plaque Psoriasis and Its Impact on Their Quality of Life (TRIBUTE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-12-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab 100 mg Solution for Injection"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03997786",
+       "briefTitle": "A Study of Tildrakizumab in Pediatric Subjects With Chronic Plaque Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Placebo and Active Comparator-controlled Clinical Trial to Study the Efficacy, Safety and Pharmacokinetics (PK) of Tildrakizumab in Pediatric Subjects From 6 to <18 Years of Age With Moderate to Severe Chronic Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-01-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate-to-severe Chronic Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04339595",
+       "briefTitle": "Long-Term Treatment Effect With Tildrakizumab in Participants With Plaque Psoriasis",
+       "officialTitle": "A Phase IV Interventional Study to Assess the Disease-Modifying Effect of Long-Term Treatment With Tildrakizumab in Adult Patients With Moderate-To-Severe Plaque Psoriasis (MODIFY)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-01-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04112810",
+       "briefTitle": "Tildrakizumab for Prevention of Acute Graft-Versus-Host Disease",
+       "officialTitle": "A Phase II Trial of Tildrakizumab for Prevention of Acute Graft-Versus-Host Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hematologic Malignancies"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D019337",
+         "term": "Hematologic Neoplasms"
+        },
+        {
+         "id": "D006086",
+         "term": "Graft vs Host Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04271540",
+       "briefTitle": "MIcrovascular dysfuNction In Moderate-severe Psoriasis",
+       "officialTitle": "Effects of Tildrakizumab on Coronary Microvascular Function in Moderate-Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-04-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Cardiovascular Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D002318",
+         "term": "Cardiovascular Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04347473",
+       "briefTitle": "ILUMYA in Combination With HALOG Ointment 0.1% for Plaque Psoriasis.",
+       "officialTitle": "A Single Center Study to Evaluate the Effectiveness and Safety of ILUMYA in Combination With HALOG Ointment 0.1% for the Treatment of Moderate to Severe Plaque Psoriasis."
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2020-04-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ilumya Injectable Product"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04314544",
+       "briefTitle": "Efficacy and Safety of Tildrakizumab Compared to Placebo in Subjects With Active Psoriatic Arthritis I (INSPIRE 1)",
+       "officialTitle": "A Phase III, Randomized, Double-Blind, Single-Dose, Placebo-Controlled Study to Demonstrate the Efficacy and Safety of Tildrakizumab in Subjects With Active Psoriatic Arthritis I (INSPIRE 1)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-07-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Active Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "TILD"
+        },
+        {
+         "name": "matching placebo injections"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04314531",
+       "briefTitle": "Efficacy and Safety of Tildrakizumab Compared to Placebo in Anti-TNF naïve Subjects With Active Psoriatic Arthritis II (INSPIRE 2)",
+       "officialTitle": "A Phase III, Randomized, Double-Blind, Placebo-Controlled Study to Demonstrate the Efficacy and Safety of Tildrakizumab in Anti-TNF Naïve Subjects With Active Psoriatic Arthritis II (INSPIRE 2)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-07-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Active Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "TILD"
+        },
+        {
+         "name": "matching placebo injections"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04340076",
+       "briefTitle": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis",
+       "officialTitle": "Dose Reduction of the New Generation Biologicals (IL17 and IL23 Inhibitors) in Psoriasis: A Pragmatic, Multicentre, Randomized, Controlled, Non-inferiority Study - BeNeBio Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-08-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Brodalumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017444",
+         "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04465292",
+       "briefTitle": "The Effects of Tildrakizumab in Treatment of Bullous Pemphigoid",
+       "officialTitle": "The Effects of Tildrakizumab in Treatment of Bullous Pemphigoid"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2020-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pemphigoid, Bullous"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab Prefilled Syringe"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D010391",
+         "term": "Pemphigoid, Bullous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04541329",
+       "briefTitle": "Predicting Inflammatory Skin Disease Response to IL-23 Blockade",
+       "officialTitle": "Predicting Inflammatory Skin Disease Response to IL-23 Blockade"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-09-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04458311",
+       "briefTitle": "Abiraterone Acetate in Combination With Tildrakizumab",
+       "officialTitle": "ACTION: Phase I/II Trial of Abiraterone Acetate in Combination With Tildrakizumab (Anti-IL23 Targeting Monoclonal Antibody) in Men With Metastatic Castration-Resistant Prostate Cancer (mCRPC)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-12-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Metastatic Castration Resistant Prostate Cancer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Abiraterone Acetate"
+        },
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05108766",
+       "briefTitle": "A Phase Ⅲ Study to Evaluate Tildrakizumab in the Treatment of Chinese Subjects With Moderate to Severe Plaquetype Psoriasis",
+       "officialTitle": "A Phase Ⅲ, Multicenter, Randomized, Double-blind, Placebo Controlled Trial Evaluating the Efficacy and Safety of Tildrakizumab in the Treatment of Chinese Subjects With Moderate to Severe Plaquetype Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-12-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab 100 mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03897075",
+       "briefTitle": "Efficacy and Safety Study of Tildrakizumab in the Treatment of Nail Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Clinical Study to Assess the Efficacy and Safety of Tildrakizumab in the Treatment of Moderate to Severe Nail Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-05-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Plaque Psoriasis",
+        "Moderate to Severe Nail Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04971200",
+       "briefTitle": "Pilot Study Assessing the Effect of Tildrakizumab in Vitiligo",
+       "officialTitle": "Pilot Study Assessing the Effect of Tildrakizumab in Vitiligo"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-09-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Skin and Connective Tissue Diseases",
+        "Skin Diseases",
+        "Pigmentation Disorder",
+        "Hypopigmentation",
+        "Biologic",
+        "Vitiligo"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017437",
+         "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D010859",
+         "term": "Pigmentation Disorders"
+        },
+        {
+         "id": "D017496",
+         "term": "Hypopigmentation"
+        },
+        {
+         "id": "D014820",
+         "term": "Vitiligo"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04823247",
+       "briefTitle": "Observational Real-world Evidence (RWE) Study to Assess Patient-reported Wellbeing Using Tildrakizumab in Live Setting - POSITIVE Study",
+       "officialTitle": "A Multicenter, Prospective Observational RWE Study to Assess Patient-reported Wellbeing Using Tildrakizumab in a Live Setting - POSITIVE Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-11-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05110313",
+       "briefTitle": "Effects of Tildrakizumab on Epigenetic Age",
+       "officialTitle": "Effects of Tildrakizumab (ILUMYA) Use on Epigenetic Age Acceleration and Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-04-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Aging",
+        "Epigenetic Disorder",
+        "Inflammation; Skin"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "TILDRAKIZUMAB"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04991116",
+       "briefTitle": "Long Term Evaluation of Safety and Efficacy of Tildrakizumab in Patients With Psoriatic Arthritis",
+       "officialTitle": "An Open-Label Extension Study to Evaluate Long Term Safety and Efficacy of Tildrakizumab in Patients With Psoriatic Arthritis."
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-06-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "TILD sub-cutaneous (SC) injection"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05683015",
+       "briefTitle": "Therapeutic Drug Monitoring of Tildrakizumab in Psoriasis Patients",
+       "officialTitle": "Evaluation of the Predictive Value of Early Serum Trough Concentrations and Anti-drug Antibodies of Tildrakizumab and the Development of a Concentration Response Curve of Tildrakizumab for Psoriasis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2022-08-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Venapuncture"
+        },
+        {
+         "name": "Patient questionnaires"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05390515",
+       "briefTitle": "Psoriatic Immune Response to Tildrakizumab",
+       "officialTitle": "Psoriatic Immune Response to Tildrakizumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab Prefilled Syringe"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06399432",
+       "briefTitle": "Mediterranean Diet vs no Dietary Intervention for Improving Signs and Symptoms of Psoriasis in Patients Treated With Anti-IL-17 or Anti-IL-23 Inhibitors",
+       "officialTitle": "Mediterranean Diet vs no Dietary Intervention for Improving Signs and Symptoms of Psoriasis in Patients Treated With Anti-IL-17 or Anti-IL-23 Inhibitors"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-10-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mediterranean Diet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05938361",
+       "briefTitle": "Efficacy of Tildrakizumab in Difficult-to-treat Areas in Psoriasis",
+       "officialTitle": "Efficacy of Tildrakizumab in Difficult-to-treat Areas in Psoriasis - ZODIPSO Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-06-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Palmaris",
+        "Psoriasis Genital",
+        "Psoriasis of Scalp",
+        "Psoriasis Plantaris",
+        "Psoriasis Nail"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Psoriasis clinical assessments"
+        },
+        {
+         "name": "Quality of life evaluation"
+        },
+        {
+         "name": "Satisfaction assessment"
+        },
+        {
+         "name": "Pruritus evaluation"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07244744",
+       "briefTitle": "Tilrdakizumab Almirall",
+       "officialTitle": "Investigating the Mechanisms of Short- and Long-term Responses to IL-23 Inhibition Using Tildrakizumab in Moderate to Severe Plaque Psoriasis Using High-definition Multiomics"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2023-06-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06030076",
+       "briefTitle": "A Study to Assess the Effects of Switching From a Biologic Treatment to Tildrakizumab Using Patient-reported Outcomes in Adult Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Non-interventional, Prospective Cohort, Multicentre, Real-world Evidence Study to Assess the Effects of Switching From a Biologic Treatment to Tildrakizumab Using Patient-reported Outcomes in Adult Participants With Moderate to Severe Plaque Psoriasis in Austria and Switzerland"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-09-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06029257",
+       "briefTitle": "A Study of Tildrakizumab in the Treatment of Genital Psoriasis (CZATCH-Genital-PsO)",
+       "officialTitle": "Effectiveness and Safety of Tildrakizumab in the Treatment of Genital Psoriasis in Austria, Switzerland, and the Czech Republic"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-11-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Genital Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06488170",
+       "briefTitle": "A Study to Assess Patient-Reported Wellbeing Using Tildrakizumab in a Live Setting",
+       "officialTitle": "Patient-Reported Wellbeing Using Tildrakizumab in a Live Setting - Light Version"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-04-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07900659",
+       "briefTitle": "Efficacy and Flexibility of Tildrakizumab Treatment in Patients With Moderate-to-severe Plaque Psoriasis and High Disease Burden",
+       "officialTitle": "Efficacy and Flexibility of Tildrakizumab Treatment in Patients With Moderate-to-severe Plaque Psoriasis and High Disease Burden - TILFLEX Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Moderate to Severe Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Psoriasis clinical assessment"
+        },
+        {
+         "name": "Assessment of comorbidities"
+        },
+        {
+         "name": "Quality of life evaluation"
+        },
+        {
+         "name": "Well-being evaluation"
+        },
+        {
+         "name": "Treatment compliance"
+        },
+        {
+         "name": "Physical activity assessment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06611163",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety of Subcutaneous Tildrakizumab in Subjects With Moderate to Severe Genital Psoriasis.",
+       "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo Controlled, Multicenter Study to Evaluate the Efficacy and Safety of Subcutaneous Tildrakizumab in Subjects With Moderate to Severe Genital Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Genital Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tildrakizumab 100 mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07021495",
+       "briefTitle": "SKIN Disease Profiling by an Exploratory, pRospective, Biomarker Study in dermatoloGY Practice (SKINERGY)",
+       "officialTitle": "A Prospective, Multi-Center, Observational Biomarker Real-World Evidence Study for In-Depth Profiling of Patients With Chronic Immune-Mediated Inflammatory Skin Diseases in Daily Practice"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Spontaneous Urticaria (CSU)",
+        "Hidradenitis Suppurativa (HS)",
+        "Psoriasis (PsO)",
+        "Atopic Dermatitis (AD)",
+        "CTCL/ Mycosis Fungoides"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000080223",
+         "term": "Chronic Urticaria"
+        },
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D009182",
+         "term": "Mycosis Fungoides"
+        },
+        {
+         "id": "D014581",
+         "term": "Urticaria"
+        },
+        {
+         "id": "D000799",
+         "term": "Angioedema"
+        },
+        {
+         "id": "D000038",
+         "term": "Abscess"
+        },
+        {
+         "id": "D004485",
+         "term": "Eczema"
+        },
+        {
+         "id": "D011537",
+         "term": "Pruritus"
+        },
+        {
+         "id": "D009369",
+         "term": "Neoplasms"
+        },
+        {
+         "id": "D005076",
+         "term": "Exanthema"
+        },
+        {
+         "id": "D010787",
+         "term": "Photosensitivity Disorders"
+        },
+        {
+         "id": "D058225",
+         "term": "Plaque, Amyloid"
+        },
+        {
+         "id": "D004890",
+         "term": "Erythema"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07370766",
+       "briefTitle": "Impact of Tildrakizumab on Patient Reported Outcomes in Patients With Moderate-to-severe Psoriasis in Canada",
+       "officialTitle": "A Real-world, Longitudinal Observational Study of the Impact of Tildrakizumab on Patient Reported Outcomes in Patients With Moderate-to-severe Psoriasis in Canada"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis (PsO)",
+        "Moderate to Severe Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07352566",
+       "briefTitle": "Utilization of a Microdevice for Psoriasis and Atopic Dermatitis",
+       "officialTitle": "Utilization of a Cutaneous Therapy In Situ Microdevice"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "In situ cutaneous microdevice"
+        },
+        {
+         "name": "Triamcinolone"
+        },
+        {
+         "name": "5-Fluorouracil"
+        },
+        {
+         "name": "Calcipotriene"
+        },
+        {
+         "name": "Tapinarof"
+        },
+        {
+         "name": "Crisaborole"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Apremilast"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Chloroquine"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Deucravacitinib"
+        },
+        {
+         "name": "Dupilumab"
+        },
+        {
+         "name": "Tralokinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Baractinib"
+        },
+        {
+         "name": "Abrocitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        },
+        {
+         "name": "Lebrikizumab"
+        },
+        {
+         "name": "Nemolizumab"
+        },
+        {
+         "name": "Ruxolitinib"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Roflumilast"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 45,
+ "total_count": 45,
+ "truncated": false
+}

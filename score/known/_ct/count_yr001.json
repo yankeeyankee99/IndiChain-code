@@ -1,0 +1,78 @@
+{
+  "totalCount": 3,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06309355",
+          "briefTitle": "Topical YR001 Ointment in Adult With Mild to Moderate Atopic Dermatitis"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2024-06-19"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Atopic Dermatitis"
+          ],
+          "keywords": [
+            "YR001",
+            "KV1.3"
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07673458",
+          "briefTitle": "An Early-stage Clinical Trial to Evaluate the Safety, Absorption, and Disposition of YR001 Ointment Following Topical Application on the Skin of Healthy Chinese Subjects"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2026-06-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Health Adult Subjects"
+          ],
+          "keywords": [
+            "Phase 1",
+            "Double-Blind",
+            "Safety and Tolerability"
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05718921",
+          "briefTitle": "A Safety, Tolerability and Pharmacokinetics Study of Topical Ointment YR001 in Adult Healthy Volunteers"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2023-04-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Atopic Dermatitis",
+            "Psoriasis"
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    }
+  ]
+}

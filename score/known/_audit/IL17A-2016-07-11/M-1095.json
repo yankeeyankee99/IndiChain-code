@@ -1,0 +1,281 @@
+{
+ "intervention": "M-1095",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=M-1095&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=M-1095&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02156466",
+       "briefTitle": "Multiple Ascending Dose Trial of MSB0010841 (Anti-IL17A/F Nanobody) in Psoriasis Subjects",
+       "officialTitle": "Multicenter, Phase I, Randomized, Double-Blind, Placebo-Controlled Trial to Assess the Safety, Tolerability, Immunogenicity, Pharmacokinetics, Pharmacodynamics and Efficacy of Multiple Ascending Doses of Subcutaneous MSB0010841 (Anti-IL17A/F Nanobody) in Male and Female Subjects With Moderate to Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MSB0010841"
+        },
+        {
+         "name": "MSB0010841"
+        },
+        {
+         "name": "MSB0010841"
+        },
+        {
+         "name": "MSB0010841"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03384745",
+       "briefTitle": "A Phase 2b Study of the Efficacy, Safety, and Tolerability of M1095 (Sonelokimab) in Subjects With Moderate to Severe Psoriasis",
+       "officialTitle": "A Phase 2b Randomized, Double-blind, Placebo Controlled, Multi-center 12-week Study With an Additional 40-week Follow-up Assessment of Efficacy, Safety and Tolerability of M1095 in Subjects With Moderate to Severe Chronic Plaque-type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-07-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "M1095 (Sonelokimab)"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05322473",
+       "briefTitle": "Evaluation of Sonelokimab for the Treatment of Patients With Active Moderate to Severe Hidradenitis Suppurativa",
+       "officialTitle": "Phase 2, Randomized, Parallel-group, Double-blind, Placebo-controlled Study of Sonelokimab in Patients With Active Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-04-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Sonelokimab (M1095)"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D016575",
+         "term": "Hidradenitis"
+        },
+        {
+         "id": "D013543",
+         "term": "Sweat Gland Diseases"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017192",
+         "term": "Skin Diseases, Bacterial"
+        },
+        {
+         "id": "D013492",
+         "term": "Suppuration"
+        },
+        {
+         "id": "D005499",
+         "term": "Folliculitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05640245",
+       "briefTitle": "Evaluation of Sonelokimab for the Treatment of Patients With Active Psoriatic Arthritis",
+       "officialTitle": "Phase 2, Randomized, Parallel-group, Double-blind, Placebo-controlled Study of Sonelokimab in Patients With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-12-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Sonelokimab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D007592",
+         "term": "Joint Diseases"
+        },
+        {
+         "id": "D001168",
+         "term": "Arthritis"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 4,
+ "total_count": 4,
+ "truncated": false
+}

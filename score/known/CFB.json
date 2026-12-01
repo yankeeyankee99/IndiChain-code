@@ -1,0 +1,72 @@
+{
+  "target": "CFB",
+  "symbol": "CFB",
+  "approved_name": "complement factor B",
+  "ensembl": "ENSG00000243649",
+  "uniprot": "P00751",
+  "as_of": "2018-02-07",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:50:37Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 2,
+      "chembl": 2,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\CFB-2018-02-07"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "IPTACOPAN",
+      "queried": "IPTACOPAN",
+      "studies": 39,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "IPTACOPAN HYDROCHLORIDE",
+      "queried": "IPTACOPAN HYDROCHLORIDE",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "known": [],
+  "condition_only": [],
+  "compare": {
+    "manual": "score\\known\\CFB.json",
+    "audit_only": [],
+    "manual_only": [],
+    "shared": 0,
+    "shared_rows": [],
+    "audit_count": 0,
+    "manual_count": 0
+  },
+  "excluded": {
+    "started_on_or_after_freeze": 26,
+    "not_interventional": 13
+  },
+  "notes": [],
+  "failures": []
+}

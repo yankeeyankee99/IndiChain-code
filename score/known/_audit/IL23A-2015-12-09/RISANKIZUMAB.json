@@ -1,0 +1,6494 @@
+{
+ "intervention": "RISANKIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=RISANKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=RISANKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01848028",
+       "briefTitle": "PsoBest - The German Psoriasis Registry",
+       "officialTitle": "Long-Term Benefits and Safety of Systemic Psoriasis Therapy: German Registry on the Treatment of Psoriasis With Biologics and Systemic Therapeutics"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2008-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic-arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07041112",
+       "briefTitle": "Ten-Year Biologic Drug Survival in Psoriasis: Role of Genetic and Cardiometabolic Predictors",
+       "officialTitle": "Pharmacogenetic Observational Study Evaluating the Influence of Genetic Variants and Cardiometabolic Risk Factors on 10-Year Survival of Biologic Therapies in Patients With Cutaneous Psoriasis With or Without Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic Arthritis (PsA)",
+        "Cardiovascular Risk Factors",
+        "Metabolic Syndrome (MetS)",
+        "Drug Survival",
+        "Pharmacogenetics"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic therapy for psoriasis"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D024821",
+         "term": "Metabolic Syndrome"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01577550",
+       "briefTitle": "Single Rising Dose Study of BI 655066 in Patients With Moderate and Severe Psoriasis",
+       "officialTitle": "Safety, Tolerability, Efficacy, Pharmacokinetics, and Pharmacodynamics of Single Rising i.v. (Stage 1) and s.c. (Stage 2) Doses of BI 655066 in Male and Female Patients With Moderate to Severe Psoriasis (Randomised, Double-blind, Placebo-controlled Within Dose Groups)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "BI 655066 (very high i.v. dose)"
+        },
+        {
+         "name": "Placebo, i.v."
+        },
+        {
+         "name": "BI 655066 (high s.c. dose)"
+        },
+        {
+         "name": "BI 655066 (low i.v. dose)"
+        },
+        {
+         "name": "BI 655066 (high medium i.v. dose)"
+        },
+        {
+         "name": "BI 655066 (very low i.v. dose)"
+        },
+        {
+         "name": "BI 655066 (low s.c. dose)"
+        },
+        {
+         "name": "BI 655066 (high i.v. dose)"
+        },
+        {
+         "name": "Placebo, s.c."
+        },
+        {
+         "name": "BI 655066 (low medium i.v. dose)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02047110",
+       "briefTitle": "BI 655066 (Risankizumab) Proof of Concept Dose Finding Study in Ankylosing Spondylitis (AS)",
+       "officialTitle": "A 48 Weeks, Phase II, Randomized, Double-blind, Placebo-controlled, Proof of Concept and Dose Finding Study of Three Different Dose Regimens of BI 655066 Administered Subcutaneously in Patients With Ankylosing Spondylitis."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-01-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ankylosing Spondylitis (AS)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02054481",
+       "briefTitle": "BI 655066 Dose Ranging in Psoriasis, Active Comparator Ustekinumab",
+       "officialTitle": "A 48 Weeks Study of Three Different Dose Regimens of BI 655066 Administered Subcutaneously in Patients With Moderate to Severe Chronic Plaque Psoriasis (Randomised, Dose-ranging, Active-comparator-controlled (Ustekinumab), Double-blind Within Dose Groups of BI 655066)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "BI 655066"
+        },
+        {
+         "name": "BI 655066"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "BI 655066"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02031276",
+       "briefTitle": "Efficacy, Safety and Pharmacokinetics of BI 655066/ABBV-066 (Risankizumab) in Patients With Active, Moderate-to-severe Crohn's Disease.",
+       "officialTitle": "A Phase II, Multicenter, Randomized, Double-blind, Multiple Dose, Placebo-controlled, Parallel-group Study to Evaluate the Efficacy, Pharmacokinetics, and Safety of BI 655066/ABBV-066 (Risankizumab), an IL-23 p19 Antagonist Monoclonal Antibody, in Patients With Moderately to Severely Active Crohn's Disease, Who Are naïve to, or Were Previously Treated With Anti-TNF Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab IV"
+        },
+        {
+         "name": "risankizumab SC"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02203851",
+       "briefTitle": "Extension Trial Assessing the Safety and Efficacy of BI 655066/ABBV-066/Risankizumab in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "An Open Label Extension Trial Assessing the Safety and Efficacy of BI 655066/ ABBV-066/Risankizumab Administered Subcutaneously in Patients With Moderate to Severe Chronic Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-11-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02443298",
+       "briefTitle": "Efficacy and Safety of BI 655066/ABBV-066 (Risankizumab) in Patients With Severe Persistent Asthma",
+       "officialTitle": "Phase IIa, Randomized, Double-blind, Placebo Controlled, Parallel Group Study to Assess the Safety and Efficacy of Subcutaneously Administered BI 655066/ABBV-066 (Risankizumab) as add-on Therapy Over 24 Weeks in Patients With Severe Persistent Asthma."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-06-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "placebo"
+        },
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02596217",
+       "briefTitle": "Safety, Tolerability and Pharmacokinetics of BI 655066/ABBV-066 (Risankizumab) in Healthy Asian and Caucasian Male Volunteers",
+       "officialTitle": "Safety, Tolerability, and Pharmacokinetics of Single Rising s.c. (Stage 1) and i.v. (Stage 2) Doses of BI 655066/ABBV-066 (Risankizumab) in Healthy Asian and Caucasian Male Volunteers (Double-blind, Randomized, Placebo-controlled Within Dose Groups)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABBV-066"
+        },
+        {
+         "name": "ABBV-066"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02513459",
+       "briefTitle": "A Long Term Extension Trial of BI 655066/ABBV-066 (Risankizumab), in Patients With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "An Open Label, Single Group, Long Term Safety Extension Trial of BI 655066/ABBV-066 (Risankizumab), in Patients With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab 600 mg IV"
+        },
+        {
+         "name": "Risankizumab 180 mg SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02684370",
+       "briefTitle": "BI 655066 (Risankizumab) Compared to Placebo and Active Comparator (Ustekinumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "BI 655066/ABBV-066 (Risankizumab) Versus Ustekinumab and Placebo Comparators in a Randomized Double Blind trIal for Maintenance Use in Moderate to Severe Plaque Type Psoriasis (UltIMMa-1)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "ustekinumab"
+        },
+        {
+         "name": "placebo for ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017444",
+         "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02672852",
+       "briefTitle": "BI 655066 / ABBV-066 (Risankizumab) in Moderate to Severe Plaque Psoriasis With Randomized Withdrawal and Re-treatment",
+       "officialTitle": "BI 655066 / ABBV-066 (Risankizumab) Versus Placebo In a Multicenter Randomized Double-blind Study in Patients With Moderate to Severe Chronic Plaque Psoriasis Evaluating the Efficacy and Safety With Randomized Withdrawal and Re-treatment (IMMhance)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-02-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02684357",
+       "briefTitle": "BI 655066 Versus Placebo & Active Comparator (Ustekinumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "BI 655066 Versus Ustekinumab and Placebo Comparators in a Randomized Double Blind trIal for Maintenance Use in Moderate to Severe Plaque Type Psoriasis-2 (UltIMMa-2)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "ustekinumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "placebo for ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02694523",
+       "briefTitle": "BI 655066/ABBV-066 (Risankizumab) Compared to Active Comparator (Adalimumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "BI 655066/ABBV-066 (Risankizumab) Versus Adalimumab in a Randomized, Double Blind, Parallel Group Trial in Moderate to Severe Plaque Psoriasis to Assess Safety and Efficacy After 16 Weeks of Treatment and After Inadequate Adalimumab Treatment Response (IMMvent)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "adalimumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "placebo for adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017444",
+         "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02719171",
+       "briefTitle": "BI 655066/ABBV-066/Risankizumab Compared to Placebo in Patients With Active Psoriatic Arthritis",
+       "officialTitle": "A Randomised, Double-blind, Placebo-controlled, Proof-of-concept, Dose-ranging Study of BI 655066/ABBV-066/Risankizumab in Patients With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02772601",
+       "briefTitle": "This Study Tests the Effect of Risankizumab on the Metabolism in the Liver of Five Additional Drugs to Study Possible Drug Interactions in Patients With Psoriasis With or Without Psoriatic Arthritis",
+       "officialTitle": "The Effect of Multiple Subcutaneous Doses of Risankizumab on the Single Dose Pharmacokinetics of Cytochrome P450 Substrates (Caffeine, Warfarin, Omeprazole, Metoprolol and Midazolam) Administered Orally in an Open-label, One-sequence Trial in Patients With Plaque Psoriasis With or Without Concomitant Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Caffeine"
+        },
+        {
+         "name": "Warfarin"
+        },
+        {
+         "name": "Omeprazole"
+        },
+        {
+         "name": "Metoprolol"
+        },
+        {
+         "name": "Midazolam"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03000075",
+       "briefTitle": "BI 655066 (Risankizumab) Compared to Placebo in Japanese Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "A Phase II/III, Randomized, Double-blind Study to Evaluate Efficacy and Safety of Two Different Dose Regimens of BI 655066 (Risankizumab) and Placebo and Maintenance of Response of BI 655066 (Risankizumab) Administered Subcutaneously in Japanese Patients With Moderate to Severe Chronic Plaque Type Psoriasis."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02986373",
+       "briefTitle": "A Study to Investigate Safety With Risankizumab in Psoriatic Arthritis Subjects Who Have Completed Week 24 Visit of Study M16-002 (NCT02719171)",
+       "officialTitle": "A Phase 2 Single-Arm Open-Label Extension Study to Investigate Safety With Risankizumab in Psoriatic Arthritis Subjects Who Have Completed Week 24 Visit of Study M16-002 (1311.5)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03022045",
+       "briefTitle": "A Study to Assess Efficacy and Safety of Two Different Dose Regimens of Risankizumab Administered Subcutaneously in Japanese Subjects With Generalized Pustular Psoriasis or Erythrodermic Psoriasis",
+       "officialTitle": "A Phase 3, Randomized, Open-Label Study to Assess Efficacy and Safety of Two Different Dose Regimens of Risankizumab Administered Subcutaneously in Japanese Subjects With Generalized Pustular Psoriasis or Erythrodermic Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-01-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03047395",
+       "briefTitle": "A Study to Assess the Safety and Efficacy of Risankizumab for Maintenance in Moderate to Severe Plaque Type Psoriasis ( LIMMITLESS )",
+       "officialTitle": "A Multicenter, Open Label Study to Assess the Safety and Efficacy of Risankizumab for Maintenance in Moderate to Severe Plaque Type Psoriasis (LIMMITLESS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-02-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03105128",
+       "briefTitle": "A Study of the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled Induction Study of the Efficacy and Safety of Risankizumab in Subjects With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-05-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "risankizumab IV"
+        },
+        {
+         "name": "risankizumab SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03255382",
+       "briefTitle": "A Study to Assess the Efficacy of Risankizumab Compared to FUMADERM® in Subjects With Moderate to Severe Plaque Psoriasis Who Are Naïve to and Candidates for Systemic Therapy",
+       "officialTitle": "A Randomized, Controlled, Multicenter, Open Label Study With Blinded Assessment of the Efficacy of the Humanized Anti-IL-23p19 Risankizumab Compared to FUMADERM® in Subjects With Moderate to Severe Plaque Psoriasis Who Are Naïve to and Candidates for Systemic Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-08-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fumaderm"
+        },
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05283694",
+       "briefTitle": "A Study to Evaluate the Bioavailability of Risankizumab Following Subcutaneous Dosing in Healthy Male Participants",
+       "officialTitle": "A Randomized Open-Label Single Dose Study to Evaluate the Effect of Rate and Volume of Administration on the Bioavailability of Risankizumab Following Subcutaneous (SC) Dosing in Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-09-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05305222",
+       "briefTitle": "A Study in Healthy Japanese and Caucasian Subjects to Assess the Pharmacokinetics, Safety and Tolerability of Risankizumab",
+       "officialTitle": "A Study in Healthy Japanese and Caucasian Subjects to Assess the Pharmacokinetics, Safety and Tolerability After a Single Dose of Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-10-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03104413",
+       "briefTitle": "A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Crohn's Disease Who Failed Prior Biologic Treatment",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Induction Study to Assess the Efficacy and Safety of Risankizumab in Subjects With Moderately to Severely Active Crohn's Disease Who Failed Prior Biologic Treatment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-12-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "placebo for risankizumab IV"
+        },
+        {
+         "name": "risankizumab SC"
+        },
+        {
+         "name": "risankizumab IV"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03398148",
+       "briefTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled Induction Study to Evaluate the Efficacy and Safety of Risankizumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled Induction Study to Evaluate the Efficacy and Safety of Risankizumab in Subjects With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab IV"
+        },
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "risankizumab SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03105102",
+       "briefTitle": "A Study of the Efficacy and Safety of Risankizumab in Participants With Crohn's Disease",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled 52-Week Maintenance and an Open-Label Extension Study of the Efficacy and Safety of Risankizumab in Subjects With Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2018-04-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo for Risankizumab SC"
+        },
+        {
+         "name": "Risankizumab IV"
+        },
+        {
+         "name": "Placebo for Risankizumab IV"
+        },
+        {
+         "name": "Risankizumab SC"
+        },
+        {
+         "name": "Risankizumab On-Body Injector (OBI)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03478787",
+       "briefTitle": "Risankizumab Versus Secukinumab for Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Open Label, Efficacy Assessor-Blinded Study of Risankizumab Compared to Secukinumab for the Treatment of Adult Subjects With Moderate to Severe Plaque Psoriasis Who Are Candidates for Systemic Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-05-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03518047",
+       "briefTitle": "Risankizumab Therapy Versus Placebo for Subjects With Psoriasis in the Russian Federation",
+       "officialTitle": "Risankizumab Versus Placebo in a Randomized, Double Blind, Parallel Group Trial in Moderate to Severe Plaque Psoriasis to Assess Safety and Efficacy After 16 Weeks of Treatment in the Russian Federation (IMMpress)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-07-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "placebo for rizankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03219437",
+       "briefTitle": "A Study Comparing the Safety and Efficacy of Risankizumab to Methotrexate in Subjects With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Double-Dummy, Active Controlled Study Comparing the Safety and Efficacy of Risankizumab to Methotrexate in Subjects With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-07-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "methotrexate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03398135",
+       "briefTitle": "A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Ulcerative Colitis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled 52-Week Maintenance and an Open-Label Extension Study of the Efficacy and Safety of Risankizumab in Subjects With Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2018-08-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03706040",
+       "briefTitle": "A Study to Evaluate Risankizumab in Adults and Adolescents With Moderate to Severe Atopic Dermatitis",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Placebo-Controlled, Double-Blind Study to Evaluate Risankizumab in Adult and Adolescent Subjects With Moderate to Severe Atopic Dermatitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-12-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03671148",
+       "briefTitle": "A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis Including Those Who Have a History of Inadequate Response or Intolerance to Biologic Therapy(Ies)",
+       "officialTitle": "A Phase 3, Randomized, Double-Blind Study Comparing Risankizumab to Placebo in Subjects With Active Psoriatic Arthritis Including Those Who Have a History of Inadequate Response or Intolerance to Biologic Therapy(Ies) (KEEPsAKE 2)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2019-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis (PsA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03675308",
+       "briefTitle": "A Study Comparing Risankizumab to Placebo in Participants With Active Psoriatic Arthritis (PsA) Who Have a History of Inadequate Response to or Intolerance to at Least One Disease Modifying Anti-Rheumatic Drug (DMARD) Therapy",
+       "officialTitle": "A Phase 3, Randomized, Double-Blind, Study Comparing Risankizumab to Placebo in Subjects With Active Psoriatic Arthritis (PsA) Who Have a History of Inadequate Response to or Intolerance to at Least One Disease Modifying Anti-Rheumatic Drug (DMARD) Therapy (KEEPsAKE 1)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2019-03-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05283681",
+       "briefTitle": "A Study to Evaluate the Bioavailability of Risankizumab in Pre-filled Syringe or Auto-injector in Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Study in Healthy Volunteers to Evaluate the Bioavailability of Risankizumab New Formulation in Pre-filled Syringe Relative to 90 mg/mL Formulation in Pre-filled Syringe and Characterization of Risankizumab Pharmacokinetics Using New Formulation in Auto-injector"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-04-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03875482",
+       "briefTitle": "A Study to Assess Safety and Efficacy of Risankizumab Using a New Formulation in Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Assess the Safety and Efficacy of Risankizumab Using a New Formulation for the Treatment of Adult Subjects With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-05-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo solution for risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03926169",
+       "briefTitle": "A Global Study Comparing Risankizumab to Placebo in Adult Participants With Moderate to Severe Hidradenitis Suppurativa",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Placebo-Controlled, Double-Blind Study to Evaluate the Safety and Efficacy of Risankizumab in Adult Subjects With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-06-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo for risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03875508",
+       "briefTitle": "A Study to Assess Usability of Risankizumab Autoinjector Combination Product in Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "Plaque Psoriasis: Usability of the Risankizumab Autoinjector Combination Product in Adults With Moderate to Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-06-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Autoinjector"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05268068",
+       "briefTitle": "A Study of Intravenously (IV) Infused or Subcutaneously (SC) Injected Risankizumab in Healthy Adult Participants in China",
+       "officialTitle": "A Phase 1 Study in Healthy Chinese Subjects to Assess the Pharmacokinetics, Safety and Tolerability After a Single Dose of Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-06-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03982394",
+       "briefTitle": "Observational Study of Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "Multi-Country Prospective ObserVAtionaL, Cohort Study of Patients With Moderate to Severe Chronic PlaqUE Psoriasis (VALUE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-07-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04102007",
+       "briefTitle": "A Study of the Safety and Efficacy of Risankizumab in Adult Participants With Plaque Psoriasis Who Have Had a Suboptimal Response to Secukinumab or Ixekizumab",
+       "officialTitle": "A Phase 3b, Multicenter, Interventional, Open-label Study of Adult Subjects With Moderate to Severe Plaque Psoriasis Who Have a Suboptimal Response to Secukinumab or Ixekizumab and Are Switched to Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-11-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05685940",
+       "briefTitle": "Therapeutic Drug Monitoring of Risankizumab in Psoriasis Patients (BIOLOPTIM-RIS)",
+       "officialTitle": "Evaluation of the Predictive Value of Early Serum Trough Concentrations and Anti-drug Antibodies of Risankizumab and the Development of a Response-concentration Curve for Risankizumab in Patients With Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2020-04-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Venapuncture"
+        },
+        {
+         "name": "Patient questionnaires"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04254783",
+       "briefTitle": "A Study to Evaluate the Effect of Intravenous (IV) Infusions of Risankizumab on Pharmacokinetics of Cytochome P450 Substrates in Adult Participants With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+       "officialTitle": "A Phase 1 Study to Evaluate the Effect of Multiple IV Infusions of Risankizumab on the Pharmacokinetics of Cytochrome P450 Substrates Administered Orally in Subjects With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-05-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)",
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Cytochrome P450 (CYP) Substrates"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04435600",
+       "briefTitle": "A Study of Subcutaneous Risankizumab Injection for Pediatric Participants With Moderate to Severe Plaque Psoriasis to Assess Change in Disease Symptoms",
+       "officialTitle": "A Randomized, Active-Controlled, Efficacy Assessor-Blinded Study to Evaluate Pharmacokinetics, Safety and Efficacy of Risankizumab in Patients From 6 to Less Than 18 Years of Age With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-07-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04451720",
+       "briefTitle": "Study of Subcutaneous Risankizumab Injection to Assess Change in Palmoplantar Pustulosis Area and Severity Index [PPPASI] in Adult Japanese Participants With Palmoplantar Pustulosis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Placebo-Controlled, Double-Blind Study to Evaluate Risankizumab in Adult Japanese Subjects With Moderate to Severe Palmoplantar Pustulosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-07-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Palmoplantar Pustulosis (PPP)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04433442",
+       "briefTitle": "Study to Assess the Safety and Change in Disease Symptoms of Risankizumab (Skyrizi) in Adult Participants With Moderate to Severe Plaque Psoriasis and Psoriatic Arthritis",
+       "officialTitle": "Post-Marketing Surveillance to Evaluate the Safety and Effectiveness of Risankizumab (Skyrizi) in Adult Moderate to Severe Plaque Psoriasis and Psoriatic Arthritis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-08-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04340076",
+       "briefTitle": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis",
+       "officialTitle": "Dose Reduction of the New Generation Biologicals (IL17 and IL23 Inhibitors) in Psoriasis: A Pragmatic, Multicentre, Randomized, Controlled, Non-inferiority Study - BeNeBio Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-08-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Brodalumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017444",
+         "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05274100",
+       "briefTitle": "Study of Intravenous and Subcutaneous Administration of Risankizumab in Healthy Participants",
+       "officialTitle": "A Phase 1, Pharmacokinetic Comparability Study of Intravenous and Subcutaneous Administration of Risankizumab in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05274087",
+       "briefTitle": "Study to Evaluate the Effect of Different Warm-Up Times of Risankizumab Autoinjector (AI) on the Injection Pain Experiences in Healthy Volunteers",
+       "officialTitle": "A Randomized, Double-Blind, Three-Period Crossover Study to Evaluate the Effect of Different Warm-Up Times of Risankizumab Autoinjector (AI) on the Injection Pain Experiences in Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04505410",
+       "briefTitle": "Second Line Induction Therapy and Healthy Diet for Patients With Ulcerative Colitis",
+       "officialTitle": "A Randomized Control Study to Examine the Influence of a Healthy Diet on Moderate to Severe Ulcerative Colitis Patients Undergoing Second Line Induction With Advanced Therapies"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-09-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "A plant based high fiber diet that mimics fasting (\"FMD\") plus advanced therapy"
+        },
+        {
+         "name": "Advanced therapy only without dietary intervention"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04524611",
+       "briefTitle": "Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adult Participants With Moderate to Severe Crohn's Disease (CD)",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Efficacy Assessor-Blinded Study of Risankizumab Compared to Ustekinumab for the Treatment of Adult Subjects With Moderate to Severe Crohn's Disease Who Have Failed Anti-TNF Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-09-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04583956",
+       "briefTitle": "ACTIV-5 / Big Effect Trial (BET-A) for the Treatment of COVID-19",
+       "officialTitle": "A Multicenter Platform Trial of Putative Therapeutics for the Treatment of COVID-19 in Hospitalized Adults"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-10-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COVID-19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Remdesivir"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04722640",
+       "briefTitle": "Exploring the Effects of IL-23 Inhibition by Risankizumab on Psoriasis Autoimmunity",
+       "officialTitle": "Exploring the Effects of IL-23 Inhibition by Risankizumab on Psoriasis Autoimmunity"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2021-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "SKYRIZI"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05320159",
+       "briefTitle": "Treatment Effectiveness Among Psoriasis Patients Treated With Cosentyx (Secukinumab)",
+       "officialTitle": "Characteristics, Treatment Patterns, and Treatment Satisfaction Among Psoriasis Patients Treated With Cosentyx (Secukinumab)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-02-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04713592",
+       "briefTitle": "Study of Subcutaneous (Injected Under the Skin) Risankizumab to Assess Change in Disease Symptoms in Adult Participants With Moderate to Severe Plaque Psoriasis With Palmoplantar Involvement",
+       "officialTitle": "IMMprint: A Phase 3b Multicenter, Randomized, Double-Blind, Parallel-Group, Placebo-Controlled Study Evaluating Safety and Efficacy of Risankizumab Compared to Placebo in Adult Subjects With Moderate to Severe Plaque Psoriasis With Palmoplantar (Non-Pustular) Involvement (PPPsO)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-02-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo for Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D000072662",
+         "term": "Margins of Excision"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04630652",
+       "briefTitle": "Risankizumab Long-term Remission Study",
+       "officialTitle": "Immune Modification of Psoriasis by Selective IL-23 Blockade Using Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-04-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab-Rzaa"
+        },
+        {
+         "name": "Punch biopsies of the skin at baseline visit"
+        },
+        {
+         "name": "Punch biopsies of the skin at week 28 visit"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04780516",
+       "briefTitle": "Study to Assess Change in Disease Symptoms in Adult Participants With Moderate to Severe Psoriasis Treated With Subcutaneous Risankizumab Injection According to Standard of Care",
+       "officialTitle": "Prospective Non-Interventional Study to Investigate the Durable Effectiveness of Risankizumab Using Digital and Remote Evaluation Tools in Moderate to Severe Psoriasis Patients - prIMMa Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-04-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04818385",
+       "briefTitle": "Study to Assess the Change in Disease State When Subcutaneous Risankizumab Injection is Given to Adult Participants With Psoriasis in Taiwan",
+       "officialTitle": "Prospective Observational Cohort Study of Patients With Moderate to Severe Chronic Plaque Psoriasis in Taiwan"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-05-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04908475",
+       "briefTitle": "Study of Subcutaneous Risankizumab Injection Compared to Oral Apremilast Tablets to Assess Change in Disease Activity And Adverse Events in Adult Participants With Moderate Plaque Psoriasis Who Are Candidates for Systemic Therapy",
+       "officialTitle": "A Phase 4 Multicenter, Randomized, Open-label, Efficacy Assessor-blinded Study of Risankizumab Compared to Apremilast for the Treatment of Adult Subjects With Moderate Plaque Psoriasis Who Are Candidates for Systemic Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-06-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Apremilast"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04799990",
+       "briefTitle": "Study to Assess Adverse Events When Subcutaneous Risankizumab Injection is Given to Adult Participants With Psoriasis in Real World Setting",
+       "officialTitle": "Post-Marketing Real World Safety Study of Risankizumab in the United States"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2021-06-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Comparator 1"
+        },
+        {
+         "name": "Comparator 2"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04862286",
+       "briefTitle": "Study to Evaluate Adverse Events and Change in Disease Activity in Participants Between 6 and 17 Years With Moderate to Severe Plaque Psoriasis Treated With Subcutaneous (SC) Injection of Risankizumab Who Have Completed Participation in Study M19-977",
+       "officialTitle": "OptIMMize-2: A Phase 3 Multicenter, Single-arm, Open-label Extension Study to Assess the Safety, Tolerability, and Efficacy of Risankizumab in Subjects With Moderate to Severe Plaque Psoriasis Who Have Completed Participation in Study M19-977 (OptIMMize-1)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-07-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04846959",
+       "briefTitle": "Study to Evaluate Pregnancy Outcomes in Risankizumab Exposed Pregnancies Relative to Those Non-risankizumab Exposed Pregnancies in Women With FDA Approved Indications",
+       "officialTitle": "Risankizumab Pregnancy Exposure Registry: a Prospective Observational Study on the Safety of Risankizumab Exposure in Pregnant Women and Their Offspring"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2021-07-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis, Psoriatic Arthritis, Crohn's Disease, or Other Conditions for Which Risankizumab is an FDA-approved Treatment"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Comparator"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05083078",
+       "briefTitle": "A Study of Guselkumab and Risankizumab in Healthy Participants and Participants With Psoriatic Arthritis",
+       "officialTitle": "A Phase 1 Study to Assess the Relative PK and Tissue Distribution of Guselkumab and Risankizumab in Healthy Participants and Patients With Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-11-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic",
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05283135",
+       "briefTitle": "High Dose Risankizumab for Psoriasis",
+       "officialTitle": "Decreasing Resident Memory T Cells While Increasing Clinical Durability: Higher Induction Doses of Risankizumab for Moderate-to-severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D058225",
+         "term": "Plaque, Amyloid"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05169593",
+       "briefTitle": "Prevention of Postoperative Endoscopic Recurrence With Endoscopy-driven Versus Systematic Biological Therapy",
+       "officialTitle": "Prevention of Postoperative Endoscopic Recurrence With Endoscopy-driven Versus Systematic Biological Therapy: a Randomized, Multicentre, Parallel Group Pragmatic Non-inferiority Trial in Crohn Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-09-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biological Drug"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05567029",
+       "briefTitle": "Study to Evaluate the Relative Bioavailability of Two Risankizumab Drug Product Presentations in Healthy Volunteers.",
+       "officialTitle": "A Phase 1 Study in Healthy Subjects to Evaluate the Bioavailability of Risankizumab 150mg/mL Formulation in the 180 mg Prefilled Syringe Relative to 90mg/mL Formulation in the 90 mg Prefilled Syringe"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-09-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab Dose A"
+        },
+        {
+         "name": "Risankizumab Dose B"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06399432",
+       "briefTitle": "Mediterranean Diet vs no Dietary Intervention for Improving Signs and Symptoms of Psoriasis in Patients Treated With Anti-IL-17 or Anti-IL-23 Inhibitors",
+       "officialTitle": "Mediterranean Diet vs no Dietary Intervention for Improving Signs and Symptoms of Psoriasis in Patients Treated With Anti-IL-17 or Anti-IL-23 Inhibitors"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-10-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mediterranean Diet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05270733",
+       "briefTitle": "Development of Predictive Psoriasis Response Endotypes Using Single Cell Transcriptomics",
+       "officialTitle": "Development of Predictive Psoriasis Response Endotypes Using Single Cell Transcriptomics in Ustekinumab Responders Versus Non-responders"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-11-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05696106",
+       "briefTitle": "Risk of Incident IMID in Patients Treated With Biologics and Immunosuppressive Drugs for a Single IMID",
+       "officialTitle": "Risk of Incident Immune-mediated Inflammatory Diseases (IMID) in Patients Treated With Biologics and Immunosuppressive Drugs for a Single IMID"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2023-04-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05841537",
+       "briefTitle": "An Observational Study to Assess Change in Disease Activity and Adverse Events In Adult Participants With Moderate to Severe Active Crohn's Disease (CD)",
+       "officialTitle": "A Prospective, Post-marketing, Non-interventional Study of RISankizumab Evaluating Real-world Clinical Effectiveness in Crohn's Disease (APPRISE)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2023-06-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05969223",
+       "briefTitle": "Study to Assess the Safety and Efficacy of Subcutaneously Injected Risankizumab in Adult Participants With Genital or Scalp Psoriasis",
+       "officialTitle": "A Phase 4 Multicenter, Randomized, Double-Blind Study of Risankizumab for the Treatment of Adult Subjects With Moderate to Severe Genital Psoriasis or Moderate to Severe Scalp Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-08-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Genital Psoriasis",
+        "Scalp Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo for Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05928039",
+       "briefTitle": "PATHFINDER: Evaluating the Optimal First-Line Treatment Strategy for Moderate-to-Severely Active Ileal-dominant Crohn's Disease",
+       "officialTitle": "PATHFINDER: A Pragmatic, Active-comparator, Parallel-group, Randomized Trial to Evaluate the Optimal First-line Treatment Strategy for Moderate-to-Severely Active Ileal-dominant Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-10-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "TNFa Antagonist - Infliximab"
+        },
+        {
+         "name": "TNFa Antagonist - Adalimumab"
+        },
+        {
+         "name": "Anti-IL12/23 or anti-IL23 - Ustekinumab"
+        },
+        {
+         "name": "Anti-IL12/23 or anti-IL23 - Risankizumab"
+        },
+        {
+         "name": "Anti-integrin - Vedolizumab IV"
+        },
+        {
+         "name": "Anti-integrin - Vedolizumab IV and SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06126146",
+       "briefTitle": "An Observational Study to Assess Participant-Reported Real-World Experience of Risankizumab On-body Injector (OBI) for the Treatment of Crohn's Disease in Adult Participants in the United Kingdom (UK)",
+       "officialTitle": "Patient-reported Real-world Experience of Risankizumab On-body Injector (OBI) for the Treatment of Crohn's Disease in the UK: a Before-and-after Survey of Participants Among Patients That Transition From Maintenance Treatment (360 mg Applied by 4x90 mg PFS) Within the Early Access to Medicine Scheme / Pre-Approval Access Schemes to OBI"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-10-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05959070",
+       "briefTitle": "An Observational Study to Validate the Cumulative Life Course Impairment (CLCI) Instrument (DermCLCI-p) in Adult Participants With Moderate to Severe Chronic Plaque Psoriasis (PsO)",
+       "officialTitle": "Multi-Country Prospective Real-World Study to Validate the CLCI Instrument (DermCLCI-p) in Patients With Moderate-to-Severe Chronic Plaque Psoriasis (IMMagine)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-11-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06063967",
+       "briefTitle": "A Study to Assess Adverse Events and Change in Disease Activity of Risankizumab Subcutaneous Induction Treatment for Moderately to Severely Active Crohn's Disease.",
+       "officialTitle": "A Phase 3, Randomized, Placebo-Controlled, Double-Blind Study to Evaluate the Efficacy and Safety of Risankizumab Subcutaneous Induction Treatment in Subjects With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2023-11-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab SC"
+        },
+        {
+         "name": "Placebo for risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06054425",
+       "briefTitle": "A Study to Compare the Bioavailability of Intravenously Infused Risankizumab Manufactured by Two Different Processes in Healthy Adults",
+       "officialTitle": "A Phase 1 Pharmacokinetic Comparability Study in Healthy Subjects to Evaluate the Relative Bioavailability of Risankizumab in Vials Manufactured by Two Different Processes"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-11-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05995353",
+       "briefTitle": "A Study to Assess Adverse Events, Change in Disease Activity, and How Intravenous and Subcutaneous Risankizumab Moves Through the Body of Pediatric Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 3, Multi-Center Study to Evaluate the Pharmacokinetics, Efficacy, and Safety of Risankizumab With Open-Label Induction, Randomized Double-Blind Maintenance, and Long-Term Extension Periods in Pediatric Subjects (2 to < 18 Years of Age) With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-12-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06089590",
+       "briefTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)",
+       "officialTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IBD",
+        "Ulcerative Colitis",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Non-interventional"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06249555",
+       "briefTitle": "VOICE-Early Response to Vedolizumab and IL-23 Antagonists in Participants With Crohn's Disease: A Prospective Observational Study",
+       "officialTitle": "VOICE-Characterization of Early Response to Vedolizumab and IL-23 Antagonists in Participants With Crohn's Disease Using Patient-Reported Outcome Measures: A Prospective Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-03-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vedolizumab (VDZ)"
+        },
+        {
+         "name": "Ustekinumab (UST)"
+        },
+        {
+         "name": "Risankizumab (RISA)"
+        },
+        {
+         "name": "Guselkumab (GUS)"
+        },
+        {
+         "name": "Mirikizumab (MIR)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06346288",
+       "briefTitle": "A Study to Assess the Concentrations of Risankizumab in the Breast Milk of Adult Lactating Women With Inflammatory Bowel Disease",
+       "officialTitle": "A Phase 4, Open-Label, Milk-Only Lactation Study to Assess Concentration of Risankizumab in Breast Milk of Lactating Women With Inflammatory Bowel Disease Who Are Receiving Risankizumab Therapeutically"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-04-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Bowel Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Breast Milk Sampling"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D001942",
+         "term": "Breast Feeding"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06247319",
+       "briefTitle": "Study to Evaluate the Effectiveness of Risankizumab in Participants With a Recent Diagnosis of Moderate Plaque Psoriasis in a Real-life Setting in Greece",
+       "officialTitle": "A Non-interventional, Prospective Study to Evaluate the Effectiveness of Risankizumab in Patients With Recent Diagnosis of Moderate Plaque Psoriasis in a Real Life Setting in Greece- the REDEFINE Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-04-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate Plaque Psoriasis",
+        "Moderate Psoriasis",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06333860",
+       "briefTitle": "A Study to Learn How Safe and Effective Risankizumab is When Compared to Deucravacitinib to Treat Participants With Moderate Plaque Psoriasis and Who Need to Try Systemic Treatment (Works Throughout the Whole Body)",
+       "officialTitle": "A Phase 4 Multicenter, Randomized, Open-label, Efficacy Assessor Blinded Study of Risankizumab Compared to Deucravacitinib for the Treatment of Adult Subjects With Moderate Plaque Psoriasis Who Are Candidates for Systemic Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-05-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Deucravacitinib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06100744",
+       "briefTitle": "A Study to Assess Adverse Events, Change in Disease Activity, and How the Drug Moves Through the Body in Children With Juvenile Psoriatic Arthritis (jPsA) Receiving Subcutaneously Injected Risankizumab or Adalimumab",
+       "officialTitle": "Open-label, Randomized, Assessor-blinded, Efficacy, Safety, Tolerability, and Pharmacokinetics Study of Subcutaneous Risankizumab With an Adalimumab Reference Arm in Children With Active Juvenile Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-07-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Juvenile Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06487572",
+       "briefTitle": "A Study to Assess Pharmacokinetic Exposures Following Intravenous and Subcutaneous Administration of Risankizumab in Healthy Participants",
+       "officialTitle": "A Phase 1, Open-label Study to Assess PK Exposures Following Intravenous and Subcutaneous Administration of Risankizumab in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-07-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06548542",
+       "briefTitle": "Study of Targeted Therapies for the Treatment of Adult Participants With Moderate to Severe Crohn's Disease",
+       "officialTitle": "A Phase 2a Multicenter, Randomized, Platform Study of Targeted Therapies for the Treatment of Adult Subjects With Moderate to Severe Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-09-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Lutikizumab"
+        },
+        {
+         "name": "Trosunilimab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Trosunilimab"
+        },
+        {
+         "name": "ABBV-8736"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06571266",
+       "briefTitle": "A Study to Assess the Relative Bioavailability of Two Formulations of Risankizumab Following Subcutaneous Administration With Prefilled Syringes in Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Pharmacokinetic Study in Healthy Subjects to Evaluate the Relative Bioavailability of Two Formulations of Risankizumab Following Subcutaneous Administration With Prefilled Syringes"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-09-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06274554",
+       "briefTitle": "Testing the Role of Anti-fungal Therapy in Improving the Response to Therapies for Crohn's Disease",
+       "officialTitle": "A Prospective, Randomized, Placebo-controlled Trial of Fluconazole in Combination With IL-23 Therapy Versus IL-23 Therapy Alone for the Treatment of Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "Inflammatory Bowel Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fluconazole"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "IL-23 Therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06641089",
+       "briefTitle": "Evaluation of Sonelokimab in Patients With Active Psoriatic Arthritis and Anti-TNFα Inadequate Response",
+       "officialTitle": "A Phase 3, Parallel-group, Randomized, Double-blind, 4-arm, Placebo-controlled, Multicenter Study With Risankizumab as Active Reference Arm, to Investigate the Efficacy and Safety of Subcutaneous Sonelokimab in Male and Female Participants Aged 18 Years and Over With Active Psoriatic Arthritis and Previous Inadequate Response or Intolerance to Tumor Necrosis Factor-α Inhibitors"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Sonelokimab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06624228",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety of Bimekizumab in Adult Study Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Risankizumab-Controlled, Parallel-Group Study to Evaluate the Efficacy and Safety of Bimekizumab in Adult Study Participants With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-10-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D001168",
+         "term": "Arthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06298188",
+       "briefTitle": "Risankizumab in Children With Crohn's Disease (RisaKids)",
+       "officialTitle": "Risankizumab in Children With Crohn's Disease (RisaKids): A Multi-center PORTO Group Prospective Study"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2024-10-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06606808",
+       "briefTitle": "Fluorescence Imaging of Risankizumab-800CW in Inflammatory Bowel Disease",
+       "officialTitle": "Investigating the Safety, Feasibility, and Optimal Dose of Risankizumab-800CW for Visualizing Drug Targeting in Inflammatory Bowel Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-11-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)",
+        "Crohn Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab-800CW 4.5 mg"
+        },
+        {
+         "name": "Risankizumab-800CW 15 mg"
+        },
+        {
+         "name": "Risankizumab-800CW 25 mg"
+        },
+        {
+         "name": "Risankizumab-800CW optimal dose"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06764693",
+       "briefTitle": "An Ex-US Study to Assess Treatment Persistence With Risankizumab in Adult Participants With Psoriatic Arthritis",
+       "officialTitle": "Prospective Multi-country, Real-world, Multi-arm Study of Treatment PErsistence With RISankizumab in Psoriatic Arthritis (PERIS)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-01-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06764706",
+       "briefTitle": "Study to Assess Change in Disease Activity of Risankizumab Treatment in Adult Participants With Moderate to Severe Ulcerative Colitis",
+       "officialTitle": "A Prospective, Real-World Study EvalUating the EffectiveNess and Safety of RISankizumab in PatiEnts With Ulcerative Colitis (SUNRISE-UC)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06865105",
+       "briefTitle": "Study of Targeted Therapies for the Treatment of Adult Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Phase 2 Multicenter, Randomized, Platform Study of Targeted Therapies for the Treatment of Adult Subjects With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-04-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Lutikizumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "ABBV-701"
+        },
+        {
+         "name": "ABBV-547"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07308067",
+       "briefTitle": "Kinetics of Transmural Healing in Patients With Crohns Disease Treated With Risankizumab (SKYRIZI®)",
+       "officialTitle": "Kinetics of Transmural Healing in Patients With Crohns Disease Treated With Risankizumab (SKYRIZI®)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-04-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06937619",
+       "briefTitle": "A Study to Assess the Relative Bioavailability of Risankizumab Following Subcutaneous Administration With On-Body Injector in Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Pharmacokinetic Study in Healthy Subjects to Evaluate the Relative Bioavailability of Risankizumab Following Subcutaneous Administration With On-Body Injector"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2025-04-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06946524",
+       "briefTitle": "A Study to Assess the Bioavailability of Risankizumab Following Subcutaneous Administration With Prefilled Pen Relative to a Prefilled Syringe in Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Pharmacokinetic Study in Healthy Subjects to Evaluate the Bioavailability of Risankizumab Following Subcutaneous Administration With Prefilled Pen Relative to Prefilled Syringe"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2025-05-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07007091",
+       "briefTitle": "A Study to Assess the Relative Bioavailability of Risankizumab Following Subcutaneous Administrations With a Pre-Filled Syringe or an On-Body Injector in Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Pharmacokinetic Study in Healthy Subjects to Evaluate the Bioavailability of Risankizumab Subcutaneous Administration With On-Body Injector Relative to Prefilled Syringe"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2025-06-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06880744",
+       "briefTitle": "A Study to Assess the Change in Disease Activity in Adult Participants With Moderate to Severe Ulcerative Colitis Treated With Risankizumab Compared to Vedolizumab",
+       "officialTitle": "Phase 3b, Multicenter, Randomized, Open-Label Study of Risankizumab Compared to Vedolizumab for the Treatment of Adult Subjects With Moderate to Severe Ulcerative Colitis Who Are Naïve to Targeted Therapies"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Vedolizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07166315",
+       "briefTitle": "Treatment Effectiveness in People With axSpA or PsA Starting Treatment With Bimekizumab, Risankizumab, Guselkumab, Upadacitinib, or a TNF Inhibitor",
+       "officialTitle": "Clinical Characteristics, Treatment Patterns and Outcomes in Patients With axSpA and PsA Following Initiation of Bimekizumab, Risankizumab, Guselkumab, Upadacitinib or a TNF Inhibitor"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Axial Spondylarthritis (axSpA)",
+        "Psoriatic Arthritis (PsA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "observational study"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07073079",
+       "briefTitle": "A Study to Assess the Effectiveness of Second-Line Therapy of Upadacitinib and Risankizumab in Adult Participants With Crohn's Disease in a Real-World Setting",
+       "officialTitle": "Second-line Advanced Therapy in Crohn's Disease: Real-life Effectiveness and Resolution of First-line Suboptimal Control Indicators (CROHNOS - CROHN Therapy Observational Study)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07071519",
+       "briefTitle": "A Study to Learn More About How Risankizumab Works in Young Participants With Ulcerative Colitis",
+       "officialTitle": "A Phase 3, Multi-Center Study to Evaluate the Pharmacokinetics, Efficacy, and Safety of Risankizumab With Open-Label Induction, Randomized Double-Blind Maintenance, and Open-Label Long-Term Extension Periods in Pediatric Subjects (2 to < 18 Years of Age) With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07021495",
+       "briefTitle": "SKIN Disease Profiling by an Exploratory, pRospective, Biomarker Study in dermatoloGY Practice (SKINERGY)",
+       "officialTitle": "A Prospective, Multi-Center, Observational Biomarker Real-World Evidence Study for In-Depth Profiling of Patients With Chronic Immune-Mediated Inflammatory Skin Diseases in Daily Practice"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Spontaneous Urticaria (CSU)",
+        "Hidradenitis Suppurativa (HS)",
+        "Psoriasis (PsO)",
+        "Atopic Dermatitis (AD)",
+        "CTCL/ Mycosis Fungoides"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000080223",
+         "term": "Chronic Urticaria"
+        },
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D009182",
+         "term": "Mycosis Fungoides"
+        },
+        {
+         "id": "D014581",
+         "term": "Urticaria"
+        },
+        {
+         "id": "D000799",
+         "term": "Angioedema"
+        },
+        {
+         "id": "D000038",
+         "term": "Abscess"
+        },
+        {
+         "id": "D004485",
+         "term": "Eczema"
+        },
+        {
+         "id": "D011537",
+         "term": "Pruritus"
+        },
+        {
+         "id": "D009369",
+         "term": "Neoplasms"
+        },
+        {
+         "id": "D005076",
+         "term": "Exanthema"
+        },
+        {
+         "id": "D010787",
+         "term": "Photosensitivity Disorders"
+        },
+        {
+         "id": "D058225",
+         "term": "Plaque, Amyloid"
+        },
+        {
+         "id": "D004890",
+         "term": "Erythema"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07039110",
+       "briefTitle": "Study to Assess Change in Quality of Life of Risankizumab Treatment in Adult Participants With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "The Real-World Impact of Risankizumab on the Quality of Life and Cumulative Life Course Impairment (CLCI) in Patients With Moderate-to-Severe Plaque Psoriasis (DREAM)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07184138",
+       "briefTitle": "Real-World Study on the Safety and Effectiveness of IL-23 Inhibitors for Inflammatory Bowel Disease in China",
+       "officialTitle": "Efficacy and Safety of Interleukin-23 Inhibitors (IL-23i) in the Treatment of Inflammatory Bowel Disease in China: A Multicenter, Single-Arm, Prospective, Observational Real-World Study"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflamatory Bowel Disease (Crohn&#39;s and Ulcerative Colitis)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Interleukin-23 Inhibitors (IL-23i)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07136116",
+       "briefTitle": "Study to Assess Change in Disease Activity of Risankizumab Treatment in Japanese Participants With Moderate to Severe Ulcerative Colitis",
+       "officialTitle": "A Prospective, Real-World Study Evaluating the Impact of RISankizumab on BurdEn of Disease in Ulcerative Colitis in JaPan (RISE UP)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07177118",
+       "briefTitle": "Risankizumab for Fibrostenotic Crohn's Disease Treatment",
+       "officialTitle": "A Prospective, Open-Label, Randomized Controlled Study of Risankizumab (an IL-23 Inhibitor) for the Treatment of Fibrostenotic Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease",
+        "Crohn Disease and Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07198113",
+       "briefTitle": "COMPARE - Pediatric Inflammatory Bowel Disease (PIBD)",
+       "officialTitle": "Clinical Outcomes of Medications Post Anti-TNF: Researching Effectiveness in Pediatric IBD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis, Pediatric",
+        "Inflammatory Bowel Diseases",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "C536315",
+         "term": "Pediatric ulcerative colitis"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07258745",
+       "briefTitle": "Pharmacokinetic, Safety, Tolerability, and Immunogenicity Comparison of CKD-704 (Risankizumab Biosimilar), With EU-approved Skyrizi®, and US-licensed Skyrizi® in Healthy Adult Participants",
+       "officialTitle": "A Randomized, Double-Blind, Single-Dose, Parallel-Group, Three-Arm Trial to Compare the Pharmacokinetics, Safety, Tolerability, and Immunogenicity Profiles of CKD-704 (Risankizumab Biosimilar), EU-approved Skyrizi®, and US-licensed Skyrizi® in Healthy Adult Participants"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "SKYRIZI"
+        },
+        {
+         "name": "SKYRIZI"
+        },
+        {
+         "name": "CKD-704"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07138898",
+       "briefTitle": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty",
+       "officialTitle": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatic Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Sulfasalazine"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Leflunomide"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Rituximab"
+        },
+        {
+         "name": "Belimumab"
+        },
+        {
+         "name": "Tocilizumab"
+        },
+        {
+         "name": "Anakinra"
+        },
+        {
+         "name": "Canakinumab"
+        },
+        {
+         "name": "Abatacept"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012216",
+         "term": "Rheumatic Diseases"
+        },
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        },
+        {
+         "id": "D008180",
+         "term": "Lupus Erythematosus, Systemic"
+        },
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        },
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D011111",
+         "term": "Polymyalgia Rheumatica"
+        },
+        {
+         "id": "D013700",
+         "term": "Giant Cell Arteritis"
+        },
+        {
+         "id": "D014657",
+         "term": "Vasculitis"
+        },
+        {
+         "id": "D014890",
+         "term": "Granulomatosis with Polyangiitis"
+        },
+        {
+         "id": "D003882",
+         "term": "Dermatomyositis"
+        },
+        {
+         "id": "D017285",
+         "term": "Polymyositis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07258641",
+       "briefTitle": "Fluorescence Imaging of Adalimumab-680LT and Risankizumab-800CW in Inflammatory Bowel Disease",
+       "officialTitle": "Dual Wavelength Fluorescence Imaging Using Fluorescently Labelled Adalimumab and Risankizumab for Visualizing Drug Targeting in Inflammatory Bowel Diseases"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)",
+        "Crohn Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "25mg adalimumab-680LT and 15/25 mg risankizumab-800CW"
+        },
+        {
+         "name": "Adalimumab-680LT 25mg"
+        },
+        {
+         "name": "Risankizumab-800CW 15 mg/25 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07177209",
+       "briefTitle": "Describing Treatment Patterns and Creating an Updated Treatment Flow in an Ulcerative Colitis Population",
+       "officialTitle": "DESCRIBING PRESCRIPTION PATTERNS IN AN ULCERATIVE COLITIS POPULATION AND GENERATING AN UPDATED ULCERATIVE COLITIS TREATMENT PARADIGM"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2026-04-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Non-Interventional Study"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07545317",
+       "briefTitle": "Real-World Study of IL-23 Inhibitors in Active Crohn's Disease",
+       "officialTitle": "Efficacy and Safety of IL-23 Inhibitors in Patients With Active Crohn's Disease: A Prospective, Multicenter, Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL-23 inhibitor"
+        },
+        {
+         "name": "TNF inhibitors"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07499232",
+       "briefTitle": "A Study of Guselkumab Versus Risankizumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 3b, Multicenter, Randomized, Open-Label, Active-Controlled Study to Compare the Efficacy and Safety of Guselkumab Versus Risankizumab in the Treatment of Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07448402",
+       "briefTitle": "Costa Rican Registry of IL-23 Inhibitors in Psoriatic Disease",
+       "officialTitle": "National Registry of Patients With Psoriatic Disease Receiving Interleukin-23 Inhibitor Therapy Within the Costa Rican Social Security System"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Arthritis",
+        "Psoriasis (PsO)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (GUS)"
+        },
+        {
+         "name": "Risankizumab (RISA)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07466550",
+       "briefTitle": "A Study to Assess How Intravenous and Subcutaneous Administrations of Risankizumab Moves Through the Body of Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Study in Healthy Subjects to Assess Pharmacokinetics Following Intravenous and Subcutaneous Administration of Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07697456",
+       "briefTitle": "Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+       "officialTitle": "A Phase 2 Platform Basket Study Evaluating Advanced Therapies in Subjects With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Trosunilimab"
+        },
+        {
+         "name": "ABBV-701"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07352566",
+       "briefTitle": "Utilization of a Microdevice for Psoriasis and Atopic Dermatitis",
+       "officialTitle": "Utilization of a Cutaneous Therapy In Situ Microdevice"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "In situ cutaneous microdevice"
+        },
+        {
+         "name": "Triamcinolone"
+        },
+        {
+         "name": "5-Fluorouracil"
+        },
+        {
+         "name": "Calcipotriene"
+        },
+        {
+         "name": "Tapinarof"
+        },
+        {
+         "name": "Crisaborole"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Apremilast"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Chloroquine"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Deucravacitinib"
+        },
+        {
+         "name": "Dupilumab"
+        },
+        {
+         "name": "Tralokinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Baractinib"
+        },
+        {
+         "name": "Abrocitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        },
+        {
+         "name": "Lebrikizumab"
+        },
+        {
+         "name": "Nemolizumab"
+        },
+        {
+         "name": "Ruxolitinib"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Roflumilast"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07872449",
+       "briefTitle": "Risankizumab for Refractory Perianal Fistulizing Crohn's Disease",
+       "officialTitle": "Evaluation of Risankizumab for Refractory Perianal Fistulizing Crohn's Disease Using MRI-Based Remission Criteria: A Prospective, Single-Arm, Multicenter Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease",
+        "Perianal Fistula",
+        "Perianal Fistula Due to Crohn's Disease",
+        "Perianal Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07824726",
+       "briefTitle": "Ex Vivo Comparison Of Combination Versus Single Therapeutic Pathway Inhibition In Human Intestinal Mucosa From Patients With Inflammatory Bowel Disease",
+       "officialTitle": "Ex Vivo Comparison Of Combination Versus Single Therapeutic Pathway Inhibition In Human Intestinal Mucosa From Patients With Inflammatory Bowel Disease"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)",
+        "IBD (Inflammatory Bowel Disease)",
+        "Crohn Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Collection of 8 additional intestinal mucosal biopsies during standard-of-care endoscopy for subsequent ex vivo testing"
+        },
+        {
+         "name": "Collection of an additional 2 mL blood sample"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07933536",
+       "briefTitle": "A Study to Assess Targeted Therapies for Treatment of Adults With Moderate to Severe Psoriasis",
+       "officialTitle": "A Phase 2 Multicenter Platform Trial of Targeted Therapies for Treatment of Adult Subjects With Moderate to Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-12-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "ABBV-295"
+        },
+        {
+         "name": "ABBV-295 Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03914261",
+       "briefTitle": "Expanded Access to Risankizumab",
+       "officialTitle": "Expanded Access to Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "Ulcerative Colitis (UC)"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 122,
+ "total_count": 122,
+ "truncated": false
+}

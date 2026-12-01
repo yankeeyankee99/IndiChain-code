@@ -1,0 +1,646 @@
+{
+  "target": "IL4R",
+  "symbol": "IL4R",
+  "approved_name": "interleukin 4 receptor",
+  "ensembl": "ENSG00000077238",
+  "uniprot": "P24394",
+  "as_of": "2020-10-28",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:52:25Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 2,
+      "chembl": 2,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\IL4R-2020-10-28"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "CINTREDEKIN BESUDOTOX",
+      "queried": "CINTREDEKIN BESUDOTOX",
+      "studies": 11,
+      "pages": 1,
+      "counted": 9,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "DUPILUMAB",
+      "queried": "DUPILUMAB",
+      "studies": 313,
+      "pages": 2,
+      "counted": 68,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [],
+  "known": [
+    {
+      "name": "Glioma",
+      "mesh": "D005910",
+      "basis": "named in title",
+      "start": "2000-10",
+      "nct": [
+        "NCT00006268",
+        "NCT00024570",
+        "NCT00024557",
+        "NCT00036972",
+        "NCT00041587",
+        "NCT00064779",
+        "NCT00089427",
+        "NCT00880061"
+      ],
+      "evidence": [
+        "NCT00006268; interventional; start 2000-10 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00024570; interventional; start 2000-11 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00024557; interventional; start 2001-06 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00036972; interventional; start 2001-11 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00041587; interventional; start 2002-07 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00064779; interventional; start 2003-07 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00089427; interventional; start 2004-07 before 2020-10-28; named in title: 'Glioma' (D005910)",
+        "NCT00880061; interventional; start 2009-04-07 before 2020-10-28; named in title: 'Glioma' (D005910)"
+      ]
+    },
+    {
+      "name": "Glioblastoma",
+      "mesh": "D005909",
+      "basis": "named in title",
+      "start": "2004-02",
+      "nct": [
+        "NCT00076986"
+      ],
+      "evidence": [
+        "NCT00076986; interventional; start 2004-02 before 2020-10-28; named in title: 'Glioblastoma' (D005909)"
+      ]
+    },
+    {
+      "name": "Dermatitis",
+      "mesh": "D003872",
+      "basis": "named in title",
+      "start": "2010-12",
+      "nct": [
+        "NCT01259323"
+      ],
+      "evidence": [
+        "NCT01259323; interventional; start 2010-12 before 2020-10-28; named in title: 'Dermatitis' (D003872)"
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2011-03",
+      "nct": [
+        "NCT01312961",
+        "NCT01854047",
+        "NCT02134028",
+        "NCT02414854",
+        "NCT02528214",
+        "NCT02573233",
+        "NCT02948959",
+        "NCT03112577",
+        "NCT03387852",
+        "NCT03560466",
+        "NCT03620747",
+        "NCT03782532",
+        "NCT03884842",
+        "NCT04400318",
+        "NCT04203797",
+        "NCT04502862"
+      ],
+      "evidence": [
+        "NCT01312961; interventional; start 2011-03 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT01854047; interventional; start 2013-06 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT02134028; interventional; start 2014-08-05 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT02414854; interventional; start 2015-04-27 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT02528214; interventional; start 2015-10-15 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT02573233; interventional; start 2016-01-27 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT02948959; interventional; start 2017-04-21 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT03112577; interventional; start 2017-06-15 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT03387852; interventional; start 2018-03-12 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT03560466; interventional; start 2018-06-21 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT03620747; interventional; start 2018-08-30 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT03782532; interventional; start 2019-01-25 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT03884842; interventional; start 2019-07-01 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT04400318; interventional; start 2020-06-20 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT04203797; interventional; start 2020-07-16 before 2020-10-28; named in title: 'Asthma' (D001249)",
+        "NCT04502862; interventional; start 2020-08-10 before 2020-10-28; named in title: 'Asthma' (D001249)"
+      ]
+    },
+    {
+      "name": "Dermatitis, Atopic",
+      "mesh": "D003876",
+      "basis": "named in title",
+      "start": "2011-07-31",
+      "nct": [
+        "NCT01385657",
+        "NCT01548404",
+        "NCT01639040",
+        "NCT01859988",
+        "NCT01949311",
+        "NCT01979016",
+        "NCT02210780",
+        "NCT02260986",
+        "NCT02277743",
+        "NCT02277769",
+        "NCT02395133",
+        "NCT02407756",
+        "NCT02612454",
+        "NCT02647086",
+        "NCT02755649",
+        "NCT03050151",
+        "NCT03054428",
+        "NCT03345914",
+        "NCT03346434",
+        "NCT03389893",
+        "NCT03293030",
+        "NCT03720470",
+        "NCT03667014",
+        "NCT03736967",
+        "NCT03912259",
+        "NCT03738397",
+        "NCT04033367",
+        "NCT04345367"
+      ],
+      "evidence": [
+        "NCT01385657; interventional; start 2011-07-31 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01548404; interventional; start 2012-04 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01639040; interventional; start 2012-07 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01859988; interventional; start 2013-05 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01949311; interventional; start 2013-10-10 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT01979016; interventional; start 2013-12-31 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02210780; interventional; start 2014-08-05 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02260986; interventional; start 2014-09 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02277743; interventional; start 2014-10 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02277769; interventional; start 2014-11-30 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02395133; interventional; start 2015-03-25 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02407756; interventional; start 2015-03-31 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02612454; interventional; start 2015-10-15 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02647086; interventional; start 2015-12 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT02755649; interventional; start 2016-01-31 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03050151; interventional; start 2017-02-28 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03054428; interventional; start 2017-03-21 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03345914; interventional; start 2017-11-17 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03346434; interventional; start 2017-11-30 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03389893; interventional; start 2018-07-25 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03293030; interventional; start 2018-10-22 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03720470; interventional; start 2018-10-29 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03667014; interventional; start 2018-11-01 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03736967; interventional; start 2018-11-12 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03912259; interventional; start 2018-12-19 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT03738397; interventional; start 2019-02-21 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT04033367; interventional; start 2019-08-22 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)",
+        "NCT04345367; interventional; start 2020-06-11 before 2020-10-28; named in title: 'Dermatitis, Atopic' (D003876)"
+      ]
+    },
+    {
+      "name": "Nasal Polyps",
+      "mesh": "D009298",
+      "basis": "named in title",
+      "start": "2013-08",
+      "nct": [
+        "NCT01920893",
+        "NCT02912468"
+      ],
+      "evidence": [
+        "NCT01920893; interventional; start 2013-08 before 2020-10-28; named in title: 'Nasal Polyps' (D009298)",
+        "NCT02912468; interventional; start 2016-12-05 before 2020-10-28; named in title: 'Nasal Polyps' (D009298)"
+      ]
+    },
+    {
+      "name": "Eosinophilic Esophagitis",
+      "mesh": "D057765",
+      "basis": "named in title",
+      "start": "2015-05-12",
+      "nct": [
+        "NCT02379052",
+        "NCT03633617",
+        "NCT04394351"
+      ],
+      "evidence": [
+        "NCT02379052; interventional; start 2015-05-12 before 2020-10-28; named in title: 'Eosinophilic Esophagitis' (D057765)",
+        "NCT03633617; interventional; start 2018-09-24 before 2020-10-28; named in title: 'Eosinophilic Esophagitis' (D057765)",
+        "NCT04394351; interventional; start 2020-09-01 before 2020-10-28; named in title: 'Eosinophilic Esophagitis' (D057765)"
+      ]
+    },
+    {
+      "name": "Alopecia Areata",
+      "mesh": "D000506",
+      "basis": "named in title",
+      "start": "2018-01-09",
+      "nct": [
+        "NCT03359356"
+      ],
+      "evidence": [
+        "NCT03359356; interventional; start 2018-01-09 before 2020-10-28; named in title: 'Alopecia Areata' (D000506)"
+      ]
+    },
+    {
+      "name": "Sleep Apnea",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2018-08-15",
+      "nct": [
+        "NCT03675022"
+      ],
+      "evidence": [
+        "NCT03675022; interventional; start 2018-08-15 before 2020-10-28; condition named in title, no descriptor match: 'Sleep Apnea'"
+      ]
+    },
+    {
+      "name": "Peanut Allergy",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2018-10-03",
+      "nct": [
+        "NCT03682770",
+        "NCT03793608"
+      ],
+      "evidence": [
+        "NCT03682770; interventional; start 2018-10-03 before 2020-10-28; condition named in title, no descriptor match: 'Peanut Allergy'",
+        "NCT03793608; interventional; start 2019-03-12 before 2020-10-28; condition named in title, no descriptor match: 'Peanut Allergy'"
+      ]
+    },
+    {
+      "name": "Chronic Urticaria",
+      "mesh": "D000080223",
+      "basis": "named in title",
+      "start": "2018-11-12",
+      "nct": [
+        "NCT03749135",
+        "NCT04180488"
+      ],
+      "evidence": [
+        "NCT03749135; interventional; start 2018-11-12 before 2020-10-28; named in title: 'Chronic Urticaria' (D000080223)",
+        "NCT04180488; interventional; start 2019-12-11 before 2020-10-28; named in title: 'Chronic Urticaria' (D000080223)"
+      ]
+    },
+    {
+      "name": "Urticaria",
+      "mesh": "D014581",
+      "basis": "named in title",
+      "start": "2018-12-10",
+      "nct": [
+        "NCT03749148"
+      ],
+      "evidence": [
+        "NCT03749148; interventional; start 2018-12-10 before 2020-10-28; named in title: 'Urticaria' (D014581)"
+      ]
+    },
+    {
+      "name": "Pulmonary Disease, Chronic Obstructive",
+      "mesh": "D029424",
+      "basis": "named in title",
+      "start": "2019-04-15",
+      "nct": [
+        "NCT03930732",
+        "NCT04456673"
+      ],
+      "evidence": [
+        "NCT03930732; interventional; start 2019-04-15 before 2020-10-28; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)",
+        "NCT04456673; interventional; start 2020-07-06 before 2020-10-28; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)"
+      ]
+    },
+    {
+      "name": "Chronic Hand Eczema",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2019-07-15",
+      "nct": [
+        "NCT03861455"
+      ],
+      "evidence": [
+        "NCT03861455; interventional; start 2019-07-15 before 2020-10-28; condition named in title, no descriptor match: 'Chronic Hand Eczema'"
+      ]
+    },
+    {
+      "name": "Prostate Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2019-08-28",
+      "nct": [
+        "NCT03886493"
+      ],
+      "evidence": [
+        "NCT03886493; interventional; start 2019-08-28 before 2020-10-28; condition named in title, no descriptor match: 'Prostate Cancer'"
+      ]
+    },
+    {
+      "name": "Dermatitis, Allergic Contact",
+      "mesh": "D017449",
+      "basis": "named in title",
+      "start": "2019-12-18",
+      "nct": [
+        "NCT03935971"
+      ],
+      "evidence": [
+        "NCT03935971; interventional; start 2019-12-18 before 2020-10-28; named in title: 'Dermatitis, Allergic Contact' (D017449)"
+      ]
+    },
+    {
+      "name": "Atopic Keratoconjunctivitis",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2020-02-10",
+      "nct": [
+        "NCT04296864"
+      ],
+      "evidence": [
+        "NCT04296864; interventional; start 2020-02-10 before 2020-10-28; condition named in title, no descriptor match: 'Atopic Keratoconjunctivitis'"
+      ]
+    },
+    {
+      "name": "Scleroderma, Localized",
+      "mesh": "D012594",
+      "basis": "named in title",
+      "start": "2020-05-19",
+      "nct": [
+        "NCT04200755"
+      ],
+      "evidence": [
+        "NCT04200755; interventional; start 2020-05-19 before 2020-10-28; named in title: 'Scleroderma, Localized' (D012594)"
+      ]
+    },
+    {
+      "name": "Netherton Syndrome",
+      "mesh": "D056770",
+      "basis": "named in title",
+      "start": "2020-07-23",
+      "nct": [
+        "NCT04244006"
+      ],
+      "evidence": [
+        "NCT04244006; interventional; start 2020-07-23 before 2020-10-28; named in title: 'Netherton Syndrome' (D056770)"
+      ]
+    },
+    {
+      "name": "Hand Eczema",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2020-08-01",
+      "nct": [
+        "NCT04512339"
+      ],
+      "evidence": [
+        "NCT04512339; interventional; start 2020-08-01 before 2020-10-28; condition named in title, no descriptor match: 'Hand Eczema'"
+      ]
+    },
+    {
+      "name": "Pruritus",
+      "mesh": "D011537",
+      "basis": "named in title",
+      "start": "2020-09-01",
+      "nct": [
+        "NCT04256759"
+      ],
+      "evidence": [
+        "NCT04256759; interventional; start 2020-09-01 before 2020-10-28; named in title: 'Pruritus' (D011537)"
+      ]
+    },
+    {
+      "name": "Aspergillosis, Allergic Bronchopulmonary",
+      "mesh": "D001229",
+      "basis": "named in title",
+      "start": "2020-09-15",
+      "nct": [
+        "NCT04442269"
+      ],
+      "evidence": [
+        "NCT04442269; interventional; start 2020-09-15 before 2020-10-28; named in title: 'Aspergillosis, Allergic Bronchopulmonary' (D001229)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00053040",
+      "condition": "Brain and Central Nervous System Tumors",
+      "title": "Immunotoxin Therapy in Treating Children With Recurrent Malignant Gliomas",
+      "drug": "CINTREDEKIN BESUDOTOX"
+    },
+    {
+      "nct": "NCT02898454",
+      "condition": "Chronic Rhinosinusitis Phenotype With Nasal Polyps (CRSwNP)",
+      "title": "Controlled Clinical Study of Dupilumab in Patients With Nasal Polyps",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT03558997",
+      "condition": "Allergic Rhinitis",
+      "title": "Dupilumab As An Adjunct For Subcutaneous Grass Immunotherapy",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT04183335",
+      "condition": "Neurodermatitis",
+      "title": "Study of Dupilumab for the Treatment of Patients With Prurigo Nodularis, Inadequately Controlled on Topical Prescription Therapies or When Those Therapies Are Not Advisable (LIBERTY-PN PRIME)",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT04202679",
+      "condition": "Neurodermatitis",
+      "title": "Study of Dupilumab for the Treatment of Patients With Prurigo Nodularis, Inadequately Controlled on Topical Prescription Therapies or When Those Therapies Are Not Advisable (PRIME2)",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT03679676",
+      "condition": "Hypersensitivity",
+      "title": "Clinical Study Using Biologics to Improve Multi OIT Outcomes (COMBINE)",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT03983460",
+      "condition": "Atopic Dermatitis",
+      "title": "Dupilumab Impact on Skin Resident Memory T Cells",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT04358224",
+      "condition": "Atopic Dermatitis",
+      "title": "The Utility of Functionally Relevant Signature Genes in Assessing the Clinical Outcomes of Dupilumab Treatment",
+      "drug": "DUPILUMAB"
+    },
+    {
+      "nct": "NCT04362501",
+      "condition": "Chronic Sinusitis",
+      "title": "Efficacy of Dupilumab for Patients With Chronic Rhinosinusitis Without Nasal Polyps (CRSsNP)",
+      "drug": "DUPILUMAB"
+    }
+  ],
+  "compare": {
+    "manual": "score\\known\\IL4R-2020-10-28.json",
+    "audit_only": [
+      {
+        "name": "Glioma",
+        "start": "2000-10",
+        "mesh": "D005910"
+      },
+      {
+        "name": "Glioblastoma",
+        "start": "2004-02",
+        "mesh": "D005909"
+      },
+      {
+        "name": "Dermatitis, Atopic",
+        "start": "2011-07-31",
+        "mesh": "D003876"
+      },
+      {
+        "name": "Sleep Apnea",
+        "start": "2018-08-15",
+        "mesh": ""
+      },
+      {
+        "name": "Dermatitis, Allergic Contact",
+        "start": "2019-12-18",
+        "mesh": "D017449"
+      },
+      {
+        "name": "Hand Eczema",
+        "start": "2020-08-01",
+        "mesh": ""
+      }
+    ],
+    "manual_only": [
+      {
+        "name": "Rhinitis, Allergic",
+        "start": "2018-06-07"
+      },
+      {
+        "name": "Prurigo Nodularis",
+        "start": "2019-12-12"
+      },
+      {
+        "name": "Food Hypersensitivity",
+        "start": "2020-02-05"
+      }
+    ],
+    "shared": 19,
+    "shared_rows": [
+      {
+        "manual": "Dermatitis, Atopic",
+        "audit": "Dermatitis",
+        "start": "2010-12"
+      },
+      {
+        "manual": "Asthma",
+        "audit": "Asthma",
+        "start": "2011-03"
+      },
+      {
+        "manual": "Nasal Polyps",
+        "audit": "Nasal Polyps",
+        "start": "2013-08"
+      },
+      {
+        "manual": "Eosinophilic Esophagitis",
+        "audit": "Eosinophilic Esophagitis",
+        "start": "2015-05-12"
+      },
+      {
+        "manual": "Alopecia Areata",
+        "audit": "Alopecia Areata",
+        "start": "2018-01-09"
+      },
+      {
+        "manual": "Asthma, Aspirin-Induced",
+        "audit": "Asthma",
+        "start": "2011-03"
+      },
+      {
+        "manual": "Peanut Hypersensitivity",
+        "audit": "Peanut Allergy",
+        "start": "2018-10-03"
+      },
+      {
+        "manual": "Chronic Urticaria",
+        "audit": "Chronic Urticaria",
+        "start": "2018-11-12"
+      },
+      {
+        "manual": "Cholinergic Urticaria",
+        "audit": "Urticaria",
+        "start": "2018-12-10"
+      },
+      {
+        "manual": "Pulmonary Disease, Chronic Obstructive",
+        "audit": "Pulmonary Disease, Chronic Obstructive",
+        "start": "2019-04-15"
+      },
+      {
+        "manual": "Hand Eczema",
+        "audit": "Chronic Hand Eczema",
+        "start": "2019-07-15"
+      },
+      {
+        "manual": "Prostatic Neoplasms",
+        "audit": "Prostate Cancer",
+        "start": "2019-08-28"
+      },
+      {
+        "manual": "Dermatitis, Allergic Contact",
+        "audit": "Dermatitis",
+        "start": "2010-12"
+      },
+      {
+        "manual": "Keratoconjunctivitis, Atopic",
+        "audit": "Atopic Keratoconjunctivitis",
+        "start": "2020-02-10"
+      },
+      {
+        "manual": "Scleroderma, Localized",
+        "audit": "Scleroderma, Localized",
+        "start": "2020-05-19"
+      },
+      {
+        "manual": "Netherton Syndrome",
+        "audit": "Netherton Syndrome",
+        "start": "2020-07-23"
+      },
+      {
+        "manual": "Hepatic Pruritus",
+        "audit": "Pruritus",
+        "start": "2020-09-01"
+      },
+      {
+        "manual": "Aspergillosis, Allergic Bronchopulmonary",
+        "audit": "Aspergillosis, Allergic Bronchopulmonary",
+        "start": "2020-09-15"
+      },
+      {
+        "manual": "Chronic Rhinosinusitis Without Nasal Polyps",
+        "audit": "Nasal Polyps",
+        "start": "2013-08"
+      }
+    ],
+    "audit_count": 22,
+    "manual_count": 22
+  },
+  "excluded": {
+    "condition_only": 9,
+    "no_start_date": 1,
+    "healthy_volunteers": 9,
+    "not_interventional": 91,
+    "drug_not_in_interventions": 2,
+    "started_on_or_after_freeze": 135
+  },
+  "notes": [],
+  "failures": []
+}

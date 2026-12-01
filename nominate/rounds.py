@@ -1,0 +1,351 @@
+"""Five complementary nomination rounds and their structured mechanism cards.
+
+Rounds 1-4 explore different mechanistic frontiers in parallel. Round 5 reads
+their cards and fills gaps. The model proposes; code only validates card shape
+and provenance. Disease consolidation happens once, after all five rounds.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+ROUND_MARK = "<<<ROUND_INSTRUCTIONS>>>"
+PRIOR_MARK = "<<<PRIOR_CARDS>>>"
+LIST_SCOPE_MARK = "<<<LIST_SCOPE>>>"
+
+# One mechanism space per batch, derived once and read by all five rounds.
+# It must not name a target, a molecule, or a disease: it only divides the
+# output space by structure, so the same branches are reachable in every round.
+LIST_SCOPE = (
+    "### Mechanism space shared by all five rounds\n\n"
+    "Derive one closed mechanism space for this target. The same three lists are used "
+    "by every round, so do not bias them toward any single round's starting point and "
+    "do not use prior candidate cards to decide what to include. Divide the space by "
+    "structure: released molecules, changes in cell state, and functional or structural "
+    "tissue outputs must all be represented. When a class has countable structural "
+    "branches (isotypes, family members, receptor subtypes, splice variants), give each "
+    "branch its own action, its own process, and its own product. Do not rank or omit "
+    "branches by expected importance."
+)
+
+CARD_COLUMNS = (
+    "Disease",
+    "MeSH",
+    "Mechanism frontier",
+    "Target-dependent mechanism",
+    "Ongoing injury",
+    "Therapeutic direction",
+    "Rationale",
+    "Confidence",
+)
+
+_ROUNDS = {
+    1: (
+        "Round 1 - target-dependent cell states",
+        "Start from cells whose differentiation, activation, survival, metabolism, "
+        "migration, or effector state depends on the target. Ask which diseases are "
+        "driven by that state. A disease is equally eligible when its ongoing injury is "
+        "mediated by a released product, a cell state, or a structural or functional tissue "
+        "output; name the output type in the Mechanism frontier.",
+    ),
+    2: (
+        "Round 2 - molecular and cell-to-cell processes",
+        "Start from intracellular signalling, intercellular contact, recruitment, "
+        "killing, antigen handling, matrix turnover, and barrier regulation that the "
+        "target can change. Ask which diseases carry that process in their ongoing injury.",
+    ),
+    3: (
+        "Round 3 - cell functions and tissue outputs",
+        "Start from cell functions such as contraction, electrical conduction, transport, "
+        "adhesion, migration, proliferation, survival, metabolic flux, and barrier integrity. "
+        "A product may be a released molecule, a change in cell state, or a structural or "
+        "functional tissue output; all three are equally eligible. Do not treat a secreted "
+        "product as ineligible when it mediates the disease's ongoing injury.",
+    ),
+    4: (
+        "Round 4 - tissue, organ, and system consequences",
+        "Start from the tissue or organ whose function is lost when the target-dependent "
+        "step changes. Move from cell state to tissue consequence and then to a specific "
+        "disease. Do not assign diseases by organ system quota and do not exclude the "
+        "nervous system in advance.",
+    ),
+    5: (
+        "Round 5 - gap completion",
+        "Read the candidate cards from rounds 1-4. Identify mechanistic frontiers, cell "
+        "states, tissue consequences, and plausible specific diseases that are absent or "
+        "thinly represented. Propose a complete new list. Do not merely repeat the most "
+        "frequent prior diseases and do not rank by repetition.",
+    ),
+}
+
+_ROUND_DISEASE_CAP = {1: 15, 2: 15, 3: 15, 4: 15, 5: 15}
+
+
+@dataclass(frozen=True)
+class Card:
+    round: int
+    ordinal: int
+    disease: str
+    mesh: str
+    frontier: str
+    mechanism: str
+    injury: str
+    direction: str
+    rationale: str
+    confidence: str
+
+    @property
+    def candidate_id(self) -> str:
+        return f"r{self.round}-{self.ordinal:02d}"
+
+    def as_dict(self) -> dict:
+        return {
+            "candidate_id": self.candidate_id,
+            "round": self.round,
+            "disease": self.disease,
+            "mesh": self.mesh,
+            "mechanism_frontier": self.frontier,
+            "target_dependent_mechanism": self.mechanism,
+            "ongoing_injury": self.injury,
+            "therapeutic_direction": self.direction,
+            "rationale": self.rationale,
+            "confidence": self.confidence,
+        }
+
+
+def round_instructions(run: int) -> str:
+    if run not in _ROUNDS:
+        raise ValueError(f"run must be 1-5, got {run}")
+    title, body = _ROUNDS[run]
+    return f"### {title}\n\n{body}"
+
+
+def disease_cap(run: int) -> int:
+    return _ROUND_DISEASE_CAP[run]
+
+
+def render_prompt(template: str, run: int, prior_cards: str = "") -> str:
+    """Put this round's lens and, for round 5 only, prior cards into a template."""
+    if run not in _ROUNDS:
+        raise ValueError(f"run must be 1-5, got {run}")
+    if ROUND_MARK not in template:
+        raise ValueError(f"prompt is missing {ROUND_MARK}")
+    if run == 5 and not prior_cards.strip():
+        raise ValueError("round 5 needs the cards from rounds 1-4")
+    text = template.replace(ROUND_MARK, round_instructions(run))
+    if PRIOR_MARK in text:
+        replacement = prior_cards.strip() or "None. This round explores independently."
+        text = text.replace(PRIOR_MARK, replacement)
+    return text
+
+
+def _cells(line: str) -> list[str]:
+    return [cell.strip() for cell in line.strip().strip("|").split("|")]
+
+
+def _clean(text: str) -> str:
+    return re.sub(r"\s+", " ", (text or "").replace("**", "")).strip()
+
+
+def parse_cards(text: str, run: int) -> list[Card]:
+    """Read the one mechanism table. A malformed row is skipped, not guessed."""
+    lines = [line for line in (text or "").splitlines() if line.strip().startswith("|")]
+    if len(lines) < 3:
+        return []
+    header = [cell.casefold() for cell in _cells(lines[0])]
+    positions = {}
+    for wanted in CARD_COLUMNS:
+        key = wanted.casefold()
+        positions[wanted] = next(
+            (i for i, cell in enumerate(header) if cell == key),
+            -1,
+        )
+    if positions["Disease"] < 0 or positions["Rationale"] < 0:
+        return []
+    cards: list[Card] = []
+    for line in lines[2:]:
+        cells = _cells(line)
+        if not cells or set(cells[0]) <= set("-: "):
+            continue
+
+        def cell(column: str) -> str:
+            index = positions[column]
+            return _clean(cells[index]) if 0 <= index < len(cells) else ""
+
+        disease = cell("Disease")
+        if not disease or disease.casefold() in {"disease", "indication"}:
+            continue
+        mesh = cell("MeSH")
+        if not re.fullmatch(r"D\d{6,9}", mesh):
+            mesh = ""
+        cards.append(
+            Card(
+                round=run,
+                ordinal=len(cards) + 1,
+                disease=disease,
+                mesh=mesh,
+                frontier=cell("Mechanism frontier"),
+                mechanism=cell("Target-dependent mechanism"),
+                injury=cell("Ongoing injury"),
+                direction=cell("Therapeutic direction"),
+                rationale=cell("Rationale"),
+                confidence=cell("Confidence"),
+            )
+        )
+    return cards
+
+
+def prior_context(run_cards: dict[int, list[Card]]) -> str:
+    """A compact handoff for round 5, preserving every prior candidate and reason."""
+    lines = [
+        "These are the structured candidates already proposed in rounds 1-4.",
+        "Use them to find gaps, not to count votes. Do not copy a disease unless the new "
+        "round adds a distinct mechanistic reason or a different frontier.",
+        "",
+    ]
+    for run in range(1, 5):
+        cards = run_cards.get(run) or []
+        lines.append(f"## Round {run}")
+        if not cards:
+            lines.append("- No structured cards were recovered.")
+        for card in cards:
+            lines.append(
+                f"- {card.candidate_id} | {card.disease} | frontier: {card.frontier or 'not stated'} "
+                f"| mechanism: {card.mechanism or 'not stated'} "
+                f"| injury: {card.injury or 'not stated'} "
+                f"| direction: {card.direction or 'not stated'} "
+                f"| rationale: {card.rationale or 'not stated'}"
+            )
+        lines.append("")
+    return "\n".join(lines).strip()
+
+
+def cards_payload(run_cards: dict[int, list[Card]]) -> list[dict]:
+    return [
+        card.as_dict()
+        for run in sorted(run_cards)
+        for card in run_cards[run]
+    ]
+
+
+def write_cards(path, run_cards: dict[int, list[Card]]) -> None:
+    path.write_text(
+        json.dumps(
+            {
+                "rounds": {
+                    str(run): [card.as_dict() for card in cards]
+                    for run, cards in sorted(run_cards.items())
+                },
+                "candidates": cards_payload(run_cards),
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+
+def find_answer(folder: Path, run_n: int) -> Path:
+    """The one nomination answer of one round."""
+    if not folder.is_dir():
+        raise SystemExit(f"merge failed: missing nomination folder {folder}")
+    preferred = sorted(
+        p
+        for p in folder.glob(f"*_run{run_n}.md")
+        if "_lists" not in p.name
+        and "reasoning" not in p.name.casefold()
+        and "thinking" not in p.name.casefold()
+    )
+    if preferred:
+        return preferred[0]
+    if (folder / "list.txt").is_file():
+        return folder / "list.txt"
+    md = [
+        p
+        for p in folder.glob("*.md")
+        if "reasoning" not in p.name.casefold() and "thinking" not in p.name.casefold() and "_lists" not in p.name
+    ]
+    if len(md) == 1:
+        return md[0]
+    raise SystemExit(
+        f"merge failed: {folder} needs one nomination answer "
+        f"(*_run{run_n}.md or list.txt)."
+    )
+
+
+def runs_root(batch: Path) -> Path:
+    if (batch / "nominate" / "run-1").is_dir():
+        return batch / "nominate"
+    if (batch / "run-1").is_dir():
+        return batch
+    return batch / "nominate"
+
+
+def load_runs(batch: Path) -> list[tuple[int, Path, str]]:
+    """All five round answers, in round order. Any gap stops the merge."""
+    found = []
+    missing = []
+    root = runs_root(batch)
+    for n in range(1, 6):
+        folder = root / f"run-{n}"
+        try:
+            path = find_answer(folder, n)
+        except SystemExit:
+            missing.append(n)
+            continue
+        found.append((n, path, path.read_text(encoding="utf-8", errors="replace")))
+    if missing:
+        raise SystemExit(
+            "merge failed: nomination runs incomplete. "
+            f"Missing run folders or answers for: {missing}. "
+            "Need nominate/run-1 … run-5 before merge."
+        )
+    return found
+
+
+def _self_check() -> None:
+    template = "A\n" + ROUND_MARK + "\nB\n" + PRIOR_MARK + "\nC\n"
+    one = render_prompt(template, 1)
+    three = render_prompt(template, 3)
+    assert "Round 1" in one and "None. This round explores independently." in one
+    # Every output type stays eligible in every round: no round may ban
+    # any output type as a starting point.
+    assert "equally eligible" in one and "equally eligible" in three
+    assert "Do not lead with secreted products" not in one
+    # The shared mechanism space divides by structure and names no target or molecule.
+    assert LIST_SCOPE_MARK == "<<<LIST_SCOPE>>>"
+    assert "every round" in LIST_SCOPE and "structural branches" in LIST_SCOPE
+    for named in ("IgA", "IgG", "Kv1.3", "nephropathy", "psoriasis", "myasthenia"):
+        assert named.lower() not in LIST_SCOPE.lower()
+    assert len({round_instructions(n) for n in range(1, 6)}) == 5
+    assert "non-secretory" not in three.lower()
+    try:
+        render_prompt(template, 5)
+        raise AssertionError("round 5 must require prior cards")
+    except ValueError:
+        pass
+    five = render_prompt(template, 5, "- r1-01 | Asthma")
+    assert "Round 5" in five and "r1-01" in five
+    table = "\n".join(
+        [
+            "| Disease | MeSH | Mechanism frontier | Target-dependent mechanism | Ongoing injury | Therapeutic direction | Rationale | Confidence |",
+            "|---|---|---|---|---|---|---|---|",
+            "| Example disease | D000001 | cell state | calcium entry | barrier loss | inhibit target | coherent | medium |",
+            "| No mesh | - | tissue | contraction | loss of tone | restore tone | plausible | low |",
+        ]
+    )
+    cards = parse_cards(table, 2)
+    assert len(cards) == 2
+    assert cards[0].mesh == "D000001" and cards[1].mesh == ""
+    assert cards[0].candidate_id == "r2-01"
+    context = prior_context({1: cards})
+    assert "Example disease" in context and "No mesh" in context
+    print("self_check_ok")
+
+
+if __name__ == "__main__":
+    _self_check()

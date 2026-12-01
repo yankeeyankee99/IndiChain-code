@@ -1,0 +1,96 @@
+{
+  "totalCount": 7,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05697679",
+          "briefTitle": "Effects of Physical Activiy Promotion Intervention Programs in Emerging Adulthood"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2023-06-28"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05120050",
+          "briefTitle": "Clinical Evaluation of ASP Health's Automated ROSE System for Bronchoscopic Applications"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2021-12"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03824327",
+          "briefTitle": "Papaverine and Stereotactic Body Radiotherapy (SBRT) for Non Small Cell Lung Cancer (NSCLC) or Lung Metastases"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2019-02-07"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04130503",
+          "briefTitle": "The Recovery in Stroke Using PAP Study"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2019-09-01"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04007562",
+          "briefTitle": "Acute Rhabdomyolysis and Muscle Pain Associated With Mutations in the LPIN1 Gene - A Retrospective Study Describing the Safety and Efficacy of Hydroxychloroquine Sulfate Given on a Compassionate Basis to Patients Suffering From Lipin-1 Deficiency"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2019-11-04"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00564109",
+          "briefTitle": "Are the Pancreatic Serum Proteins Pancreatic Stone Protein (PSP) and Pancreatitis-Associated Protein (PAP) Predictive for the Development of Sepsis? Retrospective Study in Trauma Patients With Soft Tissue Defects."
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2005-08"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01258179",
+          "briefTitle": "Peri-operative Expression Analysis of Pancreatic Stone Protein in a Surgical Study Population"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2011-02"
+          }
+        }
+      }
+    }
+  ]
+}

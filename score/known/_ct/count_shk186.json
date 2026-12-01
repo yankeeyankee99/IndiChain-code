@@ -1,0 +1,31 @@
+{
+  "totalCount": 2,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02446340",
+          "briefTitle": "Multiple Ascending Dose Safety Study of ShK-186 (Dalazatide) in Healthy Volunteers"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2013-11"
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02435342",
+          "briefTitle": "A 4 Week Study of the Safety, Tolerability, and Pharmacodynamics of ShK-186 (Dalazatide) in Active Plaque Psoriasis"
+        },
+        "statusModule": {
+          "startDateStruct": {
+            "date": "2014-10"
+          }
+        }
+      }
+    }
+  ]
+}

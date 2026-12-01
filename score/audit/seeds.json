@@ -1,0 +1,53 @@
+{
+  "_notes": "Local additions and exclusions for one target. `include` adds a drug the public databases miss. `exclude` removes a drug with a written reason: the audit records the reason in `excluded_drugs`, so the decision is data that can be checked, not a rule buried in code.",
+  "IL23A": {
+    "exclude": [
+      {
+        "name": "USTEKINUMAB",
+        "reason": "binds the p40 subunit shared with IL-12; the pair defines the target as the p19 subunit"
+      },
+      {
+        "name": "BRIAKINUMAB",
+        "reason": "binds the p40 subunit shared with IL-12; the pair defines the target as the p19 subunit"
+      }
+    ]
+  },
+  "KCNA3": {
+    "include": [
+      {
+        "name": "DALAZATIDE",
+        "aliases": ["ShK-186", "ShK186"]
+      },
+      {
+        "name": "YR001",
+        "aliases": ["PA032"]
+      }
+    ],
+    "exclude": [
+      {
+        "name": "AMIFAMPRIDINE",
+        "reason": "3,4-diaminopyridine blocks Kv1 channels broadly; it is not a Kv1.3-selective agent, so its Lambert-Eaton trials do not establish prior use of this target"
+      },
+      {
+        "name": "AMIFAMPRIDINE PHOSPHATE",
+        "reason": "the phosphate salt of 3,4-diaminopyridine, a broad Kv1 blocker rather than a Kv1.3-selective agent"
+      },
+      {
+        "name": "DALFAMPRIDINE",
+        "reason": "4-aminopyridine blocks Kv1 channels broadly; its multiple-sclerosis trials test remyelination, not Kv1.3 blockade"
+      },
+      {
+        "name": "GUANIDINE HYDROCHLORIDE",
+        "reason": "a non-selective potassium-channel blocker used in Lambert-Eaton syndrome; not Kv1.3-selective"
+      },
+      {
+        "name": "TEDISAMIL",
+        "reason": "blocks several potassium currents including Kv1.3 and was developed as an antiarrhythmic, not as a Kv1.3-selective agent"
+      },
+      {
+        "name": "NERISPIRDINE",
+        "reason": "a broad potassium-channel blocker trialled in multiple sclerosis; not Kv1.3-selective"
+      }
+    ]
+  }
+}

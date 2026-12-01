@@ -1,0 +1,3266 @@
+{
+ "intervention": "RAVULIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=RAVULIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=RAVULIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01374360",
+       "briefTitle": "Paroxysmal Nocturnal Hemoglobinuria (PNH) Registry",
+       "officialTitle": "Paroxysmal Nocturnal Hemoglobinuria (PNH) Registry"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-10-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05288660",
+       "briefTitle": "A Study of a Single Dose of ALXN1210 in Healthy Participants",
+       "officialTitle": "A Phase 1, Randomized, Blinded, Placebo Controlled, Single Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of a Single Dose of ALXN1210 Administered Intravenously to Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-08-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1210"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05288673",
+       "briefTitle": "A Study of Multiple Doses of ALXN1210 in Healthy Adult Participants",
+       "officialTitle": "A Phase 1, Randomized, Blinded, Placebo-Controlled, Multiple Ascending Dose Study to Evaluate the Safety, Tolerability, Immunogenicity, Pharmacokinetics, and Pharmacodynamics of ALXN1210 Administered Intravenously to Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-07-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1210"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02598583",
+       "briefTitle": "Dose-Escalation Study of ALXN1210 IV in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+       "officialTitle": "An Open-Label, Intrapatient, Dose-Escalation Study to Evaluate the Safety, Tolerability, Efficacy, Pharmacokinetics, and Pharmacodynamics of ALXN1210 Administered Intravenously to Patients With Paroxysmal Nocturnal Hemoglobinuria"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-11-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "PNH"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1210"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02605993",
+       "briefTitle": "Open-label, Multiple Ascending Dose Study of Ravulizumab (ALXN1210) in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+       "officialTitle": "A Phase 2, Open-label, Multiple Ascending Dose Study to Evaluate the Efficacy, Safety, Tolerability, Immunogenicity, Pharmacokinetics, and Pharmacodynamics of ALXN1210 Administered Intravenously to Patients With Paroxysmal Nocturnal Hemoglobinuria"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-01-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "PNH"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05288816",
+       "briefTitle": "A Study of Single and Multiple Doses of ALXN1210 in Healthy, Adult Japanese Participants",
+       "officialTitle": "A Phase 1, Open-Label, Single Ascending and Multiple Set Dose Study to Evaluate the Safety, Tolerability, Immunogenicity, Pharmacokinetics, and Pharmacodynamics of ALXN1210 Administered Intravenously to Healthy Japanese Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-04-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1210"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05288829",
+       "briefTitle": "A Study of a Single Subcutaneous Dose of ALXN1210 in Healthy Adult Participants",
+       "officialTitle": "A Phase 1 Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of a Single Dose of ALXN1210 Administered Subcutaneously Compared to Intravenously in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-08-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ALXN1210 SC"
+        },
+        {
+         "name": "ALXN1210 IV"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02946463",
+       "briefTitle": "ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+       "officialTitle": "A Phase 3, Randomized, Open-Label, Active-Controlled Study of ALXN1210 Versus Eculizumab in Complement Inhibitor-Naïve Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Eculizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02949128",
+       "briefTitle": "Study of ALXN1210 in Complement Inhibitor Treatment-Naïve Adult and Adolescent Participants With Atypical Hemolytic Uremic Syndrome (aHUS)",
+       "officialTitle": "Single Arm Study of ALXN1210 in Complement Inhibitor Treatment-naïve Adult and Adolescent Patients With Atypical Hemolytic Uremic Syndrome (aHUS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-01-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome (aHUS)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03056040",
+       "briefTitle": "ALXN1210 Versus Eculizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab",
+       "officialTitle": "A Phase 3, Randomized, Open-Label, Active-Controlled Study of ALXN1210 Versus Eculizumab in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-05-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Eculizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03131219",
+       "briefTitle": "Study of Ravulizumab in Children and Adolescents With Atypical Hemolytic Uremic Syndrome (aHUS)",
+       "officialTitle": "A Phase 3, Open-Label, Multicenter Study of ALXN1210 in Children and Adolescents With Atypical Hemolytic Uremic Syndrome (aHUS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-08-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome (aHUS)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03406507",
+       "briefTitle": "A Study of Ravulizumab (ALXN1210) in Children and Adolescents With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "A Phase 3, Open-Label Study of ALXN1210 in Children and Adolescents With Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-02-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05396742",
+       "briefTitle": "Pharmacokinetic Study of Ravulizumab Administered Subcutaneously With Recombinant Human Hyaluronidase PH20 (rHuPH20) in Healthy Adult Volunteers",
+       "officialTitle": "A Partially Randomized, Sequential Cohort, Single Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Subcutaneous Ravulizumab Coadministered With rHuPH20 in Healthy Adult Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-08-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "rHuPH20"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03748823",
+       "briefTitle": "Ravulizumab Subcutaneous (SC) Versus Ravulizumab Intravenous (IV) in Adults With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab",
+       "officialTitle": "A Phase 3, Randomized, Parallel-Group, Multicenter, Open-Label, Pharmacokinetic, Noninferiority Study of Ravulizumab Administered Subcutaneously Versus Intravenously in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria Currently Treated With Eculizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-02-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab OBDS"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03920293",
+       "briefTitle": "Safety and Efficacy Study of Ravulizumab in Adults With Generalized Myasthenia Gravis",
+       "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study to Evaluate the Safety and Efficacy of Ravulizumab in Complement-Inhibitor-Naïve Adult Patients With Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-03-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04201262",
+       "briefTitle": "An Efficacy and Safety Study of Ravulizumab in Adult Participants With NMOSD",
+       "officialTitle": "A Phase 3, External Placebo-Controlled, Open-Label, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab in Adult Patients With Neuromyelitis Optica Spectrum Disorder (NMOSD)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-12-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neuromyelitis Optica",
+        "Neuromyelitis Optica Spectrum Disorder"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009471",
+         "term": "Neuromyelitis Optica"
+        },
+        {
+         "id": "D009188",
+         "term": "Myelitis, Transverse"
+        },
+        {
+         "id": "D009902",
+         "term": "Optic Neuritis"
+        },
+        {
+         "id": "D012008",
+         "term": "Recurrence"
+        },
+        {
+         "id": "D003711",
+         "term": "Demyelinating Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04248465",
+       "briefTitle": "An Efficacy and Safety Study of Ravulizumab in ALS Participants",
+       "officialTitle": "A Phase 3, Double-Blind, Randomized, Placebo-Controlled, Parallel Group, Multicenter Study With an Open-Label Extension to Evaluate the Efficacy and Safety of Ravulizumab in Patients With Amyotrophic Lateral Sclerosis (ALS)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-03-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Amyotrophic Lateral Sclerosis",
+        "ALS"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000690",
+         "term": "Amyotrophic Lateral Sclerosis"
+        },
+        {
+         "id": "D016472",
+         "term": "Motor Neuron Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04390464",
+       "briefTitle": "mulTi-Arm Therapeutic Study in Pre-ICu Patients Admitted With Covid-19 - Repurposed Drugs (TACTIC-R)",
+       "officialTitle": "mulTi-Arm Therapeutic Study in Pre-ICu Patients Admitted With Covid-19 - Repurposed Drugs (TACTIC-R)"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2020-05-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COVID19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Baricitinib"
+        },
+        {
+         "name": "Standard of care"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04369469",
+       "briefTitle": "Efficacy and Safety Study of IV Ravulizumab in Patients With COVID-19 Severe Pneumonia",
+       "officialTitle": "A Phase 3 Open-label, Randomized, Controlled Study to Evaluate the Efficacy and Safety of Intravenously Administered Ravulizumab Compared With Best Supportive Care in Patients With COVID-19 Severe Pneumonia, Acute Lung Injury, or Acute Respiratory Distress Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-05-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COVID-19 Severe Pneumonia",
+        "Acute Lung Injury",
+        "Acute Respiratory Distress Syndrome",
+        "Pneumonia, Viral"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "BSC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D055371",
+         "term": "Acute Lung Injury"
+        },
+        {
+         "id": "D012128",
+         "term": "Respiratory Distress Syndrome"
+        },
+        {
+         "id": "D011024",
+         "term": "Pneumonia, Viral"
+        },
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        },
+        {
+         "id": "D011014",
+         "term": "Pneumonia"
+        },
+        {
+         "id": "D045169",
+         "term": "Severe Acute Respiratory Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04557735",
+       "briefTitle": "Study of Ravulizumab in Pediatric Participants With HSCT-TMA",
+       "officialTitle": "A Phase 3, Open-label, Single Arm, Multicenter Study of Ravulizumab in Addition to Best Supportive Care in Pediatric Participants With Thrombotic Microangiopathy (TMA) After Hematopoietic Stem Cell Transplantation (HSCT)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-12-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Thrombotic Microangiopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Best Supportive Care"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04543591",
+       "briefTitle": "Ravulizumab in Thrombotic Microangiopathy After Hematopoietic Stem Cell Transplant",
+       "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study of Ravulizumab in Adult and Adolescent Participants Who Have Thrombotic Microangiopathy (TMA) After Hematopoietic Stem Cell Transplant (HSCT)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-12-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Thrombotic Microangiopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Best supportive care"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04469465",
+       "briefTitle": "Danicopan as Add-on Therapy to a C5 Inhibitor in Paroxysmal Nocturnal Hemoglobinuria (PNH) Participants Who Have Clinically Evident Extravascular Hemolysis (EVH)(ALPHA)",
+       "officialTitle": "A Phase 3 Study of Danicopan (ALXN2040) as Add-on Therapy to a C5 Inhibitor (Eculizumab or Ravulizumab) in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Have Clinically Evident Extravascular Hemolysis (EVH)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-12-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Danicopan"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "C5 Inhibitor"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04702568",
+       "briefTitle": "A Long-Term Safety Study of BCX9930 in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+       "officialTitle": "A Phase 2, Open-Label Study to Evaluate the Long-term Safety of Oral BCX9930 in Subjects With Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-12-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "PNH"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "BCX9930"
+        },
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04570397",
+       "briefTitle": "Ravulizumab and COVID-19",
+       "officialTitle": "C5 Complement Inhbition Using Ravulizumab for the Treatment of COVID-19 Induced Thrombotic Microangiopathy"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2020-12-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Covid19",
+        "Thrombotic Microangiopathies",
+        "Acute Kidney Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        },
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        },
+        {
+         "id": "D058186",
+         "term": "Acute Kidney Injury"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04564339",
+       "briefTitle": "Study of Ravulizumab in Proliferative Lupus Nephritis (LN) or Immunoglobulin A Nephropathy (IgAN)",
+       "officialTitle": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ravulizumab in Adult Participants With Proliferative Lupus Nephritis (LN) or Immunoglobulin A Nephropathy (IgAN)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-01-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lupus Nephritis",
+        "Immunoglobulin A Nephropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Background Therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008181",
+         "term": "Lupus Nephritis"
+        },
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D005921",
+         "term": "Glomerulonephritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04558918",
+       "briefTitle": "Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment",
+       "officialTitle": "A Randomized, Multicenter, Active-comparator Controlled, Open-label Trial to Evaluate Efficacy and Safety of Oral, Twice Daily LNP023 in Adult Patients With PNH and Residual Anemia, Despite Treatment With an Intravenous Anti-C5 Antibody."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LNP023"
+        },
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D000740",
+         "term": "Anemia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04320602",
+       "briefTitle": "Ravulizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria Currently Treated With High-Dose Eculizumab",
+       "officialTitle": "Phase 4, Single-Arm Study of Ravulizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria Currently Treated With High-Dose Eculizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-04-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04743804",
+       "briefTitle": "Ravulizumab in Thrombotic Microangiopathy Associated With a Trigger",
+       "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab in Adult Participants Who Have Thrombotic Microangiopathy Associated With a Trigger"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-06-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Thrombotic Microangiopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Best Supportive Care"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        },
+        {
+         "id": "D058186",
+         "term": "Acute Kidney Injury"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04999020",
+       "briefTitle": "Ravulizumab Versus Placebo in Adult Participants With Dermatomyositis",
+       "officialTitle": "A Phase 2/3, Double-Blind, Randomized, Placebo-Controlled, Parallel Group, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab in Adult Participants With Dermatomyositis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-11-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Dermatomyositis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003882",
+         "term": "Dermatomyositis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05116774",
+       "briefTitle": "BCX9930 for the Treatment of Paroxysmal Nocturnal Hemoglobinuria (PNH) in Participants With Inadequate Response to C5 Inhibitor Therapy",
+       "officialTitle": "A Randomized, Open-Label, Multicenter, Parallel-Group Study to Evaluate the Efficacy, Safety, and Tolerability of Oral BCX9930 Monotherapy for the Treatment of Paroxysmal Nocturnal Hemoglobinuria in Subjects With Inadequate Response to C5 Inhibitor Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-12-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "BCX9930"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05274633",
+       "briefTitle": "Real Life Use of Ravulizumab in Italian Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "Real Life Use of Ravulizumab in Italian Patients With Paroxysmal Nocturnal Hemoglobinuria a Multicenter Observational Retrospective and Prospective Cohort Study."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-06-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05346354",
+       "briefTitle": "Efficacy and Safety Study of Ravulizumab IV in Pediatric Participants With NMOSD",
+       "officialTitle": "A Phase 2/3, Open-label, Historical-controlled, Single-arm, Multicenter Study to Evaluate the Efficacy, Pharmacokinetics, Pharmacodynamics, and Safety of Ravulizumab in Children and Adolescents With Aquaporin-4 Antibody Positive (AQP4-Ab [+]) Neuromyelitis Optica Spectrum Disorder (NMOSD)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-06-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neuromyelitis Optica Spectrum Disorder"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009471",
+         "term": "Neuromyelitis Optica"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05133531",
+       "briefTitle": "A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Who Have Not Recently Received or Have Not Received Complement Inhibitor Treatment",
+       "officialTitle": "A Randomized, Open-Label, C5 Inhibitor-Controlled Study to Evaluate the Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Are Complement Inhibitor Treatment-Naive or Have Not Recently Received Complement Inhibitor Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        },
+        {
+         "name": "Eculizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05131204",
+       "briefTitle": "Efficacy and Safety of the Combination of Pozelimab and Cemdisiran Versus Continued Eculizumab or Ravulizumab Treatment in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "A Randomized, Open-Label, Eculizumab and Ravulizumab Controlled Study to Evaluate the Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Are Currently Treated With Eculizumab or Ravulizumab"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-10-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Cemdisiran"
+        },
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05842486",
+       "briefTitle": "Hematological Response in Patients With Paroxysmal Nocturnal Hemoglobinuria Treated With Anti-C5 Antibody: an External Control Arm Study for Iptacopan Use in Anti-C5 naïve Patients",
+       "officialTitle": "Hematological Response in Patients With Paroxysmal Nocturnal Hemoglobinuria Treated With Anti-C5 Antibody: an External Control Arm Study for Iptacopan Use in Anti-C5 naïve Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-01-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Anti-C5 antibody treatment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05744921",
+       "briefTitle": "A Study in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) to Evaluate How Safe Long-term Treatment With Pozelimab + Cemdisiran Combination Therapy is and How Well it Works",
+       "officialTitle": "An Open-Label Extension Study to Evaluate the Long-Term Safety, Tolerability, and Efficacy of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05972967",
+       "briefTitle": "Safety and Efficacy of OMS906 in Paroxysmal Nocturnal Hemoglobinuria Patients With a Sub-optimal Response to Ravulizumab",
+       "officialTitle": "A Phase 2 Proof of Concept Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Preliminary Efficacy of OMS906 in PNH Patients With a Sub-optimal Response to the C5 Inhibitor, Ravulizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-03-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "OMS906"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05746559",
+       "briefTitle": "ARTEMIS: Ravulizumab to Protect Patients With CKD From CSA-AKI and MAKE",
+       "officialTitle": "ARTEMIS: RAvulizumab to PRotect PaTients With Chronic Kidney DisEase (CKD) froM Cardiac Surgery Associated Acute Kidney Injury (CSA-AKI) and Subsequent Major Adverse Kidney Events (MAKE): A Phase 3, Randomized, Double-blind, Placebo-controlled, Multicenter Study"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2023-04-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Kidney Disease",
+        "CKD",
+        "Cardiac Disease",
+        "Cardiopulmonary Bypass"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D051436",
+         "term": "Renal Insufficiency, Chronic"
+        },
+        {
+         "id": "D006331",
+         "term": "Heart Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05644561",
+       "briefTitle": "Evaluation of PK, PD, Efficacy, Safety, and Immunogenicity of IV Ravulizumab in Pediatric Participants With Generalized Myasthenia Gravis",
+       "officialTitle": "Phase 3, Open-label, Single-arm, Multicenter Study Evaluating Pharmacokinetics, Pharmacodynamics, Efficacy, Safety, and Immunogenicity of IV Ravulizumab in Pediatric Participants (6 to <18 Years) With Generalized Myasthenia Gravis (gMG)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2023-06-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis",
+        "gMG"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06291376",
+       "briefTitle": "Study of Ravulizumab in Immunoglobulin A Nephropathy (IgAN)",
+       "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ravulizumab in Adult Participants With Immunoglobulin A Nephropathy (IgAN)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-03-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Immunoglobulin A Nephropathy",
+        "IgAN"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        },
+        {
+         "id": "D051436",
+         "term": "Renal Insufficiency, Chronic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06411626",
+       "briefTitle": "Home Reported Outcomes in PNH",
+       "officialTitle": "Home Reported Outcomes in PNH: A Mobile App-Based, Prospective, Observational Program to Evaluate Disease Burden and Treatment Patterns in Paroxysmal Nocturnal Hemoglobinuria in the US"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-06-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "PNH-relevant therapies"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06398158",
+       "briefTitle": "Study of the Clinical and Radiological Impact of Ravulizumab in People With Neuromyelitis Optica Spectrum Disorder",
+       "officialTitle": "Clinical and Radiological Outcomes in People With Aquaporin-4 IgG Positive Neuromyelitis Optica Spectrum Disorder Treated With Ravulizumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-07-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neuromyelitis Optica"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009471",
+         "term": "Neuromyelitis Optica"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06578949",
+       "briefTitle": "Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Ravulizumab in Chinese Adults Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+       "officialTitle": "A Phase 3, Single-arm, Open-label, Multicenter Study to Assess the Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Ravulizumab in Complement Inhibitor Treatment Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) in China"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-10-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "PNH"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06312644",
+       "briefTitle": "Study of Ultomiris® (Ravulizumab) Safety in Pregnancy",
+       "officialTitle": "Observational Study of Ultomiris® (Ravulizumab) Safety in Pregnancy"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-12-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ultomiris-exposed Pregnant/ Postpartum",
+        "Pregnancy",
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+        "Atypical Hemolytic Uremic Syndrome (aHUS)",
+        "Generalized Myasthenia Gravis (gMG)",
+        "Neuromyelitis Optica Spectrum Disorder (NMOSD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ultomiris"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        },
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        },
+        {
+         "id": "D009471",
+         "term": "Neuromyelitis Optica"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06633536",
+       "briefTitle": "Real-life Treatment Outcomes of Ravulizumab in PNH",
+       "officialTitle": "Real-life Treatment Outcomes of Ravulizumab in Polish Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH). Prospective and Retrospective, Multicenter, Non-interventional Study."
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Haemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06909253",
+       "briefTitle": "Ravulizumab Treatment Outcomes in Patients With Generalized Myasthenia Gravis",
+       "officialTitle": "Ravulizumab Treatment Outcomes in Patients With Generalized Myasthenia Gravis (gMG) Naive to Complement Inhibitors. Prospective, Multicenter, Non-interventional Study (MG-ARCADIA)."
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-05-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis, Generalized"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06830798",
+       "briefTitle": "Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult Participants at High Risk of Delayed Graft Function After Kidney Transplantation",
+       "officialTitle": "A Phase 3, Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Ravulizumab Administered Intravenously in Adult Participants at High Risk of Delayed Graft Function After Kidney Transplantation"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-05-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Delayed Graft Function",
+        "DGF",
+        "Kidney Transplant"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D051799",
+         "term": "Delayed Graft Function"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07024563",
+       "briefTitle": "Study of Ravulizumab in Pediatric Participants With Primary IgAN",
+       "officialTitle": "A Phase 3, Open-Label, Multicenter Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Efficacy, and Safety of Ravulizumab in Pediatric Participants (2 to < 18 Years of Age) With Primary Immunoglobulin A Nephropathy (IgAN)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IgAN",
+        "IgAVN",
+        "Immunoglobulin A Nephropathy",
+        "Immunoglobulin A Vasculitis Associated Nephritis",
+        "Henoch-schonlein Purpura Nephritis",
+        "IgA Vasculitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        },
+        {
+         "id": "D011695",
+         "term": "IgA Vasculitis"
+        },
+        {
+         "id": "D011507",
+         "term": "Proteinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06967480",
+       "briefTitle": "Early Ravulizumab Treatment Of Anti- AChR Antibody-Positive Generalized Myasthenia Gravis",
+       "officialTitle": "MG-EVOLUTION. Early Ravulizumab Treatment Of Anti- AChR Antibody-Positive Generalized Myasthenia Gravis: A Real-World Study With Biomarker Analysis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis",
+        "Anti-AChR Antibody Positive"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06449001",
+       "briefTitle": "Study of Danicopan as Add-on Treatment to Ravulizumab or Eculizumab in Pediatric Participants With PNH Who Have Clinically Significant Extravascular Hemolysis",
+       "officialTitle": "A Phase 3 Open-Label Study of Danicopan as Add-on Treatment to Ravulizumab or Eculizumab in Pediatric Participants With Paroxysmal Nocturnal Hemoglobinuria Who Have Clinically Significant Extravascular Hemolysis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-08-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "PNH",
+        "Extravascular Hemolysis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Danicopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07413679",
+       "briefTitle": "Long-term Safety of Danicopan: IPIG Registry-based Cohort Study",
+       "officialTitle": "An Observational Study to Assess Long-Term Safety of Danicopan Add-on Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria: Analysis of IPIG-Registry Data"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-08-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "PNH"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Danicopan"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06903130",
+       "briefTitle": "Clinical Study to Evaluate the Effects of the Complement C5 Inhibitor Ravulizumab on Serum Neurofilament Light Chain (sNfL) and Glial Fibrillary Acidic Protein (sGFAP) Levels in Patients With Aquaporin-4-Positive (AQP4-Ab+) Neuromyelitis Optica Spectrum Disorder (NMOSD)",
+       "officialTitle": "An Exploratory, Non-Interventional, Prospective, Multicenter, Nationwide, Clinical Study to Evaluate the Effects of the Complement C5 Inhibitor Ravulizumab on Serum Neurofilament Light Chain (sNfL) and Glial Fibrillary Acidic Protein (sGFAP) Levels in Patients With Aquaporin-4-Positive (AQP4-Ab+) Neuromyelitis Optica Spectrum Disorder (NMOSD)"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "NMOSD"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Blood samples for sNfL and sGFAP levels"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07411963",
+       "briefTitle": "Evaluation of the Condition of Patients Receiving EARLY Ravulizumab and Admitted in ICU for gMG Crisis",
+       "officialTitle": "Evaluation of the Condition of Patients Receiving EARLY Treatment With Ravulizumab and Admitted in ICU for Generalized Myasthenia Gravis (gMG) Crisis : an Observational Prospective Multicentric Study in France"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "early use of Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07308574",
+       "briefTitle": "Post-Marketing Clinical Study of Ravulizumab in Participants With Clinical aHUS",
+       "officialTitle": "Multicenter, Open-label, Single-arm, Post-Marketing Clinical Study to Evaluate the Efficacy and Safety of Ravulizumab in Participants Clinically Diagnosed as Atypical Hemolytic Uremic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "aHUS",
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07337395",
+       "briefTitle": "Proteomic Changes in Patients With Myasthenia Gravis and Ravulizumab",
+       "officialTitle": "Identification of Proteomic Changes in Patients With Generalized Myasthenia Gravis Treated With Ravulizumab: Insights Into Neuromuscular Junction Regeneration"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis Generalised"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07413250",
+       "briefTitle": "Assess Long-Term Safety of Danicopan Add-on Therapy in Participants With Paroxysmal Nocturnal Hemoglobinuria: Analysis of IPIG-Registry Data",
+       "officialTitle": "A Study to Assess Long-Term Safety of Danicopan Add-on Therapy in Participants With Paroxysmal Nocturnal Hemoglobinuria: Analysis of International PNH Interest Group (IPIG)-Registry Data"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "PNH"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Danicopan"
+        },
+        {
+         "name": "Soliris/Ultomiris"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07221838",
+       "briefTitle": "A Study to Investigate OCS Tapering in Adult Participants With Generalized Myasthenia Gravis Treated With Ravulizumab",
+       "officialTitle": "OCTAGON: A Phase 4, Single Arm Study to Investigate Oral Corticosteroid Tapering in Adult Patients With Generalized Myasthenia Gravis Treated With Ravulizumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-03-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis",
+        "gMG"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Oral Corticosteroid Tapering Schedule"
+        },
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Prednisone/Prednisolone"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        },
+        {
+         "id": "D000309",
+         "term": "Adrenal Insufficiency"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07399730",
+       "briefTitle": "Ravulizumab Outcomes in Polish Patients With aHUS",
+       "officialTitle": "A Non-interventional Study Evaluating Ravulizumab Treatment Outcomes in Polish Patients With Atypical Hemolytic Uremic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07557420",
+       "briefTitle": "Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity Study of Ravulizumab in Chinese Adults With Neuromyelitis Optica Spectrum Disorder (NMOSD)",
+       "officialTitle": "A Phase 3b, Open-label, Single-arm, Multicenter Study to Evaluate the Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Ravulizumab in Chinese Adult Participants With Neuromyelitis Optica Spectrum Disorder (NMOSD)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "NMOSD",
+        "Neuromyelitis Optica Spectrum Disorder"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009471",
+         "term": "Neuromyelitis Optica"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07921823",
+       "briefTitle": "An Observational Post-Authorization Safety and Effectiveness Study of Ravulizumab in Adult Patients Aged 18 and Older Diagnosed With Paroxysmal Nocturnal Hemoglobinuria Using Multicenter Electronic Medical Records in South Korea",
+       "officialTitle": "An Observational Post-Authorization Safety and Effectiveness Study of Ravulizumab in Adult Patients Aged 18 and Older Diagnosed With Paroxysmal Nocturnal Hemoglobinuria Using Multicenter Electronic Medical Records in South Korea"
+      },
+      "statusModule": {
+       "overallStatus": "ENROLLING_BY_INVITATION",
+       "startDateStruct": {
+        "date": "2026-07-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hemoglobinuria",
+        "Paroxysmal"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006456",
+         "term": "Hemoglobinuria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07596784",
+       "briefTitle": "Efficacy and Safety of Ravulizumab in Chinese Adults Participants With Generalized Myasthenia Gravis (gMG)",
+       "officialTitle": "An Open-label, Single-arm, Multi-center, Interventional Study to Evaluate the Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Ravulizumab in Chinese Adult Patients With Generalized Myasthenia Gravis (gMG)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis",
+        "gMG"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07010302",
+       "briefTitle": "Rituximab Versus Ravulizumab, Inebilizumab, Satralizumab, and Eculizumab in NMOSD",
+       "officialTitle": "A Comparative Clinical Effectiveness Trial of Rituximab Versus Ravulizumab, Inebilizumab, Satralizumab and Eculizumab To Prevent Relapses in Neuromyelitis Optica Spectrum Disorder"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "NMOSD"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Rituximab (R)"
+        },
+        {
+         "name": "Eculizumab (Soliris®)"
+        },
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Satralizumab"
+        },
+        {
+         "name": "Inebilizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06333652",
+       "briefTitle": "Ravulizumab in Pregnancies Complicated by Severe Hypertensive Disorders",
+       "officialTitle": "Clinical Trial on the Use of Ravulizumab in Pregnancies Complicated by Severe Hypertensive Disorders"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2027-04-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Preeclampsia"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011225",
+         "term": "Pre-Eclampsia"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 63,
+ "total_count": 63,
+ "truncated": false
+}

@@ -1,0 +1,2886 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03425877",
+          "briefTitle": "Arousal Response Tool for Neurological Disease",
+          "officialTitle": "Arousal Response Tool for Neurological Disease"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2017-04-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Parkinson Disease",
+            "Stroke",
+            "Healthy"
+          ],
+          "keywords": [
+            "arousal, valence, emotion, heart rate variability, electrodermal activity, u-shape curve, performance, neurorehabilitation"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Parkinson's disease Group",
+              "type": "EXPERIMENTAL",
+              "description": "The study envisages the recruitment of 45 subjects (see Sample Size on page 11), to be divided into 15 subjects per group. The groups will be formed by subjects diagnosed with Parkinson's and Stroke disease, for 50% men and 50% for women. The control subjects, on the other hand, will be neurologically healthy volunteers of equal age and scholarship and gender.\n\nAll the groups will attend the same procedure and interventions: MS Band 2 , Rest, Emotion Assessment, Single Task, Dual Task .",
+              "interventionNames": [
+                "Device: MS Band 2",
+                "Behavioral: Emotion Assessment",
+                "Behavioral: Single Task",
+                "Behavioral: Dual Task",
+                "Behavioral: Rest"
+              ]
+            },
+            {
+              "label": "Stroke Group",
+              "type": "EXPERIMENTAL",
+              "description": "The study envisages the recruitment of 45 subjects (see Sample Size on page 11), to be divided into 15 subjects per group. The groups will be formed by subjects diagnosed with Parkinson's and Stroke disease, for 50% men and 50% for women. The control subjects, on the other hand, will be neurologically healthy volunteers of equal age and scholarship and gender.\n\nAll the groups will attend the same procedure and interventions: MS Band 2 , Rest, Emotion Assessment, Single Task, Dual Task .",
+              "interventionNames": [
+                "Device: MS Band 2",
+                "Behavioral: Emotion Assessment",
+                "Behavioral: Single Task",
+                "Behavioral: Dual Task",
+                "Behavioral: Rest"
+              ]
+            },
+            {
+              "label": "Healthy Subjects Group",
+              "type": "EXPERIMENTAL",
+              "description": "The study envisages the recruitment of 45 subjects (see Sample Size on page 11), to be divided into 15 subjects per group. The groups will be formed by subjects diagnosed with Parkinson's and Stroke disease, for 50% men and 50% for women. The control subjects, on the other hand, will be neurologically healthy volunteers of equal age and scholarship and gender.\n\nAll the groups will attend the same procedure and interventions: MS Band 2 , Rest, Emotion Assessment, Single Task, Dual Task .",
+              "interventionNames": [
+                "Device: MS Band 2",
+                "Behavioral: Emotion Assessment",
+                "Behavioral: Single Task",
+                "Behavioral: Dual Task",
+                "Behavioral: Rest"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "MS Band 2",
+              "description": "Before starting the experiments, the subjects will be helped to wear the Microsoft\u00ae Band 2 bracelet (a smartwatch capable of recording data from over 12 sensors, including a heart rate sensor and a skin conductance sensor) and a session will be recorded Of 10 minutes at rest. After the rest period and always wearing the Microsoft\u00ae Band 2, the subjects will perform the other session of the procedure.",
+              "armGroupLabels": [
+                "Healthy Subjects Group",
+                "Parkinson's disease Group",
+                "Stroke Group"
+              ],
+              "otherNames": [
+                "Wristband (GSR, HR)"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Emotion Assessment",
+              "description": "The subjects will be subjected to the viewing of 21 video clips depicting 6 different emotional states belonging to the FilmStim database validated by Schaefer's studio and collaborators (Schaefer, Nils, Sanchez, \\& Philippot, 2010). When viewing the clip, subjects will wear the Microsoft \u00ae Band 2 .and after each movie clip of an evaluation of the stimulus value and activation level perceived by the Self-Assessment Manikin (Bradley \\& Lang, 1994) questionnaire). The presentation of movie clip is randomized and does not follow a fixed effect. Between the presentation of each clip a fixed interval of 15 seconds has been inserted in order to induce artifacts and overlap of physiological signals among different emotional valence video clips.",
+              "armGroupLabels": [
+                "Healthy Subjects Group",
+                "Parkinson's disease Group",
+                "Stroke Group"
+              ],
+              "otherNames": [
+                "Arousal report, behavioural, cognitive performance"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Single Task",
+              "description": "The section includes three tasks which involve upper and lower extremities, and cognitive functions, associated with low cognitive and motor load for their execution. Subjects are required to perform a single task, i.e. without the simultaneous execution of other tasks. Grasping(Motor Upper Limbs): The subject is required to reach an object's dominant limb and grab it. Walking(Motor Lower Limbs): It is required to carry 10 feet of walk. Attention(Cognitive): Signal detection task. The subject is required to detect acute sound between a series of serious sounds (Oddball Paradigm).",
+              "armGroupLabels": [
+                "Healthy Subjects Group",
+                "Parkinson's disease Group",
+                "Stroke Group"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Dual Task",
+              "description": "This section includes three tasks of different types (upper limb motor, lower limb motor, cognitive) that will be performed with a greater cognitive load. Elbow N-back (Dual Task Motor upper limbs): The subject is required to reconfigure the arrangement of the floppy disks on a different blade, by moving only one disk at a time and by putting a disk on another bigger disk, never on a smaller one. Walking + Nback (Dual Task Motor lower limbs): The subject is required to walk while subtracting from 100 to 3 in 3. Problem Solving (Dual Task Cognitive): The subject is subjected to a deductive logic puzzle.",
+              "armGroupLabels": [
+                "Healthy Subjects Group",
+                "Parkinson's disease Group",
+                "Stroke Group"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Rest",
+              "description": "At this stage, the HR and GSR signals will be recorded during a period of rest of 10 minutes. The subjects wear a pair of headphone for reducing the environmental sound noise. Through the headphones a sound indicates to the subject when recording starts and stops. Two separate recording of 5 minutes are performed, the first is performed while keeping eyes closed The two session are presented randomly to each different subject in order to prevent a bias due to order effect .",
+              "armGroupLabels": [
+                "Healthy Subjects Group",
+                "Parkinson's disease Group",
+                "Stroke Group"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03414918",
+          "briefTitle": "Macrolides for KCNJ5 - Mutated Aldosterone-Producing Adenoma (MAPA)",
+          "officialTitle": "Macrolides for KCNJ5 - Mutated Aldosterone-Producing Adenoma (MAPA): A Study Of Personalized Diagnosis of Primary Aldosteronism With Implications For Treatment"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2018-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hyperaldosteronism"
+          ],
+          "keywords": [
+            "Macrolides, KCNJ5 potassium channel, aldosteronism"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Clarithromycin",
+              "type": "EXPERIMENTAL",
+              "description": "250 mg clarithromycin diluted in 250 ml saline will be administered as a slow infusion (45 min) in a peripheral vein during AVS. This dose of clarithromycin should yield peak plasma concentrations of 2.78 mcg/mL (on average)13, which are higher than the IC50 measured in vitro (0.53-1.29 mcg/mL).",
+              "interventionNames": [
+                "Drug: Clarithromycin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Clarithromycin",
+              "description": "Hypertensive patients will be exposed to a single oral dose of 150 mg of roxithromycin. A 150-mg oral dose of roxithromycin should yield peak plasma concentrations of 5-12 mcg/mL14, which are higher than the IC50 measured in vitro (0.18-0.53 mcg/mL).",
+              "armGroupLabels": [
+                "Clarithromycin"
+              ],
+              "otherNames": [
+                "roxithromycin"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07253623",
+          "briefTitle": "Perceptual-Motor Performance in Elite Basketball Players",
+          "officialTitle": "Perceptual-Motor Performance and Neural Conduction Asymmetries in Elite Basketball Players"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2025-05-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Perceptual Motor Performance and Neural Conduction Asymmetries in Elite Basketball Players"
+          ],
+          "keywords": [
+            "Coincidence anticipation timing, nerve conduction, electromyography, perceptual-motor performance, hand dominance, basketball"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Coincidence Anticipation Timing (CAT)Task",
+              "type": "EXPERIMENTAL",
+              "description": "The intervention involved participants performing the Coincidence Anticipation Timing (CAT) task using a Bassin anticipation timer device. The task required athletes to anticipate the arrival of a target light and press a button when it lit up. This procedure was conducted for both the dominant and non-dominant hands. The speed of the light sequence was set to 7 m/s. Surface Electromyography (sEMG) and nerve conduction measurements were recorded concurrently during the task to assess neuromuscular responses to the high-speed perceptual-motor challenge",
+              "interventionNames": [
+                "Behavioral: Coincidence Anticipation Timing (CAT) Task"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Coincidence Anticipation Timing (CAT) Task",
+              "description": "The intervention involved participants performing the Coincidence Anticipation Timing (CAT) task using a Bassin anticipation timer device. The task required athletes to anticipate the arrival of the final target light and press a button when it lit up. This procedure was carried out separately for both the dominant and non-dominant hands. The speed of the light sequence was set to 7 m/s. Surface Electromyography (sEMG) and nerve conduction measurements were recorded concurrently during the task to assess neuromuscular responses to the high-speed perceptual-motor challenge.",
+              "armGroupLabels": [
+                "Coincidence Anticipation Timing (CAT)Task"
+              ],
+              "otherNames": [
+                "Coincidence Anticipation Timing Task",
+                "CAT task"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05376150",
+          "briefTitle": "A Study to Evaluate the Safety, Tolerability and Efficacy of XEN1101 in Major Depressive Disorder",
+          "officialTitle": "A Proof-of-Concept, Randomized, Double-blind, Placebo-Controlled, Multicenter Study to Evaluate the Safety, Tolerability, and Efficacy of XEN1101 in Major Depressive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-05-19"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ],
+          "keywords": [
+            "Major Depressive Disorder",
+            "Potassium channel",
+            "Depression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "XEN1101 10 mg",
+              "type": "EXPERIMENTAL",
+              "description": "During the double blind treatment period (42 days), subjects will take 1 capsule of XEN1101 10 mg, orally with food, per day",
+              "interventionNames": [
+                "Drug: XEN1101 10 mg"
+              ]
+            },
+            {
+              "label": "XEN1101 20 mg",
+              "type": "EXPERIMENTAL",
+              "description": "During the double blind treatment period (42 days), subjects will take 1 capsule of XEN1101 20 mg, orally with food, per day",
+              "interventionNames": [
+                "Drug: XEN1101 20 mg"
+              ]
+            },
+            {
+              "label": "placebo",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "During the double blind treatment period (42 days), subjects will take 1 capsule of placebo, orally with food, per day",
+              "interventionNames": [
+                "Drug: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "XEN1101 10 mg",
+              "description": "XEN1101 oral capsule",
+              "armGroupLabels": [
+                "XEN1101 10 mg"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "XEN1101 20 mg",
+              "description": "XEN1101 oral capsule",
+              "armGroupLabels": [
+                "XEN1101 20 mg"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Placebo capsule",
+              "armGroupLabels": [
+                "placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04827901",
+          "briefTitle": "XEN1101 for Major Depressive Disorder",
+          "officialTitle": "A Proof of Concept Randomized Controlled Trial of XEN1101 for the Treatment of Major Depressive Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-10-19"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Major Depressive Disorder"
+          ],
+          "keywords": [
+            "depression",
+            "anhedonia",
+            "major depressive disorder",
+            "investigational medication",
+            "potassium channel",
+            "KCNQ"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "XEN1101",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Subjects will take two 10 mg capsules of XEN1101 daily for 8 weeks for a total daily dose of 20 mg.",
+              "interventionNames": [
+                "Drug: XEN1101"
+              ]
+            },
+            {
+              "label": "Placebo",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Subjects will take a matching placebo daily for eight weeks.",
+              "interventionNames": [
+                "Drug: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "XEN1101",
+              "description": "two 10 mg capsules",
+              "armGroupLabels": [
+                "XEN1101"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "matching placebo",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04632121",
+          "briefTitle": "Oral Nicorandil in ST Elevation Myocardial Infarction Patients Undergoing Primary Percutaneous Coronary Intervention",
+          "officialTitle": "Early Administration of Oral Nicorandil in ST Elevation Myocardial Infarction Patients Undergoing Primary Percutaneous Coronary Intervention: A Randomized Controlled Trial"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2021-04-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Nicorandil"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Group A",
+              "description": "will receive standard treatment + 20 mg nicorandil prior to PPCI, and then maintained on 20 mg b.i.d for 3 months .",
+              "interventionNames": [
+                "Drug: Nicorandil 20 MG"
+              ]
+            },
+            {
+              "label": "Group B",
+              "description": "will be given standard treatment, without nicorandil loading or maintainance."
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Nicorandil 20 MG",
+              "description": "Nicorandil is a nicotinamide ester that dilates peripheral and coronary resistance vessels via action on ATP-sensitive potassium channels and possesses a nitrate moiety that promotes systemic venous and coronary vasodilation. As a result of these dual actions, nicorandil reduces preload and afterload and results in an increase in coronary blood flow. In addition to these effects, nicorandil may have cardioprotective actions mediated through the activation of potassium channel",
+              "armGroupLabels": [
+                "Group A"
+              ],
+              "otherNames": [
+                "PCI"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06309355",
+          "briefTitle": "Topical YR001 Ointment in Adult With Mild to Moderate Atopic Dermatitis",
+          "officialTitle": "A Randomized, Placebo-controlled, Double-blind, Multi Center, Phase IIa Trial Investigating the Safety, Tolerability, Pharmacokinetics and Efficacy of Topical Ointment YR001 in Adult Patients With Mild to Moderate Atopic Dermatitis"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2024-06-19"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Atopic Dermatitis"
+          ],
+          "keywords": [
+            "YR001",
+            "KV1.3"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Active dose",
+              "type": "EXPERIMENTAL",
+              "description": "The intervention is YR001 ointment on a range of body surface area for multiple topical administration",
+              "interventionNames": [
+                "Drug: YR001 ointment"
+              ]
+            },
+            {
+              "label": "Placebo dose",
+              "type": "EXPERIMENTAL",
+              "description": "The intervention is Placebo on a range of body surface area for multiple topical administration",
+              "interventionNames": [
+                "Other: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "YR001 ointment",
+              "description": "The intervention is YR001 ointment on a range of body surface area for multiple topical administration",
+              "armGroupLabels": [
+                "Active dose"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Placebo",
+              "description": "The intervention is Placebo on a range of body surface area for multiple topical administration",
+              "armGroupLabels": [
+                "Placebo dose"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04269590",
+          "briefTitle": "Triggering Motor Memory Consolidation in PD: Complex Practice of Fine Motor Tasks and Brain Activity During Learning",
+          "officialTitle": "Triggering Motor Memory Consolidation in Parkinson's Disease: the Effects of Complex Practice on Brain Activity During Learning of Fine Motor Tasks"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-05-03"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Parkinson Disease"
+          ],
+          "keywords": [
+            "Neurologic rehabilitation",
+            "Dual tasking",
+            "Motor learning"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dual Task (DT) training - PD",
+              "type": "EXPERIMENTAL",
+              "description": "Combination of practicing the Swipe Slide Pattern task and a secondary task for a group of patients with Parkinson's disease (PD)",
+              "interventionNames": [
+                "Behavioral: Dual Task (DT) training"
+              ]
+            },
+            {
+              "label": "Single Task (ST) training - PD",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Practice of the Swipe Slide Pattern task alone for a group of patients with Parkinson's disease (PD)",
+              "interventionNames": [
+                "Behavioral: Single Task (ST) training"
+              ]
+            },
+            {
+              "label": "Dual Task (DT) training - HC",
+              "type": "EXPERIMENTAL",
+              "description": "Combination of practicing the Swipe Slide Pattern task and a secondary task for a group of healthy age-matched controls.",
+              "interventionNames": [
+                "Behavioral: Dual Task (DT) training"
+              ]
+            },
+            {
+              "label": "Single Task (ST) training - HC",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Practice of the Swipe Slide Pattern task alone for a group of healthy age-matched controls",
+              "interventionNames": [
+                "Behavioral: Single Task (ST) training"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Dual Task (DT) training",
+              "description": "Participants will practice the Swipe Slide Pattern (SSP) task in combination with a secondary task, i.e. counting red or green lights. On day 1, participants perform 2 runs of the SSP-task (only one pattern), each lasting approx. 10 min, within an MR scanner. During each run, 9 trials of 30s are performed, alternated with rest periods of 14s. Instructions are provided before each trial (i.e. view of the pattern in combination with instruction to count red or green lights, 4s), as well as an answer option (i.e. participants have to indicate how many red or green lights they counted by circling a number from zero to nine, 6s). For the following 4 days, participants will continue practice of the SSP-task at home. During the at-home-sessions, participants will perform 9 trials of 12 patterns each, alternated with rest periods of 14s. Instruction and answers are also included. During at home practice, the same pattern as during scans is included, in combination with 2 new patterns.",
+              "armGroupLabels": [
+                "Dual Task (DT) training - HC",
+                "Dual Task (DT) training - PD"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Single Task (ST) training",
+              "description": "Participants will practice the Swipe Slide Pattern (SSP) task without the presence of a secondary task. On day 1, participants perform two runs of the SSP-task (only one pattern), each lasting approx. 10 min, within an MR scanner. During each run, nine trials of 30s are performed, alternated with rest periods of 14s. In addition, instructions are provided before each trial (i.e. view of the pattern, 4s), as well as an answer option (i.e. participants have circle a random number from zero to nine, 6s). For the following four days (day 2-5), participants will continue practice of the SSP-task at home. During the at-home-sessions, participants will perform nine trials of 12 patterns each, alternated with rest periods of 14s. Instruction are also included. During at home practice, the same pattern as during scans is included, in combination with two new patterns.",
+              "armGroupLabels": [
+                "Single Task (ST) training - HC",
+                "Single Task (ST) training - PD"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03603678",
+          "briefTitle": "Obstructive Sleep Apnea (OSA) Treated With a Potassium Channel Inhibitor",
+          "officialTitle": "Randomized, Multi-center, Double-blind, Placebo-controlled, Group-comparison Study to Investigate Safety, Tolerability and Pharmacodynamics of BAY2253651 After Administration of a Single Nasal Dose in 60 Subjects With Obstructive Sleep Apnea and Open Exploratory Evaluation of Safety and Local Tolerability of Repeated Doses in Patients"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-08-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sleep Apnea, Obstructive"
+          ],
+          "keywords": [
+            "Obstructive sleep apnea",
+            "Potassium channel blocker",
+            "Polysomnography",
+            "PSG"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part A single dose BAY2253651",
+              "type": "EXPERIMENTAL",
+              "description": "Single dose BAY2253651",
+              "interventionNames": [
+                "Drug: BAY2253651"
+              ]
+            },
+            {
+              "label": "Part A single dose Placebo",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Single dose matching placebo",
+              "interventionNames": [
+                "Drug: Placebo"
+              ]
+            },
+            {
+              "label": "Part B multiple dose BAY2253651",
+              "type": "EXPERIMENTAL",
+              "description": "Multiple dose BAY2253651 on 5 consecutive nights",
+              "interventionNames": [
+                "Drug: BAY2253651"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "BAY2253651",
+              "description": "100 \u00b5g (500 \u00b5g/ml \\* 200 \u00b5l) BAY2253651 intranasally",
+              "armGroupLabels": [
+                "Part A single dose BAY2253651",
+                "Part B multiple dose BAY2253651"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Matching Placebo dosing",
+              "armGroupLabels": [
+                "Part A single dose Placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02446340",
+          "briefTitle": "Multiple Ascending Dose Safety Study of ShK-186 (Dalazatide) in Healthy Volunteers",
+          "officialTitle": "A Double-Blind, Placebo-Controlled Multiple Ascending Dose Study of the Safety, Tolerability, and Pharmacokinetics of ShK-186"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-11"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Healthy"
+          ],
+          "keywords": [
+            "ShK-186",
+            "dalazatide",
+            "Kv1.3",
+            "SHK"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "dalazatide 5ug",
+              "type": "EXPERIMENTAL",
+              "description": "8 subjects, 6 given active agent and 2 given placebo",
+              "interventionNames": [
+                "Drug: dalazatide",
+                "Drug: placebo"
+              ]
+            },
+            {
+              "label": "dalazatide 15ug",
+              "type": "EXPERIMENTAL",
+              "description": "8 subjects, 6 given active agent and 2 given placebo",
+              "interventionNames": [
+                "Drug: dalazatide",
+                "Drug: placebo"
+              ]
+            },
+            {
+              "label": "dalazatide 30ug",
+              "type": "EXPERIMENTAL",
+              "description": "8 subjects, 6 given active agent and 2 given placebo",
+              "interventionNames": [
+                "Drug: dalazatide",
+                "Drug: placebo"
+              ]
+            },
+            {
+              "label": "dalazatide 60ug",
+              "type": "EXPERIMENTAL",
+              "description": "8 subjects, 6 given active agent and 2 given placebo",
+              "interventionNames": [
+                "Drug: dalazatide",
+                "Drug: placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "dalazatide",
+              "description": "Different doses of drug, subcutaneous injection twice per week for a total of 9 doses.",
+              "armGroupLabels": [
+                "dalazatide 15ug",
+                "dalazatide 30ug",
+                "dalazatide 5ug",
+                "dalazatide 60ug"
+              ],
+              "otherNames": [
+                "ShK-186"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "placebo",
+              "description": "Placebo delivered via subcutaneous administration twice per week for a total of 9 doses",
+              "armGroupLabels": [
+                "dalazatide 15ug",
+                "dalazatide 30ug",
+                "dalazatide 5ug",
+                "dalazatide 60ug"
+              ],
+              "otherNames": [
+                "Sub Q Placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03169413",
+          "briefTitle": "Gene Study for Infantile Onset Diabetes",
+          "officialTitle": "Human Leucocytic Antigen Typing and Mutation of Adenosine Triphosphate Sensitive Potassium Channel Gene in Diabetic Patients Diagnosed Under the Age of One Year."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2018-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Study Genetic Basis of Infantile Onset Diabetes Mellitus"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "cases",
+              "description": "Fifty diabetic children diagnosed under the age of one year subjected to genetic analysis to study human leucocytic antigen haplotype class two (DR-DQ) and detection of mutations in the potassium channel, inwardly rectifying subfamily J member 11 gene encoding the Kir6.2 subunit of adenosine triphosphate sensitive potassium channel also possible risk factors associated with the disease.",
+              "interventionNames": [
+                "Genetic: Human Leucocytic antigen typing and mutation of adenosine triphosphate sensitive K channel gene in diabetic patients diagnosed under the age of one year."
+              ]
+            },
+            {
+              "label": "control one",
+              "description": "Twenty five diabetic children diagnosed after the age of one year subjected to genetic study to study human leucocytic antigen and possible of presence of gene mutation of the potassium channel, inwardly rectifying subfamily J member 11 gene encoding the Kir6.2 subunit of adenosine triphosphate sensitive potassium channel and possible risk factors associated with disease .",
+              "interventionNames": [
+                "Genetic: Human Leucocytic antigen typing and mutation of adenosine triphosphate sensitive K channel gene in diabetic patients diagnosed under the age of one year."
+              ]
+            },
+            {
+              "label": "control two",
+              "description": "Twenty five healthy children matched by age subjected to genetic study to study human leucocytic antigen and possible of presence of gene mutation of the potassium channel, inwardly rectifying subfamily J member 11 gene encoding the Kir6.2 subunit of adenosine triphosphate sensitive potassium channel and exposure to similar risk factors associated with disease .",
+              "interventionNames": [
+                "Genetic: Human Leucocytic antigen typing and mutation of adenosine triphosphate sensitive K channel gene in diabetic patients diagnosed under the age of one year."
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "GENETIC",
+              "name": "Human Leucocytic antigen typing and mutation of adenosine triphosphate sensitive K channel gene in diabetic patients diagnosed under the age of one year.",
+              "description": "Gene study",
+              "armGroupLabels": [
+                "cases",
+                "control one",
+                "control two"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03973580",
+          "briefTitle": "Using Attention Training to Reduce Adolescents' Anxious Symptoms",
+          "officialTitle": "Altering High-risk Trajectories in Adolescent Anxiety Via Attention Bias Modification Training: Neural Predictors and Mechanisms (ABM Study)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-07-29"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Attentional Bias",
+            "Anxiety"
+          ],
+          "keywords": [
+            "Attentional Bias",
+            "Anxiety risk",
+            "Adolescence",
+            "Eye-tracking",
+            "Resting-state functional magnetic resonance imaging"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Attentional Bias Modification (ABM) group",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants in this arm will participate in a six-session ABM task, one session per week.",
+              "interventionNames": [
+                "Behavioral: Attentional Bias Modification (ABM) task"
+              ]
+            },
+            {
+              "label": "Control group",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Participants in this arm will participate in a six-session control task, one session per week.",
+              "interventionNames": [
+                "Behavioral: Control task"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Attentional Bias Modification (ABM) task",
+              "description": "Participants will be presented with a fixation cross (500ms) followed by a pair of identity-matched, angry-neutral faces (1000ms). The pair presentation is replaced by a single arrow-probe (1000ms) in the position of the neural face. Inter-trial intervals (ITI) are 500ms. Participants indicate arrow direction (left or right) by pressing one of two buttons as quickly as possible. By responding to the probe that always replaces the neutral face, participants learn to attend to the non-threat cues and away from threat cues. There are 120 trials of angry-neutral faces in total, and 40 other catch trials with neutral-neutral faces.",
+              "armGroupLabels": [
+                "Attentional Bias Modification (ABM) group"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Control task",
+              "description": "The control task is identical with the ABM task, except that in the 120 angry-neutral trials, the arrow-probe replaces the angry face and the neutral face with equal probabilities (60 trials each).",
+              "armGroupLabels": [
+                "Control group"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07285967",
+          "briefTitle": "A First-in-Human SAD and MAD Study in Healthy Participants to Evaluate Oral YR011 Tablet",
+          "officialTitle": "A First-in-Human, Randomized, Double-Blinded, Placebo Controlled, SAD and MAD Study in Healthy Participants to Evaluate the Safety, Tolerability, and Pharmacokinetics of YR011 Following Oral Administration."
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2027-04-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Safety",
+            "Tolerability",
+            "Pharmacokinetics"
+          ],
+          "keywords": [
+            "KV1.3",
+            "YIRUI pharma",
+            "yirui",
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "YR011",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Active arm: Participants receive the investigational drug YR011 at a specific dose.",
+              "interventionNames": [
+                "Drug: Kv1.3 potassium channel blocker (PA032, investigational oral small-molecule drug)"
+              ]
+            },
+            {
+              "label": "Placebo",
+              "type": "PLACEBO_COMPARATOR",
+              "interventionNames": [
+                "Drug: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Kv1.3 potassium channel blocker (PA032, investigational oral small-molecule drug)",
+              "description": "Highly selective Kv1.3 potassium channel blocker (active ingredient: PA032) - oral tablet formulation, administered as single ascending doses or multiple ascending doses (twice daily for 7 days + 1 extra dose on Day 8) under fasting conditions.",
+              "armGroupLabels": [
+                "YR011"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "The placebo intervention in this study is a matched oral tablet formulationcontaining inactive ingredients (e.g., excipients like microcrystalline cellulose, lactose) with no pharmacological activity.",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02697292",
+          "briefTitle": "IVIG in Patients With VGKC Ab Associated Autoimmune Epilepsy",
+          "officialTitle": "A Randomized Double Blind Placebo Controlled Study of Intravenous Immunoglobulin (IVIG) Patients With Voltage Gated Potassium Channel Complex (VGKC) Antibody Associated Autoimmune Epilepsy"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2016-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Autoimmune Epilepsy"
+          ],
+          "keywords": [
+            "Intravenous Immunoglobulin",
+            "VGKC",
+            "Autoimmune epilepsy",
+            "Gamumex-C"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Placebo/Normal Saline Group",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Subjects will receive placebo for 4 infusions. After completion of the blinded phase, subjects will receive IVIG for 4 infusions. Subjects will maintain their stable dose of antiepileptic meds.",
+              "interventionNames": [
+                "Drug: Intravenous Immunoglobulin",
+                "Drug: Placebos",
+                "Drug: Normal Saline"
+              ]
+            },
+            {
+              "label": "Intravenous Immunoglobulin (IVIG) (Gamunex-C) Group",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Subjects will receive IVIG for 4 infusions. Subjects will maintain their stable dose of antiepileptic meds.",
+              "interventionNames": [
+                "Drug: Intravenous Immunoglobulin",
+                "Drug: Normal Saline"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Intravenous Immunoglobulin",
+              "description": "GAMUNEX-C is a clear a ready-to-use sterile solution of human immune globulin protein for intravenous administration. Dose will be determined based on ideal wt. with not to exceed 80 grams. Subjects will receive 0.5g/kg daily for 1 day \\[week 1 day 1\\], then will receive 1g/kg not exceeding 80 grams daily for 1 day \\[week 1 day 2\\]. Then once every 2 weeks subjects will receive 0.6g/kg IVIG for 4 weeks \\[week 3 and 5\\] for 2 infusions.",
+              "armGroupLabels": [
+                "Intravenous Immunoglobulin (IVIG) (Gamunex-C) Group",
+                "Placebo/Normal Saline Group"
+              ],
+              "otherNames": [
+                "Gamunex-C"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebos",
+              "description": "Normal Saline is a sterile, nonpyrogenic solution for fluid and electrolyte replenishment. Dose will be determined based on ideal wt. with not to exceed 80 grams. Dose will be determined based on ideal wt. with not to exceed 80 grams. Subjects will receive 0.5g/kg daily for 1 day \\[week 1 day 1\\], then will receive 1g/kg not exceeding 80 grams daily for 1 day \\[week 1 day 2\\]. Then once every 2 weeks subjects will receive 0.6g/kg for 4 weeks \\[week 3 and 5\\] for 2 infusions.",
+              "armGroupLabels": [
+                "Placebo/Normal Saline Group"
+              ],
+              "otherNames": [
+                "Normal Saline"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Normal Saline",
+              "description": "Normal Saline is a sterile, nonpyrogenic solution for fluid and electrolyte replenishment. Subjects will receive 500 ml normal saline before and after the higher dose infusion of 1g/kg",
+              "armGroupLabels": [
+                "Intravenous Immunoglobulin (IVIG) (Gamunex-C) Group",
+                "Placebo/Normal Saline Group"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07673458",
+          "briefTitle": "An Early-stage Clinical Trial to Evaluate the Safety, Absorption, and Disposition of YR001 Ointment Following Topical Application on the Skin of Healthy Chinese Subjects",
+          "officialTitle": "A Phase I Clinical Trial to Evaluate the Safety, Tolerability, and Pharmacokinetics of YR001 Topical Ointment in Healthy Chinese Participants: A Randomized, Double-Blind, Parallel-Group, Vehicle-Controlled Study."
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-06-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Health Adult Subjects"
+          ],
+          "keywords": [
+            "Phase 1",
+            "Double-Blind",
+            "Safety and Tolerability"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Group 1: SAD-MAD (20% BSA, BID)",
+              "type": "EXPERIMENTAL",
+              "description": "Single topical application of YR001 ointment or placebo at approximately 20% BSA on Day 1, followed by multiple-dose administration (twice daily from Day 3 to Day 8, once on Day 9 morning) if safety is acceptable.",
+              "interventionNames": [
+                "Drug: PA032",
+                "Drug: Vehicle Ointment"
+              ]
+            },
+            {
+              "label": "Group 2: MAD (10% BSA, BID)",
+              "type": "EXPERIMENTAL",
+              "description": "Multiple-dose topical administration of YR001 ointment or placebo at approximately 10% BSA, twice daily from Day 1 to Day 6, and once on Day 7 morning.",
+              "interventionNames": [
+                "Drug: PA032",
+                "Drug: Vehicle Ointment"
+              ]
+            },
+            {
+              "label": "Group 3: MAD (20% BSA, TID)",
+              "type": "EXPERIMENTAL",
+              "description": "Multiple-dose topical administration of YR001 ointment or placebo at approximately 20% BSA, three times daily from Day 1 to Day 6, and once on Day 7 morning.",
+              "interventionNames": [
+                "Drug: PA032",
+                "Drug: Vehicle Ointment"
+              ]
+            },
+            {
+              "label": "Group 4: MAD (10% BSA, TID)",
+              "type": "EXPERIMENTAL",
+              "description": "Multiple-dose topical administration of YR001 ointment or placebo at approximately 10% BSA, three times daily from Day 1 to Day 6, and once on Day 7 morning.",
+              "interventionNames": [
+                "Drug: PA032",
+                "Drug: Vehicle Ointment"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "PA032",
+              "description": "YR001 ointment containing 2% PA032 (Kv1.3 potassium channel blocker) for topical application",
+              "armGroupLabels": [
+                "Group 1: SAD-MAD (20% BSA, BID)",
+                "Group 2: MAD (10% BSA, BID)",
+                "Group 3: MAD (20% BSA, TID)",
+                "Group 4: MAD (10% BSA, TID)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Vehicle Ointment",
+              "description": "Matching vehicle ointment without active ingredient (identical appearance, packaging, and administration)",
+              "armGroupLabels": [
+                "Group 1: SAD-MAD (20% BSA, BID)",
+                "Group 2: MAD (10% BSA, BID)",
+                "Group 3: MAD (20% BSA, TID)",
+                "Group 4: MAD (10% BSA, TID)"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06894992",
+          "briefTitle": "Tegoprazan And Lansoprazole Effectiveness in Bleeding Peptic Ulcer Treatment",
+          "officialTitle": "A Comparison of The Effectiveness of Tegoprazan and Lansoprazole in Achieving Cure Rates in Patients With Bleeding Peptic Ulcers: A Double-Blind Randomized Trial"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-05-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peptic Ulcer Bleeding"
+          ],
+          "keywords": [
+            "Tegoprazan",
+            "Lansoprazole",
+            "Peptic Ulcer",
+            "Peptic Ulcer Bleeding",
+            "Healing Rate"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Potassium Channel Acid Blocker",
+              "type": "EXPERIMENTAL",
+              "description": "Each randomized patients will consume Tegoprazan 50 mg tab PO OD for 2 weeks",
+              "interventionNames": [
+                "Drug: Tegoprazan"
+              ]
+            },
+            {
+              "label": "Proton Pump Inhibitor",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Each randomized patients will consume Lansoprazole 30 mg tab PO OD for 2 weeks",
+              "interventionNames": [
+                "Drug: Lansoprazole"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Tegoprazan",
+              "description": "Tegoprazan 50 mg tab PO OD in 2 weeks",
+              "armGroupLabels": [
+                "Potassium Channel Acid Blocker"
+              ],
+              "otherNames": [
+                "Potassium Channel Acid Blocker",
+                "PCAB"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Lansoprazole",
+              "description": "Lansoprazole 30 mg tab PO OD in 2 weeks",
+              "armGroupLabels": [
+                "Proton Pump Inhibitor"
+              ],
+              "otherNames": [
+                "Proton Pump Inhibitor",
+                "PPI"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03367455",
+          "briefTitle": "Interaction of Potassium and Genetic Risk Variants on Diabetes Risk",
+          "officialTitle": "Interaction of Potassium Measures With Potassium Channel Genetic Variants on Diabetes Risk: The Atherosclerosis Risk in Communities (ARIC) Study and Jackson Heart Study (JHS)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2015-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Diabetes"
+          ],
+          "keywords": [
+            "Potassium",
+            "Genetic Variants"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "ARIC and JHS participants",
+              "description": "A combined cohort of Atherosclerosis Risk in Communities (ARIC) Study and Jackson Heart Study (JHS) participants"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03575273",
+          "briefTitle": "The Impact of Methadone Maintenance Therapy on Food Reward Processing in Opioid Dependence",
+          "officialTitle": "The Impact of Methadone Maintenance Therapy on Food Intake and Food Reward Processing in Opioid Dependence: An Event-related Brain Potential Study"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2018-02-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Opioid Dependence",
+            "Obesity"
+          ],
+          "keywords": [
+            "methadone",
+            "opioid dependence",
+            "obesity",
+            "food reward",
+            "olfactory"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Opioid dependence receiving methadone",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with a history of opioid dependence receiving methadone maintenance therapy will be administered Sniffin' Sticks Odor Identification and Hedonic Scale, Sucrose Taste Preference Assessment, Food Preferences Task, Progressive Ratio Task, Clinical Electrophysiology, and Standardized Meal and Hunger and Satiety Ratings",
+              "interventionNames": [
+                "Behavioral: Sniffin' Sticks Odor Identification and Hedonic Scale",
+                "Behavioral: Sucrose Taste Preference Assessment",
+                "Behavioral: Food Preferences Task",
+                "Behavioral: Progressive Ratio (PR) Task",
+                "Procedure: Clinical Electrophysiology",
+                "Dietary Supplement: Standardized Meal and Hunger and Satiety Ratings"
+              ]
+            },
+            {
+              "label": "Opioid dependence not on methadone",
+              "type": "EXPERIMENTAL",
+              "description": "Patients with a history of opioid dependence not current receiving methadone maintenance therapy will be administered Sniffin' Sticks Odor Identification and Hedonic Scale, Sucrose Taste Preference Assessment, Food Preferences Task, Progressive Ratio Task, Clinical Electrophysiology, and Standardized Meal and Hunger and Satiety Ratings",
+              "interventionNames": [
+                "Behavioral: Sniffin' Sticks Odor Identification and Hedonic Scale",
+                "Behavioral: Sucrose Taste Preference Assessment",
+                "Behavioral: Food Preferences Task",
+                "Behavioral: Progressive Ratio (PR) Task",
+                "Procedure: Clinical Electrophysiology",
+                "Dietary Supplement: Standardized Meal and Hunger and Satiety Ratings"
+              ]
+            },
+            {
+              "label": "Healthy controls",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Healthy controls without history of opioid use will be administered Sniffin' Sticks Odor Identification and Hedonic Scale, Sucrose Taste Preference Assessment, Food Preferences Task, Progressive Ratio Task, Clinical Electrophysiology, and Standardized Meal and Hunger and Satiety Ratings",
+              "interventionNames": [
+                "Behavioral: Sniffin' Sticks Odor Identification and Hedonic Scale",
+                "Behavioral: Sucrose Taste Preference Assessment",
+                "Behavioral: Food Preferences Task",
+                "Behavioral: Progressive Ratio (PR) Task",
+                "Procedure: Clinical Electrophysiology",
+                "Dietary Supplement: Standardized Meal and Hunger and Satiety Ratings"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Sniffin' Sticks Odor Identification and Hedonic Scale",
+              "description": "This task measures odor identification accuracy and perceived pleasantness of odors.",
+              "armGroupLabels": [
+                "Healthy controls",
+                "Opioid dependence not on methadone",
+                "Opioid dependence receiving methadone"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Sucrose Taste Preference Assessment",
+              "description": "This task measures participant ratings of sucrose preference.",
+              "armGroupLabels": [
+                "Healthy controls",
+                "Opioid dependence not on methadone",
+                "Opioid dependence receiving methadone"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Food Preferences Task",
+              "description": "Participants rate images of various food stimuli. Variables derived include relative preferences and reaction time (in milliseconds).",
+              "armGroupLabels": [
+                "Healthy controls",
+                "Opioid dependence not on methadone",
+                "Opioid dependence receiving methadone"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Progressive Ratio (PR) Task",
+              "description": "In the PR task, the subject is required to make an increasing number of operant responses for each successive reward",
+              "armGroupLabels": [
+                "Healthy controls",
+                "Opioid dependence not on methadone",
+                "Opioid dependence receiving methadone"
+              ]
+            },
+            {
+              "type": "PROCEDURE",
+              "name": "Clinical Electrophysiology",
+              "description": "To examine motivated attention in response to food stimuli, brain electrophysiology via event related potentials (ERPs) will be assessed while participants view and rate images of food and non-food items.",
+              "armGroupLabels": [
+                "Healthy controls",
+                "Opioid dependence not on methadone",
+                "Opioid dependence receiving methadone"
+              ]
+            },
+            {
+              "type": "DIETARY_SUPPLEMENT",
+              "name": "Standardized Meal and Hunger and Satiety Ratings",
+              "description": "Participants will receive a standardized meal and complete hunger and satiety ratings.",
+              "armGroupLabels": [
+                "Healthy controls",
+                "Opioid dependence not on methadone",
+                "Opioid dependence receiving methadone"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04872439",
+          "briefTitle": "Novel Antineuronal Antibodies in Gastrointestinal Motility Disorders",
+          "officialTitle": "Novel Antineuronal Antibodies in Gastrointestinal Motility Disorders"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2021-04-22"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Autoimmune Gastrointestinal Dysmotility"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Antibody isolation, DNA isolation",
+              "description": "Patients with GI dysmotility",
+              "interventionNames": [
+                "Diagnostic Test: Blood sample collection"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "Blood sample collection",
+              "description": "Patients with autoimmune gastrointestinal dysmotility will provide 20 mL of blood to isolate serum, plasma and peripheral blood mononuclear cells for whole exome sequence. Antibodies to be isolated are: Antineuronal nuclear antibody type 1,Collapsing response-mediator family immunoglobulin G, Ganglionic Acetylcholine Receptor Antibody, Muscle Acetylcholine Receptor Antibody, Striational, Voltage-gated calcium channel, N- type, Voltage-gated calcium channel, P/Q- type, Voltage-gated potassium channel, Glutamic Acid Decarboxylase 65, Gastric parietal cell, Thyroperoxidase, Thyroglobulin",
+              "armGroupLabels": [
+                "Antibody isolation, DNA isolation"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01721213",
+          "briefTitle": "Trobalt\u2122 Products Risk Survey",
+          "officialTitle": "European Survey of Patient and Prescriber Understanding of Risks Associated With Trobalt\u2122"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2012-09"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Epilepsy"
+          ],
+          "keywords": [
+            "Epilepsy",
+            "survey",
+            "retigabine",
+            "patient information leaflet",
+            "physician's guide",
+            "Trobalt\u2122"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Patients using Trobalt\u2122",
+              "description": "Use of Trobalt\u2122 current use or at least one prescription filled within the previous three months.",
+              "interventionNames": [
+                "Drug: Trobalt\u2122"
+              ]
+            },
+            {
+              "label": "Physicians prescribing AEDs",
+              "description": "Physicians (neurologists) who prescribed AEDs at least once in the three months prior to the survey.",
+              "interventionNames": [
+                "Drug: Trobalt\u2122"
+              ]
+            },
+            {
+              "label": "Physicians Prescribing Trobalt\u2122",
+              "description": "Physicians (neurologists) who have had experience of prescribing Trobalt\u2122 specifically, from among those who have prescribed AEDs at least once in the three months prior to the survey.",
+              "interventionNames": [
+                "Drug: Trobalt\u2122"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Trobalt\u2122",
+              "description": "Trobalt\u2122 is a potassium channel opener used as an adjunctive treatment for partial onset seizures (a form of epilepsy where a seizure begins in a specific area in one side of the brain), with or without secondary generalization in adults aged 18 years and above with epilepsy.",
+              "armGroupLabels": [
+                "Patients using Trobalt\u2122",
+                "Physicians Prescribing Trobalt\u2122",
+                "Physicians prescribing AEDs"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07593950",
+          "briefTitle": "Effect of Integrated Dual-Task Trunk Stabilization and Balance Training in Sedentary Adult Females",
+          "officialTitle": "Effect of Integrated Dual-Task Trunk Stabilization and Balance Training on Balance, Trunk Muscle Activation, and Visual-Motor Integration Performance in Sedentary Adult Females: A Randomized Controlled Trial"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2026-05-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sedentary Behaviors"
+          ],
+          "keywords": [
+            "Balance",
+            "Dual task",
+            "Muscle activity",
+            "Visual-motor integration",
+            "Sedentary females"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Study group (Multitask group)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive multi-task training including strength, balance training, and visual-motor task simultaneously.",
+              "interventionNames": [
+                "Other: Multi-task training"
+              ]
+            },
+            {
+              "label": "Control group (Single task group)",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants will receive a single task including strength, balance training, and visual-motor task separately.",
+              "interventionNames": [
+                "Other: Single task"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "Multi-task training",
+              "description": "Participants will be instructed to hold standardized handheld weight (adjusted according to individual tolerance) with both hands at chest level throughout the task to provide an additional upper-body strength component and increase trunk muscle engagement. During training, visual stimuli will be presented on a monitor positioned at eye level at approximately 1.5 m. Four geometric symbols (square, triangle, circle, and star) will be randomly displayed on the screen, each corresponding to a specific trunk movement direction.",
+              "armGroupLabels": [
+                "Study group (Multitask group)"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Single task",
+              "description": "Participants will perform the same balance, strength, and cognitive components separately to eliminate task integration effects.",
+              "armGroupLabels": [
+                "Control group (Single task group)"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00185003",
+          "briefTitle": "Blockade of Vascular Potassium Channels During Human Endotoxemia",
+          "officialTitle": "Blockade of Vascular Potassium Channels During Human Endotoxemia"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2003-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Endotoxemia"
+          ],
+          "keywords": [
+            "Endotoxemia",
+            "vascular potassium channels",
+            "cytokine",
+            "norepinephrine",
+            "regional blood flow,",
+            "inflammation,",
+            "ion channels,",
+            "nitric oxide synthase,",
+            "pharmacology."
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "endotoxin"
+            },
+            {
+              "type": "DRUG",
+              "name": "Potassium channel blockers: TEA, Quinin, Tolbutamide"
+            },
+            {
+              "type": "DRUG",
+              "name": "L-NMMA"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07878481",
+          "briefTitle": "A First-in-Human SAD and MAD Study in HV to Evaluate Oral YR011 Tablet",
+          "officialTitle": "A First-in-Human, Randomized, Double-Blind, Placebo-Controlled, Single Ascending Dose (SAD) and Multiple Ascending Dose (MAD) Phase I Clinical Study to Evaluate the Safety, Tolerability, and Pharmacokinetic Characteristics of Oral YR011 Tablets in Healthy Participants"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING",
+          "startDateStruct": {
+            "date": "2027-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Safety",
+            "Tolerability",
+            "Pharmacokinetic"
+          ],
+          "keywords": [
+            "YIRUI pharma",
+            "KV1.3",
+            "Health volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "YR011",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Active arm: Participants receive the investigational drug YR011 at a specific dose.",
+              "interventionNames": [
+                "Drug: Kv1.3 potassium channel blocker (PA032, investigational oral small-molecule drug)"
+              ]
+            },
+            {
+              "label": "Placebo",
+              "type": "PLACEBO_COMPARATOR",
+              "interventionNames": [
+                "Drug: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Kv1.3 potassium channel blocker (PA032, investigational oral small-molecule drug)",
+              "description": "Highly selective Kv1.3 potassium channel blocker (active ingredient: PA032) - oral tablet formulation, administered as single ascending doses or multiple ascending doses (twice daily for 7 days + 1 extra dose on Day 8) under fasting conditions.",
+              "armGroupLabels": [
+                "YR011"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "The placebo intervention in this study is a matched oral tablet formulationcontaining inactive ingredients (e.g., excipients like microcrystalline cellulose, lactose) with no pharmacological activity",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02435342",
+          "briefTitle": "A 4 Week Study of the Safety, Tolerability, and Pharmacodynamics of ShK-186 (Dalazatide) in Active Plaque Psoriasis",
+          "officialTitle": "A 4 Week Study of the Safety, Tolerability, and Pharmacodynamics of ShK-186 in Active Plaque Psoriasis"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Plaque Psoriasis"
+          ],
+          "keywords": [
+            "ShK-186",
+            "dalazatide",
+            "psoriasis",
+            "Kv1.3,",
+            "autoimmune"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "30ug dalazatide",
+              "type": "EXPERIMENTAL",
+              "description": "12 subjects, 10 given active agent and 2 given placebo by subcutaneous injection twice weekly for 4 weeks.",
+              "interventionNames": [
+                "Drug: dalazatide",
+                "Drug: placebo"
+              ]
+            },
+            {
+              "label": "60ug dalazatide",
+              "type": "EXPERIMENTAL",
+              "description": "12 subjects, 10 given active agent and 2 given placebo by subcutaneous injection twice weekly for 4 weeks.",
+              "interventionNames": [
+                "Drug: dalazatide",
+                "Drug: placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "dalazatide",
+              "description": "Subcutaneous injection twice per week for a total of 9 doses, followed by four weeks of follow-up.",
+              "armGroupLabels": [
+                "30ug dalazatide",
+                "60ug dalazatide"
+              ],
+              "otherNames": [
+                "ShK-186"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "placebo",
+              "description": "placebo, Subcutaneous injection twice per week for a total of 9 doses",
+              "armGroupLabels": [
+                "30ug dalazatide",
+                "60ug dalazatide"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03638466",
+          "briefTitle": "Exploratory fMRI Study on the Treatment for Impulsive Aggression in Children With ADHD",
+          "officialTitle": "Exploratory Neuroimaging Study to Evaluate the Effect on Brain Activity of SPN-810 for Impulsive Aggression (IA) in Patients With Attention-Deficit/Hyperactivity Disorder (ADHD) in Conjunction With Standard ADHD Treatment"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-05-30"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Attention Deficit Hyperactivity Disorder (ADHD)",
+            "Impulsive Aggression"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "High dose SPN-810 (36 mg)",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Subjects were randomized to receive SPN-810 18 mg twice a day twice each day with and without food, in addition to the stable dose of the optimized ADHD medication.",
+              "interventionNames": [
+                "Diagnostic Test: Functional Magnetic Resonance Imaging (fMRI)",
+                "Diagnostic Test: Magnetic Resonance Spectroscopy (MRS)",
+                "Behavioral: Point Subtraction Aggression Paradigm (PSAP) Task",
+                "Drug: SPN-810"
+              ]
+            },
+            {
+              "label": "Placebo",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Subjects were randomized to receive Placebo twice a day twice each day with and without food, in addition to the stable dose of the optimized ADHD medication.",
+              "interventionNames": [
+                "Diagnostic Test: Functional Magnetic Resonance Imaging (fMRI)",
+                "Diagnostic Test: Magnetic Resonance Spectroscopy (MRS)",
+                "Behavioral: Point Subtraction Aggression Paradigm (PSAP) Task",
+                "Drug: Placebo"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "Functional Magnetic Resonance Imaging (fMRI)",
+              "description": "Neural brain activity measured by fMRI",
+              "armGroupLabels": [
+                "High dose SPN-810 (36 mg)",
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "Magnetic Resonance Spectroscopy (MRS)",
+              "description": "Glutamate and GABA levels measured by MRS",
+              "armGroupLabels": [
+                "High dose SPN-810 (36 mg)",
+                "Placebo"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Point Subtraction Aggression Paradigm (PSAP) Task",
+              "description": "Aggression score measured by the PSAP task",
+              "armGroupLabels": [
+                "High dose SPN-810 (36 mg)",
+                "Placebo"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "SPN-810",
+              "description": "Treatment of SPN-810 (36 mg) on neuronal brain activity, GABA and Glutamate levels and on the aggression score",
+              "armGroupLabels": [
+                "High dose SPN-810 (36 mg)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo",
+              "description": "Treatment of placebo on neuronal brain activity, GABA and Glutamate levels and on the aggression score",
+              "armGroupLabels": [
+                "Placebo"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05593952",
+          "briefTitle": "Dual Task During Exercise for Carpal Tunnel Release",
+          "officialTitle": "Effects of Dual Task on Hand Performance, Pain, Function and Psychosocial Factors in Patients With Carpal Tunnel Release"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-11-02"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Carpal Tunnel Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dual task",
+              "type": "EXPERIMENTAL",
+              "description": "The dual task will be self-regulated and will consist of subtracting 3 by 3 from 100, and performing the maximum number of repetitions possible.\n\nexercise with dual task + usual treatment;",
+              "interventionNames": [
+                "Other: Dual task"
+              ]
+            },
+            {
+              "label": "Single task",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "exercise without dual task + usual treatment.",
+              "interventionNames": [
+                "Other: Single task"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "Dual task",
+              "description": "exercise with dual task + usual treatment",
+              "armGroupLabels": [
+                "Dual task"
+              ],
+              "otherNames": [
+                "Experimental"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Single task",
+              "description": "exercise without dual task + usual treatment.",
+              "armGroupLabels": [
+                "Single task"
+              ],
+              "otherNames": [
+                "Active comparator"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05565001",
+          "briefTitle": "The Involvement of ATP Sensitive Potassium Channel in Migraine Aura and Migraine Pain.",
+          "officialTitle": "Structural and Functional Cerebral Changes After Infusion of ATP Sensitive Potassium Channel Opener Levcromakalim."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2022-09-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Headache",
+            "Migraine With Aura",
+            "Migraine Without Aura"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Levcromakalim",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Intravenous infusion of 1 mg levcromakalim followed by intravenous sumatriptan infusion.",
+              "interventionNames": [
+                "Drug: Levcromakalim"
+              ]
+            },
+            {
+              "label": "placebo (isotonic saline)",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Intravenous infusion of placebo (isotonic saline) followed by intravenous sumatriptan infusion.",
+              "interventionNames": [
+                "Drug: Levcromakalim"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Levcromakalim",
+              "description": "Intravenous administration of levcromakalim or placebo over 20 minutes. After 3 hours from the administration of levcromakalim or placebo, participants will receive intravenous infusion of sumatriptan over 10 minutes.",
+              "armGroupLabels": [
+                "Levcromakalim",
+                "placebo (isotonic saline)"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01450865",
+          "briefTitle": "Effect of the Kv7-channel Opener Flupirtine on the Excitability of Human Peripheral Myelinated Axons in Vivo",
+          "officialTitle": "Evaluation of the Effect of the K+-Channel Opener Flupirtine on the Excitability of Human Peripheral Myelinated Axons in Vivo: a Randomised Controlled Trial"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2009-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Axonal Change, Neuronal",
+            "Pain"
+          ],
+          "keywords": [
+            "neuropathy",
+            "axonal excitability",
+            "myelinated nerve",
+            "human",
+            "ectopic discharge",
+            "flupirtine"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Placebo first",
+              "type": "EXPERIMENTAL",
+              "description": "Volunteers receive placebo first and after a cross-over period of at least 7 days flupirtine second. On the days of the experiment outcome is taken as the change in excitability from Baseline (all measures before intervention) to a timepoint two hours after intervention",
+              "interventionNames": [
+                "Drug: flupirtine"
+              ]
+            },
+            {
+              "label": "Flupirtine first",
+              "type": "EXPERIMENTAL",
+              "description": "Volunteers receive flupirtine first and after a cross-over period of at least 7 days placebo second. On the days of the experiment outcome is taken as the change in excitability from Baseline (all measures before intervention) to a timepoint two hours after intervention",
+              "interventionNames": [
+                "Drug: flupirtine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "flupirtine",
+              "description": "Potassium channel opener (SNEPCO)",
+              "armGroupLabels": [
+                "Flupirtine first",
+                "Placebo first"
+              ],
+              "otherNames": [
+                "brand names: Trancopal Dolo, Katadolon"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04846621",
+          "briefTitle": "Comparative Study Between Nicorandil and Nifedipine for the Treatment of Preterm Labour",
+          "officialTitle": "Comparative Study Between Nicorandil and Nifedipine for the Treatment of Patients Presenting by Preterm Labor"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-06-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Preterm Labor With Preterm Delivery"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "group Nicorandil",
+              "type": "OTHER",
+              "description": "women will receive oral Nicorandil 20 mg initially followed by 10 mg at 8 hourly intervals for 48 hours",
+              "interventionNames": [
+                "Drug: Potassium Channel Opener"
+              ]
+            },
+            {
+              "label": "group Nifedipine",
+              "type": "OTHER",
+              "description": "Women will receive oral Nifedipine loading dose 20 mg orally followed by 10 mg every 8 hours for 48 hours",
+              "interventionNames": [
+                "Drug: Calcium channel blocker"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Potassium Channel Opener",
+              "description": "Randomized Controlled comparative clinical trial between two drugs as a tocolytic agent in preterm labor",
+              "armGroupLabels": [
+                "group Nicorandil"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Calcium channel blocker",
+              "description": "Randomized Controlled comparative clinical trial between two drugs as a tocolytic agent in preterm labor",
+              "armGroupLabels": [
+                "group Nifedipine"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07284069",
+          "briefTitle": "Senicapoc and Perampanel for Newly Diagnosed Glioblastoma",
+          "officialTitle": "Phase 0/1 Randomized Clinical Trial of SENIcapoc and PERAmpanel Mono- and Combination Therapy of Newly Diagnosed Glioblastoma"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-03-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Glioblastoma"
+          ],
+          "keywords": [
+            "glioblastoma",
+            "senicapoc",
+            "perampanel",
+            "early-phase",
+            "cancer neuroscience",
+            "neuro-oncology",
+            "window-of-opportunity trial",
+            "pacemaker cells"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "EARLY_PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Senicapoc monotherapy (Group 1)",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Dose escalation will follow a conventional 3 + 3 design to establish the maximum tolerated dose of senicapoc monotherapy, starting at the lowest dose level (DL 1) and proceeding stepwise according to observed dose-limiting toxicities. The maximum tolerable dose is defined as the highest dose level at which fewer than two of six patients experience a dose-limiting toxicity during the first four weeks of treatment. Senicapoc will be administered orally twice daily from the day of inclusion (Days 1-2) and continued until 30 days after completion of radiochemotherapy (approximately day 120-130).",
+              "interventionNames": [
+                "Drug: senicapoc"
+              ]
+            },
+            {
+              "label": "Perampanel monotherapy (Group 2)",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Perampanel dose-escalation will begin at 2 mg once daily and increase by 2 mg per week up to a maximum of 10 mg/day, depending on individual tolerability.",
+              "interventionNames": [
+                "Drug: Perampanel"
+              ]
+            },
+            {
+              "label": "Senicapoc and perampanel combination therapy (Group 3)",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Patients will receive senicapoc at the maximum tolerable dose defined in Group 1 in Part A, together with perampanel titrated as described for Group 2.",
+              "interventionNames": [
+                "Drug: senicapoc",
+                "Drug: Perampanel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "senicapoc",
+              "description": "Senicapoc (ICA-17043) is a selective blocker of the intermediate-conductance calcium-activated potassium channel KCa3.1.",
+              "armGroupLabels": [
+                "Senicapoc and perampanel combination therapy (Group 3)",
+                "Senicapoc monotherapy (Group 1)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Perampanel",
+              "description": "Perampanel (Fycompa\u00ae) is a non-competitive AMPA-receptor antagonist approved for the treatment of focal and generalized tonic-clonic seizures.",
+              "armGroupLabels": [
+                "Perampanel monotherapy (Group 2)",
+                "Senicapoc and perampanel combination therapy (Group 3)"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03985436",
+          "briefTitle": "A Single Session Pain Psychology Class for Spine Surgery Patients",
+          "officialTitle": "A Pilot and Feasibility Study of a Single Session Pain Psychology Class for the Spine Surgery Patient: TREK (Transform, Restore, Empower, Knowledge) for Surgical Success"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-06-10"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lumbar; Injury"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Trek for Surgical Success",
+              "type": "EXPERIMENTAL",
+              "description": "Cognitive behavioral therapy for pain",
+              "interventionNames": [
+                "Behavioral: Trek for Surgical Success"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Trek for Surgical Success",
+              "description": "Cognitive behavioral therapy for pain",
+              "armGroupLabels": [
+                "Trek for Surgical Success"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07171203",
+          "briefTitle": "Preoperative Imatinib and Fampridine in KIT Mutant Gastrointestinal Stromal Tumor",
+          "officialTitle": "Phase I Study of Preoperative Therapy Imatinib Mesylate and Fampridine in KIT Mutant Gastrointestinal Stromal Tumor (GIST)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-05-13"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Gastrointestinal Stromal Tumors"
+          ],
+          "keywords": [
+            "imatinib",
+            "fampridine",
+            "4-aminopyridine",
+            "gastrointestinal stromal tumor",
+            "phase 1 trial",
+            "KIT exon 11 mutant",
+            "voltage-gated potassium channel (VGKC) blocker"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Imatinib plus Fampridine",
+              "type": "EXPERIMENTAL",
+              "description": "Imatinib in combination with fampridine at one of three dose levels (10 mg every other day, or 10 mg every day, or 10 mg twice a day) after a 7-day run-in period with imatinib monotherapy.",
+              "interventionNames": [
+                "Drug: Imatinib",
+                "Drug: Fampridine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Imatinib",
+              "description": "Tyrosine kinase inhibitor. Imatinib will be dosed at 400 mg once a day. Dose can be reduced by 100 mg per dose reduction step if clinically indicated.",
+              "armGroupLabels": [
+                "Imatinib plus Fampridine"
+              ],
+              "otherNames": [
+                "Imatinib mesylate",
+                "Gleevec"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Fampridine",
+              "description": "Voltage-gated potassium channel (VGKC) blocker. Fampridine will be dosed in a 3+3 design at 10 mg given either every 2 days, or every day, or twice a day.",
+              "armGroupLabels": [
+                "Imatinib plus Fampridine"
+              ],
+              "otherNames": [
+                "Dalfampridine",
+                "Ampyra",
+                "Fampyra",
+                "4-Aminopyridine"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07537764",
+          "briefTitle": "Predictors & Mechanisms of Adolescent PTSD",
+          "officialTitle": "Identifying Biobehavioral Predictors and Targeting Mechanisms of Intervention in Adolescent Posttraumatic Stress Disorder"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-12"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Posttraumatic Stress Disorder (PTSD)",
+            "Trauma Exposure"
+          ],
+          "keywords": [
+            "Adolescent PTSD",
+            "Trauma Exposure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Exposure Arm",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Behavioral: Repeated imaginal exposure: Script Driven Imagery (SDI) task"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Repeated imaginal exposure: Script Driven Imagery (SDI) task",
+              "description": "Repeated administration (5 repetitions) of a script including details of the individual's exposure to a traumatic event.",
+              "armGroupLabels": [
+                "Exposure Arm"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06295419",
+          "briefTitle": "The Effect of Dual Task on Manual Ability Performance in Children With Cerebral Palsy",
+          "officialTitle": "Comparison of the Effect of Dual Task on Manual Ability Performance in Children With Cerebral Palsy With Healthy Controls"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2024-10-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cerebral Palsy"
+          ],
+          "keywords": [
+            "cerebral Palsy",
+            "dual-task",
+            "manual ability",
+            "trunk control"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "cerebral palsy",
+              "type": "EXPERIMENTAL",
+              "description": "cerebral palsy will be evaluated single and dual task conditions",
+              "interventionNames": [
+                "Other: dual task",
+                "Other: single task"
+              ]
+            },
+            {
+              "label": "healthy controls",
+              "type": "EXPERIMENTAL",
+              "description": "Healthy controls will be evaluated single and dual task conditions",
+              "interventionNames": [
+                "Other: dual task",
+                "Other: single task"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "dual task",
+              "description": "cerebral palsy and healthy controls will be evaluated dual task conditions",
+              "armGroupLabels": [
+                "cerebral palsy",
+                "healthy controls"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "single task",
+              "description": "cerebral palsy and healthy controls will be evaluated single task conditions",
+              "armGroupLabels": [
+                "cerebral palsy",
+                "healthy controls"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": true
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03114891",
+          "briefTitle": "Accelerated TMS to a Novel Brain Target in MDD and PTSD",
+          "officialTitle": "Accelerated TMS to a Novel Brain Target in MDD and PTSD"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-04-20"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Post Traumatic Stress Disorder",
+            "Major Depressive Disorder"
+          ],
+          "keywords": [
+            "post-traumatic stress",
+            "depression",
+            "ptsd",
+            "tms"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "First Round: fMRI-guided Target/Video, Second Round: 6cm Target/Task",
+              "type": "EXPERIMENTAL",
+              "description": "First round: This site of stimulation will be created from participants' individualized resting connectivity data. We will identify a cortical target in the left prefrontal cortex (LPFC) that influences the subgenual anterior cingulate cortex (sgACC). Two daily sessions (\\~10min apart) of intermittent theta-burst stimulation will be administered to this fMRI-guided target for 10 consecutive weekdays. Between the two iTBS sessions, participants will watch a relaxing nature video.\n\nSecond round: After 3 weeks, participants will undergo another set of two daily iTBS sessions for 10 consecutive weekdays to their 'standard' target (6cm anterior of their hand knob). Between the two iTBS sessions, participants will complete a working memory task.",
+              "interventionNames": [
+                "Device: Transcranial Magnetic Stimulation (TMS)",
+                "Behavioral: Task",
+                "Procedure: fMRI-guided TMS target"
+              ]
+            },
+            {
+              "label": "First Round: 6cm Target/Video, Second Round: fMRI-guided Target/Task",
+              "type": "EXPERIMENTAL",
+              "description": "First round: This 'standard' target will be identified by measuring 6cm anterior of the hand knob. Two daily sessions (\\~10min apart) of intermittent theta-burst stimulation will be administered to this to this target for 10 consecutive weekdays. Between the two iTBS sessions, participants will watch a relaxing nature video.\n\nSecond round: After 3 weeks, participants will undergo another set of two daily iTBS sessions for 10 consecutive weekdays to their fMRI-guided target (cortical target influencing sgACC). Between the two iTBS sessions, participants will complete a working memory task.",
+              "interventionNames": [
+                "Device: Transcranial Magnetic Stimulation (TMS)",
+                "Behavioral: Task",
+                "Procedure: fMRI-guided TMS target"
+              ]
+            },
+            {
+              "label": "First Round: fMRI-guided Target/Task, Second Round: 6cm Target/Video",
+              "type": "EXPERIMENTAL",
+              "description": "First round: This site of stimulation will be created from participants' individualized resting connectivity data. We will identify a cortical target in the left prefrontal cortex (LPFC) that influences the subgenual anterior cingulate cortex (sgACC). Two daily sessions (\\~10min apart) of intermittent theta-burst stimulation will be administered to this fMRI-guided target for 10 consecutive weekdays. Between the two iTBS sessions, participants will complete a working memory task.\n\nSecond round: After 3 weeks, participants will undergo another set of two daily iTBS sessions for 10 consecutive weekdays to their 'standard' target (6cm anterior of their hand knob). Between the two iTBS sessions, participants will watch a relaxing nature video.",
+              "interventionNames": [
+                "Device: Transcranial Magnetic Stimulation (TMS)",
+                "Behavioral: Task",
+                "Procedure: fMRI-guided TMS target"
+              ]
+            },
+            {
+              "label": "First Round: 6cm Target/Task, Second Round: fMRI-guided Target/Task",
+              "type": "EXPERIMENTAL",
+              "description": "First round: This 'standard' target will be identified by measuring 6cm anterior of the hand knob. Two daily sessions (\\~10min apart) of intermittent theta-burst stimulation will be administered to this to this target for 10 consecutive weekdays. Between the two iTBS sessions, participants will complete a working memory task.\n\nSecond round: After 3 weeks, participants will undergo another set of two daily iTBS sessions for 10 consecutive weekdays to their fMRI-guided target (cortical target influencing sgACC). Between the two iTBS sessions, participants will watch a relaxing nature video.",
+              "interventionNames": [
+                "Device: Transcranial Magnetic Stimulation (TMS)",
+                "Behavioral: Task",
+                "Procedure: fMRI-guided TMS target"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Transcranial Magnetic Stimulation (TMS)",
+              "description": "Transcranial Magnetic Stimulation (TMS) is a non-invasive form of brain stimulation. TMS can influence activity in various brain regions, and it allows researchers to test or modify brain circuit communication. In this study, we used administered theta burst TMS stimulation.",
+              "armGroupLabels": [
+                "First Round: 6cm Target/Task, Second Round: fMRI-guided Target/Task",
+                "First Round: 6cm Target/Video, Second Round: fMRI-guided Target/Task",
+                "First Round: fMRI-guided Target/Task, Second Round: 6cm Target/Video",
+                "First Round: fMRI-guided Target/Video, Second Round: 6cm Target/Task"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Task",
+              "description": "Subject completes a working memory task (Letter Nback) between the two rounds of theta burst stimulation.",
+              "armGroupLabels": [
+                "First Round: 6cm Target/Task, Second Round: fMRI-guided Target/Task",
+                "First Round: 6cm Target/Video, Second Round: fMRI-guided Target/Task",
+                "First Round: fMRI-guided Target/Task, Second Round: 6cm Target/Video",
+                "First Round: fMRI-guided Target/Video, Second Round: 6cm Target/Task"
+              ]
+            },
+            {
+              "type": "PROCEDURE",
+              "name": "fMRI-guided TMS target",
+              "description": "Administration of TMS to individualized targeting from the participant's fMRI scans. Our preliminary data suggest this target region is particularly effective at influencing the sgACC.",
+              "armGroupLabels": [
+                "First Round: 6cm Target/Task, Second Round: fMRI-guided Target/Task",
+                "First Round: 6cm Target/Video, Second Round: fMRI-guided Target/Task",
+                "First Round: fMRI-guided Target/Task, Second Round: 6cm Target/Video",
+                "First Round: fMRI-guided Target/Video, Second Round: 6cm Target/Task"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03519217",
+          "briefTitle": "Genetic Study for Infantile Onset Diabetes Mellitus",
+          "officialTitle": "Diabetes Mellitus Under the Age of One Year: Clinical Pattern, Etiological Factors and Possible Mutation in KCJN11 Gene Encoding of Adenosine Tri-phosphate Sensitive Potassium Channel Gene ( Kir6.2)."
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2020-06-05"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Gene Mutation in Infantile Onset Diabetes Mellitus"
+          ]
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL"
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Diabetic patients under the age of one year",
+              "description": "All cases which are diagnosed with diabetes mellitus under the age of one year will be subjected for blood glucose level, glycated haemoglobin, fasting C-peptide, anti-insulin and anti-islets auto-antibodies, and who have negative tests for anti-insulin and anti-islets auto-antibodies, will be subjected to do genetic study for KCJN11 and ABCC8"
+            }
+          ]
+        },
+        "eligibilityModule": {}
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03811275",
+          "briefTitle": "Task or Virtual Reality Intervention for Improving UE Function",
+          "officialTitle": "Functional Outcomes Following Task-based and VR Action Observation Interventions for Adults With Chronic Hemiparesis"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2018-09-08"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Upper Extremity Paresis",
+            "Hemiplegia and/or Hemiparesis Following Stroke",
+            "Hemiplegic Cerebral Palsy"
+          ],
+          "keywords": [
+            "upper extremity recovery of function",
+            "action observation",
+            "virtual reality",
+            "task-based intervention"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Sequence #1",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive nine 30 minute sessions (over 3 weeks) of intervention A followed by nine 30 minute sessions (over 3 weeks) of intervention B.",
+              "interventionNames": [
+                "Behavioral: Virtual Reality (A) then Task (B)"
+              ]
+            },
+            {
+              "label": "Sequence #2",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive nine 30 minute sessions (over 3 weeks) of intervention B followed by nine 30 minute sessions (over 3 weeks) of intervention B.",
+              "interventionNames": [
+                "Behavioral: Task (B) then Virtual Reality (A)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BEHAVIORAL",
+              "name": "Virtual Reality (A) then Task (B)",
+              "description": "Participants will use their intact arm to perform virtual reality tasks while perceiving a reflected virtual image of their paretic arm.",
+              "armGroupLabels": [
+                "Sequence #1"
+              ]
+            },
+            {
+              "type": "BEHAVIORAL",
+              "name": "Task (B) then Virtual Reality (A)",
+              "description": "Participants will use their paretic arm to perform real tasks in a structured environment, with a practice and feedback schedule organized by a physical or occupational therapist, or graduate student.",
+              "armGroupLabels": [
+                "Sequence #2"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04375852",
+          "briefTitle": "Tyrosine Hydroxylase Antibody Levels in Autoimmune Polyglandular Syndrome Type 1 Associated Keratitis",
+          "officialTitle": "Tyrosine Hydroxylase Antibody Levels in Autoimmune Polyglandular Syndrome Type 1 Associated Keratitis"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2014-01-01"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Autoimmune Polyglandular Syndrome Type I",
+            "Autoimmune Keratitis"
+          ],
+          "keywords": [
+            "Tyrosine hydroxylase",
+            "Autoantibodies",
+            "Autoimmune Polyglandular Syndrome"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ]
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "1",
+              "type": "EXPERIMENTAL",
+              "description": "consecutive cases diagnosed with APS-1associated keratitis",
+              "interventionNames": [
+                "Diagnostic Test: Detection of autoantibodies"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "Detection of autoantibodies",
+              "description": "Blood was obtained from each patient for testing the endocrine functions and determination of a panel of autoantibodies to the following: Side-chain cleavage enzyme (SSC), Aromatic L-amino acid decarboxylase (AADC), Tryptophan hydroxylase (TPH),Tyrosine hydroxylase ( TH), 17\u03b1-hydroxylase (17\u03b1-OH), Cytochrome P450 1A2 (CYP1A2), 21-hydroxylase (21-OH), Potassium channel regulatory protein (KCNRG), Tyrosine phosphatase-like protein IA-2 (IA-2), Glutamic acid decarboxylase 65 (GAD65), NACT Leucine-Rich-Repeat-Protein 5 (NALP5), and Interleukin (IL) 22.",
+              "armGroupLabels": [
+                "1"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "healthyVolunteers": false
+        }
+      }
+    }
+  ]
+}

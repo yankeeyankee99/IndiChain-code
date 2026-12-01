@@ -1,0 +1,2891 @@
+{
+ "intervention": "MIRIKIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=MIRIKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=MIRIKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01947933",
+       "briefTitle": "A Safety Study of Mirikizumab (LY3074828)",
+       "officialTitle": "A Phase I, Randomized, Placebo-Controlled Study of LY3074828, an Anti-IL-23 Humanized Antibody"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab- IV"
+        },
+        {
+         "name": "Mirikizumab - SC"
+        },
+        {
+         "name": "Placebo - IV"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02568423",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Healthy Participants",
+       "officialTitle": "A Single-Dose Study to Assess the Safety, Tolerability, and Pharmacokinetics of LY3074828 in Japanese and Caucasian Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-12-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab - IV"
+        },
+        {
+         "name": "Mirikizumab - SC"
+        },
+        {
+         "name": "Placebo - IV"
+        },
+        {
+         "name": "Placebo - SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02589665",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Participants With Moderate to Severe Ulcerative Colitis",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Double-Blind, Parallel, Placebo-Controlled Study of LY3074828 in Subjects With Moderate to Severe Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-12-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02899988",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Parallel-Arm, Placebo- Controlled Study of LY3074828 in Subjects With Moderate-to- Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-09-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02891226",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Participants With Active Crohn's Disease",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Parallel-Arm, Placebo-Controlled Study of LY3074828 in Subjects With Active Crohn's Disease (SERENITY)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03053622",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) Injection in Healthy Participants",
+       "officialTitle": "A Phase 1, Single-Dose Study to Assess the Relative Bioavailability, Absolute Bioavailability, and Tolerability of LY3074828 Formulations in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-04-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab Test"
+        },
+        {
+         "name": "Mirikizumab Test"
+        },
+        {
+         "name": "Mirikizumab Reference"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03188510",
+       "briefTitle": "A Study of Two Different Formulations of LY3074828 in Healthy Participants",
+       "officialTitle": "Relative Bioavailability of LY3074828 Solution Formulation in Pre-Filled Syringes Compared to Lyophilized Formulation After Single Subcutaneous Administration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-06-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY3074828"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03220126",
+       "briefTitle": "A Study to Assess the Amount of LY3074828 That Gets Into the Body When Given With LY9999QS, in Healthy Participants",
+       "officialTitle": "An Assessment of the Absolute and Relative Bioavailability of Subcutaneous Doses of LY3074828 When Coadministered With LY9999QS to Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-07-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY3074828"
+        },
+        {
+         "name": "LY900021"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03456713",
+       "briefTitle": "A Study of LY3074828 in Healthy Participants",
+       "officialTitle": "A Safety, Tolerability, and Pharmacokinetic Study of 1- and 2-mL Injections of LY3074828 Solution Using Investigational Pre-filled Syringes and Investigational Autoinjectors in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-03-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY3074828"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03482011",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety of Mirikizumab (LY3074828) in Participants With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "A Multicenter Study With a Randomized, Double-Blind, Placebo-Controlled Induction Dosing Period Followed by a Randomized Withdrawal Maintenance Dosing Period to Evaluate the Efficacy and Safety of Mirikizumab in Patients With Moderate-to-Severe Plaque Psoriasis OASIS-1"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-04-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03518086",
+       "briefTitle": "An Induction Study of Mirikizumab in Participants With Moderately to Severely Active Ulcerative Colitis (LUCENT 1)",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Parallel, Placebo-Controlled Induction Study of Mirikizumab in Conventional-Failed and Biologic-Failed Patients With Moderately to Severely Active Ulcerative Colitis (LUCENT 1)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-06-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03535194",
+       "briefTitle": "A Study to Assess if Mirikizumab is Effective and Safe Compared to Secukinumab and Placebo in Moderate to Severe Plaque Psoriasis (OASIS-2)",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study Comparing the Efficacy and Safety of Mirikizumab to Secukinumab and Placebo in Patients With Moderate-to-Severe Plaque Psoriasis OASIS-2"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-06-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03519945",
+       "briefTitle": "A Study to Evaluate the Long-Term Efficacy and Safety of Mirikizumab in Participants With Moderately to Severely Active Ulcerative Colitis (LUCENT 3)",
+       "officialTitle": "A Phase 3, Multicenter, Open-Label Extension Study to Evaluate the Long Term Efficacy and Safety of Mirikizumab in Patients With Moderately to Severely Active Ulcerative Colitis LUCENT 3"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2018-07-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03556202",
+       "briefTitle": "A Long-term Study to Evaluate Safety and Maintenance of Treatment Effect of LY3074828 in Participants With Moderate-to-Severe Plaque Psoriasis (OASIS-3)",
+       "officialTitle": "A Multicenter, Long-Term Extension to Evaluate the Long-term Safety and Maintenance of Treatment Effect of LY3074828 in Patients With Moderate-to-Severe Plaque Psoriasis OASIS-3"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2018-09-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03662100",
+       "briefTitle": "A Study of Two Formulations of LY3074828 in Healthy Participants",
+       "officialTitle": "A Safety, Tolerability, and Pharmacokinetic Study of Injections of LY3074828 Solution Using Investigational 1-mL Pre-filled Syringes and Investigational 2-mL Autoinjector in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-09-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY3074828"
+        },
+        {
+         "name": "LY3074828"
+        },
+        {
+         "name": "Auto-injector (AI)"
+        },
+        {
+         "name": "Prefilled syringe (PFS)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03748940",
+       "briefTitle": "Study of LY3074828 in Healthy Participants",
+       "officialTitle": "A Study to Investigate the Tolerability of Subcutaneous Injections of LY3074828 Compared to Placebo"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-10-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY3074828"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "LY900021"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03524092",
+       "briefTitle": "A Maintenance Study of Mirikizumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Parallel-Arm, Placebo-Controlled Maintenance Study of Mirikizumab in Patients With Moderately to Severely Active Ulcerative Colitis (LUCENT 2)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-10-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab SC"
+        },
+        {
+         "name": "Mirikizumab IV"
+        },
+        {
+         "name": "Placebo SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03718884",
+       "briefTitle": "A Study of Mirikizumab in Participants With Plaque Psoriasis",
+       "officialTitle": "Evaluation of the Effect of Mirikizumab on the Pharmacokinetics of Cytochrome P450 Substrates in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-10-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Drug Cocktail"
+        },
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03886948",
+       "briefTitle": "A Study of Injections of LY3074828 in Healthy Participants",
+       "officialTitle": "A Safety, Tolerability, and Pharmacokinetic Study of Injections of LY3074828 Solution Using Investigational 1-mL Pre-filled Syringes and Investigational 1-mL Autoinjector in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-03-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY3074828"
+        },
+        {
+         "name": "Pre-filled syringe (PFS)"
+        },
+        {
+         "name": "Autoinjector (AI)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03926130",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Participants With Crohn's Disease",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo- and Active- Controlled, Treat-Through Study to Evaluate the Efficacy and Safety of Mirikizumab in Patients With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-07-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04137380",
+       "briefTitle": "A Study of Mirikizumab in Healthy Chinese Participants",
+       "officialTitle": "A Single-Dose Study to Assess the Safety, Tolerability, and Pharmacokinetics of LY3074828 in Healthy Chinese Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-12-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab - IV"
+        },
+        {
+         "name": "Mirikizumab - SC"
+        },
+        {
+         "name": "Placebo - IV"
+        },
+        {
+         "name": "Placebo - SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04004611",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Children and Teenagers With Ulcerative Colitis (UC)",
+       "officialTitle": "A Multicenter, Open-Label PK Study of Mirikizumab in Pediatric Patients With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-05-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04232553",
+       "briefTitle": "A Long-term Extension Study of Mirikizumab (LY3074828) in Participants With Crohn's Disease",
+       "officialTitle": "A Phase 3, Multicenter, Open-Label, Long-Term Extension Study to Evaluate the Long-Term Efficacy and Safety of Mirikizumab in Patients With Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-06-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04548219",
+       "briefTitle": "A Study to Compare Two Different Formulations of Mirikizumab in Healthy Participants",
+       "officialTitle": "Relative Bioavailability of a Mirikizumab Test Formulation Compared to the Reference Formulation in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-09-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04607733",
+       "briefTitle": "A Study of Mirikizumab in Healthy Participants",
+       "officialTitle": "A Bioequivalence Study of Injections of Mirikizumab Solution Using an Investigational 1-mL Pre-Filled Syringe and an Investigational 1-mL Autoinjector in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-11-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab Prefilled Syringe"
+        },
+        {
+         "name": "Mirikizumab Autoinjector"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04469062",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Participants With Ulcerative Colitis",
+       "officialTitle": "A Phase 3b, Randomized, Double-Blind, Parallel-Arm, Placebo- and Active- Controlled Treat-Through Study of Mirikizumab and Vedolizumab in Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2021-04-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab IV"
+        },
+        {
+         "name": "Mirikizumab SC"
+        },
+        {
+         "name": "Vedolizumab IV"
+        },
+        {
+         "name": "Placebo IV"
+        },
+        {
+         "name": "Placebo SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04844606",
+       "briefTitle": "A Master Protocol (AMAZ): A Study of Mirikizumab (LY3074828) in Pediatric Participants With Ulcerative Colitis or Crohn's Disease (SHINE-ON)",
+       "officialTitle": "A Master Protocol for a Phase 3, Multicenter, Open-label, Long-term Extension Study to Evaluate the Long-term Efficacy and Safety of Mirikizumab in Children and Adolescents With Moderate-to-severe Ulcerative Colitis or Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2021-05-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis",
+        "Ulcerative Colitis Chronic",
+        "Inflammatory Bowel Diseases",
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "C536315",
+         "term": "Pediatric ulcerative colitis"
+        },
+        {
+         "id": "C536215",
+         "term": "Pediatric Crohn's disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05069896",
+       "briefTitle": "A Study to Compare Two Formulations of Mirikizumab (LY3074828) in Healthy Participants",
+       "officialTitle": "A Bioequivalence Study of Injections of Mirikizumab Solution Using Investigational 1-mL and 2-mL Pre-Filled Syringes and Investigational 1-mL and 2-mL Autoinjectors in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-10-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab Prefilled Syringe"
+        },
+        {
+         "name": "Mirikizumab Autoinjector"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05515601",
+       "briefTitle": "A Bioequivalence Study of Mirikizumab (LY3074828) in Healthy Participants",
+       "officialTitle": "A Bioequivalence Study of Subcutaneous Injections of Mirikizumab Reference Solution Using an Investigational 1-mL Autoinjector and Mirikizumab Test Solution Formulation Using an Investigational 1-mL Autoinjector in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-08-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05644353",
+       "briefTitle": "A Bioequivalence Study of Mirikizumab (LY3074828) Solution in Healthy Participants",
+       "officialTitle": "A Bioequivalence Study of Subcutaneous Injections of Mirikizumab Reference Solution Using Investigational 1-mL and 2-mL Prefilled Syringes and Mirikizumab Test Solution Formulation Using Investigational 1-mL and 2-mL Prefilled Syringes in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-12-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05767021",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Multicenter, Phase 3b, Open-Label, Single-Arm Study to Investigate Bowel Urgency and Its Relationship With Other Outcome Measures in Adults With Moderately to Severely Active Ulcerative Colitis Treated With Mirikizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-05-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis",
+        "Ulcerative Colitis Chronic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05784246",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Pediatric Participants With Moderately to Severely or Active Ulcerative Colitis",
+       "officialTitle": "A Multicenter, Phase 3, Open-Label Study to Investigate the Efficacy, Pharmacokinetics, and Safety of Mirikizumab in Participants 2 Years to Less Than 18 Years of Age With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-11-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab IV"
+        },
+        {
+         "name": "Mirikizumab SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07695636",
+       "briefTitle": "Effectiveness and Safety of Mirikizumab in Patients With Moderate-to-severe Ulcerative Colitis: a Real-life Retrospective Multicenter Study",
+       "officialTitle": "EFFECTIVENESS AND SAFETY OF MIRIKIZUMB IN PATIENTS WITH MODERATE-TO-SEVERE ULCERATIVE COLITIS: A REAL-LIFE RETROSPECTIVE MULTICENTRE STUDY"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06089590",
+       "briefTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)",
+       "officialTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IBD",
+        "Ulcerative Colitis",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Non-interventional"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05509777",
+       "briefTitle": "A Study of Mirikizumab (LY3074828) in Pediatric Participants With Crohn's Disease",
+       "officialTitle": "A Phase 3, Multicenter, Randomized Clinical Study to Evaluate Mirikizumab in Pediatric Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-03-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06249555",
+       "briefTitle": "VOICE-Early Response to Vedolizumab and IL-23 Antagonists in Participants With Crohn's Disease: A Prospective Observational Study",
+       "officialTitle": "VOICE-Characterization of Early Response to Vedolizumab and IL-23 Antagonists in Participants With Crohn's Disease Using Patient-Reported Outcome Measures: A Prospective Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-03-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vedolizumab (VDZ)"
+        },
+        {
+         "name": "Ustekinumab (UST)"
+        },
+        {
+         "name": "Risankizumab (RISA)"
+        },
+        {
+         "name": "Guselkumab (GUS)"
+        },
+        {
+         "name": "Mirikizumab (MIR)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06475729",
+       "briefTitle": "A Bioequivalence Study of Citrate Free Mirikizumab (LY3074828) in Healthy Participants",
+       "officialTitle": "A Bioequivalence Study of Subcutaneous Injections of Citrate-Free Mirikizumab Solution Using a 1-mL Autoinjector and an Investigational 2-mL Autoinjector in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-06-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Citrate-Free Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06626165",
+       "briefTitle": "Association Between Effectiveness of Mirikizumab and UC Patients With High Neutrophilic Infiltration in Epithelium of the Colonic Mucosa",
+       "officialTitle": "Mirikizumab Therapy is Effective for Patients With Moderate to Severe Ulcerative Colitis Patients Whose Geboes Score Grade is ≥3.2) on Endoscopic Biopsy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-07-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Vedolizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06598943",
+       "briefTitle": "A Study of Eltrekibart and Mirikizumab in Adult Patients With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "An Adaptive, Dose-Ranging, Phase 2 Study of Eltrekibart Given Alone or in Combination With Mirikizumab for the Treatment of Adult Patients With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis",
+        "Ulcerative Colitis Chronic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Eltrekibart"
+        },
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D005767",
+         "term": "Gastrointestinal Diseases"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D004066",
+         "term": "Digestive System Diseases"
+        },
+        {
+         "id": "D003108",
+         "term": "Colonic Diseases"
+        },
+        {
+         "id": "D007410",
+         "term": "Intestinal Diseases"
+        },
+        {
+         "id": "D003092",
+         "term": "Colitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06696014",
+       "briefTitle": "Mirikizumab Real World Protocol",
+       "officialTitle": "MIrikizumab in UC - a Real-woRld prOspective multicenteR Registry"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2025-05-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06937099",
+       "briefTitle": "Mirikizumab and Tirzepatide Administered in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight",
+       "officialTitle": "A Phase 3b, Randomized, Multicenter, Controlled Study of Mirikizumab and Placebo or Mirikizumab Concomitantly Administered With Tirzepatide in Adult Participants With Moderately to Severely Active Crohn's Disease and Obesity or Overweight"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "Obesity or Overweight"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Tirzepatide"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        },
+        {
+         "id": "D050177",
+         "term": "Overweight"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06937086",
+       "briefTitle": "Mirikizumab Administered at the Same Time as Tirzepatide in Adult Participants With Moderately to Severely Active Ulcerative Colitis and Obesity or Overweight: Phase 3b Study",
+       "officialTitle": "A Phase 3b, Randomized, Multicenter, Controlled Study of Mirikizumab and Placebo or Mirikizumab Concomitantly Administered With Tirzepatide in Adult Participants With Moderately to Severely Active Ulcerative Colitis and Obesity or Overweight"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis",
+        "Obesity or Overweight"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Tirzepatide"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        },
+        {
+         "id": "D050177",
+         "term": "Overweight"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07059130",
+       "briefTitle": "Evaluating the Efficacy and Safety of Mirikizumab in Adults Over 60 With Moderate to Severe Crohn's Disease and Ulcerative Colitis",
+       "officialTitle": "Evaluating the Efficacy and Safety of Mirikizumab in Adults Over 60 With Moderate to Severe Crohn's Disease and Ulcerative Colitis: A Phase IV Multicenter Interventional Study"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease (CD)",
+        "Crohns Disease",
+        "Ulcerative Colitis (UC)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06864403",
+       "briefTitle": "Mirikizumab in the Treatment of Chronic Inflammatory Conditions of the Pouch",
+       "officialTitle": "Mirikizumab in the Treatment of Chronic Inflammatory Conditions of the Pouch"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-08-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pouchitis",
+        "Pouches, Ileoanal",
+        "Pouch, Ileal"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab - Intravenous (IV)"
+        },
+        {
+         "name": "Mirikizumab - Subcutaneous (SC)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D019449",
+         "term": "Pouchitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07198113",
+       "briefTitle": "COMPARE - Pediatric Inflammatory Bowel Disease (PIBD)",
+       "officialTitle": "Clinical Outcomes of Medications Post Anti-TNF: Researching Effectiveness in Pediatric IBD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis, Pediatric",
+        "Inflammatory Bowel Diseases",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "C536315",
+         "term": "Pediatric ulcerative colitis"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07186101",
+       "briefTitle": "LY4268989 (MORF-057) Co-Administered With Mirikizumab in Adults With Moderately to Severely Active Ulcerative Colitis:",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Double-Blind, Active-Controlled Study of LY4268989 (MORF-057) Co-Administered With Mirikizumab in Adults With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY4268989"
+        },
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "LY4268989 Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07235904",
+       "briefTitle": "Efficacy of Top-down Therapy With Mirikizumab Versus Standard of Care With Azathioprine in Patients With Newly Diagnosed Moderate-to-severe Ulcerative Colitis",
+       "officialTitle": "Efficacy of Top-down Therapy With Mirikizumab Versus Standard of Care With Azathioprine in Patients With Newly Diagnosed Moderate-to-severe Ulcerative Colitis: A 52-week, Multicenter, Open-label, Randomized Controlled Trial"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Azathioprine (AZA)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07446101",
+       "briefTitle": "A Study of Mirikizumab Solution (LY3074828) in Healthy Participants",
+       "officialTitle": "An Adaptive Two-Stage Bioequivalence Study of Subcutaneous Injections of Mirikizumab Solution in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-03-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06997965",
+       "briefTitle": "Open-label Single-arm Study to Assess the Efficacy of Mirikizumab in Patients With Inflammatory Strictures Due to CD",
+       "officialTitle": "An Open-label Single-arm Study to Assess the Efficacy of Mirikizumab in Patients With Inflammatory Strictures Due to Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07483099",
+       "briefTitle": "A Study of LY4395089 and Mirikizumab (LY3074828) Given Together and Mirikizumab (Alone) in Adults With Crohn's Disease",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Open-Label, Active-Controlled Study to Investigate LY4395089/Mirikizumab Co-administration Compared With Mirikizumab in Adults With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY4395089"
+        },
+        {
+         "name": "Mirikizumab - Intravenous (IV)"
+        },
+        {
+         "name": "Mirikizumab - Subcutaneous (SC)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07483073",
+       "briefTitle": "A Master Protocol (IIBD): A Study of Multiple Drugs in Adults With Ulcerative Colitis or Crohn's Disease",
+       "officialTitle": "A Master Protocol for Phase 2, Randomized, Controlled Studies of Multiple Interventions for the Treatment of Adults With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab - Intravenous (IV)"
+        },
+        {
+         "name": "Mirikizumab - Subcutaneous (SC)"
+        },
+        {
+         "name": "LY4395089"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07292012",
+       "briefTitle": "Efficacy of MIrikizumab to Achieve Transmural Healing in patiENTs With Crohn's Disease",
+       "officialTitle": "Efficacy of MIrikizumab to Achieve Transmural Healing in patiENTs With Crohn's Disease : EMINENT-CD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab - IV"
+        },
+        {
+         "name": "Mirikizumab - SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07659353",
+       "briefTitle": "Efficacy of Top-down Therapy With Mirikizumab Versus Standard of Care With Azathioprine in Patients With Newly Diagnosed, Moderate-to-severe Crohn's Disease",
+       "officialTitle": "Efficacy of Top-down Therapy With Mirikizumab Versus Standard of Care With Azathioprine in Patients With Newly Diagnosed, Moderate-to-severe Crohn's Disease: A 52-week, Multicenter, Open-label, Randomized Controlled Trial"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chrohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Azathioprine (AZA)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07612267",
+       "briefTitle": "A Study to Measure Mirikizumab Levels in Breast Milk of Lactating Participants Receiving Mirikizumab Therapeutically for an Approved Indication",
+       "officialTitle": "A Study to Evaluate Mirikizumab Concentrations in Breast Milk Following Administration of Mirikizumab by Subcutaneous Injection in Lactating Participants Receiving Mirikizumab Therapeutically for an Approved Indication"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lactation",
+        "Inflammatory Bowel Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001942",
+         "term": "Breast Feeding"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07686757",
+       "briefTitle": "INSIGHT-IBD Pragmatic Study",
+       "officialTitle": "INSIGHT-IBD Pragmatic Study: Investigation of Mirikizumab in Real World Settings for Mirikizumab"
+      },
+      "statusModule": {
+       "overallStatus": "ENROLLING_BY_INVITATION",
+       "startDateStruct": {
+        "date": "2026-08-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (UC)",
+        "Crohn Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Anti-TNF agents"
+        },
+        {
+         "name": "anti-integrin antibodies"
+        },
+        {
+         "name": "IL-12"
+        },
+        {
+         "name": "IL-23"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07782021",
+       "briefTitle": "MIRICURE: Mirikizumab With Curettage and Repair (Closure) for Perianal Fistulizing Crohn's Disease",
+       "officialTitle": "MIRICURE: Mirikizumab With Curettage and Repair (Closure) for Perianal Fistulizing Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "Perianal Fistula"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mirikizumab"
+        },
+        {
+         "name": "Fistula Tract Curettage and Closure"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 56,
+ "total_count": 56,
+ "truncated": false
+}

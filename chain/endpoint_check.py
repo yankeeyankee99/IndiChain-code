@@ -1,0 +1,229 @@
+"""Endpoint names as retrieval keys.
+
+A node is only reachable when its string occurs in an abstract. A span copied
+from a definitional sentence often is not a term: "damage to the postsynaptic
+membrane" is a clause, "postsynaptic membrane damage" never occurs in a title
+or abstract, and a hop that searches for it returns nothing. The same holds on
+the target side, where a copy can be a fragment ("binding site for C6") or a
+sentence piece ("a series of phosphorylationevents").
+
+This module produces other writings of the same concept, cheap ones first:
+
+    shape       the string itself (a parenthetical abbreviation, a slash)
+    mesh        the descriptor's preferred name and entry terms
+    literature  the span papers actually use, read off Bohrium sentences
+    model       the model's own alternatives, last because it is the least tied
+                to a corpus
+
+The caller decides: a writing is adopted only when PubMed returns a sentence
+that names it and the anchor, so a wrong or widened name costs nothing.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+
+from net_live import split_sentences
+
+# Suffixes a copied span carries that MeSH does not index as part of the term.
+_TAIL = (" complex", " complexes", " activity", " pathway", " signaling", " signalling", " cascade")
+_SLASH = re.compile(r"\s*/\s*")
+_SPAN = re.compile(r"^\s*(\d+)\s*(?:\t|\s{2,})\s*(.+)$")
+
+
+def text(value: object) -> str:
+    return " ".join(str(value or "").split())
+
+
+def key(value: object) -> str:
+    """Letters and digits only. A head noun survives a missing space or a hyphen."""
+    return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", str(value or "").lower())
+
+
+def tokens(value: object) -> list[str]:
+    return [item for item in re.split(r"[^0-9A-Za-z\u4e00-\u9fff]+", str(value or "")) if item]
+
+
+def head(value: object) -> str:
+    parts = tokens(value)
+    return parts[-1] if parts else ""
+
+
+def keeps_head(original: str, candidate: str) -> bool:
+    """A rewriting keeps the head noun. Dropping it is a change of concept.
+
+    "postsynaptic membrane damage" may become "endplate damage" (damage stays)
+    but not "postsynaptic membrane", which names the site rather than the injury.
+    """
+    wanted = key(head(original))
+    return bool(wanted) and wanted in key(candidate)
+
+
+def well_formed(candidate: str) -> bool:
+    """One generic noun is not a destination. Two tokens or more is a term."""
+    return len(tokens(candidate)) >= 2
+
+
+def shape_forms(name: str) -> list[str]:
+    """Rewrites that need no lookup: an inner parenthetical, a slash alternative."""
+    source = text(name)
+    found: list[str] = []
+
+    match = re.search(r"\s*\(([^()]{2,14})\)\s*", source)
+    if match:
+        inner = text(match.group(1))
+        bare = text(source[: match.start()] + " " + source[match.end():])
+        if bare and bare != source:
+            found.append(bare)
+        if inner:
+            joined = text(source[: match.start()] + " " + inner + " " + source[match.end():])
+            if joined != source:
+                found.append(joined)
+
+    if "/" in source:
+        parts = [text(part) for part in _SLASH.split(source) if text(part)]
+        if len(parts) == 2:
+            found.extend(parts)
+
+    return _clean(found, name)
+
+
+def mesh_forms(clients, name: str) -> list[str]:
+    """Preferred name and entry terms of the one descriptor this string names.
+
+    An exact phrase often misses ("C5b-9 complex" is not a descriptor). Dropping
+    one trailing suffix and asking again recovers it; two descriptors is a miss.
+    """
+    probe = text(name)
+    attempts = [probe]
+    low = probe.casefold()
+    for tail in _TAIL:
+        if low.endswith(tail):
+            trimmed = text(probe[: -len(tail)])
+            if trimmed:
+                attempts.append(trimmed)
+    for attempt in attempts:
+        concept = clients.mesh_concept(attempt)
+        forms = [text(item) for item in (concept.get("forms") or []) if text(item)]
+        if concept.get("mesh") and forms:
+            return _clean(forms, name)
+    return []
+
+
+def literature_forms(clients, ask, name: str, context: str, as_of, keep: int = 30) -> list[str]:
+    """The spans papers use for this concept, read off sentences Bohrium returned.
+
+    A miss is a miss: no key, no call. The reply is read as index, tab, span.
+    """
+    words = [*tokens(name)[:6], *tokens(context)[:6]]
+    try:
+        papers = clients._bohrium(
+            f"papers that describe {name} in {context}", as_of, keep=keep, words=words,
+        )
+    except Exception:
+        return []
+    rows: list[str] = []
+    seen = set()
+    for paper in papers:
+        for sentence in split_sentences(paper.text):
+            folded = sentence.casefold()
+            if folded in seen:
+                continue
+            seen.add(folded)
+            rows.append(sentence)
+            if len(rows) >= 120:
+                break
+        if len(rows) >= 120:
+            break
+    if not rows:
+        return []
+    listed = "\n".join(f"{index}. {row}" for index, row in enumerate(rows, 1))
+    reply = ask(
+        "TASK spans\n"
+        f"Concept: {name}\n"
+        f"Context: {context}\n"
+        "Each numbered line is one sentence from a paper about this context.\n"
+        "Write the exact continuous span of that sentence that names this concept.\n"
+        "A line is the index, a tab, and the span. If the sentence does not name the concept, write the index, a tab, none.\n"
+        "Keep the paper's own wording. Do not translate, pluralise, or add words.\n"
+        "Do not stop before the last index.\n\n"
+        + listed
+    )
+    found: list[str] = []
+    for line in (reply or "").splitlines():
+        match = _SPAN.match(line)
+        if not match:
+            continue
+        span = text(match.group(2))
+        if not span or span.casefold() == "none":
+            continue
+        found.append(span)
+    return _clean(found, name)
+
+
+def model_forms(ask, name: str, context: str, source: str = "") -> list[str]:
+    """The model's own alternatives. Last tier, because only the corpus can say yes."""
+    reply = ask(
+        "TASK writings\n"
+        f"Concept: {name}\n"
+        f"Context: {context}\n"
+        + (f"Sentence it was copied from: {source}\n" if source else "")
+        + "Write up to five other ways papers name this same concept at the same granularity.\n"
+        "One writing per line. No numbering, no explanation.\n"
+        "Use the wording of titles and abstracts, not a definition.\n"
+        "Do not write a wider class, a narrower subtype, or one generic noun.\n"
+    )
+    found: list[str] = []
+    for line in (reply or "").splitlines():
+        value = text(line.lstrip("-* \t"))
+        if not value or value.upper().startswith("TASK") or ":" in value[:24]:
+            continue
+        found.append(value)
+        if len(found) >= 5:
+            break
+    return _clean(found, name)
+
+
+def tiers(clients, ask, name: str, context: str, as_of, source: str = "") -> list[tuple[str, str]]:
+    """Every writing to try, in the order the caller should try it.
+
+    Generation is lazy in the caller: a tier is only reached when the tiers
+    before it produced nothing the corpus accepts.
+    """
+    return [("shape", form) for form in shape_forms(name)]
+
+
+def readable(tier: str, original: str, candidate: str) -> bool:
+    """A candidate is worth a query only when it is the same concept, phrased as a term."""
+    if not candidate or candidate.casefold() == original.casefold():
+        return False
+    return keeps_head(original, candidate) and well_formed(candidate)
+
+
+def _clean(forms: list[str], original: str) -> list[str]:
+    out: list[str] = []
+    seen = {text(original).casefold()}
+    for form in forms:
+        value = text(form)
+        folded = value.casefold()
+        if not value or folded in seen:
+            continue
+        seen.add(folded)
+        out.append(value)
+    return out
+
+
+if __name__ == "__main__":
+    assert key("dermo-epidermal junction") == "dermoepidermaljunction"
+    assert head("IL-17-expressing neutrophils") == "neutrophils"
+    assert keeps_head("postsynaptic membrane damage", "endplate damage")
+    assert not keeps_head("postsynaptic membrane damage", "postsynaptic membrane")
+    assert keeps_head("loss of AQP4", "AQP4 loss")
+    assert not well_formed("neutrophils")
+    assert well_formed("endplate damage")
+    assert shape_forms("dermo-epidermal junction (DEJ) separation")[0] == "dermo-epidermal junction separation"
+    assert shape_forms("tubular atrophy/interstitial fibrosis") == ["tubular atrophy", "interstitial fibrosis"]
+    assert readable("model", "postsynaptic membrane damage", "endplate damage")
+    assert not readable("model", "postsynaptic membrane damage", "postsynaptic membrane")
+    print("ok")

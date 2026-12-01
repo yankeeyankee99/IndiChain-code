@@ -1,0 +1,350 @@
+{
+  "target": "C5",
+  "symbol": "C5",
+  "approved_name": "complement C5",
+  "ensembl": "ENSG00000106804",
+  "uniprot": "P01031",
+  "as_of": "2009-04-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:51:39Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 13,
+      "chembl": 12,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\C5-2009-04-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "POZELIMAB",
+      "queried": "POZELIMAB",
+      "studies": 19,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "OLENDALIZUMAB",
+      "queried": "ALXN-1007",
+      "studies": 4,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "PEXELIZUMAB",
+      "queried": "PEXELIZUMAB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "VILOBELIMAB",
+      "queried": "VILOBELIMAB",
+      "studies": 12,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "ECULIZUMAB",
+      "queried": "ECULIZUMAB",
+      "studies": 157,
+      "pages": 1,
+      "counted": 9,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ZILUCOPLAN",
+      "queried": "ZILUCOPLAN",
+      "studies": 19,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "NOMACOPAN",
+      "queried": "NOMACOPAN",
+      "studies": 5,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "TESIDOLUMAB",
+      "queried": "LFG-316",
+      "studies": 9,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "RAVULIZUMAB",
+      "queried": "RAVULIZUMAB",
+      "studies": 63,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "AVACINCAPTAD PEGOL SODIUM",
+      "queried": "ARC-1905",
+      "studies": 9,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "CEMDISIRAN",
+      "queried": "CEMDISIRAN",
+      "studies": 15,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "ZILUCOPLAN SODIUM",
+      "queried": "ZILUCOPLAN SODIUM",
+      "studies": 0,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "CROVALIMAB",
+      "queried": "CROVALIMAB",
+      "studies": 10,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "known": [
+    {
+      "name": "Coronary Artery Bypass Graft",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2002-01",
+      "nct": [
+        "NCT00048308"
+      ],
+      "evidence": [
+        "NCT00048308; interventional; start 2002-01 before 2009-04-01; condition named in title, no descriptor match: 'Coronary Artery Bypass Graft'"
+      ]
+    },
+    {
+      "name": "Acute Myocardial Infarction",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2004-04",
+      "nct": [
+        "NCT00091637"
+      ],
+      "evidence": [
+        "NCT00091637; interventional; start 2004-04 before 2009-04-01; condition named in title, no descriptor match: 'Acute Myocardial Infarction'"
+      ]
+    },
+    {
+      "name": "Hemoglobinuria, Paroxysmal",
+      "mesh": "D006457",
+      "basis": "named in title",
+      "start": "2004-10",
+      "nct": [
+        "NCT00122330",
+        "NCT00122304",
+        "NCT00122317",
+        "NCT00130000",
+        "NCT01192399",
+        "NCT01194804"
+      ],
+      "evidence": [
+        "NCT00122330; interventional; start 2004-10 before 2009-04-01; named in title: 'Hemoglobinuria, Paroxysmal' (D006457)",
+        "NCT00122304; interventional; start 2004-12 before 2009-04-01; named in title: 'Hemoglobinuria, Paroxysmal' (D006457)",
+        "NCT00122317; interventional; start 2005-05 before 2009-04-01; named in title: 'Hemoglobinuria, Paroxysmal' (D006457)",
+        "NCT00130000; interventional; start 2005-08-09 before 2009-04-01; named in title: 'Hemoglobinuria, Paroxysmal' (D006457)",
+        "NCT01192399; interventional; start 2007-11 before 2009-04-01; named in title: 'Hemoglobinuria, Paroxysmal' (D006457)",
+        "NCT01194804; interventional; start 2008-04 before 2009-04-01; named in title: 'Hemoglobinuria, Paroxysmal' (D006457)"
+      ]
+    },
+    {
+      "name": "Allergic Asthma",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2007-09",
+      "nct": [
+        "NCT00485576"
+      ],
+      "evidence": [
+        "NCT00485576; interventional; start 2007-09 before 2009-04-01; condition named in title, no descriptor match: 'Allergic Asthma'"
+      ]
+    },
+    {
+      "name": "Kidney Transplant",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2008-03",
+      "nct": [
+        "NCT00670774"
+      ],
+      "evidence": [
+        "NCT00670774; interventional; start 2008-03 before 2009-04-01; condition named in title, no descriptor match: 'Kidney Transplant'"
+      ]
+    },
+    {
+      "name": "Myasthenia Gravis",
+      "mesh": "D009157",
+      "basis": "named in title",
+      "start": "2008-10",
+      "nct": [
+        "NCT00727194"
+      ],
+      "evidence": [
+        "NCT00727194; interventional; start 2008-10 before 2009-04-01; named in title: 'Myasthenia Gravis' (D009157)"
+      ]
+    },
+    {
+      "name": "Neovascular Age-Related Macular Degeneration",
+      "mesh": "",
+      "basis": "condition named in title, no descriptor match",
+      "start": "2008-10-16",
+      "nct": [
+        "NCT00709527"
+      ],
+      "evidence": [
+        "NCT00709527; interventional; start 2008-10-16 before 2009-04-01; condition named in title, no descriptor match: 'Neovascular Age-Related Macular Degeneration'"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00088179",
+      "condition": "Coronary Artery Disease",
+      "title": "Pexelizumab in Patients Undergoing Coronary Artery Bypass Grafting With Cardiopulmonary Bypass (PRIMO-CABG II)",
+      "drug": "PEXELIZUMAB"
+    },
+    {
+      "nct": "NCT00112983",
+      "condition": "Leukemia",
+      "title": "Eculizumab in Treating Patients With Paroxysmal Nocturnal Hemoglobinuria",
+      "drug": "ECULIZUMAB"
+    }
+  ],
+  "compare": {
+    "manual": "score\\known\\C5-2009-04-01.json",
+    "audit_only": [
+      {
+        "name": "Neovascular Age-Related Macular Degeneration",
+        "start": "2008-10-16",
+        "mesh": ""
+      }
+    ],
+    "manual_only": [],
+    "shared": 6,
+    "shared_rows": [
+      {
+        "manual": "Coronary Artery Bypass",
+        "audit": "Coronary Artery Bypass Graft",
+        "start": "2002-01"
+      },
+      {
+        "manual": "Myocardial Infarction",
+        "audit": "Acute Myocardial Infarction",
+        "start": "2004-04"
+      },
+      {
+        "manual": "Hemoglobinuria, Paroxysmal",
+        "audit": "Hemoglobinuria, Paroxysmal",
+        "start": "2004-10"
+      },
+      {
+        "manual": "Asthma",
+        "audit": "Allergic Asthma",
+        "start": "2007-09"
+      },
+      {
+        "manual": "Positive Crossmatch Kidney Transplant",
+        "audit": "Kidney Transplant",
+        "start": "2008-03"
+      },
+      {
+        "manual": "Myasthenia Gravis",
+        "audit": "Myasthenia Gravis",
+        "start": "2008-10"
+      }
+    ],
+    "audit_count": 7,
+    "manual_count": 6
+  },
+  "excluded": {
+    "started_on_or_after_freeze": 216,
+    "not_interventional": 51,
+    "condition_only": 2,
+    "healthy_volunteers": 1
+  },
+  "notes": [],
+  "failures": []
+}

@@ -1,0 +1,7601 @@
+{
+ "intervention": "GUSELKUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=GUSELKUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=GUSELKUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00508547",
+       "briefTitle": "Psoriasis Longitudinal Assessment and Registry",
+       "officialTitle": "A Multicenter, Open Registry of Patients With Plaque Psoriasis Who Are Candidates for Systemic Therapy Including Biologics"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2007-06-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01848028",
+       "briefTitle": "PsoBest - The German Psoriasis Registry",
+       "officialTitle": "Long-Term Benefits and Safety of Systemic Psoriasis Therapy: German Registry on the Treatment of Psoriasis With Biologics and Systemic Therapeutics"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2008-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic-arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00925574",
+       "briefTitle": "A Study of the Safety and How the Body Affects a Drug (CNTO 1959) in Healthy Volunteers and in Patients With Psoriasis",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of CNTO 1959 Following a Single Intravenous or a Single Subcutaneous Administration in Healthy Subjects and in Subjects With Moderate to Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2009-06-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CNTO 1959; Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01484587",
+       "briefTitle": "A Study of the Safety, Tolerability, Pharmacokinetics (What the Body Does to the Drug), and Pharmacodynamics (What the Drug Does to the Body) of CNTO 1959 Following a Single Subcutaneous (Under the Skin) Administration in Japanese Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of CNTO 1959 Following a Single Subcutaneous Administration in Japanese Subjects With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-08-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CNTO 1959"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01483599",
+       "briefTitle": "A Study to Evaluate CNTO 1959 in the Treatment of Patients With Moderate to Severe Plaque-type Psoriasis",
+       "officialTitle": "A Phase 2 Multicenter, Randomized, Placebo- and Active-Comparator-Controlled, Dose-Ranging Trial to Evaluate CNTO 1959 for the Treatment of Subjects With Moderate to Severe Plaque-type Psoriasis (X-PLORE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-11-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CNTO 1959 (5 mg)"
+        },
+        {
+         "name": "CNTO 1959 (15 mg)"
+        },
+        {
+         "name": "CNTO 1959 (50 mg)"
+        },
+        {
+         "name": "CNTO 1959 (100 mg)"
+        },
+        {
+         "name": "CNTO 1959 (200 mg)"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07041112",
+       "briefTitle": "Ten-Year Biologic Drug Survival in Psoriasis: Role of Genetic and Cardiometabolic Predictors",
+       "officialTitle": "Pharmacogenetic Observational Study Evaluating the Influence of Genetic Variants and Cardiometabolic Risk Factors on 10-Year Survival of Biologic Therapies in Patients With Cutaneous Psoriasis With or Without Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic Arthritis (PsA)",
+        "Cardiovascular Risk Factors",
+        "Metabolic Syndrome (MetS)",
+        "Drug Survival",
+        "Pharmacogenetics"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic therapy for psoriasis"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D024821",
+         "term": "Metabolic Syndrome"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01645280",
+       "briefTitle": "A Study of the Effectiveness and Safety of Ustekinumab (STELARA) and CNTO 1959 Administered Under the Skin of Patients With Active Rheumatoid Arthritis, Despite Existing Methotrexate Therapy",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group, Study Evaluating the Efficacy and Safety of Ustekinumab (STELARA®) and CNTO 1959 Administered Subcutaneously in Subjects With Active Rheumatoid Arthritis Despite Concomitant Methotrexate Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Rheumatoid"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo + methotrexate (MTX) (Group 1)"
+        },
+        {
+         "name": "Ustekinumab + MTX (Group 2)"
+        },
+        {
+         "name": "Ustekinumab + MTX (Group 3)"
+        },
+        {
+         "name": "CNTO 1959 + MTX (Group 4)"
+        },
+        {
+         "name": "CNTO 1959 + MTX (Group 5)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01866007",
+       "briefTitle": "A Study to Assess the Pharmacokinetic Comparability of Guselkumab (CNTO1959) When Delivered by 2 Different Devices and as 2 Formulations in Healthy Participants",
+       "officialTitle": "Phase 1, Open-label, Randomized, Parallel Study to Assess the Pharmacokinetic Comparability of 2 Formulations and to Evaluate Pharmacokinetic Comparability of Guselkumab (CNTO1959) Delivered by 2 Different Devices in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-05-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (lyophilized formulation)"
+        },
+        {
+         "name": "Guselkumab (liquid formulation with PFS-U)"
+        },
+        {
+         "name": "Guselkumab (liquid formulation with PFS FID)"
+        },
+        {
+         "name": "Guselkumab (liquid formulation)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01845987",
+       "briefTitle": "A Study of the Efficacy, Safety and Tolerability of CNTO 1959, a Human Anti-IL 23 Monoclonal Antibody in Participants With Palmoplantar Pustulosis",
+       "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel Group Study to Assess the Efficacy, Safety and Tolerability of CNTO 1959, a Human Anti-IL 23 Monoclonal Antibody, Following Subcutaneous Administration in Subjects With Palmoplantar Pustulosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Palmoplantaris Pustulosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "CNTO 1959"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02103361",
+       "briefTitle": "Stelara and Tremfya Pregnancy Exposure Registry OTIS Autoimmune Diseases in Pregnancy Project",
+       "officialTitle": "Stelara® and Tremfya® Pregnancy Exposure Registry: OTIS Autoimmune Diseases in Pregnancy Project"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2013-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Pregnancy",
+        "Psoriatic Arthritis",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D001327",
+         "term": "Autoimmune Diseases"
+        },
+        {
+         "id": "D000013",
+         "term": "Congenital Abnormalities"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02203032",
+       "briefTitle": "A Study of Guselkumab in Participants With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind Study to Evaluate the Efficacy and Safety of Guselkumab for the Treatment of Subjects With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-10-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo for ustekinumab"
+        },
+        {
+         "name": "Placebo for guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02207244",
+       "briefTitle": "A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis With Randomized Withdrawal and Retreatment",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo and Active Comparator-controlled Study Evaluating the Efficacy and Safety of Guselkumab for the Treatment of Subjects With Moderate to Severe Plaque-type Psoriasis With Randomized Withdrawal and Retreatment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-11-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab 100 mg"
+        },
+        {
+         "name": "Placebo for guselkumab"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Placebo for adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02207231",
+       "briefTitle": "A Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis",
+       "officialTitle": "Phase 3, Multicenter, Randomized, Double-blind, Placebo and Active Comparator-controlled Study Evaluating the Efficacy and Safety of Guselkumab in the Treatment of Subjects With Moderate to Severe Plaque-type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-11-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab 100 mg"
+        },
+        {
+         "name": "Placebo for guselkumab"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Placebo for adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02325219",
+       "briefTitle": "An Efficacy and Safety of CNTO 1959 (Guselkumab) in Participants With Moderate to Severe Plaque-type Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of CNTO 1959 (Guselkumab) in the Treatment of Subjects With Moderate to Severe Plaque-type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-12-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CNTO 1959 50 mg"
+        },
+        {
+         "name": "CTNO 1959 100 mg"
+        },
+        {
+         "name": "Placebo 50 mg"
+        },
+        {
+         "name": "Placebo 100 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02343744",
+       "briefTitle": "An Efficacy and Safety Study of CNTO1959 (Guselkumab) in the Treatment of Participants With Generalized Pustular Psoriasis or Erythrodermic Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Open-Label Study Evaluating the Efficacy and Safety of CNTO1959 (Guselkumab) in the Treatment of Subjects With Generalized Pustular Psoriasis or Erythrodermic Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-01-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pustular Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02319759",
+       "briefTitle": "Efficacy and Safety Study of Guselkumab in the Treatment of Participants With Active Psoriatic Arthritis (PsA)",
+       "officialTitle": "A Phase 2a, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of Guselkumab in the Treatment of Subjects With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-03-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02397382",
+       "briefTitle": "Pharmacokinetic Study to Evaluate the Effect of a Single Dose of Guselkumab (CNTO 1959) on CYP 450 Enzyme Activities After Subcutaneous Administration in Participants With Psoriasis",
+       "officialTitle": "A Phase 1, Open-label, Drug Interaction Study to Evaluate the Effect of Guselkumab (CNTO 1959) on Cytochrome P450 Enzyme Activities Following a Single Subcutaneous Administration in Subjects With Moderate to Severe Plaque-type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-06-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Midazolam"
+        },
+        {
+         "name": "Warfarin"
+        },
+        {
+         "name": "Omeprazole"
+        },
+        {
+         "name": "Dextromethorphan"
+        },
+        {
+         "name": "Caffeine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02570373",
+       "briefTitle": "A Study to Characterize the Elimination of Guselkumab Glycoform Variants in Healthy Participants",
+       "officialTitle": "Phase 1, Open-label, Single-dose Study to Characterize the Elimination of Guselkumab Glycoform Variants in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02641730",
+       "briefTitle": "An Efficacy and Safety of Guselkumab in Participants With Palmoplantar Pustulosis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo Controlled Study Evaluating the Efficacy and Safety of Guselkumab for the Treatment of Subjects With Palmoplantar Pustulosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-12-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Palmoplantar Pustulosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02951533",
+       "briefTitle": "A Study to Compare the Efficacy of Guselkumab to Fumaric Acid Esters for the Treatment of Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "Multicenter, Randomized, Open-Label, Efficacy Assessor-Blinded, Active Comparator-Controlled Phase 3b Study to Compare the Efficacy of Guselkumab to Fumaric Acid Esters (Fumaderm Initial/ Fumaderm) for Adult Patients With Moderate to Severe Plaque Psoriasis Who Are Candidates for and Naive to Systemic Treatment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Fumaric Acid Esters"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02905331",
+       "briefTitle": "Efficacy and Safety Study of Guselkumab in the Treatment of Participants With Moderate to Severe Plaque-Type Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind Placebo-controlled Study Evaluating the Efficacy and Safety of CNTO 1959 (Guselkumab) Delivered Via a SelfDose (TM) Device in the Treatment of Subjects With Moderate to Severe Plaque-Type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-02-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03090100",
+       "briefTitle": "A Study to Evaluate the Comparative Efficacy of CNTO 1959 (Guselkumab) and Secukinumab for the Treatment of Moderate to Severe Plaque-type Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind Study Evaluating the Comparative Efficacy of CNTO 1959 (Guselkumab) and Secukinumab for the Treatment of Moderate to Severe Plaque-type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-04-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03079531",
+       "briefTitle": "Open Label Study to Assess the Effect of Secukinumab in Moderate to Severe Papulopustular Rosacea",
+       "officialTitle": "An Open Label Phase 1b Study of Secukinumab in Patients With Moderate to Severe Papulopustular Rosacea"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-06-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Papulopustular Rosacea"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012393",
+         "term": "Rosacea"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03158285",
+       "briefTitle": "A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Subjects With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-07-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03162796",
+       "briefTitle": "A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis Including Those Previously Treated With Biologic Anti -Tumor Necrosis Factor (TNF) Alpha Agent(s)",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Subjects With Active Psoriatic Arthritis Including Those Previously Treated With Biologic Anti-TNF Alpha Agents"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-08-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03466411",
+       "briefTitle": "A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 2/3, Randomized, Double-blind, Placebo- and Active-controlled, Parallel-group, Multicenter Protocol to Evaluate the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2018-04-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Guselkumab Dose 3"
+        },
+        {
+         "name": "Guselkumab Dose 4"
+        },
+        {
+         "name": "Guselkumab Dose 5"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03536325",
+       "briefTitle": "A Study to Assess the Safety, Tolerability and Pharmacokinetics of Guselkumab Following a Single Intravenous Administration in Healthy Japanese Participants",
+       "officialTitle": "A Double-blind, Placebo-controlled, Randomized, Single Dose Study to Assess the Safety, Tolerability and Pharmacokinetics of Guselkumab Following a Single Intravenous Administration in Healthy Japanese Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-05-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Guselkumab Dose 3"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04080648",
+       "briefTitle": "Therapeutic Drug Monitoring of Guselkumab in Psoriasis Patients",
+       "officialTitle": "Evaluation of the Preditive Value of Early Serum Trough Concentrations and Anti-drug Antibodies of Guselkumab and the Development of the Concentration-response Curve of Guselkumab for Psoriasis Patients."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-06-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Venapuncture"
+        },
+        {
+         "name": "Patient questionnaires"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03451851",
+       "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Subcutaneously Administered Guselkumab for the Treatment of Chronic Plaque Psoriasis in Pediatric Participants",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Placebo- and Active Comparator-Controlled Study Evaluating the Efficacy, Safety, and Pharmacokinetics of Subcutaneously Administered Guselkumab for the Treatment of Chronic Plaque Psoriasis in Pediatric Subjects (>=6 To <18 Years of Age)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2018-07-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo for guselkumab"
+        },
+        {
+         "name": "Etanercept"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03628924",
+       "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Tolerability of Guselkumab for the Treatment of Participants With Moderate to Severe Hidradenitis Suppurativa (HS)",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Placebo-Controlled, Double-Blind, Proof-of-Concept Study to Evaluate Guselkumab for the Treatment of Subjects With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-09-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab dose 1"
+        },
+        {
+         "name": "Guselkumab dose 2"
+        },
+        {
+         "name": "Guselkumab dose 3"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03573323",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) Compared to Guselkumab in Participants With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "A 24-Week Multicenter, Randomized, Blinded, Parallel-Group Study Comparing the Efficacy and Safety of Ixekizumab to Guselkumab in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-11-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03649971",
+       "briefTitle": "A Study of Guselkumab in Participants With Familial Adenomatous Polyposis",
+       "officialTitle": "A Phase 1b, Multicenter, Randomized, Blinded, Placebo-controlled Study to Evaluate the Efficacy of Guselkumab in Subjects With Familial Adenomatous Polyposis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-11-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Adenomatous Polyposis Coli"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011125",
+         "term": "Adenomatous Polyposis Coli"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03662542",
+       "briefTitle": "A Study of Efficacy and Safety of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Phase 2a Randomized, Double-blind, Active-controlled, Parallel-group, Multicenter, Proof-of-concept Clinical Study to Evaluate the Efficacy and Safety of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-11-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Golimumab Dose 1"
+        },
+        {
+         "name": "Golimumab Dose 2"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03553823",
+       "briefTitle": "Comparison of Secukinumab Versus Guselkumab in Clearing Psoriatic Plaques Refractory to Ustekinumab",
+       "officialTitle": "A 16-week Randomized, Open-label, Multicenter Study to Assess the Superiority of Secukinumab Over Guselkumab in the Complete Treatment of Ustekinumab Resistant Psoriatic Plaques"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-01-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Plaque-type Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Skin biopsies"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D011537",
+         "term": "Pruritus"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03818035",
+       "briefTitle": "A Study to Evaluate Further Therapeutic Strategies With Guselkumab in Participants With Moderate-to-Severe Plaque-Type Psoriasis",
+       "officialTitle": "A Phase 3b, Randomized, Double-blind, Parallel Group, Multicenter Study to Evaluate Further Therapeutic Strategies With Guselkumab in Patients With Moderate-to-Severe Plaque-Type Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-02-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo Injection"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03796858",
+       "briefTitle": "A Study of Guselkumab in Participants With Active Psoriatic Arthritis and an Inadequate Response to Anti-Tumor Necrosis Factor Alpha (Anti-TNF Alpha) Therapy",
+       "officialTitle": "Phase 3b, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis and an Inadequate Response to Anti-Tumor Necrosis Factor Alpha (Anti-TNFα) Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-03-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab 100 mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03998683",
+       "briefTitle": "A Study of Guselkumab for the Treatment of Palmoplantar-non-Pustular Psoriasis",
+       "officialTitle": "A Phase 3b, Multicenter, Interventional, Randomized, Placebo-controlled Study Investigating the Efficacy and Safety of Guselkumab for the Treatment of Palmoplantar-non-Pustular Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-09-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab 100 mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04033445",
+       "briefTitle": "A Study of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "CNTO1959UCO3001: A Phase 2b/3, Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Protocol to Evaluate the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2019-09-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04061395",
+       "briefTitle": "Guselkumab for Hidradenitis Suppurativa, a Mode of Action Study.",
+       "officialTitle": "Guselkumab for Hidradenitis Suppurativa, a Mode of Action Study. The HiGUS-trial"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03975153",
+       "briefTitle": "Guselkumab in the Treatment of Pityriasis Rubra Pilaris (PRP)",
+       "officialTitle": "An Open Label Pilot Trial of Guselkumab in the Treatment of Adults With Pityriasis Rubra Pilaris (PRP)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-10-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pityriasis Rubra Pilaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D010916",
+         "term": "Pityriasis Rubra Pilaris"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04147338",
+       "briefTitle": "A Study of Subcutaneously-administered Guselkumab Delivered by 3 Different Devices in Healthy Participants",
+       "officialTitle": "An Open-label, Randomized, Parallel-group Study to Assess the Pharmacokinetic Bioequivalence of Subcutaneously-administered Guselkumab Delivered by 3 Different Devices in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-10-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04030533",
+       "briefTitle": "Study of Guselkumab and Ustekinumab Following a Single Intravenous or Subcutaneous Administration in Healthy Chinese Participants",
+       "officialTitle": "A Study to Evaluate the Pharmacokinetics of Guselkumab and Ustekinumab Following a Single Intravenous or Subcutaneous Administration in Healthy Chinese Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-11-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (SC): Dose 1"
+        },
+        {
+         "name": "Guselkumab (SC): Dose 2"
+        },
+        {
+         "name": "Guselkumab (IV): Dose 1"
+        },
+        {
+         "name": "Guselkumab (IV): Dose 2"
+        },
+        {
+         "name": "Ustekinumab 6 mg/mL"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04261010",
+       "briefTitle": "TNF and IL23 Blocking Agents Gene Expression Ratios in the Psoriatic Arthritis Synovium_(TIGERS) Study",
+       "officialTitle": "TNF and IL23 Blocking Agents Gene Expression Ratios in the Psoriatic Arthritis Synovium"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-01-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Global/single cell gene expression profiles obtained from Synovial biopsies"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04084665",
+       "briefTitle": "Biomarkers in Participants With Hidradenitis Suppurativa Receiving Guselkumab.",
+       "officialTitle": "A Pilot Study to Examine Safety, Activity and Biomarkers in Participants With Hidradenitis Suppurativa Receiving a Previously Tested Subcutaneous Dose of Anti-IL-23 Monoclonal Antibody Guselkumab."
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2020-06-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04439526",
+       "briefTitle": "A Study of Guselkumab in Naive or Bio-experienced Participants With Regional (Facial and Genital) Psoriasis",
+       "officialTitle": "Observational Study on GUselkumab: Effectiveness and Impact on quaLity of LIfe in naïVE or Bio Experienced Patients With Regional (Facial and Genital) Psoriasis (GULLIVER Study)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D019066",
+         "term": "Facies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04397263",
+       "briefTitle": "A Study of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 3, Open-label, Multicenter Study to Evaluate the Safety and Efficacy of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohns Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04340076",
+       "briefTitle": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis",
+       "officialTitle": "Dose Reduction of the New Generation Biologicals (IL17 and IL23 Inhibitors) in Psoriasis: A Pragmatic, Multicentre, Randomized, Controlled, Non-inferiority Study - BeNeBio Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-08-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Brodalumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017444",
+         "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04394936",
+       "briefTitle": "An Explorative Psoriasis Biomarker Study",
+       "officialTitle": "An Exploratory, Single-center, Double-blinded, Healthy Volunteer Controlled Study to Characterize Psoriasis Patients and Explore Novel Biomarkers for the Treatment Response of Psoriasis With a Multimodal Patient Profiling Approach."
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebos"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04376827",
+       "briefTitle": "A Study of Guselkumab in Participants With Active Lupus Nephritis",
+       "officialTitle": "A Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Study of Guselkumab in Subjects With Active Lupus Nephritis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lupus Nephritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Standard-of-care treatment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008181",
+         "term": "Lupus Nephritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04617691",
+       "briefTitle": "A Study of Intravenous Formulation of Guselkumab Using Prefilled Syringes and Final Vialed Product in Healthy Participants",
+       "officialTitle": "An Open-label, Randomized, Parallel-group Study to Assess the Bioequivalence of the Intravenous Formulation of Guselkumab Using Prefilled Syringes Assembled in an UltraSafe Plus Passive Needle Guard and Intravenous Formulation of Guselkumab Using Final Vialed Product in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04633447",
+       "briefTitle": "A Study to Evaluate Guselkumab for the Treatment of Participants With New-onset or Relapsing Giant Cell Arteritis",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Placebo-controlled, Double-blind, Proof-of-Concept Study to Evaluate Guselkumab for the Treatment of Participants With New-onset or Relapsing Giant Cell Arteritis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-12-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Giant Cell Arteritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013700",
+         "term": "Giant Cell Arteritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04533737",
+       "briefTitle": "Efficacy and Safety of Brodalumab Compared With Guselkumab in the Treatment of Plaque Psoriasis After Inadequate Response to Ustekinumab",
+       "officialTitle": "Efficacy and Safety Comparison of Brodalumab Versus Guselkumab in Adult Subjects With Moderate-to-severe Plaque Psoriasis and Inadequate Response to Ustekinumab"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2020-12-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis",
+        "Psoriasis Vulgaris",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brodalumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05320159",
+       "briefTitle": "Treatment Effectiveness Among Psoriasis Patients Treated With Cosentyx (Secukinumab)",
+       "officialTitle": "Characteristics, Treatment Patterns, and Treatment Satisfaction Among Psoriasis Patients Treated With Cosentyx (Secukinumab)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-02-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04683029",
+       "briefTitle": "A Study of Guselkumab in Participants With Systemic Sclerosis",
+       "officialTitle": "A Multicenter, Randomized, Placebo-controlled, Double-blind, Proof-of-concept Study of Guselkumab in Participants With Systemic Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-02-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Scleroderma, Systemic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012595",
+         "term": "Scleroderma, Systemic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04645355",
+       "briefTitle": "Guselkumab Immunogenetics",
+       "officialTitle": "Immunogenetic Profiling of Guselkumab for the Treatment of Plaque and Guttate Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Guttate",
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000098650",
+         "term": "Guttate Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04736966",
+       "briefTitle": "Guselkumab (Anti-IL 23 Monoclonal Antibody) for Alcohol Associated Liver Disease",
+       "officialTitle": "A Phase I Clinical Trial to Determine the Safety and Tolerability of Anti-IL23 Monoclonal Antibody, for the Treatment of Patients With Alcohol Associated Liver Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-03-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Alcoholic Liver Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab 30mg"
+        },
+        {
+         "name": "Guselkumab 70mg"
+        },
+        {
+         "name": "Guselkumab 100mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008108",
+         "term": "Liver Diseases, Alcoholic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04704843",
+       "briefTitle": "A Study of Guselkumab in Adult Participants With Celiac Disease",
+       "officialTitle": "A Phase 1b, Randomized, Double-Blind, Placebo-Controlled Study to Assess the Safety, Pharmacokinetics, Pharmacodynamics and Clinical Response of Guselkumab in Adult Participants With Celiac Disease"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2021-06-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Celiac Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D002446",
+         "term": "Celiac Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04882098",
+       "briefTitle": "A Study of Guselkumab in Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Phase 3b, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of Subcutaneously Administered Guselkumab in Improving the Signs and Symptoms and Inhibiting Radiographic Progression in Participants With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-06-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04914429",
+       "briefTitle": "A Study of Guselkumab (TREMFYA) in Chinese Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Phase 4, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab (TREMFYA) in Chinese Participants With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-08-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05049798",
+       "briefTitle": "A Study of Guselkumab and Interleukin-17 (IL-17) Inhibitor Therapies in Participants With Psoriatic Arthritis in Routine Clinical Practice",
+       "officialTitle": "Assessment of Guselkumab (Tremfya) and IL-17 Inhibitor Therapies in Patients With Psoriatic Arthritis in Routine Clinical Practice; A Prospective, Observational Cohort Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-08-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "IL-17i"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04929210",
+       "briefTitle": "A Study of Guselkumab Administered Subcutaneously in Bio-naive Participants With Active Psoriatic Arthritis Axial Disease",
+       "officialTitle": "A Phase 4, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Bio-naive Participants With Active Psoriatic Arthritis Axial Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-08-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04936308",
+       "briefTitle": "Guselkumab in Active Psoriatic Arthritis Participants With Inadequate Response/Intolerance to One Prior Anti-TNF Alpha Agent",
+       "officialTitle": "A Phase 3B, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis Who Had an Inadequate Response and/or Intolerance to One Prior Anti-Tumor Necrosis Factor Alpha Agent"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-09-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05071664",
+       "briefTitle": "A Study of Guselkumab and Golimumab Combination Therapy in Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Phase 2a, Multicenter, Randomized, Double-blind Study Evaluating the Efficacy and Safety of Subcutaneously Administered Guselkumab and Golimumab Combination Therapy in Participants With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-10-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05083078",
+       "briefTitle": "A Study of Guselkumab and Risankizumab in Healthy Participants and Participants With Psoriatic Arthritis",
+       "officialTitle": "A Phase 1 Study to Assess the Relative PK and Tissue Distribution of Guselkumab and Risankizumab in Healthy Participants and Patients With Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-11-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic",
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05125679",
+       "briefTitle": "Effect of Guselkumab on Cardiovascular Risk Surrogate Markers in Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Phase 4, Interventional, Single-arm, Open-label Study Evaluating the Effect of Guselkumab on Cardiovascular Risk Surrogate Markers in Participants With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-11-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05957120",
+       "briefTitle": "Subclinical Impairment of Cardiovascular System in Patients With Psoriasis",
+       "officialTitle": "Subclinical Impairment of Cardiovascular System in Patients With Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-01-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Inflammation",
+        "Endothelial Dysfunction",
+        "Metabolic Disturbance",
+        "Insulin Resistance",
+        "Coagulation Disorder",
+        "Thrombocyte Disorders"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D007249",
+         "term": "Inflammation"
+        },
+        {
+         "id": "D007333",
+         "term": "Insulin Resistance"
+        },
+        {
+         "id": "D020141",
+         "term": "Hemostatic Disorders"
+        },
+        {
+         "id": "D001791",
+         "term": "Blood Platelet Disorders"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05197049",
+       "briefTitle": "A Study of Guselkumab Subcutaneous Therapy in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "CNTO1959CRD3004: A Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab Subcutaneous Induction Therapy in Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-01-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Guselkumab Dose 3"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05004727",
+       "briefTitle": "Multi-Center PAMPA Study",
+       "officialTitle": "Preventing Arthritis in a Multi-Center Psoriasis At-Risk Cohort"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-02-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05272150",
+       "briefTitle": "Study of Guselkumab in Skin of Color Participants With Moderate-to-severe Plaque and/or Scalp Psoriasis",
+       "officialTitle": "CNTO1959PSO3018: A Phase 3b, Multicenter, Randomized, Double-blind, Placebo-controlled Study Evaluating the Safety and Efficacy of Guselkumab for the Treatment of Participants With Skin of Color Who Have Moderate-to-Severe Plaque Psoriasis and/or Moderate"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-07-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis",
+        "Scalp Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05242471",
+       "briefTitle": "A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 2b Randomized, Double-blind, Active-and Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Induction and Maintenance Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-07-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "JNJ-78934804"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05083182",
+       "briefTitle": "A Study of Ustekinumab or Guselkumab in Pediatric Participants With Active Juvenile Psoriatic Arthritis",
+       "officialTitle": "A Phase 3 Multicenter, Open-label Study to Evaluate the Efficacy, Pharmacokinetics, Safety, and Immunogenicity of Subcutaneously Administered Ustekinumab or Guselkumab in Pediatric Participants With Active Juvenile Psoriatic Arthritis (PSUMMIT-Jr)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-08-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Juvenile"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05528510",
+       "briefTitle": "A Study of Guselkumab Therapy in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Phase 3, Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab Subcutaneous Induction Therapy in Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-09-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Dose 1"
+        },
+        {
+         "name": "Guselkumab Dose 2"
+        },
+        {
+         "name": "Guselkumab Dose 3"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05242484",
+       "briefTitle": "A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Phase 2b Randomized, Double-blind, Active-and Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Induction and Maintenance Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-09-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "JNJ-78934804"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05347095",
+       "briefTitle": "A Study of Guselkumab in Participants With Fistulizing, Perianal Crohn's Disease",
+       "officialTitle": "A Phase 3, Randomized, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab in Participants With Fistulizing, Perianal Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-09-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Fistulizing Crohns Disease",
+        "Perianal Crohns Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06399432",
+       "briefTitle": "Mediterranean Diet vs no Dietary Intervention for Improving Signs and Symptoms of Psoriasis in Patients Treated With Anti-IL-17 or Anti-IL-23 Inhibitors",
+       "officialTitle": "Mediterranean Diet vs no Dietary Intervention for Improving Signs and Symptoms of Psoriasis in Patients Treated With Anti-IL-17 or Anti-IL-23 Inhibitors"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-10-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Mediterranean Diet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05270733",
+       "briefTitle": "Development of Predictive Psoriasis Response Endotypes Using Single Cell Transcriptomics",
+       "officialTitle": "Development of Predictive Psoriasis Response Endotypes Using Single Cell Transcriptomics in Ustekinumab Responders Versus Non-responders"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2022-11-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05535738",
+       "briefTitle": "Using a Contact Dermatitis Model With Biologic Medications to Study Skin Inflammation",
+       "officialTitle": "Biologics and Blistering - Using a Contact Dermatitis Model With Biologic Medications to Study Skin Inflammation Through Suction Blistering"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-11-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Skin Inflammation",
+        "Allergic Contact Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Squaric Acid Dibutyl Ester"
+        },
+        {
+         "name": "Known patch test allergens"
+        },
+        {
+         "name": "Dupilumab"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Canakinumab"
+        },
+        {
+         "name": "Sarilumab"
+        },
+        {
+         "name": "Triamcinolone Acetonide"
+        },
+        {
+         "name": "Betamethasone Valerate"
+        },
+        {
+         "name": "Fluticasone Propionate"
+        },
+        {
+         "name": "Microneedle"
+        },
+        {
+         "name": "Suction blistering"
+        },
+        {
+         "name": "Skin punch biopsy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        },
+        {
+         "id": "D017449",
+         "term": "Dermatitis, Allergic Contact"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05503875",
+       "briefTitle": "Immunoclassification of Psoriasis: a Strategy for Precision Medicine",
+       "officialTitle": "Immunoclassification of Psoriasis: a Strategy for Precision Medicine"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Immunoclassification",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "adalimumab, secukinumab, ixekizumab, guselkumab, Jak inhibitors, methotrexate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05784129",
+       "briefTitle": "A Study of Guselkumab for the Treatment of Participants With Crohn's Disease After Surgical Resection",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled Study Evaluating the Safety and Efficacy of Guselkumab for the Treatment of Participants With Crohn's Disease After Surgical Resection"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2023-02-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05696106",
+       "briefTitle": "Risk of Incident IMID in Patients Treated With Biologics and Immunosuppressive Drugs for a Single IMID",
+       "officialTitle": "Risk of Incident Immune-mediated Inflammatory Diseases (IMID) in Patients Treated With Biologics and Immunosuppressive Drugs for a Single IMID"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2023-04-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05858632",
+       "briefTitle": "Immune Spatial Features of Guselkumab Cutaneous Response",
+       "officialTitle": "Immune Spatial Features of Guselkumab Cutaneous Response"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-07-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis of Scalp"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05669833",
+       "briefTitle": "Guselkumab vs Golimumab in PsA TNF Inadequate Responder Patients",
+       "officialTitle": "Guselkumab vs Golimumab in PsA TNF Inadequate Responder Patients: a Pragmatic Trial (EVOLUTION)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2023-07-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Golimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06039189",
+       "briefTitle": "Study of Guselkumab Versus Placebo for the Treatment of Low Body Surface Area Moderate Plaque Psoriasis",
+       "officialTitle": "A Phase 3b, Multicenter, Randomized, Double-blind, Placebo-Controlled Study Evaluating the Safety and Efficacy of Guselkumab Versus Placebo for the Treatment of Low Body Surface Area (BSA) Moderate Plaque Psoriasis With Special Site Involvement"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-08-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06260163",
+       "briefTitle": "A Study of Guselkumab in Pediatric Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Phase 3 Randomized, Open-label Induction, Double-blind Maintenance, Parallel-group, Multicenter Protocol to Evaluate the Efficacy, Safety, and Pharmacokinetics of Guselkumab in Pediatric Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-01-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Subcutaneous"
+        },
+        {
+         "name": "Guselkumab Intravenous"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06089590",
+       "briefTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)",
+       "officialTitle": "Ibd CAncer and seRious Infections in France (I-CARE 2)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IBD",
+        "Ulcerative Colitis",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Non-interventional"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05923073",
+       "briefTitle": "A Study of Guselkumab in Pediatric Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Platform Study of p19 Inhibition of the IL-23 Pathway to Establish Efficacy in Pediatric Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-03-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06249555",
+       "briefTitle": "VOICE-Early Response to Vedolizumab and IL-23 Antagonists in Participants With Crohn's Disease: A Prospective Observational Study",
+       "officialTitle": "VOICE-Characterization of Early Response to Vedolizumab and IL-23 Antagonists in Participants With Crohn's Disease Using Patient-Reported Outcome Measures: A Prospective Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-03-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vedolizumab (VDZ)"
+        },
+        {
+         "name": "Ustekinumab (UST)"
+        },
+        {
+         "name": "Risankizumab (RISA)"
+        },
+        {
+         "name": "Guselkumab (GUS)"
+        },
+        {
+         "name": "Mirikizumab (MIR)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06408935",
+       "briefTitle": "Transmural Healing and Disease-Modifying Effect of Guselkumab in Crohn's Disease Patients",
+       "officialTitle": "A Phase 3b, Open-label, Multicenter Study to Evaluate Transmural Healing and Disease Modifying Effect of Guselkumab in Crohn's Disease Patients"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-04-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06974474",
+       "briefTitle": "Potential Role of Guselkumab in Modulating PAIN Perception and Related Gene Pathways: a Proof-of-concept Study.",
+       "officialTitle": "Potential Role of Guselkumab in Modulating PAIN Perception and Related Gene Pathways: a Proof-of-concept Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-06-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07532486",
+       "briefTitle": "A Study to Evaluate Comparative Efficacy and Safety of Guselkumab in High-dose and Extended-interval Versus Standard-dose in Chinese Participants of Moderate-to-severe Plaque Psoriasis",
+       "officialTitle": "An Open-label, Parallel Group, Multicenter Study Evaluating the Comparative Efficacy and Safety of Guselkumab in High-dose and Extended-interval Versus Standard-dose in Chinese Participants With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-07-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06274554",
+       "briefTitle": "Testing the Role of Anti-fungal Therapy in Improving the Response to Therapies for Crohn's Disease",
+       "officialTitle": "A Prospective, Randomized, Placebo-controlled Trial of Fluconazole in Combination With IL-23 Therapy Versus IL-23 Therapy Alone for the Treatment of Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease",
+        "Inflammatory Bowel Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fluconazole"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "IL-23 Therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06663332",
+       "briefTitle": "A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants",
+       "officialTitle": "CNTO1959ISD3001: A Phase 3, Multicenter, Open-label, Basket, Long-term Extension Study to Evaluate the Safety of Guselkumab in Pediatric Participants With Crohn's Disease, Ulcerative Colitis, or Juvenile Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohns Disease",
+        "Colitis, Ulcerative",
+        "Arthritis, Psoriatic",
+        "Arthritis, Juvenile"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06398106",
+       "briefTitle": "Proactive TDM Versus Standard Use of Biologics in Psoriasis",
+       "officialTitle": "Proactive Therapeutic Drug Monitoring Versus Routine Care With the Novel Biologics in Psoriasis : a Pragmatic, Multicentric, Randomised, Controlled Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-12-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Proactive TDM-based dosing of secukinumab"
+        },
+        {
+         "name": "Proactive TDM-based dosing of ixekizumab"
+        },
+        {
+         "name": "Proactive TDM-based dosing of guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06563323",
+       "briefTitle": "Guselkumab in the Treatment of Adults With Pyoderma Gangrenosum (PG)",
+       "officialTitle": "A Single-arm Open-label Study Assessing Short-term (Week 6, 16) and Long-term (Week 32) Efficacy of Guselkumab in Adult Participants With Pyoderma Gangrenosum"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pyoderma Gangrenosum",
+        "Skin Diseases",
+        "Wound Heal",
+        "Pyoderma",
+        "Skin Ulcer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017511",
+         "term": "Pyoderma Gangrenosum"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D011711",
+         "term": "Pyoderma"
+        },
+        {
+         "id": "D012883",
+         "term": "Skin Ulcer"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07487480",
+       "briefTitle": "A Prospective Observational Study on the Efficacy and Safety of Guselkumab in the Treatment of Crohn's Disease Patients Previously Treated With Ustekinumab",
+       "officialTitle": "A Prospective Observational Study on the Efficacy and Safety of Guselkumab in the Treatment of Crohn's Disease Patients Previously Treated With Ustekinumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflamatory Bowel Disease",
+        "Inflamatory Bowel Disease (Crohn's and Ulcerative Colitis)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Observation"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06651489",
+       "briefTitle": "Efficacy of Guselkumab in Treating Hailey Hailey Disease",
+       "officialTitle": "Efficacy of Guselkumab in the Treatment of Hailey Hailey Disease: An Open-label, Proof of Concept Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hailey Hailey Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016506",
+         "term": "Pemphigus, Benign Familial"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06586281",
+       "briefTitle": "Elucidating Shared Mechanisms Contributing to NAFLD and PsA Disease Severity With Guselkumab Therapy",
+       "officialTitle": "Elucidating Shared Mechanisms Contributing to Non-Alcoholic Fatty Liver Disease (NAFLD) and Psoriatic Arthritis (PsA) Disease Severity With Guselkumab Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07034664",
+       "briefTitle": "IUS Predicts Guselkumab Efficacy in Patients With Moderate to Severe Crohn's Disease：a Prospective Study",
+       "officialTitle": "Intestinal Ultrasound Predicts Guselkumab Efficacy in Patients With Moderate to Severe Crohn's Disease：a Prospective Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn&#39;s Disease",
+        "Guselkumab",
+        "Intestinal Ultrasound",
+        "Predictor"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07166315",
+       "briefTitle": "Treatment Effectiveness in People With axSpA or PsA Starting Treatment With Bimekizumab, Risankizumab, Guselkumab, Upadacitinib, or a TNF Inhibitor",
+       "officialTitle": "Clinical Characteristics, Treatment Patterns and Outcomes in Patients With axSpA and PsA Following Initiation of Bimekizumab, Risankizumab, Guselkumab, Upadacitinib or a TNF Inhibitor"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Axial Spondylarthritis (axSpA)",
+        "Psoriatic Arthritis (PsA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "observational study"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07021495",
+       "briefTitle": "SKIN Disease Profiling by an Exploratory, pRospective, Biomarker Study in dermatoloGY Practice (SKINERGY)",
+       "officialTitle": "A Prospective, Multi-Center, Observational Biomarker Real-World Evidence Study for In-Depth Profiling of Patients With Chronic Immune-Mediated Inflammatory Skin Diseases in Daily Practice"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Spontaneous Urticaria (CSU)",
+        "Hidradenitis Suppurativa (HS)",
+        "Psoriasis (PsO)",
+        "Atopic Dermatitis (AD)",
+        "CTCL/ Mycosis Fungoides"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000080223",
+         "term": "Chronic Urticaria"
+        },
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D009182",
+         "term": "Mycosis Fungoides"
+        },
+        {
+         "id": "D014581",
+         "term": "Urticaria"
+        },
+        {
+         "id": "D000799",
+         "term": "Angioedema"
+        },
+        {
+         "id": "D000038",
+         "term": "Abscess"
+        },
+        {
+         "id": "D004485",
+         "term": "Eczema"
+        },
+        {
+         "id": "D011537",
+         "term": "Pruritus"
+        },
+        {
+         "id": "D009369",
+         "term": "Neoplasms"
+        },
+        {
+         "id": "D005076",
+         "term": "Exanthema"
+        },
+        {
+         "id": "D010787",
+         "term": "Photosensitivity Disorders"
+        },
+        {
+         "id": "D058225",
+         "term": "Plaque, Amyloid"
+        },
+        {
+         "id": "D004890",
+         "term": "Erythema"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07141004",
+       "briefTitle": "A Study of Guselkumab Administered Subcutaneously in Treatment of Indian Participants With Psoriatic Arthritis (PsA)",
+       "officialTitle": "A Phase-IV, Multicenter, Non-Comparative, Open-Label Study Evaluating the Safety and Efficacy of Guselkumab Administered Subcutaneously in the Treatment of Indian Patients With Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-08-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07102368",
+       "briefTitle": "A Study to Generate Real-world Evidence of Guselkumab Effectiveness in Inflammatory Bowel Disease in Germany",
+       "officialTitle": "Generation of Real-world Evidence of Guselkumab in IBD Evaluating Effectiveness, Early Outcomes and Patient Relevant Aspects"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-08-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Bowel Disease",
+        "Colitis, Ulcerative",
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D005759",
+         "term": "Gastroenteritis"
+        },
+        {
+         "id": "D005767",
+         "term": "Gastrointestinal Diseases"
+        },
+        {
+         "id": "D004066",
+         "term": "Digestive System Diseases"
+        },
+        {
+         "id": "D003108",
+         "term": "Colonic Diseases"
+        },
+        {
+         "id": "D007410",
+         "term": "Intestinal Diseases"
+        },
+        {
+         "id": "D010335",
+         "term": "Pathologic Processes"
+        },
+        {
+         "id": "D014456",
+         "term": "Ulcer"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07184138",
+       "briefTitle": "Real-World Study on the Safety and Effectiveness of IL-23 Inhibitors for Inflammatory Bowel Disease in China",
+       "officialTitle": "Efficacy and Safety of Interleukin-23 Inhibitors (IL-23i) in the Treatment of Inflammatory Bowel Disease in China: A Multicenter, Single-Arm, Prospective, Observational Real-World Study"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflamatory Bowel Disease (Crohn&#39;s and Ulcerative Colitis)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Interleukin-23 Inhibitors (IL-23i)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07430319",
+       "briefTitle": "Real-Life Evaluation of Guselkumab Dosing Interval Adjustments",
+       "officialTitle": "Real-Life Evaluation of Guselkumab Dosing Interval Adjustments. SPAcing-GUS"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (Tremfya®)"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07246460",
+       "briefTitle": "Ultrasound and Proteomics for Guselkumab Response Assessment in Crohn's Disease (UPGRADE).",
+       "officialTitle": "UPGRADE: Ultrasound and Proteomics for Guselkumab Response Assessment in Crohn's Disease."
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease of Both Small and Large Intestine"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Subcutaneous"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003251",
+         "term": "Constriction, Pathologic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07198113",
+       "briefTitle": "COMPARE - Pediatric Inflammatory Bowel Disease (PIBD)",
+       "officialTitle": "Clinical Outcomes of Medications Post Anti-TNF: Researching Effectiveness in Pediatric IBD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis, Pediatric",
+        "Inflammatory Bowel Diseases",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "C536315",
+         "term": "Pediatric ulcerative colitis"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07242248",
+       "briefTitle": "A Study to Observe Real-world Evidence of Guselkumab Treatment in Participants With Ulcerative Colitis and Crohn's Disease in the United Kingdom (UK)",
+       "officialTitle": "Real World Observation of Guselkumab Treatment in Patients With Ulcerative Colitis and Crohn's Disease - a Study of Treatment Outcomes in the UK"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-11-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Bowel Disease",
+        "Colitis, Ulcerative",
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07255781",
+       "briefTitle": "Shared Pathways Between Non-Alcoholic Fatty Liver Disease and Psoriatic Disease With Guselekumab Therapy",
+       "officialTitle": "Shared Mechanisms Contributing to Non-Alcoholic Fatty Liver Disease (NAFLD) and Psoriatic Disease (PD) Severity With Guselkumab Therapy [EMERGE]"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2025-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis (PsO)",
+        "PsA (Psoriatic Arthritis)",
+        "NAFLD (Nonalcoholic Fatty Liver Disease)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab Prefilled Syringe [Tremfya]"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D065626",
+         "term": "Non-alcoholic Fatty Liver Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07220824",
+       "briefTitle": "A Study of Guselkumab in Participants With Psoriatic Arthritis (PsA) in a Real-World Setting",
+       "officialTitle": "GUselkumab for the Treatment of PsA: Effectiveness Results by Ultrasound"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07302360",
+       "briefTitle": "A Real-World Study of Guselkumab in Chinese Participants With Ulcerative Colitis",
+       "officialTitle": "Guselkumab Real-world Effectiveness Among Bio-NaÏve Patients With Moderate-to-severe Ulcerative Colitis in China: A Multicenter, Non-interventional, Prospective Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07138898",
+       "briefTitle": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty",
+       "officialTitle": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatic Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Sulfasalazine"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Leflunomide"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Rituximab"
+        },
+        {
+         "name": "Belimumab"
+        },
+        {
+         "name": "Tocilizumab"
+        },
+        {
+         "name": "Anakinra"
+        },
+        {
+         "name": "Canakinumab"
+        },
+        {
+         "name": "Abatacept"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012216",
+         "term": "Rheumatic Diseases"
+        },
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        },
+        {
+         "id": "D008180",
+         "term": "Lupus Erythematosus, Systemic"
+        },
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        },
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D011111",
+         "term": "Polymyalgia Rheumatica"
+        },
+        {
+         "id": "D013700",
+         "term": "Giant Cell Arteritis"
+        },
+        {
+         "id": "D014657",
+         "term": "Vasculitis"
+        },
+        {
+         "id": "D014890",
+         "term": "Granulomatosis with Polyangiitis"
+        },
+        {
+         "id": "D003882",
+         "term": "Dermatomyositis"
+        },
+        {
+         "id": "D017285",
+         "term": "Polymyositis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07310095",
+       "briefTitle": "A Study to Evaluate the Efficacy of Guselkumab in Chinese Participants With Crohn's Disease (CD)",
+       "officialTitle": "Efficacy of Guselkumab in Chinese Participants With Crohn's Disease Following Loss of Response to Ustekinumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (GUS)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07487311",
+       "briefTitle": "A Prospective Cohort Study Evaluating the Efficacy and Safety of Guselkumab (GUS) With JAK Inhibitors in Patients With Difficult-To-Treat Inflammatory Bowel Disease (IBD)",
+       "officialTitle": "Efficacy and Safety of Guselkumab (GUS) With JAK Inhibitors in Patients With Difficult-To-Treat IBD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflamatory Bowel Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "guselkumab (GUS), JAK inhibitors (such as upadacitinib/tofacitinib)"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07245394",
+       "briefTitle": "Switching to the IL-23 Inhibitor Guselkumab for People With Active IBD Who Previously Used Ustekinumab (SHIFT-IBD)",
+       "officialTitle": "SHIFT-IBD: Switching to High-efficacy Anti-IL-23 Guselkumab in Ustekinumab-exposed Persons With Active IBD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Bowel Disease (IBD)",
+        "Crohn Disease (CD)",
+        "Ulcerative Colitis (UC)",
+        "IBD-unclassified (IBD-U)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (Tremfya)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07449234",
+       "briefTitle": "A Study of Guselkumab After Switching From Ustekinumab in Participants With Moderate to Severe Psoriasis",
+       "officialTitle": "A Non-interventional, Multi-centric, Single Country Observational Study to Assess the Safety and Effectiveness of Guselkumab After Ustekinumab (Originator or Biosimilar) in Moderate to Severe Psoriasis Patients in Clinical Routine"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2026-02-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07444060",
+       "briefTitle": "Guselkumab Vs Ustekinumab in Stricturing Crohn's Disease",
+       "officialTitle": "Efficacy of Guselkumab Versus Ustekinumab in Stricturing Crohn's Disease: A Multicenter, Prospective, Observational Cohort Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "CD - Crohn's Disease",
+        "Stricture; Bowel",
+        "IBD - Inflammatory Bowel Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (GUS)"
+        },
+        {
+         "name": "Ustekinumab (UST)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003251",
+         "term": "Constriction, Pathologic"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07177209",
+       "briefTitle": "Describing Treatment Patterns and Creating an Updated Treatment Flow in an Ulcerative Colitis Population",
+       "officialTitle": "DESCRIBING PRESCRIPTION PATTERNS IN AN ULCERATIVE COLITIS POPULATION AND GENERATING AN UPDATED ULCERATIVE COLITIS TREATMENT PARADIGM"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2026-04-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Non-Interventional Study"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07532213",
+       "briefTitle": "A Study to Assess Real-world Outcomes for Long-Term Use of Guselkumab",
+       "officialTitle": "Long-Term Use of Guselkumab: Non-interventional Assessment of Real-world Outcomes"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Bowel Disease",
+        "Colitis, Ulcerative",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07528040",
+       "briefTitle": "An Observational, Multicenter Study to Evaluate the Effectiveness of Guselkumab for the Treatment of Participants With Crohn's Disease After Surgical Resection",
+       "officialTitle": "An Observational, Multicenter Study to Evaluate the Effectiveness of Guselkumab for the Treatment of Participants With Crohn's Disease After Surgical Resection"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease (CD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07545317",
+       "briefTitle": "Real-World Study of IL-23 Inhibitors in Active Crohn's Disease",
+       "officialTitle": "Efficacy and Safety of IL-23 Inhibitors in Patients With Active Crohn's Disease: A Prospective, Multicenter, Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL-23 inhibitor"
+        },
+        {
+         "name": "TNF inhibitors"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07532226",
+       "briefTitle": "A Study of Guselkumab Treatment Persistence in Psoriatic Arthritis Participants",
+       "officialTitle": "A Real-World, Prospective Study of Guselkumab Treatment Persistence in Psoriatic Arthritis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07499232",
+       "briefTitle": "A Study of Guselkumab Versus Risankizumab in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 3b, Multicenter, Randomized, Open-Label, Active-Controlled Study to Compare the Efficacy and Safety of Guselkumab Versus Risankizumab in the Treatment of Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06916390",
+       "briefTitle": "GUselkumAb inteRvention and DIet evaluAtioN for Pouchitis",
+       "officialTitle": "Guselkumab Intervention and Diet Evaluation for Pouchitis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pouchitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Diet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D019449",
+         "term": "Pouchitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07448402",
+       "briefTitle": "Costa Rican Registry of IL-23 Inhibitors in Psoriatic Disease",
+       "officialTitle": "National Registry of Patients With Psoriatic Disease Receiving Interleukin-23 Inhibitor Therapy Within the Costa Rican Social Security System"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Arthritis",
+        "Psoriasis (PsO)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab (GUS)"
+        },
+        {
+         "name": "Risankizumab (RISA)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07541261",
+       "briefTitle": "A Real-World Study of Guselkumab in Ulcerative Colitis and Crohn's Disease in Saudi Arabia",
+       "officialTitle": "A Multi-Center, Non-Interventional Study on Effectiveness and Treatment Persistence of Guselkumab in Patients With ULcerative Colitis and Crohn's DiseasE in Real-World Practice in Saudi Arabia"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis",
+        "Ulcerative",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003092",
+         "term": "Colitis"
+        },
+        {
+         "id": "D014456",
+         "term": "Ulcer"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07582783",
+       "briefTitle": "A Study of Persistence to Guselkumab Treatment in Participants With Moderate-to-Severe Plaque Psoriasis in Romania",
+       "officialTitle": "Persistence to Treatment With Guselkumab in Bio-Naive Patients With Moderate-to-Severe Plaque Psoriasis: A Romanian Non-Interventional Multi-center Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07602517",
+       "briefTitle": "Guselkumab for Overlap Inflammatory Bowel Disease and Spondyloarthritis",
+       "officialTitle": "GLOBE-SpA - GuseLkumab for Overlap Inflammatory Bowel DiseasE and Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spondyloarthritis",
+        "Inflammatory Bowel Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07577843",
+       "briefTitle": "A Study of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease",
+       "officialTitle": "A Phase 3, Randomized, Double-blind, and Active-controlled Multicenter Study to Evaluate the Efficacy and Safety of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "JNJ-78934804"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07577856",
+       "briefTitle": "A Study of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "78934804UCO3001: A Phase 3 Randomized, Double-blind, and Active Controlled, Multicenter Study to Evaluate the Efficacy and Safety of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "JNJ-78934804"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07511647",
+       "briefTitle": "A Phase 3 Clinical Study of QL2106 Injection",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Parallel, Active-Controlled Phase 3 Clinical Study to Compare the Efficacy and Safety of QL2106 Injection to Tremfya® in Patients With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "QL2106 injection"
+        },
+        {
+         "name": "Tremfya®"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07606339",
+       "briefTitle": "A Study of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis",
+       "officialTitle": "Real-world, International, Non-interventional Study of Guselkumab Persistence in Patients With Crohn's Disease and Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease",
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07616687",
+       "briefTitle": "Optimal Care With Guselkumab in Crohn's Disease / OPTIM Study A Prospective Open Label Interventional, Multicenter Study",
+       "officialTitle": "Optimal Care With Guselkumab In Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease (CD)",
+        "Intensification"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07726888",
+       "briefTitle": "Efficacy and Safety of Guselkumab in Patients With Moderate-to-Severe Ulcerative Colitis",
+       "officialTitle": "Efficacy and Safety of Guselkumab in Patients With Moderate-to-Severe Ulcerative Colitis:A Real-World Prospective Cohort Study."
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis (Disorder)",
+        "Guselkumab"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07352566",
+       "briefTitle": "Utilization of a Microdevice for Psoriasis and Atopic Dermatitis",
+       "officialTitle": "Utilization of a Cutaneous Therapy In Situ Microdevice"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "In situ cutaneous microdevice"
+        },
+        {
+         "name": "Triamcinolone"
+        },
+        {
+         "name": "5-Fluorouracil"
+        },
+        {
+         "name": "Calcipotriene"
+        },
+        {
+         "name": "Tapinarof"
+        },
+        {
+         "name": "Crisaborole"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Apremilast"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Chloroquine"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Deucravacitinib"
+        },
+        {
+         "name": "Dupilumab"
+        },
+        {
+         "name": "Tralokinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Baractinib"
+        },
+        {
+         "name": "Abrocitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        },
+        {
+         "name": "Lebrikizumab"
+        },
+        {
+         "name": "Nemolizumab"
+        },
+        {
+         "name": "Ruxolitinib"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Roflumilast"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07654751",
+       "briefTitle": "A Remotely Conducted Study to Assess Concentration of TREMFYA in Breast Milk of Lactating Women Who Are Receiving TREMFYA Therapeutically",
+       "officialTitle": "A Phase 4, Open-Label, Milk-Only Lactation Study to Assess Concentration of TREMFYA in Breast Milk of Lactating Women Who Are Receiving TREMFYA Therapeutically"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Colitis, Ulcerative",
+        "Crohn Disease",
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Breast Milk Sample Collection"
+        },
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07746583",
+       "briefTitle": "A Study of Guselkumab Given After Ustekinumab in Participants With Moderate to Severe Psoriasis in Routine Clinical Practice",
+       "officialTitle": "A Non-Interventional, Multi-Centric, Single Country Observational Study to Assess the Safety and Effectiveness of Guselkumab After Ustekinumab (Originator or Biosimilar) in Moderate to Severe Psoriasis Patients in Clinical Routine"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-09-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07822529",
+       "briefTitle": "A Study of Long Term Persistency of Guselkumab in Adult Participants With Inflammatory Bowel Disease",
+       "officialTitle": "GO-ON: Guselkumab lOngterm Persistency in Adult Patients With inflammatOry Bowel Disease: a Real World, National Non-iNterventional Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-09-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Bowel Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07851207",
+       "briefTitle": "A Study to Assess Guselkumab in Participants With Moderate-to-Severe Inflammatory Bowel Disease in Real Life Italian Setting",
+       "officialTitle": "Guselkumab Assessment in Moderate-to-Severe Inflammatory Bowel Disease (IBD) Observational Study in a Real Life Italian Setting"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-10-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative",
+        "Crohn Disease",
+        "Inflammatory Bowel Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D015212",
+         "term": "Inflammatory Bowel Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07788807",
+       "briefTitle": "A Study to Investigate How Well an Intracolonic Formulation of Two Monoclonal Antibodies is Tolerated in Healthy Participants and the Ability for the Antibodies to be Taken up by the Body Via the Colon",
+       "officialTitle": "An Open-label, Phase 1, Pharmacokinetic Study of a Single Dose of Transcolonically Administered Adalimumab and Guselkumab in Healthy Adult Participants"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-10-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Subjects"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "SDL-001"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07746765",
+       "briefTitle": "A Study of Continued Use of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Real World Setting",
+       "officialTitle": "Real-world Observational Study of Guselkumab Persistence in Patients With Crohn's Disease and Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease",
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07848737",
+       "briefTitle": "A Real-World Study of Guselkumab Persistence and Effectiveness in Participants With Crohn's Disease or Ulcerative Colitis",
+       "officialTitle": "Guselkumab: A Real Life Non-Interventional, Persistence and Effectiveness Study in Patients With Crohn's Disease or Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Colitis, Ulcerative",
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04948398",
+       "briefTitle": "Post-Trial Access for Guselkumab in Participants With Familial Adenomatous Polyposis",
+       "officialTitle": "Post-Trial Access for Guselkumab in Patients With Familial Adenomatous Polyposis Who Are Experiencing Clinical Benefit After Completing 48 Weeks of Treatment in CNTO1959COR1001"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Adenomatous Polyposis Coli"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011125",
+         "term": "Adenomatous Polyposis Coli"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 142,
+ "total_count": 142,
+ "truncated": false
+}

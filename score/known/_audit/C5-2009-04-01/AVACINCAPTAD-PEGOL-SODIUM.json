@@ -1,0 +1,448 @@
+{
+ "intervention": "ARC-1905",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ARC-1905&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=ARC-1905&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00709527",
+       "briefTitle": "ARC1905 (Anti-C5 Aptamer) Given With Lucentis 0.5 mg In People With Neovascular Age-Related Macular Degeneration",
+       "officialTitle": "A Phase 1 Ascending Dose And Parallel Group Trial To Establish The Safety, Tolerability And Pharmacokinetic Profile of Multiple Intravitreous Injections of ARC1905 (Anti-C5 Aptamer) Given In Combination With Multiple Doses of Lucentis® 0.5 mg/Eye In Subjects With Neovascular Age-Related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-10-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neovascular Age-Related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Avacincaptad Pegol"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00950638",
+       "briefTitle": "A Study of ARC1905 (Anti-C5 Aptamer) in Subjects With Dry Age-related Macular Degeneration",
+       "officialTitle": "A Phase I Study to Establish the Safety and Tolerability of ARC1905 (Anti-C5 Aptamer) in Subjects With Dry Age-related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2009-07-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Dry Age-Related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Avacincaptad Pegol"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02397954",
+       "briefTitle": "A Study to Establish the Safety and Tolerability of Zimura™ (Anti-C5 Aptamer) in Combination With Anti-VEGF Therapy in Subjects With Idiopathic Polypoidal Choroidal Vasculopathy (IPCV)",
+       "officialTitle": "A Phase 2a Study to Establish the Safety and Tolerability of Zimura™ (Anti-C5 Aptamer) in Combination With Anti-VEGF Therapy in Subjects With Idiopathic Polypoidal Choroidal Vasculopathy (IPCV)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-03-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Idiopathic Polypoidal Choroidal Vasculopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Avacincaptad Pegol"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000092342",
+         "term": "Polypoidal Choroidal Vasculopathy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02686658",
+       "briefTitle": "Zimura in Participants With Geographic Atrophy Secondary to Dry Age-Related Macular Degeneration",
+       "officialTitle": "A Phase 2/3 Randomized, Double-Masked, Controlled Trial to Assess the Safety and Efficacy of Intravitreous Administration of Zimura™ (Anti-C5 Aptamer) in Patients With Geographic Atrophy Secondary to Dry Age-Related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-12-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Geographic Atrophy",
+        "Dry Age-Related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Avacincaptad Pegol"
+        },
+        {
+         "name": "Sham"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05571267",
+       "briefTitle": "Safety Study of Zimura in Combination With Anti-VEGF Therapy in Patients With Neovascular AMD",
+       "officialTitle": "A Phase 2A Randomized Open-Label Controlled Trial to Assess the Safety of Zimura™ (Anti-C5 Aptamer) Administered in Combination With Anti-VEGF Therapy in Treatment Experienced Patients With Neovascular Age-Related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2016-10-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neovascular Age-Related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Avacincaptad Pegol"
+        },
+        {
+         "name": "Avastin"
+        },
+        {
+         "name": "Lucentis"
+        },
+        {
+         "name": "Eylea"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03362190",
+       "briefTitle": "ZIMURA in Combination With LUCENTIS in Patients With Neovascular Age Related Macular Degeneration (NVAMD)",
+       "officialTitle": "A Phase 2A Open-label Trial to Assess the Safety of ZIMURA™ (Anti-C5) Administered in Combination With LUCENTIS® 0.5 mg in Treatment Naive Subjects With Neovascular Age Related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-10-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neovascular Age-related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Avacincaptad Pegol"
+        },
+        {
+         "name": "Lucentis"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03364153",
+       "briefTitle": "Zimura Compared to Sham in Patients With Autosomal Recessive Stargardt Disease (STGD1)",
+       "officialTitle": "A Phase 2b Randomized, Double-masked, Controlled Trial to Establish the Safety and Efficacy of Zimura™ (Complement C5 Inhibitor) Compared to Sham in Subjects With Autosomal Recessive Stargardt Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-01-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Stargardt's Macular Dystrophy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "avacincaptad pegol"
+        },
+        {
+         "name": "Sham"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000080362",
+         "term": "Stargardt Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03374670",
+       "briefTitle": "ZIMURA in Combination With Eylea in Patients With Idiopathic Polypoidal Choroidal Vasculopathy (IPCV)",
+       "officialTitle": "A Phase 2A Open-Label Trial to Assess the Safety of ZIMURA™ (Anti-C5) in Combination With EYLEA® in Treatment Experienced Subjects With Idiopathic Polypoidal Choroidal Vasculopathy"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2018-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Idiopathic Polypoidal Choroidal Vasculopathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Zimura"
+        },
+        {
+         "name": "Eylea"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000092342",
+         "term": "Polypoidal Choroidal Vasculopathy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05536297",
+       "briefTitle": "Avacincaptad Pegol Open-Label Extension for Patients With Geographic Atrophy",
+       "officialTitle": "An Open-label Extension (OLE) Phase 3 Trial to Assess the Safety of Intravitreal Administration of Avacincaptad Pegol (Complement C5 Inhibitor) in Patients With Geographic Atrophy Who Previously Completed Phase 3 Study ISEE2008 (GATHER2)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-09-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Geographic Atrophy",
+        "Age-Related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "avacincaptad pegol"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        },
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 9,
+ "total_count": 9,
+ "truncated": false
+}

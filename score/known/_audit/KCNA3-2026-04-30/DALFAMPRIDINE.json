@@ -1,0 +1,5359 @@
+{
+ "intervention": "DALFAMPRIDINE",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=DALFAMPRIDINE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=DALFAMPRIDINE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00004832",
+       "briefTitle": "Randomized Study of 3,4-Diaminopyridine for Lambert-Eaton Myasthenic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "1994-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        },
+        {
+         "id": "D009461",
+         "term": "Neurologic Manifestations"
+        },
+        {
+         "id": "D001523",
+         "term": "Mental Disorders"
+        },
+        {
+         "id": "D035583",
+         "term": "Rare Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01683838",
+       "briefTitle": "Safety and Efficacy of Oral Fampridine-Sustained Release (SR) for the Treatment of Spasticity Resulting From Spinal Cord Injury",
+       "officialTitle": "Double-Blind, Placebo-Controlled, 12-Week Parallel Group Study to Evaluate Safety and Efficacy of Oral Fampridine-SR in Subjects With Moderate to Severe Spasticity Resulting From Chronic, Incomplete Spinal Cord Injury"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2002-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injury",
+        "Muscle Spasticity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        },
+        {
+         "id": "D009128",
+         "term": "Muscle Spasticity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00041717",
+       "briefTitle": "Safety and Efficacy of Oral Fampridine-SR for the Treatment of Spasticity Resulting From Spinal Cord Injury",
+       "officialTitle": "Double-Blind, Placebo-Controlled, 12-Week Parallel Group Study to Evaluate Safety and Efficacy of Oral Fampridine-SR in Subjects With Moderate to Severe Spasticity Resulting From Chronic, Incomplete Spinal Cord Injury"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2002-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injury",
+        "Muscle Spasticity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        },
+        {
+         "id": "D009128",
+         "term": "Muscle Spasticity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00056810",
+       "briefTitle": "Assessment of Chronic Guillain-Barre Syndrome Improvement With Use of 4-aminopyridine",
+       "officialTitle": "Assessment of Chronic GBS Improvement With Use of 4-AP"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2002-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Guillain-Barre Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-aminopyridine (4-AP)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020275",
+         "term": "Guillain-Barre Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00053417",
+       "briefTitle": "Safety and Efficacy Study of Oral Fampridine-SR in Patients With Multiple Sclerosis",
+       "officialTitle": "Double-Blind, Placebo-Controlled, 20-Week, Parallel Group Study to Evaluate Safety, Tolerability and Activity of Oral Fampridine-SR in Subjects With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2003-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "10 milligram (mg) fampridine-SR (4-aminopyridine, 4-AP)"
+        },
+        {
+         "name": "15 mg fampridine-SR (4-aminopyridine, 4-AP)"
+        },
+        {
+         "name": "20 mg fampridine-SR (4-aminopyridine, 4-AP)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D009128",
+         "term": "Muscle Spasticity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00654927",
+       "briefTitle": "Open-Label Extension Study to Evaluate the Safety, Tolerability and Activity of Oral Fampridine-SR in Patients With Multiple Sclerosis",
+       "officialTitle": "Phase 3 Open-Label Extension Study to Evaluate the Safety, Tolerability and Activity of Oral Fampridine-SR in Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2003-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR b.i.d. (Twice Daily)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D003711",
+         "term": "Demyelinating Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00190268",
+       "briefTitle": "Efficacy of 3,4-DAP in Fatigue Associated With Multiple Sclerosis",
+       "officialTitle": "Multicentric Study, Comparative, Randomized, in Double Knowledge of the Effectiveness (Versus Placebo) of a Salt Of 3,4 - Diaminopyridine in the Treatment of Tiredness During the Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2005-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00127530",
+       "briefTitle": "Study of Oral Fampridine-SR in Multiple Sclerosis",
+       "officialTitle": "Double-Blind, Placebo-Controlled, 21-Week, Parallel Group Study to Evaluate Safety and Efficacy of Oral Fampridine-SR in Subjects With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2005-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01378546",
+       "briefTitle": "Treatment of Lambert-Eaton Myasthenic Syndrome (LEMS) With 3, 4 DAP",
+       "officialTitle": "Treatment of Lambert-Eaton Myasthenic Syndrome and Congenital Myasthenic Syndromes With 3, 4-Diaminopyridine"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE",
+       "startDateStruct": {
+        "date": "2005-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert Eaton Myasthenic Syndrome (LEMS)"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00648908",
+       "briefTitle": "Open-Label Extension Study to Evaluate the Safety, Tolerability and Activity of Oral Fampridine-SR Tablets in Multiple Sclerosis Patients Who Participated in the MS-F203 Trial",
+       "officialTitle": "Phase 3 Open-Label Extension Study to Evaluate the Safety, Tolerability and Activity of Oral Fampridine-SR in Subjects With Multiple Sclerosis Who Participated in the MS-F203 Trial"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2006-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D003711",
+         "term": "Demyelinating Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00342381",
+       "briefTitle": "Fatigue in Multiple Sclerosis: Evaluated With 3 MRI and Transcranial Magnetic Stimulation",
+       "officialTitle": "Fatigue in Multiple Sclerosis: Evaluated With 3 Tesla MRI and Transcranial Magnetic Stimulation"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2006-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Fatigue"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00483652",
+       "briefTitle": "Study of Fampridine-SR Tablets in Multiple Sclerosis Patients",
+       "officialTitle": "Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate Safety and Efficacy of Oral Fampridine-SR (10 mg b.i.d. [Bis in Die, Twice Daily]) in Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2007-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D003711",
+         "term": "Demyelinating Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00649792",
+       "briefTitle": "Open-Label Extension Study to Evaluate the Safety, Tolerability and Activity of Oral Fampridine-SR in Patients With Multiple Sclerosis Who Participated in the MS-F204 Trial",
+       "officialTitle": "Phase 3 Open-Label Extension Study to Evaluate the Safety, Tolerability and Activity of Oral Fampridine-SR in Patients With Multiple Sclerosis Who Participated in the MS-F204 Trial"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2007-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D003711",
+         "term": "Demyelinating Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01399957",
+       "briefTitle": "Responsiveness to Dalfampridine-ER Treatment Among Multiple Sclerosis Patients",
+       "officialTitle": "Responsiveness to Dalfampridine Treatment Among Multiple Sclerosis Patients Followed at the Mandell MS Center: Characterizing Clinical Predictors of Response and Identifying Additional Outcomes"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01215084",
+       "briefTitle": "A Pharmacokinetics (PK) and Safety Study of Oral Fampridine-PR 10 mg in Chinese, Japanese, and Caucasian Adult Healthy Volunteers",
+       "officialTitle": "A Single-Dose, Open-Label, Phase 1 Study to Evaluate the Pharmacokinetics, Safety, and Tolerability of Oral Fampridine-PR 10 mg in Chinese, Japanese, and Caucasian Adult Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "BIIB041 (Fampridine-PR)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01356940",
+       "briefTitle": "A Placebo Controlled Trial of Dalfampridine ER for Ambulatory Activity in People With Multiple Sclerosis",
+       "officialTitle": "A Randomized Controlled Double-blind Cross-over Trial of Dalfampridine ER for Effect on Ambulatory Activity in People With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalfampridine ER"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01235221",
+       "briefTitle": "Open Label Extension Study to Evaluate the Safety and Tolerability of Oral Fampridine-Sustained Release (SR) in Canadian Participants With Multiple Sclerosis Who Participated in Acorda Extension Trials.",
+       "officialTitle": "Open-Label Extension Study to Evaluate the Safety and Tolerability of Oral Fampridine SR in Canadian Subjects With Multiple Sclerosis Who Participated in Acorda Extension Trials"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "BIIB041 (Fampridine-SR)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01316055",
+       "briefTitle": "Pharmacokinetics (PK) of Dalfampridine-ER 7.5 mg BID in Healthy Volunteers and Subjects With Mild or Moderate Renal Impairment",
+       "officialTitle": "A Parallel, Three Arm, Open-label, Multi-dose Pharmacokinetic Study of Dalfampridine-ER 7.5 mg Twice Daily in Both Healthy Volunteers and Those With Mild and Moderate Renal Impairment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Renal Insufficiency"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine-ER"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D051437",
+         "term": "Renal Insufficiency"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01328379",
+       "briefTitle": "Study of Fampridine-ER Tablets in Patients With Multiple Sclerosis",
+       "officialTitle": "Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Safety and Efficacy of Two Doses of Oral Dalfampridine Extended Release Tablets (5 mg and 10 mg Twice Daily) in Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine-ER 5mg"
+        },
+        {
+         "name": "Dalfampridine-ER 10mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01337986",
+       "briefTitle": "Ampyra for Optic Neuritis in Multiple Sclerosis",
+       "officialTitle": "Dalfampridine After Optic Neuritis to Improve Visual Function in Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Optic Neuritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine/Placebo"
+        },
+        {
+         "name": "Placebo/Dalfampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D009902",
+         "term": "Optic Neuritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01377922",
+       "briefTitle": "A Phase 3 Study of Amifampridine Phosphate in Patients With Lambert Eaton Myasthenic Syndrome (LEMS)",
+       "officialTitle": "A Phase 3, Double-blind, Placebo-controlled, Randomized Discontinuation Study Followed by Open-label Extension Evaluating Efficacy and Safety of Amifampridine Phosphate in Patients With Lambert-Eaton Myasthenic Syndrome (LEMS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05859802",
+       "briefTitle": "Effects of Physical Therapy and Dalfampridine on Functional Mobility in Non Ambulatory Persons With Multiple Sclerosis",
+       "officialTitle": "Effects of Physical Therapy and Dalfampridine on Functional Mobility and Lower Extremity Strength in Non Ambulatory Persons With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-07-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine Pill"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01441557",
+       "briefTitle": "Pilot Study on the Usefulness of 3,4-diaminopyridine in the Treatment of Botulism",
+       "officialTitle": "Pilot Study on the Usefulness of 3,4-diaminopyridine in the Treatment of Botulism"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Botulism"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001906",
+         "term": "Botulism"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01444300",
+       "briefTitle": "Dalfampridine for Imbalance in Multiple Sclerosis",
+       "officialTitle": "Dalfampridine to Improve Imbalance in Multiple Sclerosis: A Pilot Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Fatigue"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01468350",
+       "briefTitle": "Safety and Tolerability of Dalfampridine in Subjects With Cerebral Palsy",
+       "officialTitle": "A Double-Blind, Placebo-Controlled, Crossover Study in Subjects With Cerebral Palsy to Evaluate the Safety and Tolerability and the Effect on Sensorimotor Function of Dalfampridine-ER"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cerebral Palsy (CP)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalfampridine-ER 10mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D002547",
+         "term": "Cerebral Palsy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02006160",
+       "briefTitle": "Effects of Dalfampridine on Cognition in Multiple Sclerosis",
+       "officialTitle": "Effects of Dalfampridine on Cognition in Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalfampridine"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01511978",
+       "briefTitle": "Effectiveness of 3,4-Diaminopyridine in Lambert-Eaton Myasthenic Syndrome",
+       "officialTitle": "Inpatient Double-Blind Placebo-Controlled Withdrawal Study of 3,4-Diaminopyridine Base (3,4-DAP) in Subjects With Known Lambert-Eaton Myasthenic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome",
+        "Eaton-Lambert Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Continuous 3,4-DAP"
+        },
+        {
+         "name": "Taper 3,4-DAP to Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01535664",
+       "briefTitle": "An Open Label, Proof of Concept Study to Evaluate the Effects of Dalfampridine Withdrawal on Gait and Balance Parameters in Subjects With Multiple Sclerosis (MS)",
+       "officialTitle": "An Open-label, Proof of Concept Study to Evaluate Multiple Gait and Balance Parameters After Withdrawal of Dalfampridine-ER 10mg in Subjects With MS"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Withdrawal of dalfampridine-ER 10mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01480076",
+       "briefTitle": "Open-Label Study to Assess the Effect of Long-Term Prolonged-Release Fampridine (BIIB041) on Quality of Life as Reported by Participants With Multiple Sclerosis",
+       "officialTitle": "An Open-Label, Multicenter, Multinational Study to Assess the Effect of Long-Term Prolonged-Release Fampridine (BIIB041) 10 mg Twice Daily on Quality of Life as Reported by Subjects With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01576354",
+       "briefTitle": "Characterization of the Effects of Prolonged-release Fampridine on Ambulatory Function in Patients With Multiple Sclerosis",
+       "officialTitle": "A Phase IIb, Double-blind, Randomized, Mono-center, Placebo-controlled Study With Crossover Design Characterizing the Effects of Prolonged-release Fampridine Treatment on Ambulatory Function in Patients With Multiple Sclerosis Using Detailed Gait Analysis Based on Kinematic and Kinetic Parameters"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2012-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Prolonged-release Fampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01480063",
+       "briefTitle": "An Observational Study to Collect Information on Safety and to Document the Drug Utilization of Fampyra (BIIB041) When Used In Routine Medical Practice",
+       "officialTitle": "A Multicenter, Multinational, Observational Study to Collect Information on Safety and to Document the Drug Utilization of Fampyra® When Used In Routine Medical Practice (LIBERATE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-04-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01605825",
+       "briefTitle": "A Phase 2b Study of Dalfampridine 10mg Extended Release Tablet in Subjects With Chronic Deficits After Ischemic Stroke",
+       "officialTitle": "A Phase 2b Study of Dalfampridine 10mg Extended Release Tablet in Subjects With Chronic Deficits After Ischemic Stroke"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ischemic Stroke"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "placebo/dalfampridine-ER"
+        },
+        {
+         "name": "dalfampridine-ER/placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000083242",
+         "term": "Ischemic Stroke"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01656148",
+       "briefTitle": "FAME - Fampyra Outcome Measures Study: a Study of Different Outcome Measures on the Effect of Fampyra",
+       "officialTitle": "Fampyra Outcome Measures Study: a Study of Different Outcome Measures on the Effect of Fampyra"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine-SR"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01621113",
+       "briefTitle": "Combination Therapy With Dalfampridine and Locomotor Training for Chronic, Motor Incomplete Spinal Cord Injury",
+       "officialTitle": "Restoring Lost Functions After Spinal Cord Injury: Combination Therapy With Dalfampridine and Locomotor Training for Persons With Chronic, Motor Incomplete Spinal Cord Injury"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01645787",
+       "briefTitle": "Short and Long Term Treatment With 4-AP in Ambulatory SMA Patients",
+       "officialTitle": "Columbia SMA Project: 4-AP as a Potential SMA Therapeutic Agent and Biological Mechanisms of Action"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-06-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Muscular Atrophy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009134",
+         "term": "Muscular Atrophy, Spinal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01491022",
+       "briefTitle": "A Randomized Trial to Evaluate Ampyra for Gait Impairment in Parkinson's Disease",
+       "officialTitle": "A Randomized Trial to Evaluate Ampyra for Gait Impairment in Parkinson's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Parkinson's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ampyra first, then Placebo"
+        },
+        {
+         "name": "placebo first, then Ampyra"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D010300",
+         "term": "Parkinson Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01597297",
+       "briefTitle": "Exploratory Study to Assess the Effect of Fampridine (BIIB041) on Walking Ability and Balance in Participants With Multiple Sclerosis.",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Exploratory Study to Assess the Effect of Treatment With Prolonged-Release Fampridine (BIIB041) 10 mg Twice Daily on Walking Ability and Balance in Subjects With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "BIIB041 (PR Fampridine)"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01667497",
+       "briefTitle": "Does Fampridine SR Improve Cognitive Fatigue in Multiple Sclerosis Patients?",
+       "officialTitle": "Does Fampridine SR Improve Cognitive Fatigue in Multiple Sclerosis Patients? A Cross Over Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cognitive Fatigue"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01811706",
+       "briefTitle": "Dalfampridine and Gait in Spinocerebellar Ataxias",
+       "officialTitle": "Therapeutic Effect of Dalfampridine on Gait Incoordination in Spinocerebellar Ataxias- A Randomized, Double-blinded, Placebo-controlled, Crossover Clinical Trial"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinocerebellar Ataxias Type 1",
+        "Spinocerebellar Ataxias Type 2",
+        "Spinocerebellar Ataxias Type 3",
+        "Spinocerebellar Ataxias Type 6"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01547234",
+       "briefTitle": "Observational Study for Assessment of the Effect of Fampyra on the Manual Function of Persons With Multiple Sclerosis",
+       "officialTitle": "Observational Study for Assessment of the Effect of Fampyra on the Manual Function of Persons With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01975324",
+       "briefTitle": "A New Medicine to Treat Nonarteritic Anterior Ischemic Optic Neuropathy (NAION)",
+       "officialTitle": "Dalfampridine Treatment for Nonarteritic Anterior Ischemic Optic Neuropathy (NAION)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Non Arteritic Ischemic Optic Neuropathy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D018917",
+         "term": "Optic Neuropathy, Ischemic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01917019",
+       "briefTitle": "A Safety and Efficacy Study of Oral Prolonged-Release Fampridine (BIIB041) in Japanese Participants With Multiple Sclerosis",
+       "officialTitle": "A Multicenter, Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Safety and Efficacy of Oral Prolonged-Release Fampridine (BIIB041) in Japanese Subjects With Multiple Sclerosis Followed by an Open-Label Safety Extension"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis, Remittent Progressive",
+        "Multiple Sclerosis, Primary Progressive",
+        "Relapsing-Remitting Multiple Sclerosis",
+        "Secondary Progressive Multiple Sclerosis",
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "BIIB041 (fampridine)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020528",
+         "term": "Multiple Sclerosis, Chronic Progressive"
+        },
+        {
+         "id": "D020529",
+         "term": "Multiple Sclerosis, Relapsing-Remitting"
+        },
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02146534",
+       "briefTitle": "Prolonged-release Fampridine as Adjunct Therapy to Active Motor Training in MS Patients",
+       "officialTitle": "Prolonged-release Fampridine as Adjunct Therapy to Active Motor Training in MS Patients: a Phase IV, Double-blind, Placebo-controlled Study."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "extended release fampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02166346",
+       "briefTitle": "Safety and Efficacy of Sustained Release Dalfampridine in Transverse Myelitis (Re-Launch)",
+       "officialTitle": "Double-Blind, Placebo-Controlled Crossover Trial on the Safety and Efficacy of Sustained-Release Dalfampridine in Transverse Myelitis (Re-Launch)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Transverse Myelitis",
+        "Neuromyelitis Optica",
+        "Idiopathic Transverse Myelitis",
+        "Myelitis NOS"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009188",
+         "term": "Myelitis, Transverse"
+        },
+        {
+         "id": "D009471",
+         "term": "Neuromyelitis Optica"
+        },
+        {
+         "id": "D009187",
+         "term": "Myelitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02849782",
+       "briefTitle": "Short and Long Term Multiple Outcomes in Persons With Multiple Sclerosis Treated by Fampridine.",
+       "officialTitle": "Short and Long Term Fampridine Treatment in Persons With Multiple Sclerosis: Cognitive and Motor Performances"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-02-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02208050",
+       "briefTitle": "A Study of the Effectiveness of Fampridine in Improving Upper Limb Function in MS",
+       "officialTitle": "A Phase IV Double Blind, Randomized, Placebo Controlled, Crossover Study of the Effectiveness of Oral Fampridine in Improving Upper Limb Function in Progressive Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-02-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Secondary Progressive Multiple Sclerosis",
+        "Primary Progressive Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020528",
+         "term": "Multiple Sclerosis, Chronic Progressive"
+        },
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02143167",
+       "briefTitle": "Resistance Training and Amino Pyridine in Multiple Sclerosis",
+       "officialTitle": "RETRAP - A Double Blind, Randomized, Placebo Controlled Study of the Effect of the Combination of Resistance Training and Prolonged Release Fampridine in Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "SR-fampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02219932",
+       "briefTitle": "Efficacy and Safety Study of Prolonged-Release Fampridine in Participants With Multiple Sclerosis",
+       "officialTitle": "A Multicenter, Randomized, Double Blind, Placebo Controlled Study to Assess the Long-Term Efficacy and Safety of Prolonged Release Fampridine (BIIB041) 10 mg, Administered Twice Daily in Subjects With Multiple Sclerosis (ENHANCE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "fampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02280096",
+       "briefTitle": "Efficacy and Safety of 4-aminopyridine on Cognitive Performance and Motor Function of Patients With Multiple Sclerosis",
+       "officialTitle": "Efficacy and Safety of 4-aminopyridine on Cognitive Performance and Motor Function of Patients With Multiple Sclerosis. Randomized, Blinded, Placebo-controlled Clinical Trial."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02259361",
+       "briefTitle": "Efficacy of Dalfampridine on Upper Extremity Function in Patients With MS",
+       "officialTitle": "Efficacy of Sustained-release Oral Dalfampridine on Upper Extremity Function in Patients With Multiple Sclerosis: a Pilot Study"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2014-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Sustained-release oral dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02271217",
+       "briefTitle": "A Study to Evaluate the Efficacy and Safety of Two Dose Strengths of Dalfampridine Extended Release Tablets.",
+       "officialTitle": "This is a Multi-center, Double-blind, Three Arm, Parallel Group, Placebo-controlled, Randomized Study Designed to Evaluate the Efficacy, Safety and Tolerability of Dalfampridine."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Post-Ischemic Stroke"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "dalfampridine-ER 7.5mg"
+        },
+        {
+         "name": "dalfampridine-ER 10mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000083242",
+         "term": "Ischemic Stroke"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02422940",
+       "briefTitle": "Study to Evaluate the Long-Term Safety, Tolerability and Efficacy of Dalfampridine.",
+       "officialTitle": "An Extension Study to Evaluate the Long-Term Safety, Tolerability and Efficacy of Dalfampridine Extended-Release Tablets. for the Treatment of Chronic Post-Ischemic Stroke Walking Deficits ."
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2015-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Post-ischemic Stroke"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalfampridine-ER 7.5 mg"
+        },
+        {
+         "name": "dalfampridine-ER 10 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02391961",
+       "briefTitle": "Study and Treatment of Visual Dysfunction and Motor Fatigue in Multiple Sclerosis",
+       "officialTitle": "Study and Treatment of Visual Dysfunction and Motor Fatigue in Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-04-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Internuclear Ophthalmoplegia",
+        "Fatigue"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D015835",
+         "term": "Ocular Motility Disorders"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01532154",
+       "briefTitle": "Fampridine Pregnancy Exposure Registry",
+       "officialTitle": "Fampridine Pregnancy Exposure Registry"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2015-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Pregnancy"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02656160",
+       "briefTitle": "Effect of Dalfampridine (4-AP) on Genioglossus Muscle Activity in Healthy Adults",
+       "officialTitle": "The Effect of Dalfampridine (4-aminopyridine) on Genioglossus Muscle Activity During Wakefulness and Sleep in Healthy Control Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Sleep Apnea, Obstructive"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Dalfampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020181",
+         "term": "Sleep Apnea, Obstructive"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02562066",
+       "briefTitle": "Amifampridine Phosphate for the Treatment of Congenital Myasthenic Syndromes",
+       "officialTitle": "A Phase 3, Double-blind, Outpatient Crossover Study to Evaluate the Efficacy and Safety of Amifampridine Phosphate (3,4 Diaminopyridine Phosphate) in Patients With Congenital Myasthenic Syndromes (CMS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenic Syndromes, Congenital"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "amifampridine phosphate"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02868567",
+       "briefTitle": "Use of Dalfampridine in Primary Lateral Sclerosis",
+       "officialTitle": "A Multicenter, 18-week Open Label Safety and Efficacy Trial of Dalfampridine in Primary Lateral Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Motor Neuron Disease, Upper"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "dalfampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016472",
+         "term": "Motor Neuron Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02970162",
+       "briefTitle": "Phase 3 Study to Evaluate Efficacy of Amifampridine Phosphate in Lambert-Eaton Myasthenic Syndrome (LEMS)",
+       "officialTitle": "A Phase 3, Double-Blind, Placebo-controlled, Randomized, Parallel-Group Study to Evaluate the Efficacy and Safety of Amifampridine Phosphate in Patients With Lambert-Eaton Myasthenic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02966808",
+       "briefTitle": "Retrospective Observational Study About Long-term Effect of Fampridine in Patients With Multiple Sclerosis",
+       "officialTitle": "Retrospective Study About Long-term Effect of Fampridine in Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2016-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "cognitive and behavioural questionnaires"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03164018",
+       "briefTitle": "Fampridine in MS Patients: A Cognition, Fatigue, Depression and Quality of Life Analysis",
+       "officialTitle": "Fampridine in MS Patients: A Cognition, Fatigue, Depression and Quality of Life Analysis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03401307",
+       "briefTitle": "Central and Peripheral Nervous System Changes as Markers of Disease Progression in Multiple Sclerosis",
+       "officialTitle": "Central and Peripheral Nervous System Changes as Markers of Disease Progression in Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Neurodegeneration",
+        "Central Nervous System Lesion",
+        "Peripheral Nervous System Problem",
+        "Neurologic Deficits",
+        "Drug Effect",
+        "Genetic Disease",
+        "Neurophysiologic Abnormality"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D009410",
+         "term": "Nerve Degeneration"
+        },
+        {
+         "id": "D009461",
+         "term": "Neurologic Manifestations"
+        },
+        {
+         "id": "D030342",
+         "term": "Genetic Diseases, Inborn"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03304054",
+       "briefTitle": "Study to Evaluate Amifampridine Phosphate in Patients With MuSK-MG",
+       "officialTitle": "A Randomized, Placebo-control, Parallel Group Study to Evaluate the Effect of Amifampridine Phosphate in Patients With MuSK Antibody Positive Myasthenia Gravis, and a Sample of AChR Antibody Positive Myasthenia Gravis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-04-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis, Generalized"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03579966",
+       "briefTitle": "Long Term Safety Study of Amifampridine Phosphate in MuSK-MG (Muscle Specific Tyrosine Kinase Myasthenia Gravis)",
+       "officialTitle": "Long Term Safety Study of Amifampridine Phosphate in Patients With MuSK Antibody Positive and AChR (Acetylcholine Receptor) Antibody Positive Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2018-06-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis, MuSK",
+        "AChR Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03658408",
+       "briefTitle": "4-aminopyridine Treatment for Nerve Injury From Radical Retro-Pubic Prostatectomy",
+       "officialTitle": "4-aminopyridine Treatment for Nerve Injury From Radical Retro-Pubic Prostatectomy"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2018-10-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Prostate Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-aminopyridine"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011469",
+         "term": "Prostatic Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03847545",
+       "briefTitle": "Muscle Strain in Multiple Sclerosis Patients Measured by Ultrasound Speckle Tracking Technique",
+       "officialTitle": "Muscle Strain in Multiple Sclerosis Patients Measured by Ultrasound Speckle Tracking"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-12-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D013180",
+         "term": "Sprains and Strains"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03578354",
+       "briefTitle": "4-Aminopyridine, Atenolol, or Placebo in Patients With Vestibular Migraine",
+       "officialTitle": "Prospective, Randomized, Placebo-controlled, Phase 2 Study of 4-aminopyridine, Atenolol, or Placebo in the Treatment of Patients With Vestibular Migraine"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2019-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Vestibular Migraine",
+        "Migraine Disorders",
+        "Vestibular Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-aminopyridine"
+        },
+        {
+         "name": "Atenolol"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008881",
+         "term": "Migraine Disorders"
+        },
+        {
+         "id": "D015837",
+         "term": "Vestibular Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03781479",
+       "briefTitle": "Controlled Trial to Evaluate Amifampridine Phosphate in Spinal Muscular Atrophy Type 3 Patients",
+       "officialTitle": "A Randomized, Placebo-Controlled, Crossover Study to Evaluate the Safety and Efficacy of Amifampridine Phosphate in Ambulatory Patients With Spinal Muscular Atrophy (SMA) Type 3"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-01-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Muscular Atrophy, Spinal"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009134",
+         "term": "Muscular Atrophy, Spinal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03819660",
+       "briefTitle": "Long Term Safety of Amifampridine Phosphate in Spinal Muscular Atrophy 3",
+       "officialTitle": "Long Term Safety Study of Amifampridine Phosphate in Ambulatory Patients With Spinal Muscular Atrophy (SMA) Type 3"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Muscular Atrophy Type 3"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate 10 MG Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014897",
+         "term": "Spinal Muscular Atrophies of Childhood"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03899584",
+       "briefTitle": "High Doses of 4-aminopyridine in Clinically Complete Chronic Spinal Cord Injury Patients.",
+       "officialTitle": "Quality of Life, Efficacy and Safety of High Doses of 4-aminopyridine in Patients With Clinically Complete Chronic Spinal Cord Injury: Multicenter, Randomized, Double Blind, Placebo Controlled Clinical Trial"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2019-07-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injuries",
+        "Chronic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo oral capsule"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        },
+        {
+         "id": "D000092122",
+         "term": "Bronchiolitis Obliterans Syndrome"
+        },
+        {
+         "id": "D011782",
+         "term": "Quadriplegia"
+        },
+        {
+         "id": "D010264",
+         "term": "Paraplegia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04420468",
+       "briefTitle": "Descriptive and Retrospective Analysis of Acute Myocarditis Associated With Pandemic COVID-19 in Children",
+       "officialTitle": "Descriptive and Retrospective Analysis of Acute Myocarditis Associated With Pandemic COVID-19 in Children"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COVID-19"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05613114",
+       "briefTitle": "Effect of Dalfampridine in Patients With Hereditary Spastic Paraplegia",
+       "officialTitle": "Effect of Dalfampridine in Patients With Hereditary Spastic Paraplegia"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-08-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hereditary Spastic Paraplegia"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine 10 MG"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Physiotherapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015419",
+         "term": "Spastic Paraplegia, Hereditary"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05730738",
+       "briefTitle": "Dalfampridine in Egyptian Patients With Multiple Sclerosis",
+       "officialTitle": "Effect of Dalfampridine on Gait Impairment, Cognition and Fatigue in Egyptian Patients With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2021-06-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine ER, 10 Mg Oral Tablet, Extended Release"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D005221",
+         "term": "Fatigue"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03701581",
+       "briefTitle": "4-aminopyridine Treatment for Nerve Injury",
+       "officialTitle": "4-aminopyridine Treatment for Nerve Injury Resulting From Radical Retro-Pubic Prostatectomy"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2021-06-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Nerve Injury",
+        "Prostate Cancer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011471",
+         "term": "Prostatic Neoplasms"
+        },
+        {
+         "id": "D007172",
+         "term": "Erectile Dysfunction"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04026568",
+       "briefTitle": "A Single Dose Pharmaco-Diagnostic for Peripheral Nerve Continuity After Trauma",
+       "officialTitle": "A Single Dose Pharmaco-Diagnostic for Peripheral Nerve Continuity After Trauma"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-08-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Nerve Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo oral tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D022125",
+         "term": "Lacerations"
+        },
+        {
+         "id": "D001753",
+         "term": "Blast Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05123053",
+       "briefTitle": "Firdapse for Post-BOTOX Vocal Weakness",
+       "officialTitle": "Amifampridine for the Treatment of Transient Vocal Weakness After OnabotulinumtoxinA Injection for Spasmodic Dysphonia"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-10-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Vocal Weakness(Post-BOTOX Injection)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D055154",
+         "term": "Dysphonia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04652557",
+       "briefTitle": "Influence of Fampridine on Working Memory in Healthy Young Subjects",
+       "officialTitle": "Randomized Placebo-controlled Phase II Cross-over Study on the Influence of Fampridine on Working Memory in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-11-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Working Memory"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04148781",
+       "briefTitle": "Fampridine-SR and Optic Neuritis Recovery",
+       "officialTitle": "The Effect of Fampridine-SR on Visual Function in Poorly Recovered Optic Neuritis in Persons With MS"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2022-03-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Optic Neuritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine SR"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009902",
+         "term": "Optic Neuritis"
+        },
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05274477",
+       "briefTitle": "Influence of Fampridine on Working Memory in Individuals With Post COVID-19 Condition With Subjective Cognitive Impairment",
+       "officialTitle": "Randomized Placebo-controlled Phase II Cross-over Study on the Influence of Fampridine on Working Memory in Individuals With Post COVID-19 Condition With Subjective Cognitive Impairment"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-06-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Working Memory",
+        "Post-covid-19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05447676",
+       "briefTitle": "Effects of 4-AP on Functional SCI Recovery",
+       "officialTitle": "Effects of 4-AP on Functional Recovery After Spinal Cord Injury"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-06-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo drug"
+        },
+        {
+         "name": "STDP stimulation"
+        },
+        {
+         "name": "Exercise training"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05338450",
+       "briefTitle": "Clemastine Fumarate as Remyelinating Treatment in Internuclear Ophthalmoparesis and Multiple Sclerosis",
+       "officialTitle": "Clemastine Fumarate as Remyelinating Treatment in Internuclear Ophthalmoparesis and Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-08-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis",
+        "Internuclear Ophthalmoplegia"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Clemastine Fumarate"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        },
+        {
+         "id": "D015835",
+         "term": "Ocular Motility Disorders"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05919407",
+       "briefTitle": "Pyridostigmine and Amifampridine for Myasthenia Gravis",
+       "officialTitle": "IMproving Symptomatic Treatment With Pyridostigmine and Amifampridine: a Randomized Double-blinded, Placebo Controlled Crossover Trial in Patients With Myasthenia Gravis (IMPACT-MG)"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2023-03-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pyridostigmine"
+        },
+        {
+         "name": "Amifampridine (base) with modified release"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07682428",
+       "briefTitle": "Exploration of the Association Between White Matter Lesion Burden and Dalfampridine Response in Insidious-Onset Vascular Parkinsonism",
+       "officialTitle": "An Exploratory Cohort Study to Evaluate Whether White Matter Lesion Burden Correlates With Dalfampridine Response in Insidious-Onset Vascular Parkinsonism and Parkinson-Plus Syndromes"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Vascular Parkinsonism"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05769478",
+       "briefTitle": "Effect of Amifampridine on Neuromuscular Transmission in Patients Treated With OnabotulinumtoxinA",
+       "officialTitle": "A Proof of Concept Study of the Effect of Amifampridine (Firdapse®) on Neuromuscular Transmission in Patients Treated With OnabotulinumtoxinA (Botox®, BTX-A)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Botulism",
+        "Iatrogenic Botulism"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001906",
+         "term": "Botulism"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06136728",
+       "briefTitle": "Dalfampridine Combined With Physical Therapy for Mobility Impairment in Multiple Sclerosis",
+       "officialTitle": "Dalfampridine Combined With Physical Therapy for Mobility Impairment in People With Multiple Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-09-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Multiple Sclerosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine 10 MG [Ampyra]"
+        },
+        {
+         "name": "Physical therapy"
+        },
+        {
+         "name": "Dalfampridine plus physical therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009103",
+         "term": "Multiple Sclerosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06853015",
+       "briefTitle": "Double Dose 4-AP on Functional Recovery After Spinal Cord Injury",
+       "officialTitle": "Effects of Twice-daily Dosing 4-AP on Functional Recovery After Spinal Cord Injury"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "SCI - Spinal Cord Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Dalfampridine"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "STDP stimulation"
+        },
+        {
+         "name": "Exercise training"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06003166",
+       "briefTitle": "4-AP Peripheral Nerve Crossover Trial",
+       "officialTitle": "Pharmaco-Diagnostic Crossover Trial for Peripheral Nerve Continuity After Trauma"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-04-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Peripheral Nerve Injury",
+        "Crush Injury"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D059348",
+         "term": "Peripheral Nerve Injuries"
+        },
+        {
+         "id": "D000071576",
+         "term": "Crush Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06751784",
+       "briefTitle": "Cross-over Study on the Influence of Fampridine on Working Memory in Mild to Moderate Depression",
+       "officialTitle": "Randomized Placebo-controlled Phase II Cross-over Study on the Influence of Fampridine on Working Memory in Mild to Moderate Depression"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-05-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Working Memory",
+        "Mild to Moderate Depression"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06333171",
+       "briefTitle": "4-aminopyridine for Skin Wound Healing",
+       "officialTitle": "4-aminopyridine for Skin Wound Healing"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Wounds",
+        "Wound of Skin",
+        "Wound Heal",
+        "Wounds and Injuries"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014947",
+         "term": "Wounds and Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07185347",
+       "briefTitle": "A Randomized, Parallel-arm, Double Blind, Placebo-controlled Study to Assess the Efficacy of Fampridine for Patients With Spinocerebellar Ataxia SCA27B Caused by a GAA Expansion in the FGF14 Gene",
+       "officialTitle": "A Randomized, Parallel-arm, Double Blind, Placebo-controlled Study to Assess the Efficacy of Fampridine for Patients With Spinocerebellar Ataxia SCA27B Caused by a GAA Expansion in the FGF14 Gene"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinocerebellar Ataxia 27B (SCA27B)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine 10 mg prolonged-release tablet (per os)"
+        },
+        {
+         "name": "Placebo (tablets per os)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001259",
+         "term": "Ataxia"
+        },
+        {
+         "id": "D004172",
+         "term": "Diplopia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06596434",
+       "briefTitle": "4-Aminopyridine to Treat Skin Burns",
+       "officialTitle": "4-Aminopyridine to Treat Skin Burns"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Burns",
+        "Second Degree Burn",
+        "Wounds and Injuries"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Drug: 4-Aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D002056",
+         "term": "Burns"
+        },
+        {
+         "id": "D014947",
+         "term": "Wounds and Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07171203",
+       "briefTitle": "Preoperative Imatinib and Fampridine in KIT Mutant Gastrointestinal Stromal Tumor",
+       "officialTitle": "Phase I Study of Preoperative Therapy Imatinib Mesylate and Fampridine in KIT Mutant Gastrointestinal Stromal Tumor (GIST)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Gastrointestinal Stromal Tumors"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Imatinib"
+        },
+        {
+         "name": "Fampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D046152",
+         "term": "Gastrointestinal Stromal Tumors"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07532460",
+       "briefTitle": "The Role of Potassium Channels in Working Memory Impairments of Chronic Cocaine Users",
+       "officialTitle": "Randomised, Double-Blind, Placebo-Controlled, Crossover Study Investigating the Role of Potassium Channels in Working Memory Impairments of Chronic Cocaine Users"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cocaine Use Disorder (CUD)",
+        "Cognitive Impairments"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-aminopyridine (4-AP)"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D060825",
+         "term": "Cognitive Dysfunction"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07922122",
+       "briefTitle": "Transcutaneous Spinal Cord Stimulation Combined With 4-Aminopyridine and Intensive Rehabilitation in SCI",
+       "officialTitle": "Combination Therapy: Transcutaneous Spinal Stimulation (TSS), 4 Aminopyridine (4 AP), and Intensive Rehabilitation for Motor Recovery After Spinal Cord Injury"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Cord Injuries"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Transcutaneous spinal cord stimulation"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013119",
+         "term": "Spinal Cord Injuries"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06294821",
+       "briefTitle": "4AP for Carpal Tunnel Syndrome (CTS)",
+       "officialTitle": "4-Aminopyridine to Delay Carpal Tunnel Release or Resolve Carpal Tunnel Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Compression Neuropathy",
+        "Carpal Tunnel Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "C536965",
+         "term": "Tomaculous neuropathy"
+        },
+        {
+         "id": "D002349",
+         "term": "Carpal Tunnel Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07832331",
+       "briefTitle": "Single Dose 4-Aminopyridine for Diagnosing Recurrent Laryngeal Nerve Paralysis Continuity After Trauma",
+       "officialTitle": "Single Dose 4-Aminopyridine for Diagnosing Recurrent Laryngeal Nerve Paralysis Continuity After Trauma"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-12-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Vocal Cord Paralysis",
+        "Recurrent Laryngeal Nerve Palsy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014826",
+         "term": "Vocal Cord Paralysis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04516603",
+       "briefTitle": "Influence of Fampridine on Working Memory in Healthy Subjects",
+       "officialTitle": "Randomized Placebo-controlled Phase II Cross-over Study on the Influence of Fampridine on Working Memory in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2040-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Working Memory"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fampridine SR"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00704925",
+       "briefTitle": "Treatment of Lambert-Eaton Syndrome With 3,4 DAP",
+       "officialTitle": "Treatment of Lambert-Eaton Syndrome With 3, 4-Diaminopyridine"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3, 4 DAP"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00872950",
+       "briefTitle": "3,4-Diaminopyridine Use in Lambert-Eaton Myasthenic Syndrome(LEMS) and Congenital Myasthenic Syndromes (CMS)",
+       "officialTitle": "Open Label Trial Of 3,4-Diaminopyridine In Lambert-Eaton Myasthenic Syndrome (LEMS) and Congenital Myasthenic Syndromes (CMS)"
+      },
+      "statusModule": {
+       "overallStatus": "APPROVED_FOR_MARKETING"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome",
+        "Congenital Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-DIAMINOPYRIDINE"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        },
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02012933",
+       "briefTitle": "3,4-Diaminopyridine for Lambert-Eaton Myasthenic Syndrome (LEMS) and Congenital Myasthenia (CM)",
+       "officialTitle": "3,4-Diaminopyridine for Lambert-Eaton Myasthenic Syndrome and Congenital Myasthenia"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+        "Congenital Myasthenia (CM)"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        },
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01765140",
+       "briefTitle": "Treatment Use of 3,4-Diaminopyridine",
+       "officialTitle": "Treatment Use of 3,4-Diaminopyridine in Congenital Myasthenic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenic Syndromes, Congenital"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02189720",
+       "briefTitle": "Expanded Access Study Amifampridine Phosphate in Lambert-Eaton Myasthenic Syndrome (LEMS),Congenital Myasthenic Syndrome",
+       "officialTitle": "An Open-Label, Expanded Access Protocol for Firdapse® (Amifampridine Phosphate; 3,4-Diaminopyridine Phosphate) Treatment in Pediatric Patients With Lambert-Eaton Myasthenic Syndrome (LEMS), and in Pediatric and Adult Patients With Congenital Myasthenic Syndromes (CMSs)"
+      },
+      "statusModule": {
+       "overallStatus": "APPROVED_FOR_MARKETING"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Congenital Myasthenic Syndrome",
+        "Lambert-Eaton Myasthenic Syndrome",
+        "Nystagmus, Acquired"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        },
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        },
+        {
+         "id": "D009759",
+         "term": "Nystagmus, Pathologic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00994916",
+       "briefTitle": "Treatment of Lambert-Eaton Syndrome With 3,4 Diaminopyridine",
+       "officialTitle": "Treatment of Lambert-Eaton Syndrome With 3,4 Diaminopyridine"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4 diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03062631",
+       "briefTitle": "Treatment Use of 3,4 Diaminopyridine in Congenital Myasthenia",
+       "officialTitle": "Treatment Use of 3,4 Diaminopyridine in Congenital Myasthenia"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Congenital Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "3,4-Diaminopyridine"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01543750",
+       "briefTitle": "4-Aminopyridine in Episodic Ataxia Type 2",
+       "officialTitle": "Phase 2 Study of 4-Aminopyridine for the Treatment of Episodic Ataxia Type 2"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Episodic Ataxia Type 2"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "4-Aminopyridine"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "C535506",
+         "term": "Episodic Ataxia, Type 2"
+        },
+        {
+         "id": "C580065",
+         "term": "Episodic Ataxia"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 104,
+ "total_count": 104,
+ "truncated": false
+}

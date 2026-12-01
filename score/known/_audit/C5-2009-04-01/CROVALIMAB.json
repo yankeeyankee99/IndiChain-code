@@ -1,0 +1,533 @@
+{
+ "intervention": "CROVALIMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CROVALIMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=CROVALIMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03157635",
+       "briefTitle": "Study to Assess Safety, Efficacy, Pharmacokinetics, and Pharmacodynamics of Crovalimab in Healthy Volunteers and Participants With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "An Adaptive Phase I/II Study to Assess Safety, Efficacy, Pharmacokinetics and Pharmacodynamics of Crovalimab in Healthy Volunteers and Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-11-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Hemoglobinuria, Nocturnal"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04432584",
+       "briefTitle": "A Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Complement Inhibitors",
+       "officialTitle": "A Phase III, Randomized, Open-label, Active-controlled, Multicenter Study Evaluating the Safety, Pharmacokinetics, Pharmacodynamic and Efficacy of Crovalimab Versus Eculizumab in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Complement Inhibitors"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-09-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Eculizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04434092",
+       "briefTitle": "A Study Evaluating the Efficacy and Safety of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previously Treated With Complement Inhibitors",
+       "officialTitle": "A Phase III, Randomized, Open-label, Active-controlled, Multicenter Study Evaluating the Efficacy and Safety of Crovalimab Versus Eculizumab in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previously Treated With Complement Inhibitors"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2020-10-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Eculizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04654468",
+       "briefTitle": "A Study Evaluating the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Crovalimab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previously Treated With Complement Inhibition",
+       "officialTitle": "A Phase III, Multicenter, Single Arm Study Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Crovalimab in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previously Treated With Complement Inhibition"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-03-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04861259",
+       "briefTitle": "A Study Evaluating the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Crovalimab in Adult and Adolescent Participants With Atypical Hemolytic Uremic Syndrome (aHUS)",
+       "officialTitle": "A Phase III, Multicenter, Single-Arm Study Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Crovalimab in Adult and Adolescent Patients With Atypical Hemolytic Uremic Syndrome (aHUS)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-10-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04958265",
+       "briefTitle": "A Study Evaluating the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Crovalimab in Pediatric Participants With Atypical Hemolytic Uremic Syndrome (aHUS)",
+       "officialTitle": "A Phase III, Multicenter, Single-Arm Study Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Crovalimab in Pediatric Patients With Atypical Hemolytic Uremic Syndrome (aHUS)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-11-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05075824",
+       "briefTitle": "A Study Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Crovalimab as Adjunct Treatment in Prevention of Vaso-Occlusive Episodes (VOE) in Sickle Cell Disease (SCD)",
+       "officialTitle": "A Randomized Double-Blind Phase IIA Study Evaluating the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Crovalimab as Adjunct Treatment in Prevention of Vaso-Occlusive Episodes (VOE) in Sickle Cell Disease (SCD)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-03-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Sickle Cell Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000755",
+         "term": "Anemia, Sickle Cell"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04912869",
+       "briefTitle": "A Study Evaluating the Safety, Pharmacokinetics, Pharmacodynamics and Efficacy of Crovalimab for the Management of Acute Uncomplicated Vaso-Occlusive Episodes (VOE) in Participants With Sickle Cell Disease (SCD).",
+       "officialTitle": "A Phase IB Randomized, Placebo-Controlled Study Evaluating the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of Crovalimab for the Management of Acute Uncomplicated Vaso-Occlusive Episodes (VOE) in Patients With Sickle Cell Disease (SCD)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-03-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Sickle Cell Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000755",
+         "term": "Anemia, Sickle Cell"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05494619",
+       "briefTitle": "A Study to Evaluate the Efficacy, Safety, Pharmacokinetics, and Pharmacodynamics of Crovalimab in Participants With Guillain-Barré Syndrome (GBS)",
+       "officialTitle": "A Phase III Randomized, Double-Blind, Placebo-Controlled, Multi-Center Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Crovalimab in Patients With Guillain-Barré Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2022-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Guillain-Barré Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Intravenous immunoglobulin therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020275",
+         "term": "Guillain-Barre Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07172022",
+       "briefTitle": "A Study to Evaluate Crovalimab in People With Antiphospholipid Syndrome (APS)",
+       "officialTitle": "A Phase II, Randomized, Double-blind, Placebo-controlled, Multicenter Study Evaluating Efficacy, Safety, and Pharmacokinetics of Crovalimab in Patients With Antiphospholipid Syndrome (APS)"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2026-03-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Antiphospholipid Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Crovalimab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "VKA"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016736",
+         "term": "Antiphospholipid Syndrome"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 10,
+ "total_count": 10,
+ "truncated": false
+}

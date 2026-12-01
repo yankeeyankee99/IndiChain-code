@@ -1,0 +1,809 @@
+{
+ "intervention": "CEMDISIRAN",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CEMDISIRAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=CEMDISIRAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03303313",
+       "briefTitle": "A Study of an Investigational Drug, Cemdisiran (ALN-CC5), in Patients With Atypical Hemolytic Uremic Syndrome",
+       "officialTitle": "A Phase 2, Open Label, Multicenter Study of ALN-CC5 Administered Subcutaneously in Adult Patients With Atypical Hemolytic Uremic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2017-09-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        },
+        {
+         "id": "D006461",
+         "term": "Hemolysis"
+        },
+        {
+         "id": "D013921",
+         "term": "Thrombocytopenia"
+        },
+        {
+         "id": "D051437",
+         "term": "Renal Insufficiency"
+        },
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03841448",
+       "briefTitle": "A Study of Cemdisiran in Adults With Immunoglobulin A Nephropathy (IgAN)",
+       "officialTitle": "A Phase 2, Randomized, Double-blind, Placebo-controlled Study of Cemdisiran in Adult Patients With IgA Nephropathy"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-09-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "IgA Nephropathy (IgAN)",
+        "Berger Disease",
+        "Glomerulonephritis, IgA"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005922",
+         "term": "Glomerulonephritis, IGA"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04601844",
+       "briefTitle": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Pozelimab in Combination With Cemdisiran in Healthy Adult Volunteers",
+       "officialTitle": "An Open-Label, Ascending Dose Study of the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Single Doses of Subcutaneously Administered Human Monoclonal Antibody Pozelimab in Combination With Single Doses of Subcutaneously Administered siRNA Cemdisiran in Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-11-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03999840",
+       "briefTitle": "Eculizumab to Cemdisiran Switch in aHUS",
+       "officialTitle": "A Phase II, Randomized, Double-blind, Placebo-controlled Trial to Evaluate the Safety and Efficacy of Cemdisiran (ALN-CC5) Following Withdrawal of Chronic Eculizumab Therapy in Patients With Atypical HUS at High Risk of Recurrence"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2021-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atypical Hemolytic Uremic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "cemdisiran"
+        },
+        {
+         "name": "Placebos"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D065766",
+         "term": "Atypical Hemolytic Uremic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04888507",
+       "briefTitle": "Pozelimab and Cemdisiran Combination Therapy in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria Who Switch From Eculizumab Therapy",
+       "officialTitle": "A Single Arm, Open-Label Study to Assess the Safety, Efficacy, and Pharmacodynamic Effects of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Switch From Eculizumab Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-07-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04811716",
+       "briefTitle": "Pozelimab and Cemdisiran Combination Treatment in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria Who Have Received Pozelimab Monotherapy",
+       "officialTitle": "A Randomized, Open-label, Two-arm Study to Evaluate the Safety, Efficacy, and Pharmacodynamic Effects of Pozelimab and Cemdisiran Combination Treatment in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Have Received Pozelimab Monotherapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04940364",
+       "briefTitle": "A Study to Examine the Safety, Tolerability and Biological Effects of Single Doses of Subcutaneously and Intravenously Administered Pozelimab as Monotherapy and in Combination With Single Doses of Subcutaneously Administered Cemdisiran in Adult Japanese Healthy Volunteers",
+       "officialTitle": "An Open-Label Parallel-Dose Study of the Pharmacokinetics, Pharmacodynamics, Safety, and Tolerability of Single Doses of Subcutaneously and Intravenously Administered Pozelimab as Monotherapy and in Combination With Single Doses of Subcutaneously Administered Cemdisiran in Japanese Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-08-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05070858",
+       "briefTitle": "A Study to Test How Safe Pozelimab and Cemdisiran Combination Therapy and Cemdisiran Alone Are and How Well They Work in Adult Patients With Generalized Myasthenia Gravis",
+       "officialTitle": "Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy and Cemdisiran Monotherapy in Patients With Symptomatic Generalized Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-12-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab + Cemdisiran"
+        },
+        {
+         "name": "Cemdisiran"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Pozelimab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05133531",
+       "briefTitle": "A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Who Have Not Recently Received or Have Not Received Complement Inhibitor Treatment",
+       "officialTitle": "A Randomized, Open-Label, C5 Inhibitor-Controlled Study to Evaluate the Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Are Complement Inhibitor Treatment-Naive or Have Not Recently Received Complement Inhibitor Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ravulizumab"
+        },
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        },
+        {
+         "name": "Eculizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05131204",
+       "briefTitle": "Efficacy and Safety of the Combination of Pozelimab and Cemdisiran Versus Continued Eculizumab or Ravulizumab Treatment in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "A Randomized, Open-Label, Eculizumab and Ravulizumab Controlled Study to Evaluate the Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria Who Are Currently Treated With Eculizumab or Ravulizumab"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-10-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Cemdisiran"
+        },
+        {
+         "name": "Eculizumab"
+        },
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Ravulizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05744921",
+       "briefTitle": "A Study in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) to Evaluate How Safe Long-term Treatment With Pozelimab + Cemdisiran Combination Therapy is and How Well it Works",
+       "officialTitle": "An Open-Label Extension Study to Evaluate the Long-Term Safety, Tolerability, and Efficacy of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06479863",
+       "briefTitle": "Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Sporadic Inclusion Body Myositis",
+       "officialTitle": "Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Sporadic Inclusion Body Myositis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-08-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Sporadic Inclusion Body Myositis (sIBM)",
+        "Idiopathic Inflammatory Myopathies"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab/Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D018979",
+         "term": "Myositis, Inclusion Body"
+        },
+        {
+         "id": "D009220",
+         "term": "Myositis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06541704",
+       "briefTitle": "A Study Investigating Subcutaneously Administered Pozelimab in Combination With Cemdisiran or Cemdisiran Alone in Adult Participants With Geographic Atrophy",
+       "officialTitle": "A Multicenter, Randomized, Double-Masked, Placebo-Controlled Phase 3 Study of the Efficacy, Safety, and Tolerability of Subcutaneously Administered Pozelimab in Combination With Cemdisiran or Cemdisiran Alone in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-10-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Age-related Macular Degeneration (AMD)",
+        "Geographic Atrophy (GA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        },
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07154745",
+       "briefTitle": "A Study to Evaluate How Pozelimab + Cemdisiran Combination Therapy Works in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Whose Current Treatment is Not Working Efficiently",
+       "officialTitle": "A Single Arm Study to Evaluate the Efficacy and Safety of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria With Inadequate Control of Intravascular Hemolysis on Currently Available C5 Inhibitor Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06028594",
+       "briefTitle": "Compassionate Use of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "An Expanded Access Program of Pozelimab and Cemdisiran Combination Therapy in Patients With Paroxysmal Nocturnal Hemoglobinuria"
+      },
+      "statusModule": {
+       "overallStatus": "NO_LONGER_AVAILABLE"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pozelimab"
+        },
+        {
+         "name": "Cemdisiran"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 15,
+ "total_count": 15,
+ "truncated": false
+}

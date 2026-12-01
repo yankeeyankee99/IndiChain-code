@@ -1,0 +1,3676 @@
+{
+ "intervention": "TEZEPELUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TEZEPELUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=TEZEPELUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00757042",
+       "briefTitle": "Safety Study of Tezepelumab (AMG 157) in Healthy Adults and Adults With Atopic Dermatitis",
+       "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Ascending Single Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AMG 157 in Healthy Subjects and Subjects With Moderate to Severe Atopic Dermatitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-09-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atopic Dermatitis",
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00972179",
+       "briefTitle": "Safety Study of Tezepelumab (AMG 157) in Healthy Adults",
+       "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Ascending Multiple Dose Study to Evaluate the Safety, Tolerability and Pharmacokinetics of AMG 157 in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2009-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01405963",
+       "briefTitle": "Double-blind, Multiple Dose Study of Tezepelumab (AMG 157) in Adults With Mild Atopic Asthma",
+       "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Parallel Design, Multiple-Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of AMG 157 in Subjects With Mild Atopic Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-10-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01913028",
+       "briefTitle": "A Phase 1 Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Immunogenicity of MEDI9929 After Single Administration in Healthy Male Japanese Subjects",
+       "officialTitle": "A Phase 1, Single Centre, Single-blind, Randomized, Placebo-controlled Parallel-group Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Immunogenicity of MEDI9929 After Administration of Single Ascending Doses in Healthy Male Japanese Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MEDI9929"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02054130",
+       "briefTitle": "Study to Evaluate the Efficacy and Safety of MEDI9929 (AMG 157) in Adult Subjects With Inadequately Controlled, Severe Asthma",
+       "officialTitle": "A Phase 2 Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of MEDI9929 in Adult Subjects With Inadequately Controlled, Severe Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-12-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "MEDI9929 70 mg"
+        },
+        {
+         "name": "MEDI9929 210 mg"
+        },
+        {
+         "name": "MEDI9929 280 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02237196",
+       "briefTitle": "Anti-TSLP (AMG 157) Plus Antigen-Specific Immunotherapy for Induction of Tolerance in Individuals With Cat Allergy",
+       "officialTitle": "Anti-TSLP (AMG 157) Plus Antigen-Specific Immunotherapy for Induction of Tolerance in Individuals With Cat Allergy (ITN057AD)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-03-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cat Allergy",
+        "Cat Hypersensitivity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AMG 157"
+        },
+        {
+         "name": "Cat Immunotherapy"
+        },
+        {
+         "name": "Cat Immunotherapy Placebo"
+        },
+        {
+         "name": "AMG 157 Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02525094",
+       "briefTitle": "Phase 2a Study to Evaluate the Efficacy and Safety of MEDI9929 in Adults With Atopic Dermatitis",
+       "officialTitle": "A Phase 2a, Randomized, Double-blinded, Placebo-controlled Study to Evaluate the Efficacy and Safety of MEDI9929 in Adult Subjects With Moderate-to-Severe Atopic Dermatitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-08-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MEDI9929"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D004485",
+         "term": "Eczema"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02512900",
+       "briefTitle": "A Study to Evaluate the Pharmacokinetics of MEDI9929 (AMG 157) in Adolescents With Mild to Moderate Asthma",
+       "officialTitle": "A Phase 1, Open-label Study to Evaluate the Pharmacokinetics of MEDI9929 (AMG 157) in Adolescents With Mild to Moderate Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MEDI9929, 140 mg"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02698501",
+       "briefTitle": "Effects of Anti-TSLP in Patients With Asthma",
+       "officialTitle": "Effects of Anti-TSLP on Airway Hyperresponsiveness and Mast Cell Phenotype in Asthma - A Randomized Double-blind, Placebo-controlled Trial of MEDI9929"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "MEDI9929"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D012130",
+         "term": "Respiratory Hypersensitivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03347279",
+       "briefTitle": "Study to Evaluate Tezepelumab in Adults & Adolescents With Severe Uncontrolled Asthma",
+       "officialTitle": "A Multicentre, Randomized, Double-Blind, Placebo Controlled, Parallel Group, Phase 3 Study to Evaluate the Efficacy and Safety of Tezepelumab in Adults and Adolescents With Severe Uncontrolled Asthma (NAVIGATOR)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-11-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Experimental: Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03406078",
+       "briefTitle": "Study to Evaluate the Efficacy and Safety of Tezepelumab in Reducing Oral Corticosteroid Use in Adults With Oral Corticosteroid Dependent Asthma",
+       "officialTitle": "A Multicentre, Randomized, Double-Blind, Placebo Controlled, Phase 3 Study to Evaluate the Efficacy and Safety of Tezepelumab in Reducing Oral Corticosteroid Use in Adults With Oral Corticosteroid Dependent Asthma (SOURCE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-03-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03688074",
+       "briefTitle": "Study to Evaluate Tezepelumab on Airway Inflammation in Adults With Uncontrolled Asthma (CASCADE)",
+       "officialTitle": "A Phase 2, Randomized, Double-blind, Parallel Group, Placebo Controlled Study to Evaluate the Effect of Tezepelumab on Airway Inflammation in Adults With Inadequately Controlled Asthma on Inhaled Corticosteroids and at Least One Additional Asthma Controller (CASCADE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-11-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma",
+        "Bronchial Diseases",
+        "Respiratory Tract Diseases",
+        "Lung Diseases, Obstructive",
+        "Lung Diseases",
+        "Respiratory Hypersensitivity",
+        "Hypersensitivity, Immediate",
+        "Hypersensitivity",
+        "Immune System Diseases"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D001982",
+         "term": "Bronchial Diseases"
+        },
+        {
+         "id": "D012140",
+         "term": "Respiratory Tract Diseases"
+        },
+        {
+         "id": "D008173",
+         "term": "Lung Diseases, Obstructive"
+        },
+        {
+         "id": "D008171",
+         "term": "Lung Diseases"
+        },
+        {
+         "id": "D012130",
+         "term": "Respiratory Hypersensitivity"
+        },
+        {
+         "id": "D006969",
+         "term": "Hypersensitivity, Immediate"
+        },
+        {
+         "id": "D006967",
+         "term": "Hypersensitivity"
+        },
+        {
+         "id": "D007154",
+         "term": "Immune System Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03706079",
+       "briefTitle": "Extension Study to Evaluate the Safety and Tolerability of Tezepelumab in Adults and Adolescents With Severe, Uncontrolled Asthma",
+       "officialTitle": "A Multicentre, Double-blind, Randomized, Placebo Controlled, Parallel Group, Phase 3, Safety Extension Study to Evaluate the Safety and Tolerability of Tezepelumab in Adults and Adolescents With Severe Uncontrolled Asthma (DESTINATION)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-01-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03809663",
+       "briefTitle": "A Dose Ranging Placebo-Controlled Double-Blind Study to Evaluate the Safety and Efficacy of Tezepelumab in Atopic Dermatitis",
+       "officialTitle": "A Dose-Ranging, Double-Blind, Placebo-Controlled Study to Evaluate the Safety and Efficacy of Tezepelumab Alone or Combined With Topical Corticosteroids in Moderate-to-Severe Atopic Dermatitis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-03-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D004485",
+         "term": "Eczema"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        },
+        {
+         "id": "D007249",
+         "term": "Inflammation"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03968978",
+       "briefTitle": "Tezepelumab Home Use Study",
+       "officialTitle": "A Multicenter, Randomized, Open-label, Parallel Group, Functionality, and Performance Study of an Accessorized Pre-filled Syringe and Autoinjector With Home-administered Subcutaneous Tezepelumab in Adolescent and Adult Subjects With Severe Asthma (PATH-HOME)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-05-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab (APFS)"
+        },
+        {
+         "name": "Tezepelumab (AI)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04048343",
+       "briefTitle": "Long-term Safety of Tezepelumab in Japanese Subjects With Inadequately Controlled Severe Asthma",
+       "officialTitle": "A 52-Week, Open-Label, Multicentre Study to Evaluate the Safety of Tezepelumab in Japanese Adults and Adolescents With Inadequately Controlled Severe Asthma (NOZOMI)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biological: Experimental: Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03927157",
+       "briefTitle": "Study to Evaluate Tezepelumab in Adults With Severe Uncontrolled Asthma",
+       "officialTitle": "A Regional, Multicentre, Randomized, Double-Blind, Placebo Controlled, Parallel Group, Phase 3 Study to Evaluate the Efficacy and Safety of Tezepelumab in Adults With Severe Uncontrolled Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-06-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Experimental: Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03989544",
+       "briefTitle": "A Study to Evaluate the Pharmacokinetics of Tezepelumab After Being Delivered by an Accessorized Pre Filled Syringe or Autoinjector Compared With Vial and Syringe in Healthy Adult Subjects",
+       "officialTitle": "An Open Label, Randomized, Parallel Group Study to Evaluate the Pharmacokinetics of Tezepelumab Administered Subcutaneously Via Accessorized Pre Filled Syringe (APFS) or Autoinjector (AI) Compared With Vial and Syringe in Healthy Adult Subjects (PATH-BRIDGE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-06-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04039113",
+       "briefTitle": "Tezepelumab COPD Exacerbation Study",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Parallel Group, Multicenter Phase 2a Study to Explore the Efficacy and Safety of Tezepelumab in Patients With Moderate to Very Severe Chronic Obstructive Pulmonary Disease (COPD) (COURSE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-07-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Obstructive Pulmonary Disease (COPD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D029424",
+         "term": "Pulmonary Disease, Chronic Obstructive"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04362410",
+       "briefTitle": "Tezepelumab Phase 1 PK Study in Healthy Chinese Subjects",
+       "officialTitle": "A Phase 1, Single Centre, Double-blind, Randomized, Placebo-controlled Parallel-group Study to Evaluate the Pharmacokinetics, Safety, Tolerability and Immunogenicity of Tezepelumab After Single-Dose Subcutaneous Administration in Healthy Chinese Subjects (DIRECTION-CK)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-05-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Subjects"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Experimental: Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04673630",
+       "briefTitle": "Study to Evaluate the Pharmacokinetics of Tezepelumab in Children With Asthma",
+       "officialTitle": "A Phase I, Open-label Study to Evaluate the Pharmacokinetics of Tezepelumab in Children ≥ 5 to 11 Years of Age With Mild, Moderate, or Severe Asthma (TRAILHEAD)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-02-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04833855",
+       "briefTitle": "Study to Evaluate Tezepelumab in Adults With Chronic Spontaneous Urticaria",
+       "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Multicenter, Dose-Ranging, Phase 2b Study to Evaluate Efficacy and Safety of Tezepelumab for the Treatment of Chronic Spontaneous Urticaria"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-04-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Spontaneous Urticaria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab Dose 1"
+        },
+        {
+         "name": "Tezepelumab Dose 2"
+        },
+        {
+         "name": "Omalizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000080223",
+         "term": "Chronic Urticaria"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04851964",
+       "briefTitle": "Efficacy and Safety of Tezepelumab in Participants With Severe Chronic Rhinosinusitis With Nasal Polyposis",
+       "officialTitle": "A Multicentre, Randomised, Double-Blind, Parallel-Group, Placebo-Controlled Phase 3 Efficacy and Safety Study of Tezepelumab in Participants With Severe Chronic Rhinosinusitis With Nasal Polyposis (WAYPOINT)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-04-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Experimental: Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Mometasone furoate or equivalent intranasal corticosteroid"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009298",
+         "term": "Nasal Polyps"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05062759",
+       "briefTitle": "Study to Assess the Effect of Tezepelumab on the Immune Response to Influenza Vaccination in Participants With Asthma",
+       "officialTitle": "A Multicenter, Randomized, Double-blind, Parallel Group, Placebo-controlled, Phase 3b Study to Evaluate the Potential Effect of Tezepelumab on the Humoral Immune Response to Seasonal Quadrivalent Influenza Vaccination in Adolescent and Young Adult Participants With Moderate to Severe Asthma (VECTOR)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-08-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05228041",
+       "briefTitle": "BIOlogics in Severe Nasal POlyposis SurvEy",
+       "officialTitle": "Real Life Assessment of Biologics Efficacy in Severe Chronic Rhinosinusitis With Nasal Polyps"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-02-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic treatments available in CRSwNP (dupilumab, mepolizumab and benralizumab according to their marketing approval)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009298",
+         "term": "Nasal Polyps"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05329194",
+       "briefTitle": "Effectiveness and Safety Study of Tezepelumab in Adults & Adolescent Participants With Severe Asthma in the United States",
+       "officialTitle": "A Multicenter, Single-arm, Open-label, Post-Authorization, Phase 4 Effectiveness and Safety Study of Tezepelumab in Adult and Adolescent Participants With Severe Asthma Including Several Under-Studied Populations in the United States (PASSAGE)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-04-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05274815",
+       "briefTitle": "Study to Evaluate Efficacy and Safety of Tezepelumab in Reducing Oral Corticosteroid Use in Adult Patients With Severe Asthma",
+       "officialTitle": "A Multicentre, Single-arm, Phase 3b Efficacy and Safety Study of Tezepelumab 210 mg Administered Subcutaneously to Reduce Oral Corticosteroid Use in Adult Participants With Severe Asthma on High-dose Inhaled Corticosteroid Plus Long-acting β2 Agonist and Long-term Oral Corticosteroid Therapy (WAYFINDER)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-05-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05398263",
+       "briefTitle": "Tezepelumab Efficacy and Safety in Reducing Oral Corticosteroid Use in Adults With Oral Corticosteroid Dependent Asthma",
+       "officialTitle": "A Randomised, Double-Blind, Parallel-Group, Placebo-Controlled 28-week Phase 3 Efficacy and Safety Study of Tezepelumab in Reducing Oral Corticosteroid Use in Adults With Oral Corticosteroid Dependent Asthma (SUNRISE)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-08-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05507242",
+       "briefTitle": "Effects of Blocking TSLP on Airway Inflammation and the Epithelial Immune-response to Exacerbation Triggers in Patients With COPD",
+       "officialTitle": "Effects of Blocking TSLP on Airway Inflammation and the Epithelial Immune-response to Exacerbation Triggers in Patients With COPD A Randomized Double-blind, Placebo-controlled Trial of Tezepelumab UPSTREAM-COPD"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2022-10-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "COPD",
+        "COPD Exacerbation",
+        "COPD Bronchitis",
+        "Airway Disease",
+        "Immune System Disorder"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D029424",
+         "term": "Pulmonary Disease, Chronic Obstructive"
+        },
+        {
+         "id": "D007154",
+         "term": "Immune System Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05280418",
+       "briefTitle": "Tezepelumab on Airway Structure and Function in Patients With Uncontrolled Moderate-to-severe Asthma",
+       "officialTitle": "A Two-arm, Placebo-controlled, Randomized Clinical Trial to Evaluate the Effect of Tezepelumab on Airway Structure and Function in Patients With Uncontrolled Moderate-to-severe Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-11-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05583227",
+       "briefTitle": "Efficacy and Safety of Tezepelumab in Patients With Eosinophilic Esophagitis",
+       "officialTitle": "A Randomized, Double-Blind, Parallel-Group, Placebo-Controlled Phase 3 Efficacy and Safety Study of Tezepelumab in Patients With Eosinophilic Esophagitis (CROSSING)."
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-11-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Eosinophilic Esophagitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057765",
+         "term": "Eosinophilic Esophagitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05677139",
+       "briefTitle": "A Study for Observing Severe Asthma in Patients Treated With Tezepelumab",
+       "officialTitle": "Asthma Control in Severe Asthma Patients Treated With Tezepelumab: A Prospective, Observational, Real-World Evidence Study (ASCENT)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-12-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "None (Observational Study)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05651841",
+       "briefTitle": "REVErsing Airway Remodelling With Tezepelumab",
+       "officialTitle": "REVErsing Airway Remodelling With Tezepelumab : a Protocol for a Double-blind Randomized Controlled Trial for Patients With Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-03-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Airway Remodelling, Asthmatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D056151",
+         "term": "Airway Remodeling"
+        },
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05740748",
+       "briefTitle": "Tezepelumab and Methacholine Airway Hyperresponsiveness in Participants With Mild Allergic Asthma",
+       "officialTitle": "A Phase 2 Multi-centre Randomized Double-blind Placebo-controlled Parallel Group Study to Examine the Effects of 24 Weeks Tezepelumab 210 mg sc q4wks on Methacholine Airway Hyperresponsiveness in Participants With Mild Allergic Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2023-04-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma, Allergic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D012130",
+         "term": "Respiratory Hypersensitivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05729711",
+       "briefTitle": "TEZSPIRE (Tezepelumab) Asthma Japan Post-Marketing Study (PMS)",
+       "officialTitle": "TEZSPIRE Subcutaneous Injection 210mg Specific Use-results Study (Long Term) in Patients With Bronchial Asthma."
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2023-04-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Bronchial Asthma (Only the Patients With Severe or Intractable Bronchial Asthma Which Could Not be Controlled With the Existing Therapy)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06023589",
+       "briefTitle": "A Study to Investigate the Efficacy and Safety of Tezepelumab Compared With Placebo in Children 5 to < 12 Years Old With Severe Asthma",
+       "officialTitle": "A Multicentre, Randomised, Double-Blind, Parallel-Group Placebo-Controlled, Phase 3, Efficacy and Safety Study of Tezepelumab in 5 to < 12 Year Old Children With Severe Uncontrolled Asthma (HORIZON)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-08-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05922891",
+       "briefTitle": "Tezepelumab PRO Study",
+       "officialTitle": "Effectiveness of Tezepelumab on Asthma Control and Cough: A Prospective, Multi-center, Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-09-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06456450",
+       "briefTitle": "Taiwan Severe Asthma Biologic Registry",
+       "officialTitle": "Taiwan Severe Asthma Biologic Registry"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-11-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pulmonary Disease",
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biological Treatment for severe asthma patients"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008171",
+         "term": "Lung Diseases"
+        },
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06189742",
+       "briefTitle": "Tezepelumab in Allergic Rhinitis and Asthma Study (TEZARS)",
+       "officialTitle": "Tezepelumab in the Treatment of Co-morbid Allergic Rhinitis and Allergic Asthma Study (TEZARS) - An Open-Label Exploratory Mechanistic Pilot Study to Evaluate Tezepelumab Efficacy in Asthma and Allergic Rhinitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-01-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma With Allergic Rhinitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006967",
+         "term": "Hypersensitivity"
+        },
+        {
+         "id": "D065631",
+         "term": "Rhinitis, Allergic"
+        },
+        {
+         "id": "D006255",
+         "term": "Rhinitis, Allergic, Seasonal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06455462",
+       "briefTitle": "Patient Characteristics, Treatment Patterns and Outcomes of Patients With Severe Asthma Treated With Tezepelumab in the Real World; a Retrospective, Observational Medical Chart Review Conducted in UK Severe Asthma Centres",
+       "officialTitle": "Patient Characteristics, Treatment Patterns and Outcomes of Patients With Severe Asthma Treated With Tezepelumab in the Real World; a Retrospective, Observational Medical Chart Review Conducted in UK Severe Asthma Centres"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-04-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07786870",
+       "briefTitle": "Expression of TSLP Isoforms in Asthma",
+       "officialTitle": "TSLP and Its Isoforms (Short and Long Form TSLP) in Different Asthma Phenotypes"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-04-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma Atopic",
+        "Asthma Severe Persistent Uncontrolled"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "No Intervention: Observational Cohort"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06230354",
+       "briefTitle": "Explore the Efficacy and Mechanism of Action of Tezepelumab in Eosinophilic Granulomatosis With Polyangiitis",
+       "officialTitle": "A RAndomised Placebo Controlled Trial - to Explore the Efficacy and Mechanism of Action of Tezepelumab in Eosinophilic Granulomatosis With Polyangiitis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-05-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "EGPA - Eosinophilic Granulomatosis With Polyangiitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015267",
+         "term": "Churg-Strauss Syndrome"
+        },
+        {
+         "id": "D014657",
+         "term": "Vasculitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06438913",
+       "briefTitle": "Tezepelumab Treatment in Korean Severe Asthma Patients",
+       "officialTitle": "The Improvement of Cough Outcomes After Tezepelumab Treatment in Korean Severe Asthma Patients With Airway Hyperresponsiveness"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-06-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06487065",
+       "briefTitle": "Observational Retrospective Study To Characterize and Assess Clinical Outcomes of Patients Receiving Tezepelumab in the Framework Of Use in Special Situations Prior to Commercialisation in Spain",
+       "officialTitle": "Observational Retrospective Study To Characterize and Assess Clinical Outcomes of Patients Receiving Tezepelumab in the Framework Of Use in Special Situations Prior to Commercialisation in Spain"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-06-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06566885",
+       "briefTitle": "Real-world Study Assessing Efficacy of TezepeLumaB in Patients With Severe Asthma Regardless of Phenotype in Russia",
+       "officialTitle": "Multicentre, Single Arm, Non-interventional, Observational, Prospective Study to Assess Demographic Characteristics, Burden of Disease and Short-term Patient Reported Outcomes on Symptom Relief in Severe Asthma Patients Aged Older Than 12 Qualifying for Treatment With Tezepelumab in Russia"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-09-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06473779",
+       "briefTitle": "Open-label Study to Assess Reduction of Background Asthma Medication While Sustaining Asthma Control and Clinical Remission With Tezepelumab in Patients 12-80yrs With Severe Asthma.",
+       "officialTitle": "A Multicentre, Randomised, Open-Label, Parallel-Group, Phase IIIb Study to Assess the Potential for Tezepelumab-treated Patients With Severe Asthma to Reduce Background Therapy While Sustaining Asthma Control and Clinical Remission"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-09-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Budesonide/formoterol"
+        },
+        {
+         "name": "Albuterol/budesonide (AIRSUPRA®)"
+        },
+        {
+         "name": "Mannitol"
+        },
+        {
+         "name": "Salbutamol"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06706817",
+       "briefTitle": "A Study to Investigate Changes in Symptoms in Adult Participants With Chronic Rhinosinusitis With Nasal Polyposis Initiating Treatment With Tezepelumab",
+       "officialTitle": "A Multicentre, Single-Arm, Phase 3b Study to Assess Changes in Symptoms in Adult Participants With Chronic Rhinosinusitis With Nasal Polyposis Initiating Treatment With Tezepelumab (ESSENCE)"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-12-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000096825",
+         "term": "Rhinosinusitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06666504",
+       "briefTitle": "The Inflammatory Profile of Exacerbations in Patients With Severe Asthma Receiving Tezepelumab: The TezEx Study",
+       "officialTitle": "The Inflammatory Profile of Exacerbations in Patients With Severe Asthma Receiving Tezepelumab (the TezEx Study): a Retrospective and Prospective Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-12-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Prospective Data Analysis"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D010335",
+         "term": "Pathologic Processes"
+        },
+        {
+         "id": "D007249",
+         "term": "Inflammation"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06724575",
+       "briefTitle": "EVOLVE Study: The Real-life Clinical Practice With Tezepelumab in Greece",
+       "officialTitle": "The EVOLVE Study: A Prospective, Observational Study to Evaluate Patient-centered Outcomes Over 2 Years of Treatment With Tezepelumab in Real-life Clinical Practice in Greece"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2024-12-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06740045",
+       "briefTitle": "Opening the \"Black Box\" on Tezepelumab's Effect on Chronic Rhinosinusitis With Severe Asthma",
+       "officialTitle": "Opening the \"Black Box\" on Tezepelumab's Effect on Chronic Rhinosinusitis With Severe Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma",
+        "Chronic Rhinosinusitis With Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06883305",
+       "briefTitle": "A Study to Investigate the Efficacy and Safety of Tezepelumab in Adult Participants With Moderate to Very Severe COPD (D5241C00006)",
+       "officialTitle": "A Randomised, Double-blind, Placebo-controlled, Parallel Group, Multicentre, Phase III Study to Evaluate the Efficacy and Safety of Tezepelumab in Adult Participants With Moderate to Very Severe Chronic Obstructive Pulmonary Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Obstructive Pulmonary Disease (COPD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D029424",
+         "term": "Pulmonary Disease, Chronic Obstructive"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06878261",
+       "briefTitle": "A Study to Investigate the Efficacy and Safety of Tezepelumab in Adult Participants With Moderate to Very Severe COPD (D5241C00007)",
+       "officialTitle": "A Randomised, Double-blind, Placebo-controlled, Parallel Group, Multicentre, Phase III Study to Evaluate the Efficacy and Safety of Tezepelumab in Adult Participants With Moderate to Very Severe Chronic Obstructive Pulmonary Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Obstructive Pulmonary Disease (COPD)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D029424",
+         "term": "Pulmonary Disease, Chronic Obstructive"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06617754",
+       "briefTitle": "International Severe CRSwNP Registry 2024-2028",
+       "officialTitle": "InternatioNal seVerE CRSwNP Registry (INVENT) 2024-2028"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps (CRSwNP)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic drugs"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07013760",
+       "briefTitle": "Characterize and Assess Clinical Outcomes of Patients Receiving Tezepelumab After Marketing Approval in Spain",
+       "officialTitle": "Observational Retrospective Study to Characterize and Assess Clinical Outcomes of Patients Receiving Tezepelumab After Marketing Approval in Spain"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2025-06-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06948396",
+       "briefTitle": "Observational Study on the Clinical Profile of Patients With Uncontrolled Severe Asthma Treated With Tezepelumab in Italy",
+       "officialTitle": "IdentiFy attRibutes Of uNcontrolled Severe asThma Patients trEateD With Tezepelumab: Italian Clinical Practice Study With the New bioloGic targEting TSLP"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07013123",
+       "briefTitle": "Potency of HDM Sublingual AIT Tablets in Assuring the Persistency of Asthma Control in HDM Allergic Patients With Severe Asthma, Treated With Tezepelumab",
+       "officialTitle": "Potency of HDM Sublingual AIT Tablets in Assuring the Persistency of Asthma Control in HDM Allergic Patients With Severe Asthma, Treated With Tezepelumab"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma",
+        "Allergy to House Dust Mites"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Acarizax"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D000092542",
+         "term": "Dust Mite Allergy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06951867",
+       "briefTitle": "Tezspire Cardiac Events PASS",
+       "officialTitle": "An Observational Multi-Country Post-Authorisation Safety Study to Evaluate the Risk of Serious Adverse Cardiovascular Events in Adolescent and Adult Patients With Severe Asthma Taking Tezepelumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cardiovascular Events",
+        "MACE"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003324",
+         "term": "Coronary Artery Disease"
+        },
+        {
+         "id": "D006333",
+         "term": "Heart Failure"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07046117",
+       "briefTitle": "Effect of Tezepelumab on Barrier Function in Severe Asthmatic Patients With and Without Comorbid Chronic Rhinosinusitis With Nasal Polyps",
+       "officialTitle": "Effect of Tezepelumab on Barrier Function in Severe Asthmatic Patients With and Without Comorbid Chronic Rhinosinusitis With Nasal Polyps - an Exploratory Study"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma Bronchiale",
+        "Chronic Rhinosinusitis With Nasal Polyps (CRSwNP)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07327697",
+       "briefTitle": "A Comparative Phase 1 Study to Evaluate the Pharmacokinetic and Safety of QL2302 vs. Tezspire® in Healthy Subjects",
+       "officialTitle": "A Randomized, Double-blinded, Parallel, Positive-controlled Study to Compare the Pharmacokinetic, Safety and Immunogenicity of Single-dose QL2302 vs. Tezspire ® in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Participants"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "QL2302"
+        },
+        {
+         "name": "Tezspire"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07399665",
+       "briefTitle": "ReAl-woRld Evaluation of tEzepelumab for Chronic rhinoSinusitis With Nasal Polyps in Russia",
+       "officialTitle": "Open-label Single-arm, Non-interventional, Multi-centre Study for Evaluation of Clinical and Patient Reported Outcomes in Adult Patients With CRSwNP on Tezepelumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps (CRSwNP)",
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07302516",
+       "briefTitle": "Compare the Efficacy and Safety of QL2302 Versus Tezspire® in Severe Asthma",
+       "officialTitle": "A Multi-center, Randomised, Double Blind, Active Controlled Phase III Trial to Compare the Efficacy and Safety of QL2302 With Tezspire® in Adults With Uncontrolled Severe Asthma"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "tezepelumab (Arm1&Arm2)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07363642",
+       "briefTitle": "Phase 3b Study in Patients With Severe Asthma Treated With Tezepelumab",
+       "officialTitle": "TAPER: A Prospective, Interventional, Multicentre, Single-Arm, Phase 3b Study to Evaluate the Step-Down of Maintenance Therapy in Patients With Severe Asthma Treated With Tezepelumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07520162",
+       "briefTitle": "A Study to Investigate NPS and Symptoms in Chinese Adult Participants With CRSwNP Initiating Treatment With Tezepelumab",
+       "officialTitle": "BIFANG: A Multicentre, Single-Arm, Phase 3b Study to Assess Nasal Polyps Score and Symptoms in Chinese Adult Participants With Chronic Rhinosinusitis With Nasal Polyposis Initiating Treatment With Tezepelumab"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07713498",
+       "briefTitle": "Tapering of Inhaled Corticosteroids in Tezepelumab-treated Asthma patieNts: Impact on Clinical Outcomes",
+       "officialTitle": "TITANIC - Tapering of Inhaled Corticosteroids in Tezepelumab-treated Asthma patieNts: Impact on Clinical Outcomes"
+      },
+      "statusModule": {
+       "overallStatus": "ENROLLING_BY_INVITATION",
+       "startDateStruct": {
+        "date": "2026-05-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tapering of inhaled corticosteroid (ICS) treatment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06705764",
+       "briefTitle": "Tezepelumab in the Treatment of Emergency Room Asthma in Adults (TERAA)",
+       "officialTitle": "Tezepelumab in the Treatment of Emergency Room Asthma in Adults (TERAA): A Phase 4 Double-Blinded, Parallel-Group, Randomized Control Trial With an Open Label Extension"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07633158",
+       "briefTitle": "Prospective, Non-interventional Single-arm Study With Tezepelumab to Investigate the Change in Clinical and Patient-reported Outcomes in Patients With CRSwNP in Real-world (PETRICHOR)",
+       "officialTitle": "Prospective, Non-interventional Single-arm Study With Tezepelumab to Investigate the Change in Clinical and Patient-reported Outcomes in Patients With CRSwNP in Real-world (PETRICHOR)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps (CRSwNP)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07771855",
+       "briefTitle": "Efficacy of an Anti-TSLP Monoclonal Antibody in the Management of Chronic Bronchial Disease Induced by Bronchiolitis Obliterans Syndrome in Allogeneic Hematopoietic Stem Cells Transplantation Recipients",
+       "officialTitle": "Efficacy of an Anti-TSLP Monoclonal Antibody in the Management of Chronic Bronchial Disease Induced by Bronchiolitis Obliterans Syndrome in Allogeneic Hematopoietic Stem Cells Transplantation Recipients"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Bronchiolitis Obliterans Syndrome (BOS)",
+        "HSCT",
+        "Bronchial Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000092122",
+         "term": "Bronchiolitis Obliterans Syndrome"
+        },
+        {
+         "id": "D001982",
+         "term": "Bronchial Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07015996",
+       "briefTitle": "Efficacy of Tezepelumab in Peanut Oral Immunotherapy",
+       "officialTitle": "Efficacy of Tezepelumab in Peanut Oral Immunotherapy: a Double-Blind, Randomized, Placebo-Controlled Trial"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Peanut Allergy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        },
+        {
+         "name": "Peanut Oral Immunotherapy (OIT)"
+        },
+        {
+         "name": "Placebo for Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D021183",
+         "term": "Peanut Hypersensitivity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07823842",
+       "briefTitle": "T2AIR: Real-World Efficacy and Safety of Biologics Targeting Type 2 Inflammation in Asthma and COPD",
+       "officialTitle": "Real-World Efficacy and Safety of Biologics Targeting Type 2 Inflammation Across the Spectrum of Chronic Airway Diseases - A Prospective Observational Study in Asthma and COPD"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Asthma",
+        "COPD (Chronic Obstructive Pulmonary Disease)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologics targeting Type 2 inflammation"
+        },
+        {
+         "name": "Patients with asthma and copd who received standard of care"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        },
+        {
+         "id": "D029424",
+         "term": "Pulmonary Disease, Chronic Obstructive"
+        },
+        {
+         "id": "D001987",
+         "term": "Bronchiectasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07735494",
+       "briefTitle": "Physical Activity Promotion and Clinical Remission in Severe Asthma",
+       "officialTitle": "Impact of Physical Activity Promotion on Clinical Remission in Adults With Severe Asthma Receiving Tezepelumab: A Multicentre, Open Label, Randomised Controlled Trial"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-07-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Physical activity promotion"
+        },
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07757841",
+       "briefTitle": "Real-World Effectiveness of Tezepelumab in Allergic Bronchopulmonary Aspergillosis",
+       "officialTitle": "Effectiveness and Safety of Tezepelumab in Allergic Bronchopulmonary Aspergillosis (ABPA): a Prospective Study of Real-world Experience"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Allergic Bronchopulmonary Aspergillosis",
+        "Severe Asthma",
+        "ABPA"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001229",
+         "term": "Aspergillosis, Allergic Bronchopulmonary"
+        },
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06998095",
+       "briefTitle": "Tezepelumab (Tezspire) Regulatory Postmarketing Surveillance in Korea",
+       "officialTitle": "Tezepelumab (Tezspire) Regulatory Postmarketing Surveillance in Korea"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Asthma",
+        "Chronic Rhinosinusitis With Nasal Polyps(CRSwNP)"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001249",
+         "term": "Asthma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07790198",
+       "briefTitle": "Tezepelumab CRSwNP Real World Study (CREW Study)",
+       "officialTitle": "Tezepelumab CRSwNP Real World Study (CREW Study): Non-interventional Prospective, Observational Study in Patients With CRSwNP Treated by Tezepelumab, Evaluating Patient-reported Outcomes in Japan Real World Practice."
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tezepelumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 73,
+ "total_count": 73,
+ "truncated": false
+}

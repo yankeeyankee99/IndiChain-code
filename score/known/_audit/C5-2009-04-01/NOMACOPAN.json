@@ -1,0 +1,276 @@
+{
+ "intervention": "NOMACOPAN",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=NOMACOPAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=NOMACOPAN&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02591862",
+       "briefTitle": "Coversin in Paroxysmal Nocturnal Haemoglobinuria (PNH)",
+       "officialTitle": "Coversin in Paroxysmal Nocturnal Haemoglobinuria (PNH) in Patients With Resistance to Eculizumab Due to Complement C5 Polymorphisms"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Haemoglobinuria (PNH)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Coversin"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03829449",
+       "briefTitle": "rVA576 (Coversin) Long Term Safety and Efficacy Surveillance Study",
+       "officialTitle": "CONSERVE: rVA576 (Coversin) Long Term Safety and Efficacy Surveillance Study"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2017-03-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "rVA576"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04037891",
+       "briefTitle": "Topical rVA576 for Treatment of Atopic Keratoconjunctivitis",
+       "officialTitle": "Topical rVA576 for Treatment of Atopic Keratoconjunctivitis: a Randomised Placebo-controlled Double Masked Parallel Trial (TRACKER)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-03-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Keratoconjunctivitis, Atopic",
+        "Keratoconjunctivitis, Vernal",
+        "Conjunctivitis, Allergic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "rVA576"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "rVA576"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D007637",
+         "term": "Keratoconjunctivitis"
+        },
+        {
+         "id": "D003233",
+         "term": "Conjunctivitis, Allergic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04784455",
+       "briefTitle": "Nomacopan (rVA576) in Transplant Associated Thrombotic Microangiopathy",
+       "officialTitle": "Multicentre Study of Nomacopan (rVA576) in Paediatric Haematopoietic Stem-Cell Transplant Associated Thrombotic Microangiopathy"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-02-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Thrombotic Microangiopathies"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "nomacopan (rVA576)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057049",
+         "term": "Thrombotic Microangiopathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05061771",
+       "briefTitle": "Nomacopan Therapy in Adult Patients With Bullous Pemphigoid Receiving Adjunct Oral Corticosteroid Therapy (ARREST-BP)",
+       "officialTitle": "A Randomized, Part A Partial Blinded and Part B Double Blinded, Placebo-controlled 24-week Clinical Study to Evaluate the Efficacy and Safety of Nomacopan Therapy in Adult Patients With Bullous Pemphigoid Receiving Adjunct Oral Corticosteroid Therapy (ARREST-BP)"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2022-05-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Bullous Pemphigoid"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "nomacopan (rVA576)"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D010391",
+         "term": "Pemphigoid, Bullous"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 5,
+ "total_count": 5,
+ "truncated": false
+}

@@ -1,0 +1,455 @@
+{
+ "intervention": "VUNAKIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VUNAKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=VUNAKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06770088",
+       "briefTitle": "Vunakizumab in Adults with Spondyloarthritis",
+       "officialTitle": "A Prospective, Single-arm, Multicenter Study to Explore the Efficacy and Safety of Vunakizumab in Adults with Active Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-01-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spondyloarthritis (SpA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "vnacicizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06766552",
+       "briefTitle": "A Registry Study Assessing PRO, Dosing Patterns, and Safety of Vunakizumab in Patients With General Rheumatic Diseases.",
+       "officialTitle": "A Multicenter Registry Study Assessing Patient Reported Outcome, Dosing Patterns, and Safety of Vunakizumab in Patients With General Rheumatic Diseases."
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-01-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ankylosing Spondylitis (AS)",
+        "Psoriatic Arthritis (PsA)",
+        "Nr-axSpA",
+        "Polymyalgia Rheumatica (PMR)",
+        "Takayasu Arteritis (TAK)",
+        "Giant Cell Arteritis (GCA)",
+        "Behcet&#39;s Disease",
+        "Enthesitis-related Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D000089202",
+         "term": "Non-Radiographic Axial Spondyloarthritis"
+        },
+        {
+         "id": "D011111",
+         "term": "Polymyalgia Rheumatica"
+        },
+        {
+         "id": "D013625",
+         "term": "Takayasu Arteritis"
+        },
+        {
+         "id": "D013700",
+         "term": "Giant Cell Arteritis"
+        },
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06779097",
+       "briefTitle": "Phase IV Study: Vunakizumab Efficacy and Safety in Moderate-to-severe Plaque Psoriasis",
+       "officialTitle": "A Prospective, Single-arm, Multicenter, Phase IV Study to Evaluate the Efficacy and Safety of Vunakizumab in Adults With Moderate-to-severe Plaque Psoriasis Who Have Converted From Other Biologics"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vunakizumab (IL-17A inhibitor)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06696417",
+       "briefTitle": "Phase IV Study: Vunakizumab Efficacy and Safety in Moderate-to-severe Plaque Psoriasis",
+       "officialTitle": "A Prospective, Single-arm, Multicenter, Phase IV Study to Evaluate the Efficacy and Safety of Vunakizumab in Adults With Moderate-to-severe Plaque Psoriasis Who Have Not Previously Received Biologics"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Drug group：vunakizumab (IL-17A inhibitor)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06794671",
+       "briefTitle": "A Basket Trial of Vunakizumab in Inflammatory Skin Diseases",
+       "officialTitle": "A Multicenter, Large-sample Case Registry Study to Evaluate Patient-reported Outcome and Medication Patterns With Vunakizumab for Inflammatory Skin Diseases"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Inflammatory Skin Diseases",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06881290",
+       "briefTitle": "Vunakizumab for the Treatment of Mild to Moderate Systemic Lupus Erythematosus",
+       "officialTitle": "Pilot Study on the Treatment of Vunakizumab in Mild to Moderate Systemic Lupus Erythematosus"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-05-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lupus Erythematosus, Systemic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vunakizumab (IL-17A inhibitor)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008180",
+         "term": "Lupus Erythematosus, Systemic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07069270",
+       "briefTitle": "A Study on the First-line Treatment of Small Cell Lung Cancer With Adebrelimab and Vunakizumab and Chemotherapy",
+       "officialTitle": "A Prospective, Single-center, Single-arm Clinical Study of Adebrelimab in Combination With Vunakizumab and Chemotherapy as First-line Treatment for Extensious-stage Small Cell Lung Cancer"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Vunakizumab",
+        "Adebrelimab",
+        "Small Cell Lung Cancer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vunakizumab (IL-17A inhibitor)"
+        },
+        {
+         "name": "Adebrelimab"
+        },
+        {
+         "name": "Chemotherapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D055752",
+         "term": "Small Cell Lung Carcinoma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07373847",
+       "briefTitle": "Vunakizumab Combined With Recaticimab in Subjects With Moderate to Severe Plaque Psoriasis and Dyslipidemia",
+       "officialTitle": "A Single-center, Randomized, Placebo-controlled Trial Study to Compare Efficacy, Safety and Tolerability of Vunakizumab Combined With Recaticimab in Subjects With Moderate to Severe Plaque Psoriasis and Dyslipidemia"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-01-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "vunakizumab and recaticimab."
+        },
+        {
+         "name": "vunakizumab and placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07451665",
+       "briefTitle": "Efficacy and Safety of Vunakizumab and Ivarmacitinib in the Treatment of Active Takayasu's Arteritis",
+       "officialTitle": "A Prospective, Open-label, Controlled, Multiple Centers Clinical Study of the Efficacy and Safety for Vunakizumab and Ivarmacitinib in the Treatment of Active Takayasu's Arteritis (TAK): The VIVA-TAK Ttrial"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-04-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Takayasu Arteritis (TAK)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vanakizumab"
+        },
+        {
+         "name": "Ivarmacitinib"
+        },
+        {
+         "name": "Prednisone"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013625",
+         "term": "Takayasu Arteritis"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 9,
+ "total_count": 9,
+ "truncated": false
+}

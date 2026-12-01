@@ -1,0 +1,208 @@
+{
+ "intervention": "TIBULIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TIBULIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=TIBULIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04563195",
+       "briefTitle": "BAFF/IL-17 Bispecific Antibody Treatment in Subjects With Primary Sjogren's Syndrome",
+       "officialTitle": "BAFF/IL-17 Bispecific Antibody Treatment in Subjects With Primary Sjogren's Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2022-02-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Primary Sjogren's Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "tibulizumab (LY3090106)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06843239",
+       "briefTitle": "Tibulizumab Systemic Sclerosis Understanding and Response Evaluation (TibuSURE)",
+       "officialTitle": "A Phase 2, Multi-Center Study Consisting of a Randomized, Double-Blind, Placebo-Controlled Period, Followed by an Open-Label Extension Period, to Assess the Efficacy, Safety, and Tolerability of Tibulizumab in Adults With Systemic Sclerosis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Systemic Sclerosis (SSc)",
+        "Scleroderma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tibulizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012595",
+         "term": "Scleroderma, Systemic"
+        },
+        {
+         "id": "D045743",
+         "term": "Scleroderma, Diffuse"
+        },
+        {
+         "id": "D017563",
+         "term": "Lung Diseases, Interstitial"
+        },
+        {
+         "id": "D001327",
+         "term": "Autoimmune Diseases"
+        },
+        {
+         "id": "D007154",
+         "term": "Immune System Diseases"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06993610",
+       "briefTitle": "Tibulizumab Skin Healing and Inflammation Evaluation for Lasting Defense",
+       "officialTitle": "A Phase 2, Multi-Center Study Consisting of a Randomized, Placebo-Controlled Period, Followed by an Open-Label Extension Period to Assess the Efficacy, Safety, and Tolerability of Tibulizumab in Adults With Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-05-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa (HS)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tibulizumab Dose A"
+        },
+        {
+         "name": "Tibulizumab Dose B"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        },
+        {
+         "id": "D013543",
+         "term": "Sweat Gland Diseases"
+        },
+        {
+         "id": "D017192",
+         "term": "Skin Diseases, Bacterial"
+        },
+        {
+         "id": "D016575",
+         "term": "Hidradenitis"
+        },
+        {
+         "id": "D000152",
+         "term": "Acne Vulgaris"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 3,
+ "total_count": 3,
+ "truncated": false
+}

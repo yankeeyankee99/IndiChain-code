@@ -1,0 +1,4272 @@
+{
+ "intervention": "IXEKIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IXEKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=IXEKIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00508547",
+       "briefTitle": "Psoriasis Longitudinal Assessment and Registry",
+       "officialTitle": "A Multicenter, Open Registry of Patients With Plaque Psoriasis Who Are Candidates for Systemic Therapy Including Biologics"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2007-06-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01848028",
+       "briefTitle": "PsoBest - The German Psoriasis Registry",
+       "officialTitle": "Long-Term Benefits and Safety of Systemic Psoriasis Therapy: German Registry on the Treatment of Psoriasis With Biologics and Systemic Therapeutics"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2008-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic-arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00966875",
+       "briefTitle": "A Study in Patients With Rheumatoid Arthritis",
+       "officialTitle": "A Phase 2 Dose-Ranging Study of Multiple Subcutaneous Doses of LY2439821 (an Anti-IL-17 Antibody) in Patients With Active Rheumatoid Arthritis on Concomitant DMARD Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2009-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatoid Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY2439821"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01107457",
+       "briefTitle": "A Study in Participants With Moderate to Severe Psoriasis",
+       "officialTitle": "A Dose-Ranging And Efficacy Study of LY2439821 (An Anti-IL-17 Antibody) In Patients With Moderate-To-Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D008224",
+         "term": "Lymphoma, Follicular"
+        },
+        {
+         "id": "D058225",
+         "term": "Plaque, Amyloid"
+        },
+        {
+         "id": "D000092122",
+         "term": "Bronchiolitis Obliterans Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01253265",
+       "briefTitle": "A Study in Rheumatoid Arthritis",
+       "officialTitle": "Multiple-Dose, Dose Escalation Study to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of LY2439821 in Japanese Patients With Rheumatoid Arthritis on Concomitant Methotrexate Treatment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatoid Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY2439821"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01236118",
+       "briefTitle": "A Study of LY2439821 in Rheumatoid Arthritis",
+       "officialTitle": "An Open-Label Extension Study to Evaluate Safety and Tolerability of Multiple Subcutaneous Doses of LY2439821 in Japanese Patients With Rheumatoid Arthritis on Concomitant Methotrexate"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatoid Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY2439821"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01474512",
+       "briefTitle": "A Phase 3 Study in Participants With Moderate to Severe Psoriasis",
+       "officialTitle": "A Multicenter Study With a Randomized, Double-Blind, Placebo-Controlled Induction Dosing Period Followed by a Randomized Maintenance Dosing Period and a Long- Term Extension Period to Evaluate the Efficacy and Safety of LY2439821 in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-11-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "80 mg Ixekizumab Dosing Regimens 1, 2, and 3"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07041112",
+       "briefTitle": "Ten-Year Biologic Drug Survival in Psoriasis: Role of Genetic and Cardiometabolic Predictors",
+       "officialTitle": "Pharmacogenetic Observational Study Evaluating the Influence of Genetic Variants and Cardiometabolic Risk Factors on 10-Year Survival of Biologic Therapies in Patients With Cutaneous Psoriasis With or Without Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriatic Arthritis (PsA)",
+        "Cardiovascular Risk Factors",
+        "Metabolic Syndrome (MetS)",
+        "Drug Survival",
+        "Pharmacogenetics"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic therapy for psoriasis"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D024821",
+         "term": "Metabolic Syndrome"
+        },
+        {
+         "id": "D003872",
+         "term": "Dermatitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01597245",
+       "briefTitle": "A Phase 3 Study in Participants With Moderate to Severe Psoriasis (UNCOVER-2)",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study Comparing the Efficacy and Safety of LY2439821 to Etanercept and Placebo in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-05-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "80 mg ixekizumab Dosing Regimen"
+        },
+        {
+         "name": "50 mg etanercept"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01624233",
+       "briefTitle": "A Study in Japanese Participants With Moderate-to-Severe Psoriasis",
+       "officialTitle": "A Multicenter, Open-Label, Long-Term Study to Evaluate the Efficacy and Safety of LY2439821 in Japanese Patients With Moderate-to-Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "80 mg ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01646177",
+       "briefTitle": "A Study in Participants With Moderate to Severe Psoriasis (UNCOVER-3)",
+       "officialTitle": "A 12-Week Multicenter, Randomized, Double-Blind, Placebo-Controlled Study Comparing the Efficacy and Safety of LY2439821 to Etanercept and Placebo in Patients With Moderate to Severe Plaque Psoriasis With a Long-Term Extension Period"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-07-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "50 mg etanercept"
+        },
+        {
+         "name": "80 mg ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01695239",
+       "briefTitle": "A Study of Ixekizumab in Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Active and Placebo-Controlled 24-Week Study Followed by Long Term Evaluation of Efficacy and Safety of Ixekizumab (LY2439821) in Biologic Disease-Modifying Antirheumatic Drug-Naive Patients With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis, Arthritic"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01965132",
+       "briefTitle": "Korean College of Rheumatology Biologics and Targeted Therapy Registry",
+       "officialTitle": "Korean College of Rheumatology Biologics and Targeted Therapy Registry"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2012-12-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatoid Arthritis",
+        "Ankylosing Spondylitis",
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Biologic or targeted synthetic DMARD"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01777191",
+       "briefTitle": "Evaluation of Ixekizumab Using Auto-Injector or Prefilled Syringe in Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "Pharmacokinetic Evaluations of Ixekizumab Following Subcutaneous Administration Using Prefilled Syringe or Auto-Injector in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2013-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab Auto-Injector"
+        },
+        {
+         "name": "Ixekizumab Prefilled Syringe"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01870284",
+       "briefTitle": "Study of Ixekizumab in Participants With Active Ankylosing Spondylitis (AS)",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Active and Placebo-Controlled 16-Week Study Followed by Long Term Evaluation of Efficacy and Safety of Ixekizumab (LY2439821) in Patients With Active Ankylosing Spondylitis"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2014-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spondylitis, Ankylosing"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02349295",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo Controlled 24-Week Study Followed by Long Term Evaluation of Efficacy and Safety of Ixekizumab (LY2439821) in Biologic Disease-Modifying Antirheumatic Drug-Experienced Patients With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-12-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Ixekizumab 80 mg Q4W"
+        },
+        {
+         "name": "Ixekizumab 80 mg Q2W"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02387801",
+       "briefTitle": "A Study of the Early Activity of Ixekizumab (LY2439821) in Moderate-to-Severe Psoriasis",
+       "officialTitle": "Early Onset of Clinical Improvement With Ixekizumab in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02513550",
+       "briefTitle": "A Study Comparing Different Dosing Regimens of Ixekizumab (LY2439821) in Participants With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind Study Comparing the Efficacy and Safety of Ixekizumab Dosing Regimens in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02543918",
+       "briefTitle": "A Study of the Immune Response to Vaccines and Ixekizumab (LY2439821) in Healthy Participants",
+       "officialTitle": "Vaccination Response Following Administration of Ixekizumab to Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Boostrix®"
+        },
+        {
+         "name": "Pneumovax®23"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02584855",
+       "briefTitle": "A Long-Term Efficacy and Safety Study of Ixekizumab (LY2439821) in Participants With Active Psoriatic Arthritis",
+       "officialTitle": "A Phase 3, Multicenter Study With a 36-Week Open-Label Period Followed by a Randomized Double-Blind Withdrawal Period From Week 36 to Week 104 to Evaluate the Long-Term Efficacy and Safety of Ixekizumab (LY2439821) 80 mg Every 2 Weeks in Biologic Disease-Modifying Antirheumatic Drug-Naive Patients With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09-14"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D025242",
+         "term": "Spondylarthropathies"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02561806",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "A 52-Week Multicenter, Randomized, Blinded, Parallel-Group Study Comparing the Efficacy and Safety of Ixekizumab to Ustekinumab in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02634801",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants With Moderate-to-Severe Plaque Psoriasis Naive to Systemic Treatment",
+       "officialTitle": "A 24-Week Multicenter, Randomized, Open-Label, Parallel-Group Study Comparing the Efficacy and Safety of Ixekizumab to Fumaric Acid Esters and Methotrexate in Patients With Moderate-to-Severe Plaque Psoriasis Who Are Naive to Systemic Treatment With an Extension Period"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-01-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Fumaric Acid Esters"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02718898",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants With Moderate-to-Severe Genital Psoriasis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind Study Comparing the Efficacy and Safety of Ixekizumab Versus Placebo in Patients With Moderate-to-Severe Genital Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Genital Psoriasis",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02696798",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in TNF Inhibitor Experienced Participants With Radiographic Axial Spondyloarthritis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo- Controlled 16-Week Study Followed by Long-Term Evaluation of Efficacy and Safety of Ixekizumab (LY2439821) in TNFi-Experienced Patients With Radiographic Axial Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-04-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spondyloarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02696785",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in bDMARD-Naive Participants With Radiographic Axial Spondyloarthritis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Active and Placebo-Controlled 16-Week Study Followed by Long-Term Evaluation of Efficacy and Safety of Ixekizumab (LY2439821) in bDMARD-Naive Patients With Radiographic Axial Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-05-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spondyloarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02757352",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants With Nonradiographic Axial Spondyloarthritis",
+       "officialTitle": "A 52-Week Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ixekizumab (LY2439821) in bDMARD Naive Patients With Nonradiographic Axial Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-08-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Axial Spondyloarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000089183",
+         "term": "Axial Spondyloarthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02993471",
+       "briefTitle": "A Study of Ixekizumab in Participants With Plaque Psoriasis",
+       "officialTitle": "Evaluation of the Effect of Ixekizumab on the Pharmacokinetics of Cytochrome P450 Substrates in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Drug Cocktail"
+        },
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03073200",
+       "briefTitle": "Study of Ixekizumab (LY2439821) in Children 6 to Less Than 18 Years With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "Multicenter, Double-Blind, Randomized, Placebo-Controlled Study to Evaluate Safety, Tolerability, and Efficacy of Ixekizumab in Patients From 6 to Less Than 18 Years of Age With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-03-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Etanercept"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03073213",
+       "briefTitle": "A Study of Ixekizumab in Chinese Participants With Psoriasis Vulgaris",
+       "officialTitle": "A Phase 1, Single- and Multiple-Dose Study to Assess the Safety and Pharmacokinetics of Ixekizumab (LY2439821) (Anti-IL-17 Humanized Antibody) in Chinese Patients With Psoriasis Vulgaris"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-04-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03137160",
+       "briefTitle": "An Open-Label, Proof-of-Concept Study of Ixekizumab in the Treatment of Pyoderma Gangrenosum",
+       "officialTitle": "An Open-Label, Proof-of-Concept Study of Ixekizumab in the Treatment of Pyoderma Gangrenosum"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-05-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pyoderma Gangrenosum"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017511",
+         "term": "Pyoderma Gangrenosum"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03129100",
+       "briefTitle": "A Long Term Extension Study of Ixekizumab (LY2439821) in Participants With Axial Spondyloarthritis",
+       "officialTitle": "A Multicenter, Long-Term Extension Study of 104 Weeks, Including a Double-Blind, Placebo-Controlled 40-Week Randomized Withdrawal-Retreatment Period, to Evaluate the Maintenance of Treatment Effect of Ixekizumab (LY2439821) in Patients With Axial Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-05-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Axial Spondyloarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000089183",
+         "term": "Axial Spondyloarthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03099538",
+       "briefTitle": "Ixekizumab in the Treatment of Bullous Pemphigoid",
+       "officialTitle": "Ixekizumab in the Treatment of Bullous Pemphigoid"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-08-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Bullous Pemphigoid",
+        "Pemphigoid"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D010391",
+         "term": "Pemphigoid, Bullous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03151551",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) Versus Adalimumab in Participants With Psoriatic Arthritis",
+       "officialTitle": "A 52-Week Multicenter, Randomized, Open-Label, Parallel- Group Study Evaluating the Efficacy and Safety of Ixekizumab Versus Adalimumab in Patients With Psoriatic Arthritis Who Are Biologic Disease-Modifying Anti-Rheumatic Drug Naive"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-08-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03364309",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Chinese Participants With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "A Multicenter Study With a Randomized, Double-Blind, Placebo-Controlled Induction Dosing Period Followed by a Randomized Maintenance Dosing Period to Evaluate the Efficacy and Safety of LY2439821 in Chinese Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-04-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D011537",
+         "term": "Pruritus"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03485976",
+       "briefTitle": "Ixekizumab in the Treatment of Pityriasis Rubra Pilaris (PRP)",
+       "officialTitle": "Ixekizumab in the Treatment of Pityriasis Rubra Pilaris (PRP)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-05-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pityriasis Rubra Pilaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D010916",
+         "term": "Pityriasis Rubra Pilaris"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03573323",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) Compared to Guselkumab in Participants With Moderate-to-Severe Plaque Psoriasis",
+       "officialTitle": "A 24-Week Multicenter, Randomized, Blinded, Parallel-Group Study Comparing the Efficacy and Safety of Ixekizumab to Guselkumab in Patients With Moderate-to-Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-11-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03848416",
+       "briefTitle": "A Study of Ixekizumab in Healthy Participants",
+       "officialTitle": "Relative Bioavailability of 2 Ixekizumab Test Formulations Compared to the Commercial Formulation in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-01-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03848403",
+       "briefTitle": "Study of Ixekizumab in Healthy Participants",
+       "officialTitle": "A Randomized Study to Investigate Injection-Site Pain Following Subcutaneous Injections of 2 Ixekizumab Test Formulations Compared to the Commercial Formulation Using a Pre-filled Syringe in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-01-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03942042",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants in Japan With Generalized Pustular Psoriasis and Erythrodermic Psoriasis",
+       "officialTitle": "A Multicenter, Open-Label, Post Marketing Clinical Trial to Evaluate the Efficacy And Safety Of Ixekizumab in Patients With Generalized Pustular Psoriasis and Erythrodermic Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-07-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Generalized Pustular Psoriasis",
+        "Erythrodermic Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04102007",
+       "briefTitle": "A Study of the Safety and Efficacy of Risankizumab in Adult Participants With Plaque Psoriasis Who Have Had a Suboptimal Response to Secukinumab or Ixekizumab",
+       "officialTitle": "A Phase 3b, Multicenter, Interventional, Open-label Study of Adult Subjects With Moderate to Severe Plaque Psoriasis Who Have a Suboptimal Response to Secukinumab or Ixekizumab and Are Switched to Risankizumab"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-11-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04259346",
+       "briefTitle": "A Study of Two Formulations of Ixekizumab in Healthy Participants",
+       "officialTitle": "Bioequivalence of an Alternate Ixekizumab Formulation Compared to the Commercial Formulation in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-02-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04285229",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Chinese Participants With Radiographic Axial Spondyloarthritis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind and Placebo-Controlled 16-Week Study Followed by Long Term Evaluation of Efficacy and Safety of Ixekizumab (LY2439821) in Chinese Patients With Radiographic Axial Spondyloarthritis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-04-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spondyloarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04372277",
+       "briefTitle": "Taltz in Combination With Enstilar for Psoriasis",
+       "officialTitle": "Open Label Study, Evaluating Taltz in Combination With Enstilar (Calcipotriene and Betamethasone Dipropionate) Foam in Psoriasis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2020-04-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Enstilar"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04083612",
+       "briefTitle": "Therapeutic Drug Monitoring of Ixekizumab in Psoriasis Patients",
+       "officialTitle": "Evaluation of the Predictive Value of Early Serum Trough Concentrations and Anti-drug Antibodies of Ixekizumab and the Development of Concentration-response Curve of Ixekizumab for Psoriasis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-05-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Venapuncture"
+        },
+        {
+         "name": "Patient questionnaires"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04340076",
+       "briefTitle": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis",
+       "officialTitle": "Dose Reduction of the New Generation Biologicals (IL17 and IL23 Inhibitors) in Psoriasis: A Pragmatic, Multicentre, Randomized, Controlled, Non-inferiority Study - BeNeBio Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-08-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Brodalumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        },
+        {
+         "id": "D017444",
+         "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04610476",
+       "briefTitle": "Impact of Tapering Immunosuppressants on Maintaining Minimal Disease Activity in Adult Subjects With Psoriatic Arthritis",
+       "officialTitle": "A Prospective, Randomized, Controlled, Open Label, Assessor-blinded, Parallel-group Phase III Clinical Trial to Evaluate the Impact of Tapering Systemic Immunosuppressive Therapy in a Treat-to-target Approach on Maintaining Minimal Disease Activity in Adult Subjects With Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2020-10-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis",
+        "Withdrawal",
+        "Reduction"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Prednisolone"
+        },
+        {
+         "name": "Sulfasalazine"
+        },
+        {
+         "name": "Leflunomide"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Apremilast"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Certolizumab pegol"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "Abatacept"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04537689",
+       "briefTitle": "Outcomes With Treatment and Withdraw of Ixekizumab in Patients With Plaque Psoriasis",
+       "officialTitle": "Outcomes With Treatment and Withdraw of Ixekizumab in Patients With Plaque Psoriasis Compared to Standard Care --- a Pragmatic Observational Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2020-12-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Cyclosporin A"
+        },
+        {
+         "name": "Acitretin"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04724629",
+       "briefTitle": "Survival TRial Using CytoKines in COVID-19 (STRUCK Trial)",
+       "officialTitle": "Prospective-randomized Adaptive Study, With Active Control to Evaluate the Efficacy and Safety of Interleukin (IL)-17 Inhibitor Treatment Versus Low Doses of IL-2 Versus Indirect IL-6 Inhibitor in Hospitalized Patients With Severe Forms of COVID-19"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-01-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Covid19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Aldesleukin"
+        },
+        {
+         "name": "Colchicine"
+        },
+        {
+         "name": "Standard of care (SOC)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        },
+        {
+         "id": "D000080424",
+         "term": "Cytokine Release Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05320159",
+       "briefTitle": "Treatment Effectiveness Among Psoriasis Patients Treated With Cosentyx (Secukinumab)",
+       "officialTitle": "Characteristics, Treatment Patterns, and Treatment Satisfaction Among Psoriasis Patients Treated With Cosentyx (Secukinumab)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-02-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04527380",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Children With Juvenile Idiopathic Arthritis Categories of Enthesitis-related Arthritis (Including Juvenile Onset Ankylosing Spondylitis) and Juvenile Psoriatic Arthritis",
+       "officialTitle": "Multicenter, Open-label, Efficacy, Safety, Tolerability, and Pharmacokinetic Study of Subcutaneous Ixekizumab With Adalimumab Reference Arm, in Children With Juvenile Idiopathic Arthritis Subtypes of Enthesitis-related Arthritis (Including Juvenile-Onset Ankylosing Spondylitis) and Juvenile Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-04-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Juvenile Psoriatic Arthritis",
+        "Enthesitis Related Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Adalimumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05030415",
+       "briefTitle": "Ixekizumab in Adult Patients With Lichen Planus and Lichen Planopilaris",
+       "officialTitle": "A Proof of Concept, Non-randomized, One Center Study to Explore the Safety and Efficacy of 16 Weeks of Treatment With Ixekizumab in Adult Patients With Lichen Planus and Lichen Planopilaris"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-08-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lichen Planus Scalp",
+        "Lichen Planus",
+        "Lichen Planopilaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "EARLY_PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab Auto-Injector"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008010",
+         "term": "Lichen Planus"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04979910",
+       "briefTitle": "Targeting IL-17A for Treatment-Resistant Depression",
+       "officialTitle": "An Experimental Therapeutics Study of a Monoclonal Antibody Against Interleukin 17A in Patients With Treatment-Resistant Depression"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-08-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Major Depressive Disorder"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003865",
+         "term": "Depressive Disorder, Major"
+        },
+        {
+         "id": "D003863",
+         "term": "Depression"
+        },
+        {
+         "id": "D061218",
+         "term": "Depressive Disorder, Treatment-Resistant"
+        },
+        {
+         "id": "D007249",
+         "term": "Inflammation"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05042635",
+       "briefTitle": "Sequential Treatment of Psoriasis With Traditional Chinese and Western Medicine",
+       "officialTitle": "A Multi-center, Randomized, Double-blind Controlled Study on the Sequential Treatment of Psoriasis With Traditional Chinese and Western Medicine"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2021-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab+Jueyin Granules"
+        },
+        {
+         "name": "Ixekizumab+Jueyin placebo Granules"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05080218",
+       "briefTitle": "COVID-19 VaccinE Response in Rheumatology Patients",
+       "officialTitle": "The SARS-CoV-2 Vaccine Response and Safety in Rheumatology Patients and the Influence of Temporary Interruptions in Immunomodulatory Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-11-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatoid Arthritis",
+        "Psoriatic Arthritis",
+        "Spondylarthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Upadacitinib"
+        },
+        {
+         "name": "Abatacept"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "TNF Inhibitor"
+        },
+        {
+         "name": "Canakinumab Injection"
+        },
+        {
+         "name": "Baricitinib"
+        },
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06085079",
+       "briefTitle": "Ixekizumab for the Management of Refractory Non-Infectious Uveitis: A Proof-of-Concept Study",
+       "officialTitle": "A 24-week Two-armed Proof-of-concept Exploratory Analysis of Subcutaneous Ixekizumab Administration in Patients With Recalcitrant Non-infectious Intermediate, Posterior, Panuveitis, or Chronic Steroid-dependent Anterior Uveitis."
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2022-06-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Uveitis, Posterior",
+        "Uveitis, Anterior",
+        "Uveitis, Intermediate",
+        "Panuveitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab Prefilled Syringe"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015866",
+         "term": "Uveitis, Posterior"
+        },
+        {
+         "id": "D014606",
+         "term": "Uveitis, Anterior"
+        },
+        {
+         "id": "D015867",
+         "term": "Uveitis, Intermediate"
+        },
+        {
+         "id": "D015864",
+         "term": "Panuveitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04589325",
+       "briefTitle": "Ixekizumab Diabetes Intervention Trial (I-DIT)",
+       "officialTitle": "The Effect of Anti-IL17 in New-onset Type 1 Diabetes: a Randomized, Double-blind, Placebo-controlled Trial"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2022-11-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Type1 Diabetes Mellitus"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003922",
+         "term": "Diabetes Mellitus, Type 1"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05503875",
+       "briefTitle": "Immunoclassification of Psoriasis: a Strategy for Precision Medicine",
+       "officialTitle": "Immunoclassification of Psoriasis: a Strategy for Precision Medicine"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2023-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Immunoclassification",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "adalimumab, secukinumab, ixekizumab, guselkumab, Jak inhibitors, methotrexate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05855967",
+       "briefTitle": "A Study of Ixekizumab (LY2439821) in Participants Aged ≥18 Years With Moderate-to-Severe Plaque or Active Psoriatic Arthritis in India",
+       "officialTitle": "A 24-Week Multicenter, Open-label, Single-arm, Phase 4 Study to Evaluate the Safety of Ixekizumab in Patients With Moderate-to-Severe Plaque Psoriasis or Active Psoriatic Arthritis in India"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-06-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07386717",
+       "briefTitle": "Upadacitinib Versus IL-17 Inhibitors in Patients With Psoriatic Arthritis",
+       "officialTitle": "Upadacitinib Versus IL-17 Inhibitors in Patients With Psoriatic Arthritis: A Cohort Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-01-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis",
+        "Upadacitinib",
+        "Interleukin-17 Inhibitors"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06588296",
+       "briefTitle": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Psoriatic Arthritis and Obesity or Overweight",
+       "officialTitle": "Efficacy and Safety of Ixekizumab or Ixekizumab Concomitantly Administered With Tirzepatide in Adult Participants With Active Psoriatic Arthritis and Obesity or Overweight: A Phase 3b, Randomized, Multicenter, Open-Label Study (TOGETHER-PsA)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-09-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis",
+        "Obesity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Tirzepatide"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06588283",
+       "briefTitle": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Moderate-to-Severe Plaque Psoriasis and Obesity or Overweight",
+       "officialTitle": "Efficacy and Safety of Ixekizumab or Ixekizumab Concomitantly Administered With Tirzepatide in Adult Participants With Moderate-to-Severe Plaque Psoriasis and Obesity or Overweight: A Phase 3b, Randomized, Multicenter, Open-Label Study (TOGETHER-PsO)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-09-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Obesity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Tirzepatide"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06398106",
+       "briefTitle": "Proactive TDM Versus Standard Use of Biologics in Psoriasis",
+       "officialTitle": "Proactive Therapeutic Drug Monitoring Versus Routine Care With the Novel Biologics in Psoriasis : a Pragmatic, Multicentric, Randomised, Controlled Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2024-12-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Proactive TDM-based dosing of secukinumab"
+        },
+        {
+         "name": "Proactive TDM-based dosing of ixekizumab"
+        },
+        {
+         "name": "Proactive TDM-based dosing of guselkumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06811558",
+       "briefTitle": "Ixekizumab Versus Secukizumab in Over 70-year-old Patients with Psoriasis",
+       "officialTitle": "A Multicenter Head-to-head Comparison of Ixekizumab Vs. Secukizumab in Over 70-year-old Patients with Moderate-to-severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-02-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Over 70-year-old Patients with Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Secukizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05309616",
+       "briefTitle": "Effects of Interleukin (IL)-17A Inhibition on Idiopathic Subglottic Stenosis",
+       "officialTitle": "Effects of IL-17A Inhibition on Idiopathic Subglottic Stenosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2025-02-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Idiopathic Subglottic Stenosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Taltz"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "C536283",
+         "term": "Idiopathic subglottic tracheal stenosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06864026",
+       "briefTitle": "A Study to Investigate Effectiveness of Tirzepatide Following Initiation of Ixekizumab in Participants With Active Psoriatic Arthritis and Overweight or Obesity in Clinical Practice (TOGETHER AMPLIFY-PsA)",
+       "officialTitle": "A Phase 4, Prospective, Open-Label, Single-Arm Study to Assess the Effectiveness of Tirzepatide After Initiation of Ixekizumab in Adult Participants With Active Psoriatic Arthritis and Overweight or Obesity in Clinical Practice."
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis",
+        "Overweight or Obesity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tirzepatide"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D050177",
+         "term": "Overweight"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06857942",
+       "briefTitle": "A Study to Investigate the Effectiveness of Tirzepatide (LY3298176) Following Initiation of Ixekizumab (LY2439821) in Participants With Moderate-to-Severe Plaque PsO and Obesity or Overweight in Clinical Practice (TOGETHER AMPLIFY-PsO)",
+       "officialTitle": "A Phase 4, Prospective, Open-Label, Single Arm Study to Assess the Effectiveness of Tirzepatide After Initiation of Ixekizumab in Adult Participants With Moderate-to-Severe Plaque Psoriasis and Obesity or Overweight in Clinical Practice"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-03-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Overweight or Obesity"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tirzepatide"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D050177",
+         "term": "Overweight"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06374979",
+       "briefTitle": "Efficacy and Safety of Ixekizumab in Patients with Refractory Guttate Psoriasis",
+       "officialTitle": "Efficacy and Safety of Ixekizumab in Patients with Refractory Guttate Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "UNKNOWN",
+       "startDateStruct": {
+        "date": "2025-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Guttate Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000098650",
+         "term": "Guttate Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06945107",
+       "briefTitle": "A Study of Switching to Picankibart in Chinese Patients With Plaque Psoriasis With an Inadequate Response to Interleukin-17 Monoclonal Antibody Therapy",
+       "officialTitle": "A Phase III, Multicenter, Randomized, Double-Blind, Active-Controlled Study to Evaluate the Efficacy and Safety of Switching to Picankibart in Patients With Plaque Psoriasis With an Inadequate Response to Interleukin-17 Monoclonal Antibody Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-05-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Picankibart"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06786936",
+       "briefTitle": "Evaluating the Role of IL-17 as an Orchestrator of Peripheral-central Cross Talk in Depressive Symptoms",
+       "officialTitle": "Evaluating the Role of IL-17 as an Orchestrator of Peripheral-central Cross Talk in Depressive Symptoms"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis",
+        "Depression",
+        "Psoriatic Plaque"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D003863",
+         "term": "Depression"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07149792",
+       "briefTitle": "A Multi-center RCT Clinical Trial on Personalized Precision Medicine for Patients With Psoriasis and Psoriatic Arthritis and Investigation on Cardiovascular Biomarkers",
+       "officialTitle": "A Multi-center RCT Clinical Trial on Personalized Precision Medicine for Patients With Psoriasis and Psoriatic Arthritis and Investigation on Cardiovascular Biomarkers"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Psoriasis Arthritis",
+        "Biologics"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Prescreen platform"
+        },
+        {
+         "name": "biologics treatment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07021495",
+       "briefTitle": "SKIN Disease Profiling by an Exploratory, pRospective, Biomarker Study in dermatoloGY Practice (SKINERGY)",
+       "officialTitle": "A Prospective, Multi-Center, Observational Biomarker Real-World Evidence Study for In-Depth Profiling of Patients With Chronic Immune-Mediated Inflammatory Skin Diseases in Daily Practice"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-07-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Spontaneous Urticaria (CSU)",
+        "Hidradenitis Suppurativa (HS)",
+        "Psoriasis (PsO)",
+        "Atopic Dermatitis (AD)",
+        "CTCL/ Mycosis Fungoides"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000080223",
+         "term": "Chronic Urticaria"
+        },
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D009182",
+         "term": "Mycosis Fungoides"
+        },
+        {
+         "id": "D014581",
+         "term": "Urticaria"
+        },
+        {
+         "id": "D000799",
+         "term": "Angioedema"
+        },
+        {
+         "id": "D000038",
+         "term": "Abscess"
+        },
+        {
+         "id": "D004485",
+         "term": "Eczema"
+        },
+        {
+         "id": "D011537",
+         "term": "Pruritus"
+        },
+        {
+         "id": "D009369",
+         "term": "Neoplasms"
+        },
+        {
+         "id": "D005076",
+         "term": "Exanthema"
+        },
+        {
+         "id": "D010787",
+         "term": "Photosensitivity Disorders"
+        },
+        {
+         "id": "D058225",
+         "term": "Plaque, Amyloid"
+        },
+        {
+         "id": "D004890",
+         "term": "Erythema"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07200986",
+       "briefTitle": "Study to Compare Pharmacokinetics and Safety of CT-P52 and US-licensed Taltz in Healthy Subjects",
+       "officialTitle": "A Phase 1, Randomized, Double-blind, Two-arm, Parallel-Group, Single-dose Study to Compare Pharmacokinetics and Safety of CT-P52 and US-licensed Taltz in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2025-09-17"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Participants"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07138898",
+       "briefTitle": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty",
+       "officialTitle": "Immunosuppressant Management in Rheumatology Patients Undergoing Elective Total Shoulder Arthroplasty"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-12-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Rheumatic Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Sulfasalazine"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Leflunomide"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Golimumab"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Rituximab"
+        },
+        {
+         "name": "Belimumab"
+        },
+        {
+         "name": "Tocilizumab"
+        },
+        {
+         "name": "Anakinra"
+        },
+        {
+         "name": "Canakinumab"
+        },
+        {
+         "name": "Abatacept"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012216",
+         "term": "Rheumatic Diseases"
+        },
+        {
+         "id": "D001172",
+         "term": "Arthritis, Rheumatoid"
+        },
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        },
+        {
+         "id": "D008180",
+         "term": "Lupus Erythematosus, Systemic"
+        },
+        {
+         "id": "D001171",
+         "term": "Arthritis, Juvenile"
+        },
+        {
+         "id": "D025241",
+         "term": "Spondylarthritis"
+        },
+        {
+         "id": "D011111",
+         "term": "Polymyalgia Rheumatica"
+        },
+        {
+         "id": "D013700",
+         "term": "Giant Cell Arteritis"
+        },
+        {
+         "id": "D014657",
+         "term": "Vasculitis"
+        },
+        {
+         "id": "D014890",
+         "term": "Granulomatosis with Polyangiitis"
+        },
+        {
+         "id": "D003882",
+         "term": "Dermatomyositis"
+        },
+        {
+         "id": "D017285",
+         "term": "Polymyositis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07443956",
+       "briefTitle": "Combination of Biologic and Anti-obesity Therapies in Psoriatic Arthritis",
+       "officialTitle": "Combination of Biologic and Anti-obesity Therapies in Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-03-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis (PsA)",
+        "Obesity & Overweight"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "NA"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Tirzepatide"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D009765",
+         "term": "Obesity"
+        },
+        {
+         "id": "D050177",
+         "term": "Overweight"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07352566",
+       "briefTitle": "Utilization of a Microdevice for Psoriasis and Atopic Dermatitis",
+       "officialTitle": "Utilization of a Cutaneous Therapy In Situ Microdevice"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-08-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis",
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "In situ cutaneous microdevice"
+        },
+        {
+         "name": "Triamcinolone"
+        },
+        {
+         "name": "5-Fluorouracil"
+        },
+        {
+         "name": "Calcipotriene"
+        },
+        {
+         "name": "Tapinarof"
+        },
+        {
+         "name": "Crisaborole"
+        },
+        {
+         "name": "Tacrolimus"
+        },
+        {
+         "name": "Adalimumab"
+        },
+        {
+         "name": "Etanercept"
+        },
+        {
+         "name": "Certolizumab"
+        },
+        {
+         "name": "Infliximab"
+        },
+        {
+         "name": "Secukinumab"
+        },
+        {
+         "name": "Ixekizumab"
+        },
+        {
+         "name": "Apremilast"
+        },
+        {
+         "name": "Risankizumab"
+        },
+        {
+         "name": "Ustekinumab"
+        },
+        {
+         "name": "Hydroxychloroquine"
+        },
+        {
+         "name": "Methotrexate"
+        },
+        {
+         "name": "Mycophenolate"
+        },
+        {
+         "name": "Azathioprine"
+        },
+        {
+         "name": "Chloroquine"
+        },
+        {
+         "name": "Cyclosporine"
+        },
+        {
+         "name": "Tofacitinib"
+        },
+        {
+         "name": "Deucravacitinib"
+        },
+        {
+         "name": "Dupilumab"
+        },
+        {
+         "name": "Tralokinumab"
+        },
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "Tildrakizumab"
+        },
+        {
+         "name": "Baractinib"
+        },
+        {
+         "name": "Abrocitinib"
+        },
+        {
+         "name": "Upadacitinib"
+        },
+        {
+         "name": "Lebrikizumab"
+        },
+        {
+         "name": "Nemolizumab"
+        },
+        {
+         "name": "Ruxolitinib"
+        },
+        {
+         "name": "Bimekizumab"
+        },
+        {
+         "name": "Roflumilast"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07789964",
+       "briefTitle": "A Study to Compare the Pharmacokinetics, Safety, Tolerability, and Immunogenicity of SB35 (Proposed Ixekizumab Biosimilar) to Taltz in Healthy Participants",
+       "officialTitle": "A Phase I, Randomised, Double-blind, Two-arm, Parallel Group, Single-dose Study to Compare the Pharmacokinetics, Safety, Tolerability, and Immunogenicity of Ixekizumab (SB35 and Taltz) in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-09-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Ixekizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 76,
+ "total_count": 76,
+ "truncated": false
+}

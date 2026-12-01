@@ -1,0 +1,197 @@
+{
+ "intervention": "YR001",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=YR001&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=YR001&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05718921",
+       "briefTitle": "A Safety, Tolerability and Pharmacokinetics Study of Topical Ointment YR001 in Adult Healthy Volunteers",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled Single and Multiple Dose Phase I Clinical Trial to Investigate the Safety, Tolerability and Pharmacokinetics of Topical Ointment YR001 in Adult Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-04-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atopic Dermatitis",
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "YR001 Dose A on low body surface area"
+        },
+        {
+         "name": "YR001 Dose A on middle body surface area"
+        },
+        {
+         "name": "YR001 Dose A on high body surface area"
+        },
+        {
+         "name": "YR001 Dose B on low body surface area"
+        },
+        {
+         "name": "YR001 Dose B on middle body surface area"
+        },
+        {
+         "name": "YR001 Dose B on high body surface area"
+        },
+        {
+         "name": "Placebo on low body surface area"
+        },
+        {
+         "name": "Placebo on middle body surface area"
+        },
+        {
+         "name": "Placebo on high body surface area"
+        },
+        {
+         "name": "YR001 Dose A on high body surface area twice daily"
+        },
+        {
+         "name": "YR001 Dose B on high body surface area twice daily"
+        },
+        {
+         "name": "Placebo on high body surface area twice daily"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06309355",
+       "briefTitle": "Topical YR001 Ointment in Adult With Mild to Moderate Atopic Dermatitis",
+       "officialTitle": "A Randomized, Placebo-controlled, Double-blind, Multi Center, Phase IIa Trial Investigating the Safety, Tolerability, Pharmacokinetics and Efficacy of Topical Ointment YR001 in Adult Patients With Mild to Moderate Atopic Dermatitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-06-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atopic Dermatitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "YR001 ointment"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003876",
+         "term": "Dermatitis, Atopic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07673458",
+       "briefTitle": "An Early-stage Clinical Trial to Evaluate the Safety, Absorption, and Disposition of YR001 Ointment Following Topical Application on the Skin of Healthy Chinese Subjects",
+       "officialTitle": "A Phase I Clinical Trial to Evaluate the Safety, Tolerability, and Pharmacokinetics of YR001 Topical Ointment in Healthy Chinese Participants: A Randomized, Double-Blind, Parallel-Group, Vehicle-Controlled Study."
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-06-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Health Adult Subjects"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "PA032"
+        },
+        {
+         "name": "Vehicle Ointment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 3,
+ "total_count": 3,
+ "truncated": false
+}

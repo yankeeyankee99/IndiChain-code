@@ -1,0 +1,52 @@
+{
+  "target": "DPP1 (CTSC)",
+  "symbol": "CTSC",
+  "approved_name": "cathepsin C",
+  "ensembl": "ENSG00000109861",
+  "uniprot": "P53634",
+  "as_of": "2017-10-31",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-11-30T06:17:28Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 1,
+      "chembl": 1,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score\\known\\_audit\\CTSC-2017-10-31"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "BRENSOCATIB",
+      "queried": "BRENSOCATIB",
+      "studies": 19,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "known": [],
+  "compare": {},
+  "excluded": {
+    "healthy_volunteers": 2,
+    "started_on_or_after_freeze": 16,
+    "not_interventional": 1
+  },
+  "notes": [],
+  "failures": []
+}

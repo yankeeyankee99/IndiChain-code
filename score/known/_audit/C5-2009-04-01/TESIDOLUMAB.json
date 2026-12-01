@@ -1,0 +1,516 @@
+{
+ "intervention": "LFG-316",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=LFG-316&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=LFG-316&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01255462",
+       "briefTitle": "Intravitreal LFG316 in Patients With Advanced Age-related Macular Degeneration",
+       "officialTitle": "A Multicenter, Open Label, Single Ascending Dose Study to Assess the Safety, Tolerability, and Serum Pharmacokinetics of Intravitreal LFG316 in Patients With Advanced Age-related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2010-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Advanced Age-related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "LFG316"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        },
+        {
+         "id": "D005128",
+         "term": "Eye Diseases"
+        },
+        {
+         "id": "D020256",
+         "term": "Choroidal Neovascularization"
+        },
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01527500",
+       "briefTitle": "Intravitreal LFG316 in Patients With Age-related Macular Degeneration (AMD)",
+       "officialTitle": "A Multicenter, Randomized, Sham-control, Proof-of-concept Study of Intravitreal LFG316 in Patients With Geographic Atrophy Associated With Age-related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-01-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Geographic Atrophy",
+        "Age-related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "Sham"
+        },
+        {
+         "name": "LFG316 Lower dose"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        },
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        },
+        {
+         "id": "D001766",
+         "term": "Blindness"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01535950",
+       "briefTitle": "Safety and Efficacy of Intravitreal LFG316 in Wet Age Related Macular Degeneration (AMD)",
+       "officialTitle": "A Multicenter, Randomized, Sham-controlled, Repeat-dose Study to Assess the Safety, Tolerability, Serum Pharmacokinetics, and Efficacy of Intravitreal LFG316 in Patients With Neovascular Age-related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neovascular Age-elated Macular Degeneration (Wet AMD)",
+        "Exudative Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057135",
+         "term": "Wet Macular Degeneration"
+        },
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01624636",
+       "briefTitle": "Safety and Tolerability of Intravenous LFG316 in Wet Age-related Macular Degeneration (AMD).",
+       "officialTitle": "A Multiple Dose, Two-cohort Study to Assess the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of Intravenous LFG316 in Patients With Neovascular Age-related Macular Degeneration"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2012-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Neovascular Age-related Macular Degeneration"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "LFG316"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01526889",
+       "briefTitle": "Safety,Tolerability and Efficacy of Intravitreal LFG316 in Patients With Active Non-infectious Intermediate-, posterior-or Panuveitis ,",
+       "officialTitle": "A Randomized, Active-controlled, Open-label, Multicenter proof-of Concept Study of Intravitreal LFG316 in Patients With Active Non-infectious Intermediate-, Posterior-, or Panuveitis Requiring Systemic Immunosuppressive Therapy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2012-12-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Non-infectious Intermediate Uveitis",
+        "Non-infectious Posterior Uveitis",
+        "Non-infectious Panuveitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "Conventional Therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015864",
+         "term": "Panuveitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02534909",
+       "briefTitle": "Proof of Concept Study to Assess the Efficacy, Safety and Pharmacokinetics of LFG316 in Patients With Paroxysmal Nocturnal Hemoglobinuria",
+       "officialTitle": "An Open-label Proof of Concept Study to Assess the Efficacy, Safety and Pharmacokinetics of LFG316, an Anti-C5 Monoclonal Antibody in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "LNP023"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D006457",
+         "term": "Hemoglobinuria, Paroxysmal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02515942",
+       "briefTitle": "CLG561 Proof-of-Concept Study as a Monotherapy and in Combination With LFG316 in Subjects With Geographic Atrophy (GA)",
+       "officialTitle": "A Randomized, Multi-Center, Single Masked, Sham Controlled, Proof-of-Concept Study of Intravitreal CLG561 as a Monotherapy and in Combination With LFG316 in Subjects With Geographic Atrophy"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2015-09-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Geographic Atrophy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CLG561"
+        },
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "Sham injection"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D057092",
+         "term": "Geographic Atrophy"
+        },
+        {
+         "id": "D008268",
+         "term": "Macular Degeneration"
+        },
+        {
+         "id": "D012164",
+         "term": "Retinal Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02763644",
+       "briefTitle": "Efficacy and Safety of LFG316 in Transplant Associated Microangiopathy (TAM) Patients",
+       "officialTitle": "A Randomized, Open Label, Controlled, Multiple Dose Study to Evaluate the Clinical Efficacy, Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of LFG316 in Patients With Transplant Associated Microangiopathy After Hematopoietic Precursor Cell Transplantation"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2016-04-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Transplant Associated Microangiopathy TAM"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316 active drug"
+        },
+        {
+         "name": "Standard of care treatment"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02878616",
+       "briefTitle": "Study in End-stage Renal Disease Patients Awaiting Kidney Transplant to Investigate the Potential Effect of IVIG Treatment on the Pharmacokinetics and Pharmacodynamics of LFG316",
+       "officialTitle": "Open-label, Parallel-group, Drug-drug Interaction Study in End-stage Renal Disease Patients Awaiting Kidney Transplant to Investigate the Potential Effect of IVIG Treatment on the Pharmacokinetics and Pharmacodynamics of LFG316"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-08-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Kidney Transplantation"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LFG316"
+        },
+        {
+         "name": "IVIG"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 9,
+ "total_count": 9,
+ "truncated": false
+}

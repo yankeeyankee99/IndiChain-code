@@ -1,0 +1,739 @@
+{
+ "intervention": "CINTREDEKIN BESUDOTOX",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=CINTREDEKIN+BESUDOTOX&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=CINTREDEKIN+BESUDOTOX&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00006268",
+       "briefTitle": "Immunotoxin Therapy in Treating Patients With Malignant Glioma",
+       "officialTitle": "Interstitial Infusion of IL 13-PE38QQR Cytotoxin in Recurrent Malignant Glioma: Phase I/II Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2000-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Brain and Central Nervous System Tumors"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ]
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "cintredekin besudotox"
+        },
+        {
+         "name": "isolated perfusion"
+        },
+        {
+         "name": "conventional surgery"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016543",
+         "term": "Central Nervous System Neoplasms"
+        },
+        {
+         "id": "D001932",
+         "term": "Brain Neoplasms"
+        },
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D018316",
+         "term": "Gliosarcoma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00024570",
+       "briefTitle": "Interstitial Infusion of IL13-PE38QQR Cytotoxin in Recurrent Malignant Glioma",
+       "officialTitle": "Interstitial Infusion of IL13-PE38QQR Cytotoxin in Recurrent Malignant Glioma: Phase I/II Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2000-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Malignant Glioma",
+        "Glioblastoma Multiforme",
+        "Anaplastic Astrocytoma",
+        "Mixed Oligoastrocytoma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        },
+        {
+         "name": "targeted fusion protein therapy"
+        },
+        {
+         "name": "surgery"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D012008",
+         "term": "Recurrence"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00024557",
+       "briefTitle": "Histologic Effect/Safety of Pre/Post-Operative IL13-PE38QQR in Recurrent Resectable Supratentorial Malignant Glioma Patients",
+       "officialTitle": "Phase I Study to Assess the Histologic Effect and Safety of Pre-Operative and Post-Operative Infusions of IL13-PE38QQR Cytotoxin in Patients With Recurrent Resectable Supratentorial Malignant Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2001-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Malignant Glioma",
+        "Glioblastoma Multiforme",
+        "Anaplastic Astrocytoma",
+        "Mixed Oligoastrocytoma",
+        "Malignant Astrocytoma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        },
+        {
+         "name": "targeted fusion protein therapy"
+        },
+        {
+         "name": "surgery"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D012008",
+         "term": "Recurrence"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00036972",
+       "briefTitle": "Immunotoxin Therapy Before and After Surgery in Treating Patients With Recurrent Malignant Glioma",
+       "officialTitle": "Phase I Study to Assess the Histologic Effect and Safety of Pre-Operative and Post-Operative Infusions of IL13-PE38QQR Cytotoxin in Patients With Recurrent Resectable Supratentorial Malignant Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2001-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Brain and Central Nervous System Tumors"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ]
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "cintredekin besudotox"
+        },
+        {
+         "name": "adjuvant therapy"
+        },
+        {
+         "name": "conventional surgery"
+        },
+        {
+         "name": "neoadjuvant therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016543",
+         "term": "Central Nervous System Neoplasms"
+        },
+        {
+         "id": "D001932",
+         "term": "Brain Neoplasms"
+        },
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D018316",
+         "term": "Gliosarcoma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00041587",
+       "briefTitle": "Pre-operative IL13-PE38QQR in Patients With Recurrent or Progressive Malignant Glioma",
+       "officialTitle": "Pre-operative IL13-PE38QQR Infusion in Patients With Recurrent or Progressive Supratentorial Malignant Glioma: A Phase I/II Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2002-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Malignant Glioma",
+        "Glioblastoma Multiforme",
+        "Anaplastic Astrocytoma",
+        "Mixed Oligoastrocytoma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        },
+        {
+         "name": "targeted fusion protein therapy"
+        },
+        {
+         "name": "surgery"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D009369",
+         "term": "Neoplasms"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00064779",
+       "briefTitle": "Imaging Study of the Distribution of IL13-PE38QQR Infused Before and After Surgery in Adult Patients With Recurrent Malignant Glioma",
+       "officialTitle": "Pilot Imaging Study to Assess the Distribution of IL13-PE38QQR Cytotoxin Infusions in Patients With Recurrent, Resectable, Supratentorial Malignant Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2003-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Malignant Glioma",
+        "Glioblastoma Multiforme",
+        "Anaplastic Astrocytoma",
+        "Anaplastic Oligodendroglioma",
+        "Mixed Oligoastrocytoma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        },
+        {
+         "name": "targeted fusion protein therapy"
+        },
+        {
+         "name": "surgery"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D009837",
+         "term": "Oligodendroglioma"
+        },
+        {
+         "id": "D016543",
+         "term": "Central Nervous System Neoplasms"
+        },
+        {
+         "id": "D001932",
+         "term": "Brain Neoplasms"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00076986",
+       "briefTitle": "The PRECISE Trial: Study of IL13-PE38QQR Compared to GLIADEL Wafer in Patients With Recurrent Glioblastoma Multiforme",
+       "officialTitle": "PRECISE - Phase III Randomized Evaluation of Convection Enhanced Delivery of IL13-PE38QQR Compared to GLIADEL® Wafer With Survival Endpoint in Glioblastoma Multiforme Patients at First Recurrence"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Glioblastoma Multiforme"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        },
+        {
+         "name": "surgery and catheter placement (2 procedures)"
+        },
+        {
+         "name": "prolifespan 20 with carmustine implant (GLIADEL® Wafer)"
+        },
+        {
+         "name": "surgery and wafer placement (1 procedure)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001932",
+         "term": "Brain Neoplasms"
+        },
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00089427",
+       "briefTitle": "IL13-PE38QQR Infusion After Tumor Resection, Followed by Radiation Therapy With or Without Temozolomide in Patients With Newly Diagnosed Malignant Glioma",
+       "officialTitle": "Phase I Study of Convection Enhanced Delivery (CED) of IL13-PE38QQR Infusion After Resection Followed by Radiation Therapy With or Without Temozolomide in Patients With Newly Diagnosed Supratentorial Malignant Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Glioblastoma Multiforme",
+        "Anaplastic Astrocytoma",
+        "Oligoastrocytoma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        },
+        {
+         "name": "Surgery for placement"
+        },
+        {
+         "name": "Radiation therapy"
+        },
+        {
+         "name": "Temozolomide with radiation therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005909",
+         "term": "Glioblastoma"
+        },
+        {
+         "id": "D001254",
+         "term": "Astrocytoma"
+        },
+        {
+         "id": "D001932",
+         "term": "Brain Neoplasms"
+        },
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00053040",
+       "briefTitle": "Immunotoxin Therapy in Treating Children With Recurrent Malignant Gliomas",
+       "officialTitle": "Phase I/II Trial Of Intracerebral IL13-PE38QQR Infusions In Pediatric Patients With Recurrent Malignant Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2005-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Brain and Central Nervous System Tumors"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "cintredekin besudotox"
+        },
+        {
+         "name": "conventional surgery"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D016543",
+         "term": "Central Nervous System Neoplasms"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00880061",
+       "briefTitle": "An Open Label Dose Escalation Safety Study of Convection-Enhanced Delivery of IL13-PE38QQR in Patients With Progressive Pediatric Diffuse Infiltrating Brainstem Glioma and Supratentorial High-grade Glioma",
+       "officialTitle": "An Open Label Dose Escalation Safety Study of Convection-Enhanced Delivery of IL13-PE38QQR in Patients With Progressive Pediatric Diffuse Infiltrating Brainstem Glioma and Supratentorial High-Grade Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2009-04-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Brain Neoplasm",
+        "Glioma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001932",
+         "term": "Brain Neoplasms"
+        },
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00378235",
+       "briefTitle": "Phase I/II Trial of Intracerebral IL13-PE38QQR Infusions in Pediatric Patients With Recurrent Malignant Glioma",
+       "officialTitle": "Phase I/II Trial of Intracerebral IL13-PE38QQR Infusions in Pediatric Patients With Recurrent Malignant Glioma"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Recurrent Malignant Glioma"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IL13-PE38QQR"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D005910",
+         "term": "Glioma"
+        },
+        {
+         "id": "D012008",
+         "term": "Recurrence"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 11,
+ "total_count": 11,
+ "truncated": false
+}

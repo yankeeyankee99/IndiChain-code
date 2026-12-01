@@ -1,0 +1,14 @@
+{
+ "intervention": "ZILUCOPLAN SODIUM",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ZILUCOPLAN+SODIUM&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=ZILUCOPLAN+SODIUM&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": []
+  }
+ ],
+ "page_count": 1,
+ "study_count": 0,
+ "total_count": 0,
+ "truncated": false
+}

@@ -1,0 +1,168 @@
+{
+ "intervention": "TEDISAMIL",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=TEDISAMIL&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=TEDISAMIL&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00126074",
+       "briefTitle": "Intravenous Tedisamil in the Rapid Conversion of Atrial Fibrillation or Flutter to Normal Sinus Rhythm in Female Subjects",
+       "officialTitle": "A Multi-Center, Double-Blind, Randomized, Placebo-Controlled, Parallel Design Study to Evaluate the Efficacy and Safety of Intravenous Tedisamil Sesquifumarate in the Rapid Conversion to Normal Sinus Rhythm in Female Subjects With Recent Onset Atrial Fibrillation or Flutter"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atrial Fibrillation",
+        "Atrial Flutter"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ]
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tedisamil sesquifumarate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001281",
+         "term": "Atrial Fibrillation"
+        },
+        {
+         "id": "D001282",
+         "term": "Atrial Flutter"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00126061",
+       "briefTitle": "Intravenous Tedisamil in the Rapid Conversion of Atrial Fibrillation or Flutter to Normal Sinus Rhythm in Male Subjects",
+       "officialTitle": "A Multi-Center, Double-Blind, Randomized, Placebo-Controlled, Parallel Design Study to Evaluate the Efficacy and Safety of Intravenous Tedisamil Sesquifumarate in the Rapid Conversion to Normal Sinus Rhythm in Male Subjects With Recent Onset Atrial Fibrillation or Flutter"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atrial Fibrillation",
+        "Atrial Flutter"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ]
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tedisamil sesquifumarate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001281",
+         "term": "Atrial Fibrillation"
+        },
+        {
+         "id": "D001282",
+         "term": "Atrial Flutter"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00126022",
+       "briefTitle": "Intravenous Tedisamil in the Rapid Conversion of Atrial Fibrillation or Flutter to Normal Sinus Rhythm in Female Subjects",
+       "officialTitle": "A Multi-Center, Double-Blind, Randomized, Placebo-Controlled, Parallel Design Study to Evaluate the Efficacy and Safety of Intravenous Tedisamil Sesquifumarate in the Rapid Conversion to Normal Sinus Rhythm in Female Subjects With Recent Onset Atrial Fibrillation"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Atrial Fibrillation",
+        "Atrial Flutter"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ]
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Tedisamil sesquifumarate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001281",
+         "term": "Atrial Fibrillation"
+        },
+        {
+         "id": "D001282",
+         "term": "Atrial Flutter"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 3,
+ "total_count": 3,
+ "truncated": false
+}

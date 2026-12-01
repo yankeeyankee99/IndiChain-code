@@ -1,0 +1,872 @@
+{
+ "intervention": "BRENSOCATIB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BRENSOCATIB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=BRENSOCATIB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02303574",
+       "briefTitle": "Single + Multiple Ascending Dose and Food Effect Study of AZD7986 in Healthy Volunteers, PK, PD and Safety Study",
+       "officialTitle": "A PHASE I, RANDOMISED, SINGLE-BLIND, PLACEBO-CONTROLLED, 2-PART STUDY TO ASSESS THE SAFETY, TOLERABILITY, PHARMACOKINETICS, PHARMACODYNAMICS AND FOOD EFFECT OF SINGLE AND MULTIPLE ORAL DOSES OF AZD7986 IN HEALTHY VOLUNTEERS."
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-12-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Safety, Pharmacokinetics, Pharmacodynamics, Food Effect"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AZD7986, oral solution, 1 to 50 mg/mL"
+        },
+        {
+         "name": "Placebo, oral solution"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02653872",
+       "briefTitle": "A Phase I Study to Assess PK of AZD7986 Alone & With Verapamil, Itraconazole or Diltiazem in Healthy Subjects",
+       "officialTitle": "An Open-label, Non-randomized, Fixed Sequence Study Assessing the Pharmacokinetics of AZD7986 When Administered Alone and With Multiple Doses of Verapamil and Itraconazole or Diltiazem in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-01-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Subjects"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AZD7986"
+        },
+        {
+         "name": "Verapamil"
+        },
+        {
+         "name": "Itraconazole"
+        },
+        {
+         "name": "Diltiazem"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03218917",
+       "briefTitle": "Assessment of INS1007 in Participants With Non-Cystic Fibrosis Bronchiectasis",
+       "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Multi-Center Study to Assess the Efficacy, Safety & Tolerability, and PK of INS1007 Administered Once Daily for 24 Weeks in Subjects With Non-CF Bronchiectasis - The Willow Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2017-10-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Non-Cystic Fibrosis Bronchiectasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib 10 mg"
+        },
+        {
+         "name": "Brensocatib 25 mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001987",
+         "term": "Bronchiectasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05927597",
+       "briefTitle": "A Study of the Safety, Pharmacokinetics, and Pharmacodynamics of INS1007 in Healthy Japanese and Caucasian Participants",
+       "officialTitle": "A Phase I, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of Single and Multiple Doses and the Open-Label Food Effect of a Single Dose of INS1007 in Healthy Japanese and Caucasian Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-01-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "INS1007"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04817332",
+       "briefTitle": "STOP-COVID19: Superiority Trial Of Protease Inhibition in COVID-19",
+       "officialTitle": "A Randomised Double-blind Placebo-controlled Trial of Brensocatib (INS1007) in Patients With Severe COVID-19"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-06-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Covid19"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D000086382",
+         "term": "COVID-19"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04594369",
+       "briefTitle": "A Study to Assess the Efficacy, Safety, and Tolerability of Brensocatib in Participants With Non-Cystic Fibrosis Bronchiectasis",
+       "officialTitle": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Assess the Efficacy, Safety, and Tolerability of Brensocatib Administered Once Daily for 52 Weeks in Subjects With Non-Cystic Fibrosis Bronchiectasis - The ASPEN Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-12-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Non-Cystic Fibrosis Bronchiectasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib 10 mg"
+        },
+        {
+         "name": "Brensocatib 25 mg"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05673603",
+       "briefTitle": "A Study of Brensocatib Following a Single Oral Administration in Participants With or Without Renal Impairment",
+       "officialTitle": "A Phase 1, Open-Label, Single Dose Parallel-Group Study of Brensocatib Following a Single Oral Administration in Subjects With or Without Renal Impairment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-07-20"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Renal Impairment"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D051437",
+         "term": "Renal Insufficiency"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05652257",
+       "briefTitle": "A Study of the Absorption, Metabolism, and Excretion of [14C]-Brensocatib Following a Single Oral Administration in Healthy Male Participants",
+       "officialTitle": "A Phase 1, Open-label Study of the Absorption, Metabolism, and Excretion of [14C]-Brensocatib Following a Single Oral Administration in Healthy Male Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-08-13"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "[14C]-brensocatib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05090904",
+       "briefTitle": "A Study to Assess the Safety, Tolerability, and Pharmacokinetics of Brensocatib Tablets in Adults With Cystic Fibrosis",
+       "officialTitle": "A Phase 2a, Single-Blind, Placebo-Controlled, Parallel-Group Study to Assess Safety, Tolerability, and Pharmacokinetics of Brensocatib Tablets in Adults With Cystic Fibrosis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cystic Fibrosis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003550",
+         "term": "Cystic Fibrosis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05355935",
+       "briefTitle": "A Study to Investigate the Effects of Brensocatib on QT Interval in Healthy Participants",
+       "officialTitle": "A Two-part, Phase I, Double-blind, Placebo- and Positive-controlled Crossover Study to Investigate the Effects of Brensocatib on QT Interval in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-04-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteer"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Moxifloxacin"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05517525",
+       "briefTitle": "A Study to Evaluate the Pharmacokinetics (PK) and Safety of a Single Dose of Brensocatib in Participants With Normal Hepatic Function and Participants With Hepatic Impairment",
+       "officialTitle": "An Open-label, Phase 1 Study to Evaluate the Pharmacokinetics and Safety of a Single Dose of Brensocatib in Subjects With Normal Hepatic Function and Subjects With Hepatic Impairment"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-10-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hepatic Impairment"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05826574",
+       "briefTitle": "A Study to Assess Pharmacokinetics (PK) of Brensocatib Alone and With Multiple Doses of Rifampin or Esomeprozole in Healthy Participants",
+       "officialTitle": "A Phase 1, Open Label, Fixed Sequence Study to Assess the Pharmacokinetics of Brensocatib When Administered Alone and With Multiple Doses of Rifampin (CYP3A Inducer) or Esomeprazole (Proton Pump Inhibitor) in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-05-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Rifampin"
+        },
+        {
+         "name": "Esomeprazole"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05965570",
+       "briefTitle": "A Study to Investigate Effect of Clarithromycin, a Strong CYP3A4 Inhibitor, on Brensocatib Pharmacokinetics in Healthy Participants",
+       "officialTitle": "A Phase 1, Open-label, Fixed-sequence Study to Investigate the Effect of Clarithromycin, a Strong CYP3A4 Inhibitor, on Brensocatib Pharmacokinetics in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-07-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Clarithromycin"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06013241",
+       "briefTitle": "A Study of the Efficacy and Safety of Brensocatib in Participants With Chronic Rhinosinusitis Without Nasal Polyps (CRSsNP)",
+       "officialTitle": "A Phase 2b, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study of the Efficacy and Safety of Brensocatib in Participants With Chronic Rhinosinusitis Without Nasal Polyps - The BiRCh Study"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-10-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Chronic Rhinosinusitis Without Nasal Polyps"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Mometasone furoate nasal spray (MFNS)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06178783",
+       "briefTitle": "A Study of the Palatability and Acceptability of Different Brensocatib Oral Liquid Formulations in Healthy Participants",
+       "officialTitle": "A Phase 1, Double-blind, Randomized, Single-center Study to Assess the Palatability and Acceptability of Different Brensocatib Oral Liquid Formulations in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-12-27"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06344728",
+       "briefTitle": "A Study to Assess the Relative Bioavailability of Brensocatib Pediatric Oral Solution to Oral Tablets in Healthy Participants",
+       "officialTitle": "A Phase 1, Open-Label, Randomized, Two-Period Crossover Study to Assess the Relative Bioavailability of Brensocatib Pediatric Oral Solution to Oral Tablets Following Single Oral Doses in Healthy Subjects"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2024-04-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Participants"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib Oral Solution"
+        },
+        {
+         "name": "Brensocatib Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06685835",
+       "briefTitle": "A Study of the Efficacy and Safety of Brensocatib in Adults With Moderate to Severe Hidradenitis Suppurativa (HS)",
+       "officialTitle": "A Phase 2b, Randomized, Double-Blind, Placebo-Controlled, Multicenter Study of the Efficacy and Safety of Brensocatib in Adults With Moderate to Severe Hidradenitis Suppurativa - The CEDAR Study"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2024-12-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07859007",
+       "briefTitle": "A Study to Assess the Potential CYP3A Induction Effect of Brensocatib on the Pharmacokinetics (PK) of Midazolam in Healthy Participants",
+       "officialTitle": "A Phase 1, Open-Label, Fixed Sequence, Drug-Drug Interaction Study Assessing the Potential CYP3A Induction Effect of Brensocatib on the Pharmacokinetics of Midazolam in Healthy Participants"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-10-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy Volunteers"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        },
+        {
+         "name": "Midazolam"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05344508",
+       "briefTitle": "An Expanded Access Study to Assess Brensocatib for Participants With Non-Cystic Fibrosis Bronchiectasis",
+       "officialTitle": "Brensocatib in Patients With Non-Cystic Fibrosis Bronchiectasis"
+      },
+      "statusModule": {
+       "overallStatus": "APPROVED_FOR_MARKETING"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Non-Cystic Fibrosis Bronchiectasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Brensocatib"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 19,
+ "total_count": 19,
+ "truncated": false
+}

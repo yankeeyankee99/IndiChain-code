@@ -1,0 +1,143 @@
+{
+ "intervention": "PEXELIZUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=PEXELIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=PEXELIZUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00048308",
+       "briefTitle": "Effect of Pexelizumab on All-Cause Mortality and Myocardial Infarction in Patients Undergoing Coronary Artery Bypass Graft Surgery With Cardio-Pulmonary Bypass"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2002-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Cardio-pulmonary Bypass",
+        "Coronary Artery Bypass Graft"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "pexelizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00091637",
+       "briefTitle": "Pexelizumab in Conjunction With Angioplasty in Acute Myocardial Infarction (APEX-AMI)",
+       "officialTitle": "APEX-AMI - Pexelizumab in Conjunction With Angioplasty"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Acute Myocardial Infarction"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Pexelizumab"
+        },
+        {
+         "name": "Placebo infusion"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00088179",
+       "briefTitle": "Pexelizumab in Patients Undergoing Coronary Artery Bypass Grafting With Cardiopulmonary Bypass (PRIMO-CABG II)",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Parallel-group, Placebo-Controlled Study of Pexelizumab in Patients Undergoing Coronary Artery Bypass Grafting With Cardiopulmonary Bypass (PRIMO-CABG II)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2004-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Coronary Artery Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "pexelizumab in conjunction with CABG"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003324",
+         "term": "Coronary Artery Disease"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 3,
+ "total_count": 3,
+ "truncated": false
+}

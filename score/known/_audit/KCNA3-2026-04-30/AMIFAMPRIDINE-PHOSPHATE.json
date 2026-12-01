@@ -1,0 +1,521 @@
+{
+ "intervention": "AMIFAMPRIDINE PHOSPHATE",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AMIFAMPRIDINE+PHOSPHATE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=AMIFAMPRIDINE+PHOSPHATE&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01377922",
+       "briefTitle": "A Phase 3 Study of Amifampridine Phosphate in Patients With Lambert Eaton Myasthenic Syndrome (LEMS)",
+       "officialTitle": "A Phase 3, Double-blind, Placebo-controlled, Randomized Discontinuation Study Followed by Open-label Extension Evaluating Efficacy and Safety of Amifampridine Phosphate in Patients With Lambert-Eaton Myasthenic Syndrome (LEMS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2011-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02562066",
+       "briefTitle": "Amifampridine Phosphate for the Treatment of Congenital Myasthenic Syndromes",
+       "officialTitle": "A Phase 3, Double-blind, Outpatient Crossover Study to Evaluate the Efficacy and Safety of Amifampridine Phosphate (3,4 Diaminopyridine Phosphate) in Patients With Congenital Myasthenic Syndromes (CMS)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenic Syndromes, Congenital"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "amifampridine phosphate"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02970162",
+       "briefTitle": "Phase 3 Study to Evaluate Efficacy of Amifampridine Phosphate in Lambert-Eaton Myasthenic Syndrome (LEMS)",
+       "officialTitle": "A Phase 3, Double-Blind, Placebo-controlled, Randomized, Parallel-Group Study to Evaluate the Efficacy and Safety of Amifampridine Phosphate in Patients With Lambert-Eaton Myasthenic Syndrome"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Lambert-Eaton Myasthenic Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03304054",
+       "briefTitle": "Study to Evaluate Amifampridine Phosphate in Patients With MuSK-MG",
+       "officialTitle": "A Randomized, Placebo-control, Parallel Group Study to Evaluate the Effect of Amifampridine Phosphate in Patients With MuSK Antibody Positive Myasthenia Gravis, and a Sample of AChR Antibody Positive Myasthenia Gravis Patients"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-04-18"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis, Generalized"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03579966",
+       "briefTitle": "Long Term Safety Study of Amifampridine Phosphate in MuSK-MG (Muscle Specific Tyrosine Kinase Myasthenia Gravis)",
+       "officialTitle": "Long Term Safety Study of Amifampridine Phosphate in Patients With MuSK Antibody Positive and AChR (Acetylcholine Receptor) Antibody Positive Myasthenia Gravis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2018-06-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Myasthenia Gravis, MuSK",
+        "AChR Myasthenia Gravis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009157",
+         "term": "Myasthenia Gravis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03781479",
+       "briefTitle": "Controlled Trial to Evaluate Amifampridine Phosphate in Spinal Muscular Atrophy Type 3 Patients",
+       "officialTitle": "A Randomized, Placebo-Controlled, Crossover Study to Evaluate the Safety and Efficacy of Amifampridine Phosphate in Ambulatory Patients With Spinal Muscular Atrophy (SMA) Type 3"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-01-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Muscular Atrophy, Spinal"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        },
+        {
+         "name": "Placebo Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009134",
+         "term": "Muscular Atrophy, Spinal"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03819660",
+       "briefTitle": "Long Term Safety of Amifampridine Phosphate in Spinal Muscular Atrophy 3",
+       "officialTitle": "Long Term Safety Study of Amifampridine Phosphate in Ambulatory Patients With Spinal Muscular Atrophy (SMA) Type 3"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2019-03-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Spinal Muscular Atrophy Type 3"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate 10 MG Oral Tablet"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014897",
+         "term": "Spinal Muscular Atrophies of Childhood"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05123053",
+       "briefTitle": "Firdapse for Post-BOTOX Vocal Weakness",
+       "officialTitle": "Amifampridine for the Treatment of Transient Vocal Weakness After OnabotulinumtoxinA Injection for Spasmodic Dysphonia"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-10-28"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Vocal Weakness(Post-BOTOX Injection)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D055154",
+         "term": "Dysphonia"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05769478",
+       "briefTitle": "Effect of Amifampridine on Neuromuscular Transmission in Patients Treated With OnabotulinumtoxinA",
+       "officialTitle": "A Proof of Concept Study of the Effect of Amifampridine (Firdapse®) on Neuromuscular Transmission in Patients Treated With OnabotulinumtoxinA (Botox®, BTX-A)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2023-09-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Botulism",
+        "Iatrogenic Botulism"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D001906",
+         "term": "Botulism"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02189720",
+       "briefTitle": "Expanded Access Study Amifampridine Phosphate in Lambert-Eaton Myasthenic Syndrome (LEMS),Congenital Myasthenic Syndrome",
+       "officialTitle": "An Open-Label, Expanded Access Protocol for Firdapse® (Amifampridine Phosphate; 3,4-Diaminopyridine Phosphate) Treatment in Pediatric Patients With Lambert-Eaton Myasthenic Syndrome (LEMS), and in Pediatric and Adult Patients With Congenital Myasthenic Syndromes (CMSs)"
+      },
+      "statusModule": {
+       "overallStatus": "APPROVED_FOR_MARKETING"
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Congenital Myasthenic Syndrome",
+        "Lambert-Eaton Myasthenic Syndrome",
+        "Nystagmus, Acquired"
+       ]
+      },
+      "designModule": {
+       "studyType": "EXPANDED_ACCESS"
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Amifampridine Phosphate"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D020294",
+         "term": "Myasthenic Syndromes, Congenital"
+        },
+        {
+         "id": "D015624",
+         "term": "Lambert-Eaton Myasthenic Syndrome"
+        },
+        {
+         "id": "D009759",
+         "term": "Nystagmus, Pathologic"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 10,
+ "total_count": 10,
+ "truncated": false
+}

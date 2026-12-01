@@ -1,0 +1,706 @@
+{
+ "intervention": "VILOBELIMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=VILOBELIMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=VILOBELIMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02246595",
+       "briefTitle": "Studying Complement Inhibition in Early, Newly Developing Septic Organ Dysfunction",
+       "officialTitle": "A Phase II Randomized, Placebo-controlled, Double-blind, Dose Controlled Trial in Patients Suffering From Early, Newly Developing Abdominal or Pulmonary Derived Septic Organ Dysfunction to Evaluate Safety, Pharmacokinetics, Pharmacodynamics and to Estimate Efficacy of the New Humanized Monoclonal i.v. Administered Antibody CaCP29"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2014-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe Sepsis",
+        "Septic Shock"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "CaCP29"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D018805",
+         "term": "Sepsis"
+        },
+        {
+         "id": "D012772",
+         "term": "Shock, Septic"
+        },
+        {
+         "id": "D018746",
+         "term": "Systemic Inflammatory Response Syndrome"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02866825",
+       "briefTitle": "Studying Complement Inhibition in Complex Cardiac Surgery",
+       "officialTitle": "A Phase II Randomized, Placebo-controlled, Double-blind, Dose-escalation Study to Evaluate Safety, Pharmacokinetics and Pharmacodynamic Dose Response Relationship of IFX-1 in Patients Undergoing Complex Cardiac Surgery"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Systemic Inflammatory Response Syndrome",
+        "C.Surgical Procedure; Cardiac"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IFX-1"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D018746",
+         "term": "Systemic Inflammatory Response Syndrome"
+        },
+        {
+         "id": "D007249",
+         "term": "Inflammation"
+        },
+        {
+         "id": "D010335",
+         "term": "Pathologic Processes"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03001622",
+       "briefTitle": "Studying Complement Inhibition in Patients With Moderate to Severe Hidradenitis Suppurativa",
+       "officialTitle": "An Open Label Phase II Trial to Evaluate the Safety of IFX-1 in Patients With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IFX-1"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03487276",
+       "briefTitle": "Efficacy and Safety Study of IFX-1 in Patients With Moderate to Severe Hidradenitis Suppurativa (HS)",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter Phase II Study to Determine Efficacy and Safety of IFX-1 in Subjects With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-02-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa (HS)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IFX-1"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        },
+        {
+         "id": "D007249",
+         "term": "Inflammation"
+        },
+        {
+         "id": "D012871",
+         "term": "Skin Diseases"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03712345",
+       "briefTitle": "Safety and Efficacy Study of IFX-1 in add-on to Standard of Care in GPA and MPA",
+       "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Phase II Efficacy and Safety Study of IFX-1 in Add-On to Standard of Care in Granulomatosis With Polyangiitis (GPA) and Microscopic Polyangiitis (MPA)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2018-10-15"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Granulomatosis With Polyangiitis (GPA)",
+        "Microscopic Polyangiitis (MPA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IFX-1 low dose"
+        },
+        {
+         "name": "IFX-1 high dose"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014890",
+         "term": "Granulomatosis with Polyangiitis"
+        },
+        {
+         "id": "D055953",
+         "term": "Microscopic Polyangiitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03895801",
+       "briefTitle": "Study of IFX-1 to Replace Steroids in Patients With Granulomatosis With Polyangiitis and Microscopic Polyangiitis.",
+       "officialTitle": "A Randomized, Double-blind, Double-dummy, Active-controlled, Multicenter, 2-part Phase II Study on Replacement of Steroids by IFX-1 in Active Granulomatosis With Polyangiitis (GPA) and Microscopic Polyangiitis (MPA)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-04-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Granulomatosis With Polyangiitis (GPA)",
+        "Microscopic Polyangiitis (MPA)"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IFX-1"
+        },
+        {
+         "name": "Placebo-IFX-1"
+        },
+        {
+         "name": "Glucocorticoid (GC)"
+        },
+        {
+         "name": "Placebo-Glucocorticoid (Placebo-GC)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014890",
+         "term": "Granulomatosis with Polyangiitis"
+        },
+        {
+         "id": "D055953",
+         "term": "Microscopic Polyangiitis"
+        },
+        {
+         "id": "D056647",
+         "term": "Systemic Vasculitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT03971643",
+       "briefTitle": "Exploratory Study of IFX-1 in Patients With Pyoderma Gangrenosum",
+       "officialTitle": "Open Label Exploratory Phase IIa Trial to Investigate the Safety and Efficacy of IFX-1 in Treating Patients With Pyoderma Gangrenosum (OPTIMA)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-05-16"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pyoderma Gangrenosum"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "vilobelimab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017511",
+         "term": "Pyoderma Gangrenosum"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04333420",
+       "briefTitle": "Randomized, Controlled Study of IFX-1 in Patients With Severe COVID-19 Pneumonia",
+       "officialTitle": "A Pragmatic Adaptive Randomized, Controlled Phase II/III Multicenter Study of IFX-1 in Patients With Severe COVID-19 Pneumonia"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-03-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Severe COVID-19 Pneumonia"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "IFX-1 + BSC"
+        },
+        {
+         "name": "BSC"
+        },
+        {
+         "name": "IFX-1 + SOC"
+        },
+        {
+         "name": "Placebo + SOC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04812535",
+       "briefTitle": "Non-comparative Study of IFX-1 Alone or IFX-1+Pembrolizumab in Patients With Locally Advanced or Metastatic cSCC.",
+       "officialTitle": "Open Label, Multicenter Phase II Study of the C5a Antibody IFX-1 Alone or IFX-1 + Pembrolizumab in Patients With PD-1 or PD-L1 Resistant/Refractory Locally Advanced or Metastatic Cutaneous Squamous Cell Carcinoma (cSCC)"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-03-31"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "SCC - Squamous Cell Carcinoma of Skin"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Vilobelimab"
+        },
+        {
+         "name": "Vilobelimab + pembrolizumab combination therapy"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D009362",
+         "term": "Neoplasm Metastasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05964413",
+       "briefTitle": "Phase III Trial to Investigate Efficacy and Safety of Vilobelimab in Ulcerative Pyoderma Gangrenosum",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter, Adaptive Phase III Trial to Investigate Efficacy and Safety of Vilobelimab in the Treatment of Ulcerative Pyoderma Gangrenosum"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2023-11-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Pyoderma Gangrenosum"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "vilobelimab"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017511",
+         "term": "Pyoderma Gangrenosum"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06703073",
+       "briefTitle": "JUST BREATHE, Breathing Life Into Innovative Therapies for ARDS (Master Record)",
+       "officialTitle": "Phase 2 Clinical Platform Trial Investigating Multiple Therapeutic Options for the Treatment of Hospitalized Patients With Acute Respiratory Distress Syndrome (ARDS)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-10"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Acute Respiratory Distress Syndrome (ARDS)",
+        "ARDS",
+        "ARDS (Acute Respiratory Distress Syndrome)",
+        "Acute Respiratory Distress Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Cohort A: vilobelimab"
+        },
+        {
+         "name": "Cohort A: placebo"
+        },
+        {
+         "name": "Cohort B: paridiprubart"
+        },
+        {
+         "name": "Cohort B: placebo"
+        },
+        {
+         "name": "Cohort C: bevacizumab"
+        },
+        {
+         "name": "Cohort C: placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012128",
+         "term": "Respiratory Distress Syndrome"
+        },
+        {
+         "id": "D055371",
+         "term": "Acute Lung Injury"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06701682",
+       "briefTitle": "JUST BREATHE, Breathing Life Into Innovative Therapies for ARDS- Cohort A: Vilobelimab",
+       "officialTitle": "Phase 2 Clinical Platform Trial Investigating Multiple Therapeutic Options for the Treatment of Hospitalized Patients With Acute Respiratory Distress Syndrome (ARDS)"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2025-06-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Acute Respiratory Distress Syndrome (ARDS)",
+        "ARDS",
+        "ARDS (Acute Respiratory Distress Syndrome)",
+        "Acute Respiratory Distress Syndrome"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Cohort A: vilobelimab"
+        },
+        {
+         "name": "Cohort A: placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D012128",
+         "term": "Respiratory Distress Syndrome"
+        },
+        {
+         "id": "D055371",
+         "term": "Acute Lung Injury"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 12,
+ "total_count": 12,
+ "truncated": false
+}

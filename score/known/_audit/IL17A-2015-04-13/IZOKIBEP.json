@@ -1,0 +1,344 @@
+{
+ "intervention": "IZOKIBEP",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=IZOKIBEP&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=IZOKIBEP&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04795141",
+       "briefTitle": "ABY-035 in the Treatment of Subjects With Ankylosing Spondylitis",
+       "officialTitle": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy, Safety and Tolerability of ABY-035 in the Treatment of Subjects With Ankylosing Spondylitis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2021-08-24"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ankylosing Spondylitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABY-035"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D013167",
+         "term": "Spondylitis, Ankylosing"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04706741",
+       "briefTitle": "A Trial of the Efficacy and Safety of Izokibep in the Treatment of Non-anterior Uveitis",
+       "officialTitle": "A Phase 2 Trial of the Efficacy and Safety of the Interleukin-17A Inhibitor Izokibep (ABY-035) in the Treatment of Non-infectious Intermediate, Posterior or Pan-uveitis (LINNAEA)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-01-06"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Uveitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Izokibep"
+        },
+        {
+         "name": "Prednisone/Prednisolone"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014605",
+         "term": "Uveitis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05355805",
+       "briefTitle": "Hidradenitis Suppurativa Phase 2b Study of Izokibep",
+       "officialTitle": "A Phase 2b Study to Evaluate the Efficacy and Safety of Izokibep in Subjects With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-05-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Izokibep"
+        },
+        {
+         "name": "Placebo to izokibep"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05384249",
+       "briefTitle": "Phase 2b Pivotal Study of Izokibep in Non-infectious, Intermediate-, Posterior- or Pan-uveitis",
+       "officialTitle": "A Phase 2b Pivotal Study to Evaluate the Efficacy and Safety of Izokibep in Subjects with Non-infectious, Intermediate-, Posterior- or Pan-uveitis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-08-23"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Uveitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Izokibep"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D014605",
+         "term": "Uveitis"
+        },
+        {
+         "id": "D015867",
+         "term": "Uveitis, Intermediate"
+        },
+        {
+         "id": "D015866",
+         "term": "Uveitis, Posterior"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05623345",
+       "briefTitle": "Psoriatic Arthritis Study of Izokibep",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter Phase 2b/3 Study to Evaluate the Efficacy and Safety of Izokibep in Subjects With Active Psoriatic Arthritis"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2022-11-21"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriatic Arthritis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2",
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Izokibep"
+        },
+        {
+         "name": "Placebo to izokibep"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        },
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        },
+        {
+         "id": "D001168",
+         "term": "Arthritis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05905783",
+       "briefTitle": "Hidradenitis Suppurativa Study of Izokibep",
+       "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter, Phase 3 Study to Evaluate the Efficacy and Safety of Izokibep in Subjects With Moderate to Severe Hidradenitis Suppurativa"
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2023-06-22"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Hidradenitis Suppurativa"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "Izokibep"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D017497",
+         "term": "Hidradenitis Suppurativa"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 6,
+ "total_count": 6,
+ "truncated": false
+}

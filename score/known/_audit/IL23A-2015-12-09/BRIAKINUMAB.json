@@ -1,0 +1,426 @@
+{
+ "intervention": "BRIAKINUMAB",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=BRIAKINUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "pages": [
+  {
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=BRIAKINUMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00007163",
+       "briefTitle": "Monoclonal Antibody Treatment of Crohn's Disease",
+       "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Dose-Finding, Safety Study of Two Parallel Dose Levels of Subcutaneously Administered Human Monoclonal Antibody to Interleukin-12 (J695) in Patients With Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2000-12"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {}
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "J695"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00562887",
+       "briefTitle": "Dose Ranging Study Comparing the Efficacy, Safety and Pharmacokinetics of Intravenous Infusions of ABT-874 vs Placebo in Subjects With Active Crohn's Disease",
+       "officialTitle": "A Phase 2B, Multi-Center, Randomized, Double-blind, Parallel Group, Placebo-controlled, Dose Ranging Study Comparing the Efficacy, Safety and Pharmacokinetics of Intravenous Infusions of ABT-874 vs. Placebo in Subjects With Moderately to Severely Active Crohn's Disease."
+      },
+      "statusModule": {
+       "overallStatus": "TERMINATED",
+       "startDateStruct": {
+        "date": "2007-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "ABT-874"
+        },
+        {
+         "name": "ABT-874"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00570986",
+       "briefTitle": "A Study Comparing the Safety and Efficacy of Two Dosing Regimens of ABT-874 to Placebo in Subjects With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study Comparing the Safety and Efficacy of Two Dosing Regimens of ABT-874 to Placebo in Subjects With Moderate to Severe Chronic Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2007-11"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "ABT-874"
+        },
+        {
+         "name": "ABT-874"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00626002",
+       "briefTitle": "Open Label Continuation Study in Moderate to Severe Psoriasis",
+       "officialTitle": "A Phase 3, Multi-center, Open-label Continuation Study in Moderate to Severe Plaque Psoriasis in Subjects Who Completed a Preceding Psoriasis Study With ABT-874"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-02"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABT-874"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00679731",
+       "briefTitle": "A Study of Safety and Efficacy Comparing ABT-874 Versus Methotrexate in Subjects With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-blind Study Comparing the Safety Efficacy of ABT-874 to Methotrexate in Subjects With Moderate to Severe Chronic Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABT-874"
+        },
+        {
+         "name": "Methotrexate"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00691964",
+       "briefTitle": "Study Comparing the Efficacy and Safety of ABT-874 to Etanercept and Placebo in Subjects With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "A Phase 3, Multi-Center, Randomized, Double-Blind, Placebo-Controlled Study Comparing the Efficacy and Safety of ABT-874 to Etanercept and Placebo in Subjects With Moderate to Severe Chronic Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-05"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABT-874"
+        },
+        {
+         "name": "etanercept"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00710580",
+       "briefTitle": "Study Comparing the Efficacy and Safety of ABT-874 to Etanercept and Placebo in Subjects With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study Comparing the Efficacy and Safety of ABT-874 to Etanercept and Placebo in Subjects With Moderate to Severe Chronic Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2008-07"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABT-874"
+        },
+        {
+         "name": "etanercept"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT00870948",
+       "briefTitle": "Phase 1 BA Study, Single Center With Healthy Volunteers"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2009-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Healthy"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "ABT-874"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": true
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT01260844",
+       "briefTitle": "Open Label, Single Dose, Non-randomized Study to Assess the Drug to Drug Interaction of Briakinumab on CYP Substrates.",
+       "officialTitle": "An Open-Label Study to Evaluate the Effect of a Single Dose of Briakinumab on the Pharmacokinetics of Single Doses of Caffeine, Tolbutamide, Omeprazole, Metroprolol, and Midazolam in Subjects With Moderate to Severe Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "WITHDRAWN",
+       "startDateStruct": {
+        "date": "2011-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Moderate to Severe Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "briakinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
+  }
+ ],
+ "page_count": 1,
+ "study_count": 9,
+ "total_count": 9,
+ "truncated": false
+}
