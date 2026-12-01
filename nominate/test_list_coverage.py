@@ -95,12 +95,34 @@ def test_declared_family_fully_named_passes() -> None:
     assert ok, problems
 
 
-def test_declared_family_as_one_class_item_passes() -> None:
+def test_declared_family_as_one_class_item_fails() -> None:
+    # A bare class name is the escape hatch that let every named branch vanish
+    # between the context and the five rounds.
     text = _lists().replace(
         "## Products\n1. r1\n2. r2", "## Products\n1. Immunoglobulins\n2. r2"
     )
     ok, problems = audit_list_coverage(text, _declared())
-    assert ok, problems
+    assert not ok
+    assert any("does not carry" in item for item in problems)
+
+
+def test_two_declared_branches_in_one_item_fail() -> None:
+    text = _lists().replace(
+        "## Products\n1. r1\n2. r2", "## Products\n1. AbA and AbB\n2. AbC"
+    )
+    ok, problems = audit_list_coverage(text, _declared())
+    assert not ok
+    assert any("only part" in item for item in problems)
+
+
+def test_fix_feedback_preserves_the_previous_draft() -> None:
+    problems = ["Products carries only part of the product family ...: missing AbB"]
+    previous = _lists().replace("2. r2", "2. AbA_kept_marker")
+    feedback = lists_fix_feedback(problems, previous)
+    assert "verbatim" in feedback
+    assert "AbA_kept_marker" in feedback
+    assert "one class item" not in feedback
+    assert "cell-state" in feedback
 
 
 def test_shapeless_branch_lists_are_ignored() -> None:

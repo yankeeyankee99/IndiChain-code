@@ -1176,7 +1176,7 @@ def main() -> None:
             ok, problems = audit_list_coverage(lists_text, context)
             if not ok:
                 _, fixed_content, _, fixed_finish = run_once(
-                    lists_template + lists_fix_feedback(problems),
+                    lists_template + lists_fix_feedback(problems, lists_text),
                     f"{stem}_lists_fix",
                     lists_path,
                 )

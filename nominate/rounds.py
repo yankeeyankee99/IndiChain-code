@@ -37,10 +37,12 @@ LIST_SCOPE = (
     "the skeleton has room. Never merge two branches only because their products are "
     "both released molecules, and never pack several distinct product identities into "
     "one numbered item; each identity needs its own item. Every product family the "
-    "biological context declares by name must be carried in Products: name each declared "
-    "branch in its own numbered item, or carry the whole family as one class item, never "
-    "one branch standing for the family. Do not rank or omit branches by expected "
-    "importance."
+    "biological context declares by name must be carried in Products: give each "
+    "declared branch its own numbered product item. A class name on its own does "
+    "not carry the family, and one item must not hold two branches. If the declared "
+    "branches would exceed the product limit, free slots by merging cell-state and "
+    "tissue-output product items, never by deleting or re-merging a molecular-identity "
+    "branch. Do not rank or omit branches by expected importance."
 )
 
 CARD_COLUMNS = (
@@ -226,10 +228,13 @@ def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]
     Rejected: an action or process list longer than LIST_ITEM_LIMIT, a product
     list longer than PRODUCT_ITEM_LIMIT, a product item that bundles several
     distinct product identities into one numbered item, and a product family the
-    biological context declared by name that the product list then dropped or
-    reduced to one member. The last check is what stops a declared branch (an
-    isotype, a family member, a receptor subtype, a splice variant) from silently
-    disappearing between the context and the five rounds that all read this list.
+    biological context declared by name that the product list then dropped,
+    reduced to one member, or carried only as a bare class name. The family check
+    requires each declared branch to occupy its own numbered item, so a class
+    name cannot stand in for the branches the context named. That is what stops a
+    declared branch (an isotype, a family member, a receptor subtype, a splice
+    variant) from silently disappearing between the context and the five rounds
+    that all read this list.
     """
     problems: list[str] = []
     numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
@@ -281,41 +286,69 @@ def audit_list_coverage(lists: str, context: str = "") -> tuple[bool, list[str]]
                 f"Products item {number} bundles several distinct product identities "
                 "into one numbered item; give each identity its own item"
             )
-    blob = " ".join(text for _, text in product_items)
+    product_texts = [text for _, text in product_items]
     for cls, members in declared_branches(context):
-        if _names_word(blob, cls):
+        missing: list[str] = []
+        for member in members:
+            # A declared branch has landed only when it occupies a numbered item
+            # that names no other branch of the same family. The class word alone,
+            # or several branches sharing one item, does not carry the family.
+            own_items = [
+                text
+                for text in product_texts
+                if _names_word(text, member)
+                and not any(
+                    _names_word(text, other) for other in members if other != member
+                )
+            ]
+            if not own_items:
+                missing.append(member)
+        if not missing:
             continue
-        present = [member for member in members if _names_word(blob, member)]
-        if not present:
+        if len(missing) == len(members):
             problems.append(
                 f"Products does not carry the product family the context declares as "
-                f"'{cls}': carry the class as one item or name every declared branch "
-                "in its own numbered item"
+                f"'{cls}': missing {', '.join(missing)}; a class name alone does not "
+                "carry the family, give each declared branch its own numbered item"
             )
-        elif len(present) < len(members):
-            missing = [member for member in members if member not in present]
+        else:
             problems.append(
                 f"Products carries only part of the product family the context declares "
-                f"as '{cls}': missing {', '.join(missing)}; one branch must not stand "
-                "for the family, name every declared branch in its own numbered item"
+                f"as '{cls}': missing {', '.join(missing)}; one item must not hold two "
+                "branches, give each declared branch its own numbered item"
             )
     return (not problems), problems
 
 
-def lists_fix_feedback(problems: list[str]) -> str:
-    """Ask for one corrected draft when the structural check rejects a list."""
-    return (
+def lists_fix_feedback(problems: list[str], previous: str = "") -> str:
+    """Ask for one corrected draft when the structural check rejects a list.
+
+    The previous draft is echoed back and the correction is restricted to the
+    failing points. Without that restriction a fix turn rewrites the whole list,
+    and a draft that was already correct on most branches gets collapsed while
+    repairing one gap.
+    """
+    head = (
         "\n\n## Structural feedback on the previous draft\n"
         + "; ".join(problems)
-        + ". Return the complete three lists again with every gap filled. "
+        + ".\n\n"
+    )
+    if previous.strip():
+        head += (
+            "Previous draft (copy every item verbatim unless it is one of the points "
+            "above):\n\n" + previous.strip() + "\n\n"
+        )
+    return (
+        head
+        + "Make only the changes the points above require. Keep every existing item "
+        "verbatim: give each declared branch that lacks one its own numbered product "
+        "item; if that would exceed the product limit, merge several cell-state or "
+        "tissue-output product items into one to free slots, and never delete or "
+        "re-merge any molecular-identity item. A class name on its own does not carry "
+        "a family, and one item must not hold two branches. "
         f"Keep Actions and Processes at no more than {LIST_ITEM_LIMIT} items each and "
-        f"Products at no more than {PRODUCT_ITEM_LIMIT}, with the same numbered action "
-        f"and process skeleton, keeping them aligned. Every product family the "
-        "biological context declares by name must be carried: name each declared "
-        "branch in its own numbered product, or carry the whole family as one class "
-        "item; never let one branch stand for the family. Never merge product "
-        "identities back together; free slots by merging structurally isomorphic "
-        "cell-state branches. Stop after the third list."
+        f"Products at no more than {PRODUCT_ITEM_LIMIT}, renumbering each list 1..N "
+        "and keeping them aligned. Stop after the third list."
     )
 
 
@@ -542,6 +575,11 @@ def _self_check() -> None:
     assert "molecular identity" in lists_text and "structurally isomorphic" in lists_text
     assert "at most 15 numbered items" in LIST_SCOPE and "molecular identity" in LIST_SCOPE
     assert "never pack several distinct product identities" in LIST_SCOPE
+    # The class-name escape hatch let one item stand in for every named branch,
+    # which is exactly how a declared branch disappeared before the five rounds.
+    assert "one class item" not in LIST_SCOPE
+    assert "one class item" not in lists_text
+    assert "own numbered product item" in LIST_SCOPE and "own numbered item" in lists_text
     assert "Give every lineage the same structural depth" in context_text
     assert "never pack several distinct product identities" in lists_text
     assert len({round_instructions(n) for n in range(1, 6)}) == 5
@@ -645,7 +683,16 @@ def _self_check() -> None:
         "## Products\n1. x\n2. y", "## Products\n1. Immunoglobulins\n2. y"
     )
     ok, problems = audit_list_coverage(as_class, declared)
-    assert ok, problems
+    assert not ok and any("does not carry" in p for p in problems)
+    shared_item = good.replace(
+        "## Products\n1. x\n2. y", "## Products\n1. AbA and AbB\n2. AbC"
+    )
+    ok, problems = audit_list_coverage(shared_item, declared)
+    assert not ok and any("only part" in p for p in problems)
+    keep = complete.replace("3. AbC", "3. AbC_draft_marker")
+    feedback = lists_fix_feedback(problems, keep)
+    assert "verbatim" in feedback and "AbC_draft_marker" in feedback
+    assert "one class item" not in feedback
     print("self_check_ok")
 
 
