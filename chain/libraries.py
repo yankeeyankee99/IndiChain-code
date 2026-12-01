@@ -184,12 +184,23 @@ def _http_body(
     headers: dict[str, str] | None = None,
     timeout: int = 60,
 ) -> bytes:
+    # Every outbound call in this package goes through here: MeSH, UniProt,
+    # PubMed, Europe PMC, Bohrium and the model gateway. A hit returns the exact
+    # bytes the network returned the first time, so parsing and judgement below
+    # are unchanged. The cache is never allowed to fail the run.
+    from cache import cached_body, store_body
+
+    hit = cached_body(url, data)
+    if hit is not None:
+        return hit
     req = Request(url, data=data, headers=headers or {"User-Agent": "Indicator3"})
     last: Exception | None = None
     for attempt in range(3):
         try:
             with urlopen(req, timeout=timeout) as resp:
-                return resp.read()
+                body = resp.read()
+            store_body(url, data, body)
+            return body
         except HTTPError as exc:
             if exc.code < 500 and exc.code != 429:
                 raise

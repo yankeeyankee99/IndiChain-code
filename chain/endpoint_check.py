@@ -185,6 +185,45 @@ def model_forms(ask, name: str, context: str, source: str = "") -> list[str]:
     return _clean(found, name)
 
 
+def corpus_forms(ask, name: str, context: str, source: str = "") -> list[str]:
+    """Writings in the shape a title prints them: short, abbreviated, unqualified.
+
+    An endpoint may be tried as a descriptive phrase, because the endpoint gate
+    still checks it against the disease anchor. A hop node has no such partner:
+    an AND search only fires when the phrase itself occurs in the abstracts, so
+    every extra modifier lowers the chance of a hit. Measured on the dead C5-MG
+    nodes, "complement-mediated lysis of the postsynaptic membrane" counted 0
+    while "endplate damage" and "AChR loss" counted 1 and 3 on the same hop.
+
+    Sorted short first, so a long phrase the model still produces is paid for
+    only after the compact writings have missed.
+    """
+    reply = ask(
+        "TASK writings\n"
+        f"Concept: {name}\n"
+        f"Context: {context}\n"
+        + (f"Sentence it was copied from: {source}\n" if source else "")
+        + "Papers rarely print this concept the way it is described above.\n"
+        "Write up to five shorter writings that a title or abstract would print instead.\n"
+        "Rules:\n"
+        "- Two to four words whenever the field has such a phrase.\n"
+        "- Use the abbreviation the field prints: AChR, MAC, NMJ, ROS, ECM.\n"
+        "- Never add a modifier that explains the cause: no '-mediated', '-induced', '-dependent', '-driven', '-specific'.\n"
+        "- Restate the event only, not the mechanism behind it.\n"
+        "- Do not write a wider class, a narrower subtype, or one generic noun.\n"
+        "One writing per line. No numbering, no explanation.\n"
+    )
+    found: list[str] = []
+    for line in (reply or "").splitlines():
+        value = text(line.lstrip("-* \t"))
+        if not value or value.upper().startswith("TASK") or ":" in value[:24]:
+            continue
+        found.append(value)
+        if len(found) >= 5:
+            break
+    return sorted(_clean(found, name), key=lambda item: (len(item.split()), len(item)))
+
+
 def tiers(clients, ask, name: str, context: str, as_of, source: str = "") -> list[tuple[str, str]]:
     """Every writing to try, in the order the caller should try it.
 
@@ -199,6 +238,37 @@ def readable(tier: str, original: str, candidate: str) -> bool:
     if not candidate or candidate.casefold() == original.casefold():
         return False
     return keeps_head(original, candidate) and well_formed(candidate)
+
+
+# The word that carries the claim. "AChR loss" and "AChR" are not the same finding,
+# so a rewriting of a hop node must keep one of these.
+_EVENT = frozenset({
+    "loss", "losses", "deficiency", "reduction", "decrease", "depletion", "absence", "lack",
+    "damage", "injury", "lesion", "lysis", "destruction", "disruption", "impairment",
+    "release", "secretion", "production", "activation", "stimulation", "induction",
+    "degradation", "breakdown", "cleavage", "aggregation", "deposition", "accumulation",
+    "signaling", "signalling", "transmission", "dysfunction", "failure",
+    "expression", "binding", "infiltration", "chemotaxis", "migration", "proliferation",
+})
+
+
+def events(value: object) -> set[str]:
+    return {token.casefold() for token in tokens(value)} & _EVENT
+
+
+def node_readable(original: str, candidate: str) -> bool:
+    """A hop node may be reworded, but not weakened.
+
+    The endpoint rule keeps the head noun. That rule is too strict here: papers
+    usually reverse the phrase ("loss of AChR" appears as "AChR loss"), so the
+    head noun moves to the front. What must survive is the event word.
+    """
+    if not candidate or text(candidate).casefold() == text(original).casefold():
+        return False
+    if not well_formed(candidate):
+        return False
+    wanted = events(original)
+    return not wanted or bool(wanted & events(candidate))
 
 
 def _clean(forms: list[str], original: str) -> list[str]:
@@ -226,4 +296,14 @@ if __name__ == "__main__":
     assert shape_forms("tubular atrophy/interstitial fibrosis") == ["tubular atrophy", "interstitial fibrosis"]
     assert readable("model", "postsynaptic membrane damage", "endplate damage")
     assert not readable("model", "postsynaptic membrane damage", "postsynaptic membrane")
+    assert events("loss of nicotinic acetylcholine receptors") == {"loss"}
+    assert node_readable("loss of nicotinic acetylcholine receptors", "AChR loss")
+    assert node_readable("loss of nicotinic acetylcholine receptors", "nicotinic acetylcholine receptor loss")
+    assert node_readable("postsynaptic membrane lysis", "lysis of the postsynaptic membrane")
+    assert node_readable("defective neuromuscular transmission", "impaired neuromuscular transmission")
+    assert not node_readable("postsynaptic membrane lysis", "postsynaptic membrane")
+    assert not node_readable("neuromuscular junction damage", "neuromuscular junction")
+    assert not node_readable("loss of AChR", "loss")
+    assert node_readable("C5a", "complement C5a")
+    assert not node_readable("C5a", "C5a")
     print("ok")

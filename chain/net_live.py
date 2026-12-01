@@ -101,12 +101,14 @@ def _quota_wait(exc: HTTPError) -> bool:
 def ask_model(prompt: str) -> str:
     # IgAN sets NET_PRIORITY=1 so a shared rate limit yields to that run.
     priority = os.environ.get("NET_PRIORITY") == "1"
-    delay = 20 if priority else 90
+    # Defaults are unchanged; the knobs only make the next ablation measurable.
+    delay = int(os.environ.get("INDICHAIN_RETRY_DELAY") or (20 if priority else 90))
+    timeout = int(os.environ.get("INDICHAIN_LLM_TIMEOUT") or 900)
     quota_waits = 0
     for _ in range(40):
         try:
             with model_slots:
-                return _deepseek(prompt, model=MODEL_PRO, timeout=900)
+                return _deepseek(prompt, model=MODEL_PRO, timeout=timeout)
         except HTTPError as exc:
             if _quota_wait(exc):
                 quota_waits += 1

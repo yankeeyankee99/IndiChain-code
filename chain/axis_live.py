@@ -19,13 +19,15 @@ from threading import Lock, Semaphore, Thread
 from urllib.error import HTTPError
 
 from libraries import LiveClients, Paper
-from endpoint_check import literature_forms, mesh_forms, model_forms, readable, shape_forms
+from endpoint_check import corpus_forms, literature_forms, mesh_forms, model_forms, node_readable, readable, shape_forms
 from intersect import INTERSECTION_MIN, opening_plan, pair_count
 from llm import name_problem
 from net_live import (
     MODEL_WORKERS, ask_model, harvest, model_slots, pair_query, pair_query_forms, plain_sentence, split_sentences,
 )
 from run import MODEL_PRO, _deepseek, _load_dotenv, target_named
+from cache import configure as configure_cache, settings as cache_settings
+from manifest import StageClock, build_manifest, write_manifest
 
 SIDE_CAP = 300
 HOP_FETCH = 50
@@ -37,6 +39,14 @@ SENTENCE_CAP = 5
 # ponytail: a MeSH descriptor can have dozens of entry terms. Eight writings keep the PubMed OR inside one query.
 # Upgrade: page the remaining writings when a hop's first eight miss the sentence.
 FORM_CAP = 8
+# A hop node is searchable only when its own writing occurs in an abstract. When a
+# hop finds nothing, the name is reworded and the same pair is counted again. Off by
+# default: it adds a writing to a hop, so it is a separate run, not a speed-up.
+NODE_FORMS_DEFAULT = os.environ.get("INDICHAIN_NODE_FORMS", "off").strip().lower() in {"on", "1", "true"}
+# Six, not four: the compact writings a title would print are only reached after
+# the mechanical shapes, so the budget must leave room for the corpus tier.
+NODE_TRIES = 6
+NODE_BUDGET = 80
 # ponytail: five concurrent PubMed harvests returned 429. Upgrade: raise if retries stay ahead of 429.
 AXIS_WORKERS = 4
 _pubmed_slots = Semaphore(AXIS_WORKERS)
@@ -610,11 +620,13 @@ def proposal_names(reply: str, on_path: list[str], blocked_names: list[str] | No
 
 def ask_messages(messages: list[dict]) -> str:
     priority = os.environ.get("NET_PRIORITY") == "1"
-    delay = 20 if priority else 90
+    # Defaults are unchanged; the knobs only make the next ablation measurable.
+    delay = int(os.environ.get("INDICHAIN_RETRY_DELAY") or (20 if priority else 90))
+    timeout = int(os.environ.get("INDICHAIN_LLM_TIMEOUT") or 900)
     for _ in range(12):
         try:
             with model_slots:
-                return _deepseek("", model=MODEL_PRO, timeout=900, messages=messages)
+                return _deepseek("", model=MODEL_PRO, timeout=timeout, messages=messages)
         except HTTPError as exc:
             if exc.code == 429:
                 print(f"429 pause {delay}s", flush=True)
@@ -939,6 +951,49 @@ def form_sentences(clients, left_forms: list[str], right_forms: list[str], as_of
     if not found:
         return [], "no literature"
     return [], "no evidence"
+
+
+def canonical_node(clients, ask, name: str, *, left_forms: list[str], as_of: date | None, known: list[str] | None = None, context: str = "", audit: list[dict] | None = None) -> str:
+    """The writing the corpus uses for a node whose hop just found nothing.
+
+    A hop searches both sides with AND, so a node whose own writing never occurs in
+    an abstract makes this hop, and every later hop that starts from it, fail the
+    same way. The count below uses the same left side, the same ``[tiab]`` fields
+    and the same freeze date as the hop, so it is a filter and not a new rule.
+
+    A miss keeps the name: this tier adds a writing, it never drops a node.
+    """
+    original = " ".join(str(name).split())
+    if not original:
+        return ""
+    seen = {original.casefold()}
+    for item in known or []:
+        seen.add(" ".join(str(item).split()).casefold())
+    audit = audit if audit is not None else []
+    tried: list[dict] = []
+    for tier in ("shape", "corpus"):
+        if len(tried) >= NODE_TRIES:
+            break
+        batch = shape_forms(original) if tier == "shape" else corpus_forms(ask, original, context or " ".join(left_forms[:1]))
+        for candidate in batch:
+            form = " ".join(str(candidate).split())
+            key = form.casefold()
+            if not form or key in seen or not node_readable(original, form):
+                continue
+            seen.add(key)
+            if len(tried) >= NODE_TRIES:
+                break
+            try:
+                count = pair_count(left_forms, [form], as_of)
+            except Exception:
+                count = 0
+            tried.append({"tier": tier, "form": form, "count": count})
+            if count > 0:
+                audit.append({"name": original, "adopted": form, "tried": tried})
+                print(f"node rewrite {original} -> {form} ({count})", flush=True)
+                return form
+    audit.append({"name": original, "adopted": "", "tried": tried})
+    return original
 
 
 def concept_forms(written: str, mesh: dict, uniprot: dict) -> dict:
@@ -1579,7 +1634,7 @@ class WritingGroups:
         return list(self._groups[gid])
 
 
-def walk_axes(chat, clients, target: str, target_end: dict, disease_ends: list[dict], disease: str, as_of: date | None, target_names: list[str] | None = None, concept_of=None, ledger: list[dict] | None = None, identity_block: list[str] | None = None, judge_name=None, groups: WritingGroups | None = None, disease_names: list[str] | None = None) -> tuple[list[list[dict]], list[dict]]:
+def walk_axes(chat, clients, target: str, target_end: dict, disease_ends: list[dict], disease: str, as_of: date | None, target_names: list[str] | None = None, concept_of=None, ledger: list[dict] | None = None, identity_block: list[str] | None = None, judge_name=None, groups: WritingGroups | None = None, disease_names: list[str] | None = None, node_rewrite: bool = False, node_audit: list[dict] | None = None) -> tuple[list[list[dict]], list[dict]]:
     """One conversation for this axis. A later axis starts a new conversation."""
     if ledger is None:
         ledger = []
@@ -1587,6 +1642,8 @@ def walk_axes(chat, clients, target: str, target_end: dict, disease_ends: list[d
         identity_block = []
     if groups is None:
         groups = WritingGroups()
+    if node_audit is None:
+        node_audit = []
     catalog = []
     for row in disease_ends:
         forms = row.get("forms") or node_forms(row.get("name") or "")
@@ -1733,7 +1790,14 @@ def walk_axes(chat, clients, target: str, target_end: dict, disease_ends: list[d
             if any(item.casefold() in on_path for item in forms):
                 return [], []
             left_forms = path[-1].get("forms") or [left]
-            sentences, gap = form_sentences(clients, left_forms, forms, as_of, lambda prompt: chat([{"role": "user", "content": prompt}]))
+            hop_ask = lambda prompt: chat([{"role": "user", "content": prompt}])
+            sentences, gap = form_sentences(clients, left_forms, forms, as_of, hop_ask)
+            if gap == "no literature" and node_rewrite and len(node_audit) < NODE_BUDGET:
+                adopted = canonical_node(clients, hop_ask, stored, left_forms=left_forms, as_of=as_of, known=forms, context=disease, audit=node_audit)
+                if adopted.casefold() != stored.casefold():
+                    forms = _merge_forms([adopted], forms)
+                    groups.add([adopted, *forms])
+                    sentences, gap = form_sentences(clients, left_forms, forms, as_of, hop_ask)
             note = {
                 "role": "user",
                 "content": f"Kept {left} with {stored}.\n"
@@ -2927,8 +2991,11 @@ def named_ends(ends: list[dict]) -> list[dict]:
     return out
 
 
-def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_model, clients: LiveClients | None = None, background: dict | None = None, direct: bool = False, from_direct: bool = False, opening_mode: str = "auto") -> dict:
+def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_model, clients: LiveClients | None = None, background: dict | None = None, direct: bool = False, from_direct: bool = False, opening_mode: str = "auto", node_rewrite: bool = NODE_FORMS_DEFAULT) -> dict:
     _load_dotenv()
+    configure_cache()
+    clock = StageClock()
+    clock.mark("init")
     clients = clients or LiveClients()
     out_dir.mkdir(parents=True, exist_ok=True)
     sentence_path = out_dir / "sentences.json"
@@ -3038,6 +3105,7 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             sentence_path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
             lexicon_path.write_text(json.dumps(terms, ensure_ascii=False, indent=2), encoding="utf-8")
             print(f"sentences {len(rows)} lexicon {len(terms)}", flush=True)
+    clock.mark("opening")
     target_rows = [row for row in rows if row["side"] == "target"]
     disease_rows = [row for row in rows if row["side"] == "disease"]
     if not target_rows or not disease_rows:
@@ -3219,6 +3287,7 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             encoding="utf-8",
         )
         print(f"ends target {len(target_ends)} disease {len(disease_ends)}", flush=True)
+        clock.mark("endpoints")
         if not disease_ends:
             raise SystemExit("stop: disease ends are empty")
         starts = choose_starts(ask, target_ends, target=target, disease=preferred)
@@ -3278,6 +3347,7 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
     groups.add(names)
     groups.add(terms)
     ledger: list[dict] = []
+    node_audit: list[dict] = []
 
     def judge_proposal(name: str) -> dict:
         _kept, report = judge_identity(
@@ -3310,6 +3380,7 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
         paths, gaps = walk_axes(
             ask_messages, clients, target, end, disease_ends, preferred, as_of, names, cached_concept, ledger, identity_block,
             judge_name=judge_proposal, groups=groups, disease_names=terms,
+            node_rewrite=node_rewrite, node_audit=node_audit,
         )
         return [assemble_axis(target, preferred, path, disease_ends, names) for path in paths], gaps
 
@@ -3368,6 +3439,7 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
     # A candidate dropped at the endpoint step is still a candidate. It stays in the
     # file so the coverage denominator counts what the run could not cite, the same
     # way a control model's unresolvable citation counts against it.
+    clock.mark("walk")
     (out_dir / "axes.json").write_text(
         json.dumps({
             "axes": shown,
@@ -3382,7 +3454,17 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
     )
     (out_dir / "report.html").write_text(present_html(target, preferred, shown, note, joins), encoding="utf-8")
     (out_dir / "report.md").write_text(report_md(target, preferred, shown, note, missed, joins), encoding="utf-8")
+    if node_rewrite:
+        (out_dir / "node-forms.json").write_text(
+            json.dumps({"rows": node_audit}, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
     print(f"complete axes {len(shown)} incomplete {len(missed)}", flush=True)
+    clock.mark("report")
+    write_manifest(out_dir, build_manifest(
+        target=target, mesh=mesh, as_of=as_of, opening_mode=opening_mode,
+        model_snapshot=MODEL_PRO, cache_settings=cache_settings(), clock=clock,
+        node_forms="on" if node_rewrite else "off",
+    ))
     return {"axes": shown, "terms": terms, "rows": rows}
 
 
@@ -4581,6 +4663,8 @@ def main() -> None:
     parser.add_argument("--from-direct", action="store_true")
     parser.add_argument("--opening", default="auto", choices=["auto", "intersection", "semantic"],
                         help="auto counts the pair; intersection reads only papers naming both sides")
+    parser.add_argument("--node-forms", default="on" if NODE_FORMS_DEFAULT else "off", choices=["off", "on"],
+                        help="reword a hop node whose own writing never occurs, then count the same pair again; changes results")
     args = parser.parse_args()
     if args.self_check:
         _self_check()
@@ -4604,7 +4688,7 @@ def main() -> None:
     if not args.mesh or not args.out:
         raise SystemExit("need --mesh and --out")
     as_of = date.fromisoformat(args.as_of) if args.as_of else None
-    run(Path(args.out), target=args.target, mesh=args.mesh, as_of=as_of, direct=args.direct, from_direct=args.from_direct, opening_mode=args.opening)
+    run(Path(args.out), target=args.target, mesh=args.mesh, as_of=as_of, direct=args.direct, from_direct=args.from_direct, opening_mode=args.opening, node_rewrite=args.node_forms == "on")
 
 
 if __name__ == "__main__":

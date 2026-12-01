@@ -4,7 +4,7 @@ __pycache__/
 .env.txt
 score/out/
 test-log/
-
+cache/
 campaigns/
 runs/
 batch-*/
