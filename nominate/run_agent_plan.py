@@ -14,7 +14,14 @@ import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
-from rounds import ROUND_MARK, render_prompt, LIST_SCOPE, LIST_SCOPE_MARK
+from rounds import (
+    ROUND_MARK,
+    render_prompt,
+    LIST_SCOPE,
+    LIST_SCOPE_MARK,
+    audit_list_coverage,
+    lists_fix_feedback,
+)
 
 ROOT = Path(__file__).resolve().parent
 PROMPT_PATH = ROOT / "prompt4.md"
@@ -1144,6 +1151,21 @@ def main() -> None:
             lists_text = extract_lists(lists_content) or ""
             if lists_finish != "stop" or not lists_text:
                 raise SystemExit("closed lists not found; second request not sent")
+            ok, problems = audit_list_coverage(lists_text)
+            if not ok:
+                _, fixed_content, _, fixed_finish = run_once(
+                    lists_template + lists_fix_feedback(problems),
+                    f"{stem}_lists_fix",
+                    lists_path,
+                )
+                fixed_text = extract_lists(fixed_content) or ""
+                fixed_ok, fixed_problems = audit_list_coverage(fixed_text)
+                if fixed_finish != "stop" or not fixed_ok:
+                    raise SystemExit(
+                        "closed lists coverage incomplete: "
+                        + "; ".join(fixed_problems or problems)
+                    )
+                lists_text = fixed_text
             shared.write_text(lists_text + "\n", encoding="utf-8")
         judge_template = judge_template.replace(LISTS_MARK, lists_text)
     judge_template = prepare_judge_prompt(judge_template)

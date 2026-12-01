@@ -173,6 +173,17 @@ def latest_ready_batch(target: str) -> Path:
     return sorted(ready)[-1]
 
 
+def build_context_prompt(target: str, as_of: str) -> str:
+    """The context request uses the same freeze date as both nomination prompts."""
+    if not as_of:
+        raise SystemExit("biological context needs a freeze date")
+    ask = (ROOT / "nominate" / "prompt_context.md").read_text(encoding="utf-8")
+    ask = ask.replace("<<<TARGET>>>", target).replace("<<<AS_OF>>>", as_of)
+    if "<<<TARGET>>>" in ask or "<<<AS_OF>>>" in ask:
+        raise SystemExit("context prompt placeholders not filled")
+    return ask
+
+
 def fill_context(batch: Path, target: str) -> None:
     """A non-Kv1.3 batch has an empty biological context. One model call fills both prompts."""
     prompt_path = batch / "nominate" / "prompt4.md"
@@ -182,7 +193,8 @@ def fill_context(batch: Path, target: str) -> None:
     sys.path.insert(0, str(ROOT / "nominate"))
     import run_agent_plan
 
-    ask = (ROOT / "nominate" / "prompt_context.md").read_text(encoding="utf-8").replace("<<<TARGET>>>", target)
+    meta = json.loads((batch / "batch.json").read_text(encoding="utf-8"))
+    ask = build_context_prompt(target, str(meta.get("as_of") or ""))
     body = run_agent_plan.request_body(MODEL, ask, 16000, False, "enabled", None)
     payload, error, _elapsed = run_agent_plan.post(body, False)
     if payload is None:
@@ -761,6 +773,16 @@ def _self_check() -> None:
             raise AssertionError("a batch without as_of must be refused")
         except SystemExit:
             pass
+    # The context request must carry the batch freeze date, not a guessed one.
+    ask = build_context_prompt("PCSK9", "2018-06-01")
+    assert "PCSK9" in ask and "2018-06-01" in ask
+    assert "<<<TARGET>>>" not in ask and "<<<AS_OF>>>" not in ask
+    assert "Use only information available before" in ask
+    try:
+        build_context_prompt("PCSK9", "")
+        raise AssertionError("context prompt needs a freeze date")
+    except SystemExit:
+        pass
     print("self_check ok")
 
 

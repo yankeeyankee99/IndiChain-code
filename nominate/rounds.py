@@ -127,6 +127,51 @@ def disease_cap(run: int) -> int:
     return _ROUND_DISEASE_CAP[run]
 
 
+_LIST_SECTIONS = ("Actions", "Processes", "Products")
+
+
+def audit_list_coverage(lists: str) -> tuple[bool, list[str]]:
+    """Check the structural integrity of the three shared lists.
+
+    Scope is enforced by the prompts; this only rejects a malformed draft so a
+    broken list never becomes the one mechanism space all five rounds read.
+    """
+    problems: list[str] = []
+    numbers: dict[str, list[int]] = {name: [] for name in _LIST_SECTIONS}
+    current = ""
+    for line in lists.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("## "):
+            heading = stripped[3:].strip()
+            current = heading if heading in numbers else ""
+            continue
+        match = re.match(r"(\d+)\.\s+", stripped)
+        if current and match:
+            numbers[current].append(int(match.group(1)))
+    for name in _LIST_SECTIONS:
+        seen = numbers[name]
+        if not seen:
+            problems.append(f"{name}: no numbered items")
+        elif seen != list(range(1, len(seen) + 1)):
+            problems.append(f"{name}: numbering is not 1..{len(seen)}")
+    if len({len(numbers[name]) for name in _LIST_SECTIONS}) != 1:
+        problems.append(
+            "the three lists are not aligned: "
+            + ", ".join(f"{name}={len(numbers[name])}" for name in _LIST_SECTIONS)
+        )
+    return (not problems), problems
+
+
+def lists_fix_feedback(problems: list[str]) -> str:
+    """Ask for one corrected draft when the structural check rejects a list."""
+    return (
+        "\n\n## Structural feedback on the previous draft\n"
+        + "; ".join(problems)
+        + ". Return the complete three lists again with every gap filled, "
+        "keeping them aligned, and stop after the third list."
+    )
+
+
 def render_prompt(template: str, run: int, prior_cards: str = "") -> str:
     """Put this round's lens and, for round 5 only, prior cards into a template."""
     if run not in _ROUNDS:
@@ -321,6 +366,26 @@ def _self_check() -> None:
     assert "every round" in LIST_SCOPE and "structural branches" in LIST_SCOPE
     for named in ("IgA", "IgG", "Kv1.3", "nephropathy", "psoriasis", "myasthenia"):
         assert named.lower() not in LIST_SCOPE.lower()
+    # Scope rules may divide the range only; they must never name a disease,
+    # an organ, a molecule, or a target.
+    scope_files = (
+        Path(__file__).resolve().parent / "prompt_context.md",
+        Path(__file__).resolve().parent / "prompt4_lists.md",
+    )
+    forbidden = (
+        "IgA", "IgG", "Kv1.3", "nephropathy", "psoriasis", "myasthenia",
+        "neuromyelitis", "astrocyte", "aquaporin", "AQP4", "optic", "C5",
+    )
+    for path in scope_files:
+        text = path.read_text(encoding="utf-8")
+        for named in forbidden:
+            assert named.lower() not in text.lower(), f"{path.name} names {named}"
+    context_text = scope_files[0].read_text(encoding="utf-8")
+    assert "every category" in context_text and "not a judgement of importance" in context_text
+    assert "<<<AS_OF>>>" in context_text and "<<<TARGET>>>" in context_text
+    lists_text = scope_files[1].read_text(encoding="utf-8")
+    assert "scope to be covered, not a relevance filter" in lists_text
+    assert "add the missing branches to all three lists" in lists_text
     assert len({round_instructions(n) for n in range(1, 6)}) == 5
     assert "non-secretory" not in three.lower()
     try:
@@ -344,6 +409,24 @@ def _self_check() -> None:
     assert cards[0].candidate_id == "r2-01"
     context = prior_context({1: cards})
     assert "Example disease" in context and "No mesh" in context
+    good = (
+        "## Actions\n1. a\n2. b\n"
+        "## Processes\n1. p\n2. q\n"
+        "## Products\n1. x\n2. y\n"
+    )
+    ok, problems = audit_list_coverage(good)
+    assert ok and problems == []
+    short = good.replace("## Products\n1. x\n2. y", "## Products\n1. x")
+    ok, problems = audit_list_coverage(short)
+    assert not ok and any("aligned" in p for p in problems)
+    gapped = good.replace("2. q", "3. q")
+    ok, problems = audit_list_coverage(gapped)
+    assert not ok and any("numbering" in p for p in problems)
+    missing = good.replace("## Processes", "## Process")
+    ok, problems = audit_list_coverage(missing)
+    assert not ok and any("no numbered items" in p for p in problems)
+    feedback = lists_fix_feedback(problems)
+    assert all(p in feedback for p in problems) and "keeping them aligned" in feedback
     print("self_check_ok")
 
 

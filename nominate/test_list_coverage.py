@@ -1,0 +1,79 @@
+"""Tests for the structural coverage check on the shared mechanism lists.
+
+Runs standalone (python test_list_coverage.py) and is also collected by pytest.
+"""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rounds import audit_list_coverage, lists_fix_feedback  # noqa: E402
+
+
+def _block(heading: str, n: int, prefix: str) -> str:
+    return f"## {heading}\n" + "".join(f"{i}. {prefix}{i}\n" for i in range(1, n + 1))
+
+
+def _lists(a: int = 2, p: int = 2, r: int = 2) -> str:
+    return _block("Actions", a, "a") + _block("Processes", p, "p") + _block("Products", r, "r")
+
+
+def test_aligned_lists_pass() -> None:
+    ok, problems = audit_list_coverage(_lists())
+    assert ok is True
+    assert problems == []
+
+
+def test_labelled_product_rows_pass() -> None:
+    text = (
+        "## Actions\n1. migratory state\n2. secretory state\n"
+        "## Processes\n1. chemotaxis\n2. exocytosis\n"
+        "## Products\n"
+        "1. Released molecules: histamine; Change in cell state: migrated cells; "
+        "Functional/structural tissue output: barrier loss\n"
+        "2. Released molecules: cytokine; Change in cell state: activated cells; "
+        "Functional/structural tissue output: matrix turnover\n"
+    )
+    ok, problems = audit_list_coverage(text)
+    assert ok, problems
+
+
+def test_unequal_section_lengths_fail() -> None:
+    for a, p, r in ((2, 2, 1), (1, 2, 2), (3, 2, 2)):
+        ok, problems = audit_list_coverage(_lists(a, p, r))
+        assert not ok
+        assert any("aligned" in item for item in problems)
+
+
+def test_broken_numbering_fails() -> None:
+    ok, problems = audit_list_coverage(_lists().replace("2. p2", "3. p2"))
+    assert not ok
+    assert any("numbering" in item for item in problems)
+
+
+def test_missing_section_fails() -> None:
+    ok, problems = audit_list_coverage(_lists().replace("## Processes", "## Process"))
+    assert not ok
+    assert any("no numbered items" in item for item in problems)
+
+
+def test_empty_text_fails() -> None:
+    ok, problems = audit_list_coverage("")
+    assert not ok
+    assert len(problems) >= 3
+
+
+def test_fix_feedback_carries_every_problem() -> None:
+    problems = ["Products: no numbered items", "the three lists are not aligned"]
+    feedback = lists_fix_feedback(problems)
+    assert all(problem in feedback for problem in problems)
+    assert "keeping them aligned" in feedback
+
+
+if __name__ == "__main__":
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            fn()
+    print("list_coverage_tests ok")
