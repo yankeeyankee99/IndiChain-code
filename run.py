@@ -9,7 +9,7 @@ nomination; chain scopes keep only candidates whose MeSH resolves.
 chain reads those scopes and writes only this batch's chains/.
 verify runs three agents on the target's old-indication set and writes batch/verify/.
 audit applies verify's decisions and writes the known set.
-The default target is Kv1.3. Another target gets a generated biological context before nomination.
+Every target gets a generated biological context before nomination.
 score reads only that batch's chains/ and writes score/ there.
 
 Historical files under chain/data and chain/top5 are not a batch.
@@ -27,12 +27,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PYTHON = sys.executable
 MODEL = "deepseek-v4-pro"
-KV_CONTEXT = (
-    "Class-switched memory B cells, plasmablasts, and antibody-secreting cells depend on Kv1.3 "
-    "for immunoglobulin class switching, differentiation into antibody-secreting cells, and the "
-    "rate of immunoglobulin secretion. Effector-memory T cells, macrophages, and dendritic cells "
-    "also carry Kv1.3. Dependence follows the differentiation state of these cells."
-)
 
 
 def _check_date(value: str) -> str:
@@ -126,19 +120,13 @@ def nominate_prompt(batch: Path, target: str, source: Path | None = None) -> Pat
     as_of = str(json.loads(meta_path.read_text(encoding="utf-8")).get("as_of") or "")
     if not as_of:
         raise SystemExit("pass --as-of YYYY-MM-DD")
-    sys.path.insert(0, str(ROOT / "nominate"))
-    from mesh_scopes import frozen_target
-
-    frozen = frozen_target(target)
     name = target.strip()
-    if not frozen and not name:
+    if not name:
         raise SystemExit("nomination needs a target name")
 
     def prepare(text: str, end_marker: str) -> str:
         del end_marker
-        # Kv1.3 keeps its written context. Another target leaves the marker for fill_context.
-        if frozen:
-            text = text.replace("<<<BIOLOGICAL_CONTEXT>>>", KV_CONTEXT)
+        # Every target leaves the marker; fill_context generates it from the freeze date.
         if "<<<TARGET>>>" in text:
             text = text.replace("<<<TARGET>>>", name)
         if "<<<AS_OF>>>" not in text:
@@ -185,7 +173,7 @@ def build_context_prompt(target: str, as_of: str) -> str:
 
 
 def fill_context(batch: Path, target: str) -> None:
-    """A non-Kv1.3 batch has an empty biological context. One model call fills both prompts."""
+    """Every batch leaves the context marker for one model call to fill both prompts."""
     prompt_path = batch / "nominate" / "prompt4.md"
     lists_path = prompt_path.with_name("prompt4_lists.md")
     if "<<<BIOLOGICAL_CONTEXT>>>" not in prompt_path.read_text(encoding="utf-8"):
@@ -672,7 +660,8 @@ def _self_check() -> None:
         kept_text = kept.read_text(encoding="utf-8")
         assert kept == batch / "nominate" / "prompt4.md"
         assert "2026-04-30" in kept_text and "<<<AS_OF>>>" not in kept_text
-        assert "Kv1.3" in kept_text and "<<<BIOLOGICAL_CONTEXT>>>" not in kept_text
+        assert "KCNA3" in kept_text and "<<<BIOLOGICAL_CONTEXT>>>" in kept_text
+        assert kept.with_name("prompt4_lists.md").read_text(encoding="utf-8").count("<<<BIOLOGICAL_CONTEXT>>>") >= 1
         assert "<<<ROUND_INSTRUCTIONS>>>" in kept_text
         (batch / "batch.json").write_text(
             json.dumps({"target": "PCSK9", "as_of": "2018-06-01"}) + "\n", encoding="utf-8"
