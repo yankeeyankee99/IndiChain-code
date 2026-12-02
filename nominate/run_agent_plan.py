@@ -31,19 +31,19 @@ from rounds import (
 ROOT = Path(__file__).resolve().parent
 PROMPT_PATH = ROOT / "prompt4.md"
 ENV_PATH = ROOT / ".env.txt"
-# Nomination prefers the dedicated TokenHub endpoint, and falls back to the
-# Bohrium model gateway when TokenHub reports a quota/credit failure. The
+# Nomination prefers the dedicated Aliyun (DASHSCOPE-compatible) endpoint, and
+# falls back to the Bohrium model gateway on a quota/credit failure. The
 # mechanism-chain line keeps Bohrium through its own HTTP layer; when nomination
 # falls back it shares that gateway, so the switch happens only on a real quota
 # failure, not on a transient rate/concurrency limit.
-TOKENHUB_ENDPOINT = "https://tokenhub.tencentmaas.com/v1/chat/completions"
+ALIYUN_ENDPOINT = "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions"
 BOHRIUM_ENDPOINT = "https://open.bohrium.com/openapi/model-gateway/v1/chat/completions"
-TOKENHUB_KEY_NAME = "TOKENHUB_API_KEY"
+ALIYUN_KEY_NAME = "ALIYUN_API_KEY"
 BOHRIUM_KEY_NAME = "Accesskey"
 DEFAULT_MODEL = "deepseek-v4-pro-0813"
 GATEWAY_FILE = ROOT / ".gateway.txt"
 GATEWAY_MODEL = DEFAULT_MODEL  # kept as an alias: verify/agents.py binds to this name
-KEY_NAMES = ("TOKENHUB_API_KEY",)
+KEY_NAMES = ("ALIYUN_API_KEY",)
 THINKING_TYPES = {"enabled", "disabled", "auto"}
 EFFORTS = {"none", "minimal", "low", "medium", "high", "xhigh", "max"}
 LISTS_MARK = "<<<CLOSED_LISTS>>>"
@@ -402,14 +402,14 @@ def _env_file() -> dict[str, str]:
 
 
 def current_gateway() -> str:
-    """Active gateway: 'tokenhub' (default) or 'bohrium' after a quota switch."""
+    """Active gateway: 'aliyun' (default) or 'bohrium' after a quota switch."""
     try:
         g = GATEWAY_FILE.read_text(encoding="utf-8").strip().lower()
-        if g in ("tokenhub", "bohrium"):
+        if g in ("aliyun", "bohrium"):
             return g
     except OSError:
         pass
-    return "tokenhub"
+    return "aliyun"
 
 
 def set_gateway(gateway: str) -> None:
@@ -433,13 +433,13 @@ def _quota_error(code: int, body: str) -> bool:
 
 
 def chat_url(model: str) -> str:
-    return BOHRIUM_ENDPOINT if current_gateway() == "bohrium" else TOKENHUB_ENDPOINT
+    return BOHRIUM_ENDPOINT if current_gateway() == "bohrium" else ALIYUN_ENDPOINT
 
 
 def chat_auth(model: str) -> tuple[str, str]:
     """Return the bearer token and the provider name stored on the call record."""
     gw = current_gateway()
-    name = BOHRIUM_KEY_NAME if gw == "bohrium" else TOKENHUB_KEY_NAME
+    name = BOHRIUM_KEY_NAME if gw == "bohrium" else ALIYUN_KEY_NAME
     key = (os.environ.get(name, "").strip() or _env_file().get(name, "")).strip()
     if not key:
         raise RuntimeError(f"{name} missing in .env.txt")
@@ -475,7 +475,7 @@ def post(body: dict, stream: bool, timeout: float | None = None) -> tuple[dict |
     # A full nominate set runs for hours; a transient gateway 5xx must not end
     # one round. Mirror the shared chain HTTP exit: six attempts with a backoff
     # that outlasts a short 5xx window. Client errors (4xx other than 429) fail
-    # fast, because retrying them cannot help. A TokenHub quota/credit failure
+    # fast, because retrying them cannot help. An Aliyun quota/credit failure
     # flips the active gateway to Bohrium and retries the same request there.
     for attempt in range(6):
         gw = current_gateway()
@@ -502,9 +502,9 @@ def post(body: dict, stream: bool, timeout: float | None = None) -> tuple[dict |
             except Exception:
                 body_text = ""
             last_error = f"HTTP {exc.code}: {body_text}"
-            if gw == "tokenhub" and _quota_error(exc.code, body_text):
+            if gw == "aliyun" and _quota_error(exc.code, body_text):
                 set_gateway("bohrium")
-                print("gateway_switch tokenhub->bohrium (quota)", flush=True)
+                print("gateway_switch aliyun->bohrium (quota)", flush=True)
                 continue
             if exc.code != 429 and 400 <= exc.code < 500:
                 break
