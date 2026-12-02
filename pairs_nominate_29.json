@@ -3,7 +3,7 @@
   "frozen_at": "2026-12-01",
   "gateway": "tokenhub.tencentmaas.com",
   "model": "deepseek-v4-pro-0813",
-  "note": "Known-only denominator. Kv1.3 (2026-04-30, IgA nephropathy) is reported separately, not in the denominator. IL17A-HS freeze date 2015-04-13 per user ruling; A-tier freeze dates re-derived from ClinicalTrials.gov first interventional patient trial, pending independent audit.",
+  "note": "Known-only denominator. Kv1.3 (2026-04-30, IgA nephropathy) is reported separately, not in the denominator. IL17A-HS freeze date 2015-04-13 per user ruling; A-tier freeze dates re-derived from ClinicalTrials.gov first interventional patient trial, pending independent audit. Bench-3 added (c5-nmosd/cd19-igg4rd/il5-copd) per user ruling 2026-12-02.",
   "pairs": [
     {
       "slug": "pcsk9-hc",
@@ -413,6 +413,54 @@
         "liver cirrhosis, biliary"
       ],
       "source": "A-tier/obeticholic-acid",
+      "stage": "nominate"
+    },
+    {
+      "slug": "c5-nmosd",
+      "target": "C5",
+      "disease": "Neuromyelitis Optica",
+      "mesh": "D009471",
+      "as_of": "2009-04-01",
+      "aliases": [
+        "neuromyelitis optica",
+        "nmo",
+        "neuromyelitis optica spectrum disorder",
+        "nmosd",
+        "devic disease"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "cd19-igg4rd",
+      "target": "CD19",
+      "disease": "Immunoglobulin G4-Related Disease",
+      "mesh": "D000077733",
+      "as_of": "2016-03-01",
+      "aliases": [
+        "igg4-related disease",
+        "igg4 related disease",
+        "igg4-rd",
+        "igg4rd",
+        "igg4-related sclerosing disease"
+      ],
+      "source": "known-pairs/nominate",
+      "stage": "nominate"
+    },
+    {
+      "slug": "il5-copd",
+      "target": "IL5",
+      "disease": "Pulmonary Disease, Chronic Obstructive",
+      "mesh": "D029424",
+      "as_of": "2012-01-01",
+      "aliases": [
+        "copd",
+        "chronic obstructive pulmonary disease",
+        "pulmonary disease, chronic obstructive",
+        "emphysema",
+        "chronic bronchitis"
+      ],
+      "source": "known-pairs/nominate",
       "stage": "nominate"
     }
   ]
