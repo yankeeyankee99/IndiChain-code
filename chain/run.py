@@ -29,6 +29,8 @@ TARGET_PAPER_KEEP = 200
 MODEL_PRO = "deepseek-v4-pro"
 _CODING_URL = "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions"
 _GATEWAY_URL = "https://open.bohrium.com/openapi/model-gateway/v1/chat/completions"
+# OpenAI-compatible Aliyun Bailian (百炼) endpoint. Used when ALIYUN_API_KEY is set.
+_COMPAT_URL = "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions"
 # The gateway rejects the unversioned pro name.
 _GATEWAY_PRO = "deepseek-v4-pro-0813"
 
@@ -286,7 +288,11 @@ def _chat_payload(prompt: str, model: str, messages: list | None = None) -> dict
 
 
 def _llm_target(model: str) -> tuple[str, str, str]:
-    """Accesskey uses the Bohrium model gateway. Otherwise the Coding Plan key."""
+    """ALIYUN_API_KEY → Aliyun Bailian compatible endpoint; Accesskey → Bohrium gateway; otherwise the Coding Plan key."""
+    aliyun = (os.environ.get("ALIYUN_API_KEY") or "").strip()
+    if aliyun:
+        sent = (os.environ.get("INDICATOR_MODEL") or "").strip() or _GATEWAY_PRO
+        return _COMPAT_URL, aliyun, sent
     access = (os.environ.get("Accesskey") or os.environ.get("BOHR_ACCESS_KEY") or "").strip()
     if access:
         override = (os.environ.get("INDICATOR_MODEL") or "").strip()
