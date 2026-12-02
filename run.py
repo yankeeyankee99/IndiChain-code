@@ -30,7 +30,7 @@ MODEL = "deepseek-v4-pro"
 # Background generation carries a long reasoning trace on this gateway; the
 # budget must cover the trace plus the visible paragraph, and a truncated turn
 # is retried rather than failing the whole batch.
-CONTEXT_MAX_TOKENS = 32000
+CONTEXT_MAX_TOKENS = 64000
 CONTEXT_MAX_TRIES = 3
 
 
@@ -866,7 +866,7 @@ def _self_check() -> None:
     assert context_shape_ok("dependence rises \u2192 terminal state")
     assert not context_shape_ok("   ")
     assert "own line" in CONTEXT_SHAPE_FEEDBACK
-    assert CONTEXT_MAX_TOKENS >= 32000 and CONTEXT_MAX_TRIES >= 2
+    assert CONTEXT_MAX_TOKENS >= 64000 and CONTEXT_MAX_TRIES >= 2
     print("self_check ok")
 
 

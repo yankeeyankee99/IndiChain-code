@@ -175,7 +175,7 @@ def _call_model(prompt: str, model: str) -> str:
     from run_agent_plan import message_parts, post, request_body
 
     payload, error, _elapsed = post(
-        request_body(model, prompt, 32000, False, "enabled", None),
+        request_body(model, prompt, 64000, False, "enabled", None),
         False,
     )
     if payload is None:

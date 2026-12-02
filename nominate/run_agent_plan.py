@@ -1106,7 +1106,7 @@ def main() -> None:
     numbers = [
         arg for i, arg in enumerate(sys.argv) if i > 1 and i not in skip and arg.isdigit()
     ]
-    max_tokens = int(numbers[0]) if numbers else 32000
+    max_tokens = int(numbers[0]) if numbers else 64000
     out = flag("--out")
     raw_dir = Path(out) if out else (ROOT / "data" / f"run{run_idx}")
     raw_dir.mkdir(parents=True, exist_ok=True)
