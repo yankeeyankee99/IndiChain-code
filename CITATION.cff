@@ -16,6 +16,7 @@ repository-code: "https://github.com/yankeeyankee99/IndiChain-code"
 url: "https://github.com/yankeeyankee99/IndiChain-code"
 version: 1.1.1
 date-released: 2026-12-04
+doi: 10.5281/zenodo.24831018
 keywords:
   - target-first drug discovery
   - therapeutic indication

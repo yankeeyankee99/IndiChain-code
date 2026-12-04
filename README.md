@@ -38,9 +38,10 @@ all versions.
 Yan, K., Yang, M., Pang, L., Li, D., Cao, Y., Wei, Z., Wang, D. & Guo, W.
 IndiChain: a target-first framework for therapeutic indication exploration
 through mechanistic evidence chains (v1.1.1). Zenodo.
+https://doi.org/10.5281/zenodo.24831018
 ```
 
-The DOI for this release is added here once Zenodo has archived it.
+Concept DOI (all versions): https://doi.org/10.5281/zenodo.24831017
 
 The per-pair run archives, campaign records and scoring output are deposited in a
 separate Zenodo record, cited in the manuscript's data availability statement.
