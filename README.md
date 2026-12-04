@@ -28,6 +28,25 @@ Nomination prompts are `nominate/prompt4_lists.md`, `nominate/prompt4.md`, and `
 - `score/audit/` rebuilds a known set from the target and the freeze date alone.
 - `score/` reads stored outputs.
 
+## Citation
+
+Citation metadata is in `CITATION.cff` (GitHub shows it under "Cite this
+repository"). Each archived release carries its own DOI; the concept DOI covers
+all versions.
+
+```text
+Yan, K., Yang, M., Pang, L., Li, D., Cao, Y., Wei, Z., Wang, D. & Guo, W.
+IndiChain: a target-first framework for therapeutic indication exploration
+through mechanistic evidence chains (v1.1.1). Zenodo.
+```
+
+The DOI for this release is added here once Zenodo has archived it.
+
+The per-pair run archives, campaign records and scoring output are deposited in a
+separate Zenodo record, cited in the manuscript's data availability statement.
+
 ## Releases
 
-See `CHANGELOG.md`. The current manuscript snapshot is tag `v1.1.0`.
+See `CHANGELOG.md`. The current manuscript snapshot is tag `v1.1.1`, which is the
+release deposited in Zenodo. `v1.1.0` is the same pipeline code without the
+citation metadata files.

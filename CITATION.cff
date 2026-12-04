@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use IndiChain in your work, please cite this software record and the accompanying article."
+title: "IndiChain: a target-first framework for therapeutic indication exploration through mechanistic evidence chains"
+abstract: >-
+  IndiChain nominates therapeutic indications for a specified molecular target and
+  keeps each mechanistic step inspectable. Nomination derives one shared mechanism
+  space and runs five stratified rounds over it, then consolidates the result into
+  five candidate indications; an optional audited step removes indications already
+  known for the target at a specified freeze date. Mechanism search returns
+  literature-traceable evidence chains in which every step is supported by a
+  retrieved sentence. Scoring reads the stored outputs of both stages without
+  modifying them.
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/yankeeyankee99/IndiChain-code"
+url: "https://github.com/yankeeyankee99/IndiChain-code"
+version: 1.1.1
+date-released: 2026-12-04
+keywords:
+  - target-first drug discovery
+  - therapeutic indication
+  - mechanistic evidence chain
+  - biomedical literature mining
+  - large language model
+  - benchmark
+  - reproducibility
+authors:
+  - family-names: Yan
+    given-names: Kai
+    affiliation: "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+  - family-names: Yang
+    given-names: Mao-hua
+    affiliation: "Cyclon Therapeutics, Shanghai, China"
+  - family-names: Pang
+    given-names: Long
+    affiliation: "DP Technology, Beijing, China"
+  - family-names: Li
+    given-names: Dong-lin
+    affiliation: "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+  - family-names: Cao
+    given-names: Yu-fei
+    affiliation: "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+  - family-names: Wei
+    given-names: Zhong-kai
+    affiliation: "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+  - family-names: Wang
+    given-names: Dong-dong
+    affiliation: "DP Technology, Beijing, China; Cyclon Therapeutics, Shanghai, China"
+  - family-names: Guo
+    given-names: Wei
+    affiliation: "State Key Laboratory of Natural Medicines, China Pharmaceutical University; School of Biopharmacy, China Pharmaceutical University; Laboratory of Chemical Biology, China Pharmaceutical University"

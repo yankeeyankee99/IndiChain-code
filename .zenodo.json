@@ -1,0 +1,53 @@
+{
+  "title": "IndiChain: a target-first framework for therapeutic indication exploration through mechanistic evidence chains",
+  "description": "<p>IndiChain nominates therapeutic indications for a specified molecular target and keeps each mechanistic step inspectable. A freeze date limits literature retrieval and clinical-trial lookup.</p><p><b>Nomination</b> derives one shared mechanism space (actions, processes, products), divided by structural branch, then runs five rounds that read the same lists from different starting points: target-dependent cell state, molecular and intercellular process, cell functions and tissue outputs, tissue and organ consequence, and one gap round that reads the first four. One semantic consolidation groups the cards and selects five indications. An optional exclusion step then drops indications already known for the target, using an audited known set built from the target and freeze date alone.</p><p><b>Mechanism search</b> stores literature sentences and labels each step as supported or co-occurrence. <b>Scoring</b> reads the stored outputs of both stages without modifying them.</p><p>This repository is the code snapshot accompanying the IndiChain manuscript. Per-pair run archives, campaign records and scoring output are deposited separately.</p>",
+  "creators": [
+    {
+      "name": "Yan, Kai",
+      "affiliation": "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+    },
+    {
+      "name": "Yang, Mao-hua",
+      "affiliation": "Cyclon Therapeutics, Shanghai, China"
+    },
+    {
+      "name": "Pang, Long",
+      "affiliation": "DP Technology, Beijing, China"
+    },
+    {
+      "name": "Li, Dong-lin",
+      "affiliation": "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+    },
+    {
+      "name": "Cao, Yu-fei",
+      "affiliation": "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+    },
+    {
+      "name": "Wei, Zhong-kai",
+      "affiliation": "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
+    },
+    {
+      "name": "Wang, Dong-dong",
+      "affiliation": "DP Technology, Beijing, China; Cyclon Therapeutics, Shanghai, China"
+    },
+    {
+      "name": "Guo, Wei",
+      "affiliation": "State Key Laboratory of Natural Medicines, China Pharmaceutical University; School of Biopharmacy, China Pharmaceutical University; Laboratory of Chemical Biology, China Pharmaceutical University"
+    }
+  ],
+  "keywords": [
+    "target-first drug discovery",
+    "therapeutic indication",
+    "mechanistic evidence chain",
+    "biomedical literature mining",
+    "large language model",
+    "benchmark",
+    "reproducibility"
+  ],
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.1.1",
+  "notes": "Kai Yan and Mao-hua Yang contributed equally to the study. Per-pair run archives and scoring output are deposited in a separate Zenodo record."
+}

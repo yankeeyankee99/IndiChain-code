@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.1.1 - Zenodo archiving release
+
+No change to the pipeline. Adds `CITATION.cff` and `.zenodo.json` so that the
+archived record carries the manuscript's author list, licence, keywords and
+description instead of the repository defaults, and adds a `## Citation` section
+to the README. This is the version deposited in Zenodo and cited in the
+manuscript's code availability statement; `v1.1.0` is the same code without these
+two metadata files.
+
 ## v1.1.0 - manuscript release
 
 Code snapshot corresponding to the IndiChain manuscript. Supersedes
