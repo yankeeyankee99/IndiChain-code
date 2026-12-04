@@ -1,0 +1,143 @@
+{
+  "target": "PPIA",
+  "symbol": "PPIA",
+  "approved_name": "peptidylprolyl isomerase A",
+  "ensembl": "ENSG00000196262",
+  "uniprot": "P62937",
+  "as_of": "2014-06-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T11:17:37Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 3,
+      "chembl": 3,
+      "seed": 0,
+      "excluded": 1,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/PPIA-2014-06-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "SCY 635",
+      "queried": "SCY 635",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "ALISPORIVIR",
+      "queried": "ALISPORIVIR",
+      "studies": 15,
+      "pages": 1,
+      "counted": 8,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "CYCLOSPORINE",
+      "reason": "cyclosporine's pharmacological target is calcineurin (PPP3); cyclophilin A (PPIA) is only its binding partner, so its trials do not establish prior use of PPIA as a target"
+    }
+  ],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Hepatitis C, Chronic",
+      "mesh": "D019698",
+      "basis": "named in title",
+      "start": "2009-01",
+      "nct": [
+        "NCT00854802",
+        "NCT01318694",
+        "NCT01446250",
+        "NCT01970904"
+      ],
+      "evidence": [
+        "NCT00854802; interventional; start 2009-01 before 2014-06-01; named in title: 'Hepatitis C, Chronic' (D019698)",
+        "NCT01318694; interventional; start 2011-03 before 2014-06-01; named in title: 'Hepatitis C, Chronic' (D019698)",
+        "NCT01446250; interventional; start 2011-12 before 2014-06-01; named in title: 'Hepatitis C, Chronic' (D019698)",
+        "NCT01970904; interventional; start 2013-10 before 2014-06-01; named in title: 'Hepatitis C, Chronic' (D019698)"
+      ]
+    },
+    {
+      "name": "Hepatitis C",
+      "mesh": "D006526",
+      "basis": "named in title",
+      "start": "2010-10",
+      "nct": [
+        "NCT01215643",
+        "NCT02753699",
+        "NCT01500772",
+        "NCT02094443"
+      ],
+      "evidence": [
+        "NCT01215643; interventional; start 2010-10 before 2014-06-01; named in title: 'Hepatitis C' (D006526)",
+        "NCT02753699; interventional; start 2011-12 before 2014-06-01; named in title: 'Hepatitis C' (D006526)",
+        "NCT01500772; interventional; start 2012-03 before 2014-06-01; named in title: 'Hepatitis C' (D006526)",
+        "NCT02094443; interventional; start 2014-03 before 2014-06-01; named in title: 'Hepatitis C' (D006526)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT01290965",
+      "condition": "Chronic Hepatitis C",
+      "title": "Safety, PK and Efficacy of 15 Days of SCY-635 Treatment in Hepatitis C Patients",
+      "drug": "SCY 635"
+    },
+    {
+      "nct": "NCT00537407",
+      "condition": "Chronic Hepatitis C",
+      "title": "A Study of Debio 025 in Combination With PegIFN Alpha-2a and Ribavirin in Chronic HCV Patients Non-responders to Standard Treatment",
+      "drug": "ALISPORIVIR"
+    },
+    {
+      "nct": "NCT01183169",
+      "condition": "Hepatitis C",
+      "title": "Efficacy and Safety of Adding Alisporivir (DEB025) to Peginterferon (IFN) Alfa-2a (Peg-IFN Alfa-2a) and Ribavirin in Chronic HCV Genotype 1 Patients Who Relapsed or Did Not Respond to Previous Treatment",
+      "drug": "ALISPORIVIR"
+    },
+    {
+      "nct": "NCT02465203",
+      "condition": "Hepatitis C, Chronic",
+      "title": "3-year Follow-up Study to Assess the Viral Activity in Hepatitis C Patients Who Failed Feeder DEB025/Alisporivir Study",
+      "drug": "ALISPORIVIR"
+    },
+    {
+      "nct": "NCT01975337",
+      "condition": "Kidney Failure, Chronic",
+      "title": "Pharmacokinetics and Safety of Alisporivir in Subjects With End Stage Renal Disease on Hemodialysis Compared to Healthy Subjects",
+      "drug": "ALISPORIVIR"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "condition_only": 5,
+    "healthy_volunteers": 1,
+    "started_on_or_after_freeze": 2
+  },
+  "notes": [],
+  "failures": []
+}

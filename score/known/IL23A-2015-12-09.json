@@ -1,0 +1,274 @@
+{
+  "target": "IL23A",
+  "symbol": "IL23A",
+  "approved_name": "interleukin 23 subunit alpha",
+  "ensembl": "ENSG00000110944",
+  "uniprot": "Q9NPF7",
+  "as_of": "2015-12-09",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:46:58Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 8,
+      "chembl": 8,
+      "seed": 0,
+      "excluded": 2,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL23A-2015-12-09"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "GUSELKUMAB",
+      "queried": "GUSELKUMAB",
+      "studies": 142,
+      "pages": 1,
+      "counted": 11,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "EBDAROKIMAB",
+      "queried": "AK-101",
+      "studies": 5,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "TILDRAKIZUMAB",
+      "queried": "TILDRAKIZUMAB",
+      "studies": 45,
+      "pages": 1,
+      "counted": 4,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "MIRIKIZUMAB",
+      "queried": "MIRIKIZUMAB",
+      "studies": 56,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "BRAZIKUMAB",
+      "queried": "BRAZIKUMAB",
+      "studies": 7,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "RISANKIZUMAB",
+      "queried": "RISANKIZUMAB",
+      "studies": 122,
+      "pages": 1,
+      "counted": 7,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "BRIAKINUMAB",
+      "reason": "binds the p40 subunit shared with IL-12; the pair defines the target as the p19 subunit"
+    },
+    {
+      "name": "USTEKINUMAB",
+      "reason": "binds the p40 subunit shared with IL-12; the pair defines the target as the p19 subunit"
+    }
+  ],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Psoriasis",
+      "mesh": "D011565",
+      "basis": "named in title",
+      "start": "2010-10-25",
+      "nct": [
+        "NCT01484587",
+        "NCT01483599",
+        "NCT02203032",
+        "NCT02207244",
+        "NCT02207231",
+        "NCT02325219",
+        "NCT02343744",
+        "NCT02397382",
+        "NCT01225731",
+        "NCT01577550",
+        "NCT02054481",
+        "NCT02203851"
+      ],
+      "evidence": [
+        "NCT01484587; interventional; start 2011-08-22 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT01483599; interventional; start 2011-11-10 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02203032; interventional; start 2014-10-07 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02207244; interventional; start 2014-11-03 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02207231; interventional; start 2014-11-26 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02325219; interventional; start 2014-12-19 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02343744; interventional; start 2015-01-19 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02397382; interventional; start 2015-06-18 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT01225731; interventional; start 2010-10-25 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT01577550; interventional; start 2012-04 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02054481; interventional; start 2014-02 before 2015-12-09; named in title: 'Psoriasis' (D011565)",
+        "NCT02203851; interventional; start 2014-11-20 before 2015-12-09; named in title: 'Psoriasis' (D011565)"
+      ]
+    },
+    {
+      "name": "Arthritis, Rheumatoid",
+      "mesh": "D001172",
+      "basis": "named in title",
+      "start": "2012-08",
+      "nct": [
+        "NCT01645280"
+      ],
+      "evidence": [
+        "NCT01645280; interventional; start 2012-08 before 2015-12-09; named in title: 'Arthritis, Rheumatoid' (D001172)"
+      ]
+    },
+    {
+      "name": "Psoriasis",
+      "mesh": "D011565",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-12-06",
+      "nct": [
+        "NCT01722331",
+        "NCT01729754"
+      ],
+      "evidence": [
+        "NCT01722331; interventional; start 2012-12-06 before 2015-12-09; condition named in title, no specific descriptor: 'Plaque Psoriasis'",
+        "NCT01729754; interventional; start 2013-02-05 before 2015-12-09; condition named in title, no specific descriptor: 'Plaque Psoriasis'"
+      ],
+      "aliases": [
+        "Plaque Psoriasis"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Psoriasis",
+      "mesh": "D011565",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-06",
+      "nct": [
+        "NCT01845987"
+      ],
+      "evidence": [
+        "NCT01845987; interventional; start 2013-06 before 2015-12-09; condition named in title, no specific descriptor: 'Palmoplantaris Pustulosis'"
+      ],
+      "aliases": [
+        "Palmoplantaris Pustulosis"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Psoriasis",
+      "mesh": "D011565",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-09",
+      "nct": [
+        "NCT01936688"
+      ],
+      "evidence": [
+        "NCT01936688; interventional; start 2013-09 before 2015-12-09; condition named in title, no specific descriptor: 'Plaque-type Psoriasis'"
+      ],
+      "aliases": [
+        "Plaque-type Psoriasis"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Spondylitis, Ankylosing",
+      "mesh": "D013167",
+      "basis": "named in title",
+      "start": "2014-01-28",
+      "nct": [
+        "NCT02047110"
+      ],
+      "evidence": [
+        "NCT02047110; interventional; start 2014-01-28 before 2015-12-09; named in title: 'Spondylitis, Ankylosing' (D013167)"
+      ]
+    },
+    {
+      "name": "Crohn Disease",
+      "mesh": "D003424",
+      "basis": "named in title",
+      "start": "2014-02",
+      "nct": [
+        "NCT02031276",
+        "NCT02513459"
+      ],
+      "evidence": [
+        "NCT02031276; interventional; start 2014-02 before 2015-12-09; named in title: 'Crohn Disease' (D003424)",
+        "NCT02513459; interventional; start 2015-09-16 before 2015-12-09; named in title: 'Crohn Disease' (D003424)"
+      ]
+    },
+    {
+      "name": "Arthritis, Psoriatic",
+      "mesh": "D015535",
+      "basis": "named in title",
+      "start": "2015-03-27",
+      "nct": [
+        "NCT02319759"
+      ],
+      "evidence": [
+        "NCT02319759; interventional; start 2015-03-27 before 2015-12-09; named in title: 'Arthritis, Psoriatic' (D015535)"
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2015-06-23",
+      "nct": [
+        "NCT02443298"
+      ],
+      "evidence": [
+        "NCT02443298; interventional; start 2015-06-23 before 2015-12-09; named in title: 'Asthma' (D001249)"
+      ]
+    }
+  ],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "not_interventional": 74,
+    "healthy_volunteers": 6,
+    "started_on_or_after_freeze": 244
+  },
+  "notes": [],
+  "failures": []
+}

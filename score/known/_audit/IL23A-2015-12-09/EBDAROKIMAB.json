@@ -1,14 +1,243 @@
 {
- "intervention": "EBDAROKIMAB",
- "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=EBDAROKIMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+ "intervention": "AK-101",
+ "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=AK-101&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
  "pages": [
   {
-   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=EBDAROKIMAB&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
-   "studies": []
+   "query": "https://clinicaltrials.gov/api/v2/studies?query.intr=AK-101&pageSize=200&fields=NCTId%2CBriefTitle%2COfficialTitle%2CStartDate%2CPhase%2COverallStatus%2CCondition%2CInterventionName%2CStudyType%2CHealthyVolunteers%2CEnrollmentType%2CConditionMeshId%2CConditionMeshTerm&countTotal=true&sort=StartDate%3Aasc",
+   "studies": [
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04172233",
+       "briefTitle": "A Clinical Study of AK101 in Subjects With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Randomized, Double-blinded, and Placebo-controlled Phase I/II Clinical Study of AK101 in Subjects With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2018-01-09"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1",
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AK101"
+        },
+        {
+         "name": "placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT04173637",
+       "briefTitle": "Clinical Study of AK101 in Subjects With Moderate to Severe Plaque Psoriasis",
+       "officialTitle": "A Randomized, Double-blinded, Placebo-controlled, Phase IIb Clinical Study of AK101 in Subjects With Moderate to Severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2019-12-19"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AK101"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT06281704",
+       "briefTitle": "A Study of AK101 in Subjects With Moderately to Severely Active Ulcerative Colitis",
+       "officialTitle": "A Phase Ib Study to Evaluate the Safety, Tolerance, Pharmacokinetics and Preliminary Efficacy of Single and Multiple Administration of AK101 in Subjects With Moderately to Severely Active Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2020-11-26"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Ulcerative Colitis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE1"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AK101 IV"
+        },
+        {
+         "name": "AK101 SC"
+        },
+        {
+         "name": "Placebo"
+        },
+        {
+         "name": "AK101 IV/AK101 SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05120297",
+       "briefTitle": "A Phase 3 Study of Efficacy and Safety of AK101 in Subjects With Psoriasis",
+       "officialTitle": "A Study to Evaluate the Efficacy and Safety of AK101 in Subjects With Moderate-to-severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2021-11-29"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis Vulgaris"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AK101"
+        },
+        {
+         "name": "Placebo"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT05509361",
+       "briefTitle": "Open Label Study to Evaluate the Safety and Efficacy of AK101 Injection Subcutaneously in Subjects With Psoriasis",
+       "officialTitle": "An Open-label, Single-arm, Multi-center Study to Evaluate the Long-term Safety and Efficacy of AK101 Injection in Subjects With Moderate-to-severe Plaque Psoriasis"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2022-04-08"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Plaque Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "AK101 injection SC"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {}
+    }
+   ]
   }
  ],
  "page_count": 1,
- "study_count": 0,
- "total_count": 0,
+ "study_count": 5,
+ "total_count": 5,
  "truncated": false
 }

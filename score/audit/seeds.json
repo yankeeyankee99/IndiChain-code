@@ -49,5 +49,97 @@
         "reason": "a broad potassium-channel blocker trialled in multiple sclerosis; not Kv1.3-selective"
       }
     ]
+  },
+  "PPIA": {
+    "exclude": [
+      {
+        "name": "CYCLOSPORINE",
+        "reason": "cyclosporine's pharmacological target is calcineurin (PPP3); cyclophilin A (PPIA) is only its binding partner, so its trials do not establish prior use of PPIA as a target"
+      }
+    ]
+  },
+  "GHR": {
+    "exclude": [
+      {
+        "name": "SOMATROPIN",
+        "reason": "recombinant growth hormone is the GHR ligand (agonist) for growth deficiency, not a drug developed against GHR; its Turner/Noonan trials do not establish prior use of GHR as a therapeutic target"
+      },
+      {
+        "name": "SOMATREM",
+        "reason": "recombinant growth hormone (met-gh), the GHR ligand, not a drug developed against GHR"
+      },
+      {
+        "name": "SOMAPACITAN",
+        "reason": "long-acting growth hormone, the GHR ligand, not a drug developed against GHR"
+      },
+      {
+        "name": "LONAPEGSOMATROPIN",
+        "reason": "long-acting growth hormone, the GHR ligand, not a drug developed against GHR"
+      },
+      {
+        "name": "SOMATROGON",
+        "reason": "long-acting growth hormone, the GHR ligand, not a drug developed against GHR"
+      }
+    ]
+  },
+  "IFNAR1": {
+    "exclude": [
+      {
+        "name": "INTERFERON BETA-1B",
+        "reason": "interferon beta is the IFNAR1 ligand, not a drug developed against IFNAR1; only anifrolumab targets IFNAR1"
+      },
+      {
+        "name": "INTERFERON BETA-1A",
+        "reason": "interferon beta is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "INTERFERON ALFA-2B",
+        "reason": "interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "INTERFERON ALFA-2A",
+        "reason": "interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "INTERFERON ALFA-N3",
+        "reason": "interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "INTERFERON ALFACON-1",
+        "reason": "interferon alfa (consensus) is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "PEGINTERFERON BETA-1A",
+        "reason": "pegylated interferon beta is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "PEGINTERFERON ALFA-2A",
+        "reason": "pegylated interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "PEGINTERFERON ALFA-2B",
+        "reason": "pegylated interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "ALBINTERFERON ALFA-2B",
+        "reason": "albumin-fused interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      },
+      {
+        "name": "ROPEGINTERFERON ALFA-2B",
+        "reason": "pegylated interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+      }
+    ]
+  },
+  "NR1H4": {
+    "exclude": [
+      {
+        "name": "URSODIOL",
+        "reason": "ursodeoxycholic acid has little FXR agonist activity; it is a bile-acid replacement for cholestasis, not a drug developed against FXR (NR1H4), so its PBC trials do not establish prior use of FXR as a target"
+      },
+      {
+        "name": "CHENODIOL",
+        "reason": "chenodeoxycholic acid is a weak FXR ligand used as a bile-acid replacement, not a drug developed against FXR"
+      }
+    ]
   }
 }

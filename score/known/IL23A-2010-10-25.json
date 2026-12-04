@@ -1,0 +1,129 @@
+{
+  "target": "IL23A",
+  "symbol": "IL23A",
+  "approved_name": "interleukin 23 subunit alpha",
+  "ensembl": "ENSG00000110944",
+  "uniprot": "Q9NPF7",
+  "as_of": "2010-10-25",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T20:05:06Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 8,
+      "chembl": 8,
+      "seed": 0,
+      "excluded": 2,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL23A-2010-10-25"
+  },
+  "rules": {
+    "design": "interventional",
+    "purpose": "primary purpose is TREATMENT or PREVENTION (not basic science, supportive care, diagnostic, or other)",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "GUSELKUMAB",
+      "queried": "GUSELKUMAB",
+      "studies": 142,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "EBDAROKIMAB",
+      "queried": "AK-101",
+      "studies": 5,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "TILDRAKIZUMAB",
+      "queried": "TILDRAKIZUMAB",
+      "studies": 45,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "MIRIKIZUMAB",
+      "queried": "MIRIKIZUMAB",
+      "studies": 56,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "BRAZIKUMAB",
+      "queried": "BRAZIKUMAB",
+      "studies": 7,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "RISANKIZUMAB",
+      "queried": "RISANKIZUMAB",
+      "studies": 122,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "BRIAKINUMAB",
+      "reason": "binds the p40 subunit shared with IL-12; the pair defines the target as the p19 subunit"
+    },
+    {
+      "name": "USTEKINUMAB",
+      "reason": "binds the p40 subunit shared with IL-12; the pair defines the target as the p19 subunit"
+    }
+  ],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "not_interventional": 74,
+    "healthy_volunteers": 1,
+    "started_on_or_after_freeze": 213,
+    "not_treatment_purpose": 58
+  },
+  "notes": [],
+  "failures": []
+}

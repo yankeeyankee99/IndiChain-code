@@ -1,0 +1,70 @@
+{
+  "target": "IL-36 receptor",
+  "symbol": "IL36R",
+  "approved_name": "interleukin 36 receptor",
+  "ensembl": "ENSG00000115598",
+  "uniprot": "Q9HB29",
+  "as_of": "2016-12-19",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:46:25Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 2,
+      "chembl": 2,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL36R-2016-12-19"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "SPESOLIMAB",
+      "queried": "SPESOLIMAB",
+      "studies": 35,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "IMSIDOLIMAB",
+      "queried": "IMSIDOLIMAB",
+      "studies": 8,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "healthy_volunteers": 2,
+    "started_on_or_after_freeze": 39,
+    "not_interventional": 2
+  },
+  "notes": [],
+  "failures": []
+}

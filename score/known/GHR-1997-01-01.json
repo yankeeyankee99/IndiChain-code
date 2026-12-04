@@ -1,0 +1,78 @@
+{
+  "target": "GHR",
+  "symbol": "GHR",
+  "approved_name": "growth hormone receptor",
+  "ensembl": "ENSG00000112964",
+  "uniprot": "P10912",
+  "as_of": "1997-01-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T11:17:45Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 6,
+      "chembl": 6,
+      "seed": 0,
+      "excluded": 5,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/GHR-1997-01-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "PEGVISOMANT",
+      "queried": "PEGVISOMANT",
+      "studies": 41,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "SOMATREM",
+      "reason": "recombinant growth hormone (met-gh), the GHR ligand, not a drug developed against GHR"
+    },
+    {
+      "name": "SOMAPACITAN",
+      "reason": "long-acting growth hormone, the GHR ligand, not a drug developed against GHR"
+    },
+    {
+      "name": "LONAPEGSOMATROPIN",
+      "reason": "long-acting growth hormone, the GHR ligand, not a drug developed against GHR"
+    },
+    {
+      "name": "SOMATROGON",
+      "reason": "long-acting growth hormone, the GHR ligand, not a drug developed against GHR"
+    },
+    {
+      "name": "SOMATROPIN",
+      "reason": "recombinant growth hormone is the GHR ligand (agonist) for growth deficiency, not a drug developed against GHR; its Turner/Noonan trials do not establish prior use of GHR as a therapeutic target"
+    }
+  ],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 31,
+    "not_interventional": 10
+  },
+  "notes": [],
+  "failures": []
+}

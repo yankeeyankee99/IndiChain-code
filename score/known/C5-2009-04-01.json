@@ -185,20 +185,8 @@
   "excluded_drugs": [],
   "known": [
     {
-      "name": "Coronary Artery Bypass Graft",
-      "mesh": "",
-      "basis": "condition named in title, no descriptor match",
-      "start": "2002-01",
-      "nct": [
-        "NCT00048308"
-      ],
-      "evidence": [
-        "NCT00048308; interventional; start 2002-01 before 2009-04-01; condition named in title, no descriptor match: 'Coronary Artery Bypass Graft'"
-      ]
-    },
-    {
-      "name": "Acute Myocardial Infarction",
-      "mesh": "",
+      "name": "Myocardial Infarction",
+      "mesh": "D009203",
       "basis": "condition named in title, no descriptor match",
       "start": "2004-04",
       "nct": [
@@ -206,7 +194,11 @@
       ],
       "evidence": [
         "NCT00091637; interventional; start 2004-04 before 2009-04-01; condition named in title, no descriptor match: 'Acute Myocardial Infarction'"
-      ]
+      ],
+      "aliases": [
+        "Acute Myocardial Infarction"
+      ],
+      "normalized": true
     },
     {
       "name": "Hemoglobinuria, Paroxysmal",
@@ -231,8 +223,8 @@
       ]
     },
     {
-      "name": "Allergic Asthma",
-      "mesh": "",
+      "name": "Asthma",
+      "mesh": "D001249",
       "basis": "condition named in title, no descriptor match",
       "start": "2007-09",
       "nct": [
@@ -240,19 +232,11 @@
       ],
       "evidence": [
         "NCT00485576; interventional; start 2007-09 before 2009-04-01; condition named in title, no descriptor match: 'Allergic Asthma'"
-      ]
-    },
-    {
-      "name": "Kidney Transplant",
-      "mesh": "",
-      "basis": "condition named in title, no descriptor match",
-      "start": "2008-03",
-      "nct": [
-        "NCT00670774"
       ],
-      "evidence": [
-        "NCT00670774; interventional; start 2008-03 before 2009-04-01; condition named in title, no descriptor match: 'Kidney Transplant'"
-      ]
+      "aliases": [
+        "Allergic Asthma"
+      ],
+      "normalized": true
     },
     {
       "name": "Myasthenia Gravis",
@@ -267,8 +251,8 @@
       ]
     },
     {
-      "name": "Neovascular Age-Related Macular Degeneration",
-      "mesh": "",
+      "name": "Macular Degeneration",
+      "mesh": "D008268",
       "basis": "condition named in title, no descriptor match",
       "start": "2008-10-16",
       "nct": [
@@ -276,7 +260,11 @@
       ],
       "evidence": [
         "NCT00709527; interventional; start 2008-10-16 before 2009-04-01; condition named in title, no descriptor match: 'Neovascular Age-Related Macular Degeneration'"
-      ]
+      ],
+      "aliases": [
+        "Neovascular Age-Related Macular Degeneration"
+      ],
+      "normalized": true
     }
   ],
   "condition_only": [

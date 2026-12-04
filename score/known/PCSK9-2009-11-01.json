@@ -1,0 +1,163 @@
+{
+  "target": "PCSK9",
+  "symbol": "PCSK9",
+  "approved_name": "proprotein convertase subtilisin/kexin type 9",
+  "ensembl": "ENSG00000169174",
+  "uniprot": "Q8NBP7",
+  "as_of": "2009-11-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:47:37Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 10,
+      "chembl": 9,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/PCSK9-2009-11-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "BOCOCIZUMAB",
+      "queried": "BOCOCIZUMAB",
+      "studies": 22,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "LERODALCIBEP",
+      "queried": "LERODALCIBEP",
+      "studies": 13,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "ONGERICIMAB",
+      "queried": "ONGERICIMAB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "TAFOLECIMAB",
+      "queried": "TAFOLECIMAB",
+      "studies": 16,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "INCLISIRAN",
+      "queried": "INCLISIRAN",
+      "studies": 83,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ALIROCUMAB",
+      "queried": "ALIROCUMAB",
+      "studies": 120,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "RALPANCIZUMAB",
+      "queried": "PF-05335810",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "EVOLOCUMAB",
+      "queried": "EVOLOCUMAB",
+      "studies": 166,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "FROVOCIMAB",
+      "queried": "FROVOCIMAB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "RG-7652",
+      "queried": "RG-7652",
+      "studies": 0,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "chembl"
+      ],
+      "stage": 2
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 324,
+    "not_interventional": 59
+  },
+  "notes": [],
+  "failures": []
+}

@@ -1,0 +1,1381 @@
+{
+  "target": "SGLT2",
+  "symbol": "SLC5A2",
+  "approved_name": "solute carrier family 5 member 2",
+  "ensembl": "ENSG00000140675",
+  "uniprot": "P31639",
+  "as_of": "2017-02-08",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:48:07Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 17,
+      "chembl": 16,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/SLC5A2-2017-02-08"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "DAPAGLIFLOZIN",
+      "queried": "DAPAGLIFLOZIN",
+      "studies": 769,
+      "pages": 4,
+      "counted": 83,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "BEXAGLIFLOZIN",
+      "queried": "BEXAGLIFLOZIN",
+      "studies": 21,
+      "pages": 1,
+      "counted": 5,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "TOFOGLIFLOZIN",
+      "queried": "TOFOGLIFLOZIN",
+      "studies": 6,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ERTUGLIFLOZIN",
+      "queried": "ERTUGLIFLOZIN",
+      "studies": 50,
+      "pages": 1,
+      "counted": 11,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "LICOGLIFLOZIN",
+      "queried": "LICOGLIFLOZIN",
+      "studies": 12,
+      "pages": 1,
+      "counted": 3,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "YM-543",
+      "queried": "YM-543",
+      "studies": 1,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "HENAGLIFLOZIN",
+      "queried": "HENAGLIFLOZIN",
+      "studies": 40,
+      "pages": 1,
+      "counted": 4,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "CANAGLIFLOZIN",
+      "queried": "CANAGLIFLOZIN",
+      "studies": 187,
+      "pages": 1,
+      "counted": 38,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "IPRAGLIFLOZIN L-PROLINE",
+      "queried": "IPRAGLIFLOZIN L-PROLINE",
+      "studies": 2,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "IPRAGLIFLOZIN",
+      "queried": "IPRAGLIFLOZIN",
+      "studies": 58,
+      "pages": 1,
+      "counted": 28,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "SOTAGLIFLOZIN",
+      "queried": "SOTAGLIFLOZIN",
+      "studies": 58,
+      "pages": 1,
+      "counted": 8,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "WITHDRAWAL"
+    },
+    {
+      "name": "EMPAGLIFLOZIN",
+      "queried": "EMPAGLIFLOZIN",
+      "studies": 648,
+      "pages": 4,
+      "counted": 50,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "REMOGLIFLOZIN ETABONATE",
+      "queried": "REMOGLIFLOZIN ETABONATE",
+      "studies": 2,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "SERGLIFLOZIN ETABONATE",
+      "queried": "SERGLIFLOZIN ETABONATE",
+      "studies": 0,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "chembl"
+      ],
+      "stage": 2
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2005-04",
+      "nct": [
+        "NCT00162305",
+        "NCT00263276",
+        "NCT00663260",
+        "NCT00972244",
+        "NCT01055652",
+        "NCT01031680",
+        "NCT01042977",
+        "NCT01294436",
+        "NCT01294423",
+        "NCT01525238",
+        "NCT02426541",
+        "NCT02577159",
+        "NCT02532855",
+        "NCT02597049",
+        "NCT02682563",
+        "NCT02765204",
+        "NCT03074630",
+        "NCT02811484",
+        "NCT02725593",
+        "NCT02925559",
+        "NCT02919345",
+        "NCT02390050",
+        "NCT02836873",
+        "NCT01054300",
+        "NCT01059825",
+        "NCT01958671",
+        "NCT01986881",
+        "NCT01986855",
+        "NCT02033889",
+        "NCT01999218",
+        "NCT02036515",
+        "NCT02226003",
+        "NCT01915849",
+        "NCT00454233",
+        "NCT02346175",
+        "NCT02366351",
+        "NCT02366377",
+        "NCT01128985",
+        "NCT01106651",
+        "NCT01064414",
+        "NCT01273558",
+        "NCT01387737",
+        "NCT01381887",
+        "NCT01340664",
+        "NCT01381900",
+        "NCT01483781",
+        "NCT01512849",
+        "NCT01809327",
+        "NCT01939496",
+        "NCT01989754",
+        "NCT02025907",
+        "NCT02065791",
+        "NCT02000700",
+        "NCT02227849",
+        "NCT02220920",
+        "NCT02009488",
+        "NCT02622113",
+        "NCT02912455",
+        "NCT02794792",
+        "NCT00621868",
+        "NCT00790660",
+        "NCT01023945",
+        "NCT01071850",
+        "NCT01117584",
+        "NCT01514838",
+        "NCT02175784",
+        "NCT02291874",
+        "NCT02452632",
+        "NCT02564211",
+        "NCT02577016",
+        "NCT02577003",
+        "NCT02847091",
+        "NCT02926950",
+        "NCT02926937",
+        "NCT00558571",
+        "NCT00749190",
+        "NCT00789035",
+        "NCT00881530",
+        "NCT00885118",
+        "NCT01907113",
+        "NCT01011868",
+        "NCT01177813",
+        "NCT01159600",
+        "NCT01131676",
+        "NCT01164501",
+        "NCT01167881",
+        "NCT01257334",
+        "NCT01210001",
+        "NCT01193218",
+        "NCT01276288",
+        "NCT01306214",
+        "NCT01289990",
+        "NCT01316341",
+        "NCT01368081",
+        "NCT01370005",
+        "NCT01422876",
+        "NCT01581658",
+        "NCT01649297",
+        "NCT01719003",
+        "NCT01778049",
+        "NCT01734785",
+        "NCT01947855",
+        "NCT02121483",
+        "NCT02182830",
+        "NCT01984606",
+        "NCT02489968",
+        "NCT02453555",
+        "NCT02589639",
+        "NCT02863328",
+        "NCT02932436",
+        "NCT02890745",
+        "NCT02537470"
+      ],
+      "evidence": [
+        "NCT00162305; interventional; start 2005-04 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00263276; interventional; start 2005-12 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00663260; interventional; start 2008-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00972244; interventional; start 2009-08 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01055652; interventional; start 2010-01 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01031680; interventional; start 2010-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01042977; interventional; start 2010-03 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01294436; interventional; start 2011-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01294423; interventional; start 2011-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01525238; interventional; start 2012-07-01 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02426541; interventional; start 2015-03-23 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02577159; interventional; start 2015-07-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02532855; interventional; start 2015-10-20 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02597049; interventional; start 2015-11 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02682563; interventional; start 2016-02 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02765204; interventional; start 2016-03 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT03074630; interventional; start 2016-05 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02811484; interventional; start 2016-06 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02725593; interventional; start 2016-06-22 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02925559; interventional; start 2016-10 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02919345; interventional; start 2017-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02390050; interventional; start 2015-05-12 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02836873; interventional; start 2016-09-23 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01054300; interventional; start 2010-02-17 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01059825; interventional; start 2010-02-24 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01958671; interventional; start 2013-10-09 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01986881; interventional; start 2013-11-04 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01986855; interventional; start 2013-12-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02033889; interventional; start 2013-12-13 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01999218; interventional; start 2013-12-16 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02036515; interventional; start 2014-03-12 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02226003; interventional; start 2014-09-23 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01915849; interventional; start 2013-07 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00454233; interventional; start 2007-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02346175; interventional; start 2014-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02366351; interventional; start 2015-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02366377; interventional; start 2015-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01128985; interventional; start 2010-03 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01106651; interventional; start 2010-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01064414; interventional; start 2010-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01273558; interventional; start 2011-01 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01387737; interventional; start 2011-05 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01381887; interventional; start 2011-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01340664; interventional; start 2011-07 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01381900; interventional; start 2011-08 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01483781; interventional; start 2011-12 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01512849; interventional; start 2012-01 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01809327; interventional; start 2013-06-04 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01939496; interventional; start 2013-10 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01989754; interventional; start 2014-01-16 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02025907; interventional; start 2014-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02065791; interventional; start 2014-02-17 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02000700; interventional; start 2014-03 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02227849; interventional; start 2014-08 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02220920; interventional; start 2014-08 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02009488; interventional; start 2014-09-08 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02622113; interventional; start 2014-12 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02912455; interventional; start 2017-01-05 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02794792; interventional; start 2016-05-11 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00621868; interventional; start 2008-03-26 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00790660; interventional; start 2008-10-23 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01023945; interventional; start 2009-11-07 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01071850; interventional; start 2010-03-03 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01117584; interventional; start 2010-04-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01514838; interventional; start 2012-04-23 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02175784; interventional; start 2014-03-31 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02291874; interventional; start 2014-10-08 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02452632; interventional; start 2015-06-22 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02564211; interventional; start 2015-10-26 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02577016; interventional; start 2015-11-05 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02577003; interventional; start 2015-11-09 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02847091; interventional; start 2016-07-29 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02926950; interventional; start 2016-11 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02926937; interventional; start 2016-11-11 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00558571; interventional; start 2008-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00749190; interventional; start 2008-08 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00789035; interventional; start 2008-10 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00881530; interventional; start 2009-03 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT00885118; interventional; start 2009-04 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01907113; interventional; start 2009-07 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01011868; interventional; start 2009-11 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01177813; interventional; start 2010-07 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01159600; interventional; start 2010-07 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01131676; interventional; start 2010-07 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01164501; interventional; start 2010-07 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01167881; interventional; start 2010-08 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01257334; interventional; start 2010-09 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01210001; interventional; start 2010-09 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01193218; interventional; start 2010-09 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01276288; interventional; start 2011-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01306214; interventional; start 2011-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01289990; interventional; start 2011-02 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01316341; interventional; start 2011-03 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01368081; interventional; start 2011-05 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01370005; interventional; start 2011-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01422876; interventional; start 2011-08 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01581658; interventional; start 2012-04-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01649297; interventional; start 2012-10 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01719003; interventional; start 2012-10 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01778049; interventional; start 2013-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01734785; interventional; start 2013-02-08 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01947855; interventional; start 2013-09 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02121483; interventional; start 2014-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02182830; interventional; start 2014-07-25 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT01984606; interventional; start 2015-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02489968; interventional; start 2015-05-12 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02453555; interventional; start 2015-05-14 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02589639; interventional; start 2015-10-28 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02863328; interventional; start 2016-08-10 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02932436; interventional; start 2016-10-10 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02890745; interventional; start 2016-11 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)",
+        "NCT02537470; interventional; start 2015-07 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type 2' (D003924)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2006-10",
+      "nct": [
+        "NCT00357370",
+        "NCT00528879",
+        "NCT00528372",
+        "NCT00660907",
+        "NCT00673231",
+        "NCT00680745",
+        "NCT01095653",
+        "NCT01095666",
+        "NCT01137474",
+        "NCT01195662",
+        "NCT01257412",
+        "NCT01619059",
+        "NCT01606007",
+        "NCT01646320",
+        "NCT02284893",
+        "NCT02338921",
+        "NCT02327039",
+        "NCT02796170",
+        "NCT02653209",
+        "NCT02637973",
+        "NCT02964715"
+      ],
+      "evidence": [
+        "NCT00357370; interventional; start 2006-10 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT00528879; interventional; start 2007-09 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT00528372; interventional; start 2007-09 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT00660907; interventional; start 2008-03 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT00673231; interventional; start 2008-04 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT00680745; interventional; start 2008-04 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01095653; interventional; start 2010-06 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01095666; interventional; start 2010-06 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01137474; interventional; start 2010-07 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01195662; interventional; start 2010-10 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01257412; interventional; start 2012-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01619059; interventional; start 2012-06 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01606007; interventional; start 2012-07 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT01646320; interventional; start 2012-09 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02284893; interventional; start 2014-09-09 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02338921; interventional; start 2015-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02327039; interventional; start 2015-03 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02796170; interventional; start 2016-03 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02653209; interventional; start 2016-11-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02637973; interventional; start 2015-12 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes'",
+        "NCT02964715; interventional; start 2016-11 before 2017-02-08; condition named in title, no specific descriptor: 'Type2 Diabetes'"
+      ],
+      "aliases": [
+        "Type 2 Diabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-04",
+      "nct": [
+        "NCT00642278"
+      ],
+      "evidence": [
+        "NCT00642278; interventional; start 2008-04 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus, Non Insulin Dependent'"
+      ],
+      "aliases": [
+        "Diabetes Mellitus, Non Insulin Dependent"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Weight Loss",
+      "mesh": "D015431",
+      "basis": "named in title",
+      "start": "2008-05",
+      "nct": [
+        "NCT00650806",
+        "NCT02360774"
+      ],
+      "evidence": [
+        "NCT00650806; interventional; start 2008-05 before 2017-02-08; named in title: 'Weight Loss' (D015431)",
+        "NCT02360774; interventional; start 2015-02 before 2017-02-08; named in title: 'Weight Loss' (D015431)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-09-22",
+      "nct": [
+        "NCT00736879",
+        "NCT00831779",
+        "NCT00859898",
+        "NCT00976495",
+        "NCT02157298",
+        "NCT02413398",
+        "NCT02471404",
+        "NCT02551874",
+        "NCT02681094",
+        "NCT02751398",
+        "NCT02616666",
+        "NCT02715258",
+        "NCT02769481",
+        "NCT02630706",
+        "NCT01824264",
+        "NCT01022112",
+        "NCT01413204",
+        "NCT02220907",
+        "NCT02324842",
+        "NCT02354235",
+        "NCT02354222",
+        "NCT02964585",
+        "NCT01057628",
+        "NCT01054092",
+        "NCT01135433",
+        "NCT01225081",
+        "NCT01242215",
+        "NCT01242228",
+        "NCT01242202",
+        "NCT01316107",
+        "NCT01316094",
+        "NCT01672762"
+      ],
+      "evidence": [
+        "NCT00736879; interventional; start 2008-09-22 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT00831779; interventional; start 2009-04 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT00859898; interventional; start 2009-04 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT00976495; interventional; start 2009-10 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02157298; interventional; start 2014-06 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02413398; interventional; start 2015-06-15 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02471404; interventional; start 2015-09-21 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02551874; interventional; start 2015-10-20 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02681094; interventional; start 2016-02-26 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02751398; interventional; start 2016-08-18 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02616666; interventional; start 2016-08-25 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02715258; interventional; start 2016-03 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02769481; interventional; start 2016-08-15 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02630706; interventional; start 2015-12-16 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01824264; interventional; start 2015-11 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01022112; interventional; start 2009-11 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01413204; interventional; start 2011-07 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02220907; interventional; start 2014-08 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02324842; interventional; start 2014-11 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02354235; interventional; start 2015-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02354222; interventional; start 2015-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT02964585; interventional; start 2016-11 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01057628; interventional; start 2010-01-13 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01054092; interventional; start 2010-01-14 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01135433; interventional; start 2010-05-15 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01225081; interventional; start 2010-09-15 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01242215; interventional; start 2010-09-17 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01242228; interventional; start 2010-10-21 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01242202; interventional; start 2010-10-21 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01316107; interventional; start 2011-01-15 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01316094; interventional; start 2011-01-18 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'",
+        "NCT01672762; interventional; start 2012-05-25 before 2017-02-08; condition named in title, no specific descriptor: 'Type 2 Diabetes Mellitus'"
+      ],
+      "aliases": [
+        "Type 2 Diabetes Mellitus"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Body Weight",
+      "mesh": "D001835",
+      "basis": "named in title",
+      "start": "2009-02",
+      "nct": [
+        "NCT00855166"
+      ],
+      "evidence": [
+        "NCT00855166; interventional; start 2009-02 before 2017-02-08; named in title: 'Body Weight' (D001835)"
+      ]
+    },
+    {
+      "name": "Cardiovascular Diseases",
+      "mesh": "D002318",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-12-09",
+      "nct": [
+        "NCT02973477",
+        "NCT01032629"
+      ],
+      "evidence": [
+        "NCT02973477; interventional; start 2017-01-12 before 2017-02-08; condition named in title, no specific descriptor: 'Cardiovascular Diseases' (D002318)",
+        "NCT01032629; interventional; start 2009-12-09 before 2017-02-08; condition named in title, no specific descriptor: 'Cardiovascular Diseases' (D002318)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus",
+      "mesh": "D003920",
+      "basis": "named in title",
+      "start": "2010-02-16",
+      "nct": [
+        "NCT02719756",
+        "NCT02887677",
+        "NCT01377844",
+        "NCT01097681",
+        "NCT04497792"
+      ],
+      "evidence": [
+        "NCT02719756; interventional; start 2016-04 before 2017-02-08; named in title: 'Diabetes Mellitus' (D003920)",
+        "NCT02887677; interventional; start 2016-10 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus' (D003920)",
+        "NCT01377844; interventional; start 2011-12 before 2017-02-08; named in title: 'Diabetes Mellitus' (D003920)",
+        "NCT01097681; interventional; start 2010-02-16 before 2017-02-08; named in title: 'Diabetes Mellitus' (D003920)",
+        "NCT04497792; interventional; start 2016-11 before 2017-02-08; named in title: 'Diabetes Mellitus' (D003920)"
+      ]
+    },
+    {
+      "name": "Hypertension",
+      "mesh": "D006973",
+      "basis": "named in title",
+      "start": "2010-05-17",
+      "nct": [
+        "NCT01096667",
+        "NCT04203914"
+      ],
+      "evidence": [
+        "NCT01096667; interventional; start 2010-05-17 before 2017-02-08; named in title: 'Hypertension' (D006973)",
+        "NCT04203914; interventional; start 2017-01-10 before 2017-02-08; named in title: 'Hypertension' (D006973)"
+      ]
+    },
+    {
+      "name": "Multiple Mitochondrial Dysfunctions Syndrome",
+      "mesh": "C565304",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-03",
+      "nct": [
+        "NCT01439854"
+      ],
+      "evidence": [
+        "NCT01439854; interventional; start 2011-03 before 2017-02-08; condition named in title, no specific descriptor: 'Multiple Mitochondrial Dysfunctions Syndrome' (C565304)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 1",
+      "mesh": "D003922",
+      "basis": "named in title",
+      "start": "2011-06",
+      "nct": [
+        "NCT02582840",
+        "NCT02582814",
+        "NCT02139943",
+        "NCT02529449",
+        "NCT02897219",
+        "NCT01742208",
+        "NCT02384941",
+        "NCT02383940",
+        "NCT02421510",
+        "NCT02459899",
+        "NCT01392560",
+        "NCT01969747",
+        "NCT02414958",
+        "NCT02702011"
+      ],
+      "evidence": [
+        "NCT02582840; interventional; start 2015-10 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02582814; interventional; start 2015-10-26 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02139943; interventional; start 2014-05 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02529449; interventional; start 2015-09-01 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02897219; interventional; start 2016-08-29 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT01742208; interventional; start 2013-02 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02384941; interventional; start 2015-03 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02383940; interventional; start 2015-04 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02421510; interventional; start 2015-05 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02459899; interventional; start 2015-07 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT01392560; interventional; start 2011-06 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT01969747; interventional; start 2013-11 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02414958; interventional; start 2015-06-30 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)",
+        "NCT02702011; interventional; start 2016-03-20 before 2017-02-08; named in title: 'Diabetes Mellitus, Type 1' (D003922)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-11-28",
+      "nct": [
+        "NCT01505426"
+      ],
+      "evidence": [
+        "NCT01505426; interventional; start 2011-11-28 before 2017-02-08; condition named in title, no specific descriptor: 'Type II Diabetes Mellitus'"
+      ],
+      "aliases": [
+        "Type II Diabetes Mellitus"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetes Mellitus, Type 1",
+      "mesh": "D003922",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-02",
+      "nct": [
+        "NCT01498185",
+        "NCT02268214",
+        "NCT02460978",
+        "NCT02518945"
+      ],
+      "evidence": [
+        "NCT01498185; interventional; start 2012-02 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes Mellitus'",
+        "NCT02268214; interventional; start 2014-11-11 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes Mellitus'",
+        "NCT02460978; interventional; start 2015-07-08 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes Mellitus'",
+        "NCT02518945; interventional; start 2015-08 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes Mellitus'"
+      ],
+      "aliases": [
+        "Type 1 Diabetes Mellitus"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Metabolic Syndrome",
+      "mesh": "D024821",
+      "basis": "named in title",
+      "start": "2014-04",
+      "nct": [
+        "NCT02113241"
+      ],
+      "evidence": [
+        "NCT02113241; interventional; start 2014-04 before 2017-02-08; named in title: 'Metabolic Syndrome' (D024821)"
+      ]
+    },
+    {
+      "name": "Overweight",
+      "mesh": "D050177",
+      "basis": "named in title",
+      "start": "2014-09",
+      "nct": [
+        "NCT02243202"
+      ],
+      "evidence": [
+        "NCT02243202; interventional; start 2014-09 before 2017-02-08; named in title: 'Overweight' (D050177)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 1",
+      "mesh": "D003922",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-12",
+      "nct": [
+        "NCT02325206",
+        "NCT02777073",
+        "NCT02673138"
+      ],
+      "evidence": [
+        "NCT02325206; interventional; start 2014-12 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes'",
+        "NCT02777073; interventional; start 2016-03-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes'",
+        "NCT02673138; interventional; start 2016-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes'"
+      ],
+      "aliases": [
+        "Type 1 Diabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Non-alcoholic Fatty Liver Disease",
+      "mesh": "D065626",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-01",
+      "nct": [
+        "NCT02279407"
+      ],
+      "evidence": [
+        "NCT02279407; interventional; start 2015-01 before 2017-02-08; condition named in title, no specific descriptor: 'T2 Diabetes and Fatty Liver Disease (Non-alcoholic Origin)'"
+      ],
+      "aliases": [
+        "T2 Diabetes and Fatty Liver Disease (Non-alcoholic Origin)"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-02",
+      "nct": [
+        "NCT02372955",
+        "NCT02719132",
+        "NCT02879409",
+        "NCT02752113"
+      ],
+      "evidence": [
+        "NCT02372955; interventional; start 2015-02 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus Type 2'",
+        "NCT02719132; interventional; start 2016-07 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus Type 2'",
+        "NCT02879409; interventional; start 2016-11 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus Type 2'",
+        "NCT02752113; interventional; start 2016-04 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes Mellitus Type 2'"
+      ],
+      "aliases": [
+        "Diabetes Mellitus Type 2"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Pulmonary Disease, Chronic Obstructive",
+      "mesh": "D029424",
+      "basis": "named in title",
+      "start": "2015-02",
+      "nct": [
+        "NCT02253121"
+      ],
+      "evidence": [
+        "NCT02253121; interventional; start 2015-02 before 2017-02-08; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)"
+      ]
+    },
+    {
+      "name": "Heart Failure",
+      "mesh": "D006333",
+      "basis": "named in title",
+      "start": "2015-03",
+      "nct": [
+        "NCT02397421",
+        "NCT02653482"
+      ],
+      "evidence": [
+        "NCT02397421; interventional; start 2015-03 before 2017-02-08; named in title: 'Heart Failure' (D006333)",
+        "NCT02653482; interventional; start 2016-03-03 before 2017-02-08; named in title: 'Heart Failure' (D006333)"
+      ]
+    },
+    {
+      "name": "Renal Insufficiency",
+      "mesh": "D051437",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-06",
+      "nct": [
+        "NCT03159832"
+      ],
+      "evidence": [
+        "NCT03159832; interventional; start 2015-06 before 2017-02-08; condition named in title, no specific descriptor: 'Renal Insufficiency,Type 2 Diabetes'"
+      ],
+      "aliases": [
+        "Renal Insufficiency,Type 2 Diabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetic Nephropathies",
+      "mesh": "D003928",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-08",
+      "nct": [
+        "NCT02914691"
+      ],
+      "evidence": [
+        "NCT02914691; interventional; start 2015-08 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetic Nephropathy'"
+      ],
+      "aliases": [
+        "Diabetic Nephropathy"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetes Mellitus",
+      "mesh": "D003920",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-08-14",
+      "nct": [
+        "NCT02419612",
+        "NCT02610088",
+        "NCT02998970"
+      ],
+      "evidence": [
+        "NCT02419612; interventional; start 2015-08-14 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes'",
+        "NCT02610088; interventional; start 2015-11 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes'",
+        "NCT02998970; interventional; start 2017-01 before 2017-02-08; condition named in title, no specific descriptor: 'Diabetes'"
+      ],
+      "aliases": [
+        "Diabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetes Mellitus, Type 1",
+      "mesh": "D003922",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-09",
+      "nct": [
+        "NCT02531035"
+      ],
+      "evidence": [
+        "NCT02531035; interventional; start 2015-09 before 2017-02-08; condition named in title, no specific descriptor: 'Type 1 Diabetes Mellitus (T1DM)'"
+      ],
+      "aliases": [
+        "Type 1 Diabetes Mellitus (T1DM)"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Albuminuria",
+      "mesh": "D000419",
+      "basis": "named in title",
+      "start": "2015-09-21",
+      "nct": [
+        "NCT02547935"
+      ],
+      "evidence": [
+        "NCT02547935; interventional; start 2015-09-21 before 2017-02-08; named in title: 'Albuminuria' (D000419)"
+      ]
+    },
+    {
+      "name": "Non-alcoholic Fatty Liver Disease",
+      "mesh": "D065626",
+      "basis": "named in title",
+      "start": "2015-11-11",
+      "nct": [
+        "NCT02649465",
+        "NCT02875821"
+      ],
+      "evidence": [
+        "NCT02649465; interventional; start 2015-11-11 before 2017-02-08; named in title: 'Non-alcoholic Fatty Liver Disease' (D065626)",
+        "NCT02875821; interventional; start 2016-04-26 before 2017-02-08; named in title: 'Non-alcoholic Fatty Liver Disease' (D065626)"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-01",
+      "nct": [
+        "NCT01001962"
+      ],
+      "evidence": [
+        "NCT01001962; interventional; start 2016-01 before 2017-02-08; condition named in title, no specific descriptor: 'Type II Diabetes'"
+      ],
+      "aliases": [
+        "Type II Diabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Prehypertension",
+      "mesh": "D058246",
+      "basis": "named in title",
+      "start": "2016-03-30",
+      "nct": [
+        "NCT03006471"
+      ],
+      "evidence": [
+        "NCT03006471; interventional; start 2016-03-30 before 2017-02-08; named in title: 'Prehypertension' (D058246)"
+      ]
+    },
+    {
+      "name": "Heart Failure, Systolic",
+      "mesh": "D054143",
+      "basis": "named in title",
+      "start": "2016-10",
+      "nct": [
+        "NCT02920918"
+      ],
+      "evidence": [
+        "NCT02920918; interventional; start 2016-10 before 2017-02-08; named in title: 'Heart Failure, Systolic' (D054143)"
+      ]
+    },
+    {
+      "name": "Prediabetic State",
+      "mesh": "D011236",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-10",
+      "nct": [
+        "NCT02700334"
+      ],
+      "evidence": [
+        "NCT02700334; interventional; start 2016-10 before 2017-02-08; condition named in title, no specific descriptor: 'Prediabetes'"
+      ],
+      "aliases": [
+        "Prediabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Hypertension",
+      "mesh": "D006973",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-01",
+      "nct": [
+        "NCT03050229"
+      ],
+      "evidence": [
+        "NCT03050229; interventional; start 2017-01 before 2017-02-08; condition named in title, no specific descriptor: 'Nocturnal Hypertension'"
+      ],
+      "aliases": [
+        "Nocturnal Hypertension"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Diabetes Mellitus, Type 2",
+      "mesh": "D003924",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-01-15",
+      "nct": [
+        "NCT03113110"
+      ],
+      "evidence": [
+        "NCT03113110; interventional; start 2017-01-15 before 2017-02-08; condition named in title, no specific descriptor: 'Posttransplant Diabetes Mellitus'"
+      ],
+      "aliases": [
+        "Posttransplant Diabetes Mellitus"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Renal Insufficiency, Chronic",
+      "mesh": "D051436",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-02-02",
+      "nct": [
+        "NCT03036150"
+      ],
+      "evidence": [
+        "NCT03036150; interventional; start 2017-02-02 before 2017-02-08; condition named in title, no specific descriptor: 'Chronic Kidney Disease'"
+      ],
+      "aliases": [
+        "Chronic Kidney Disease"
+      ],
+      "normalized": true
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00538174",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Phase I Multiple-Ascending Dose (Japan)",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT00643851",
+      "condition": "Type 2 Diabetes",
+      "title": "An Efficacy & Safety Study of BMS-512148 in Combination With Metformin Extended Release Tablets",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT00683878",
+      "condition": "Type 2 Diabetes",
+      "title": "Add-on to Thiazolidinedione (TZD) Failures",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT00984867",
+      "condition": "Type 2 Diabetes",
+      "title": "Dapagliflozin DPPIV Inhibitor add-on Study",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01217892",
+      "condition": "Type 2 Diabetes",
+      "title": "Evaluation of Dapagliflozin Taken Twice-daily",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02383238",
+      "condition": "Diabetes Mellitus Type 2",
+      "title": "Effect of Dapagliflozin on Microvascular and Macrovascular Circulation and Total Body Sodium Content",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02096705",
+      "condition": "Diabetes",
+      "title": "Phase III Insulin Add-On Asia Regional Program - ST",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02211742",
+      "condition": "Fasting Glucose",
+      "title": "Dapagliflozin in Type 1 Diabetes",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02229396",
+      "condition": "Diabetes Mellitus",
+      "title": "Phase 3 28-Week Study With 24-Week and 52-week Extension Phases to Evaluate Efficacy and Safety of Exenatide Once Weekly and Dapagliflozin Versus Exenatide and Dapagliflozin Matching Placebo",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT03178591",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Effects of DPP4 Inhibitor Versus SGLT2 Inhibitor",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02313220",
+      "condition": "Obesity",
+      "title": "Exploratory Study to Investigate the Effect of Dapagliflozin and Exenatide Combined on Body Weight",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02459353",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Effect of Dapagliflozin on Glycemic Variability",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02235298",
+      "condition": "Type 2 Diabetes",
+      "title": "Dapagliflozin Effects on Epicardial Fat",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02585804",
+      "condition": "Focal Segmental Glomerulosclerosis",
+      "title": "Treating to Reduce Albuminuria and Normalize Hemodynamic Function in Focal ScLerosis With dApagliflozin Trial Effects",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02592421",
+      "condition": "Type II Diabetes Mellitus",
+      "title": "SGLT2 Inhibition and Stimulation of Endogenous Glucose Production: Protocol 2",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02608905",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Effect of Dapagliflozin on Inflammation and Endothelial Function",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02433678",
+      "condition": "Type 2 Diabetes",
+      "title": "An Investigation Into The Anti-hypertensive And Potential Anti-inflammatory Actions Of Dapagliflozin",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02613897",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "ESR-15-11293 - Saxa/Dapa, Safety and Efficacy Study",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02475070",
+      "condition": "Type 2 Diabetes",
+      "title": "Vildagliptin Versus Dapagliflozin on Glucagon",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02564926",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Foxiga Korea Local Phase 4 Study",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02798757",
+      "condition": "Diabetes",
+      "title": "Evaluation of the Tubular Effects of Dapagliflozin Using 1HNMR Spectroscopy",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT03089333",
+      "condition": "Hypertension",
+      "title": "Effects of SGLT2 Inhibitor on Hemodynamic Parameters in Resistant Hypertensive Subjects",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT03168295",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "PROTOCOL 3: Role of the Renal Nerves in the Increase in EGP in Response to Glucosuria",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02919059",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Study to Asses the Effect of Dapagliflozin on Central Blood Pressure Reduction.",
+      "drug": "DAPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02558296",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Bexagliflozin Efficacy and Safety Trial",
+      "drug": "BEXAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02201004",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "TOFO Insulin Combination Trial",
+      "drug": "TOFOGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02537834",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Tofogliflozin GLP-1 Analogue Combination Trial",
+      "drug": "TOFOGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02099110",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Ertugliflozin and Sitagliptin Co-administration Factorial Study (VERTIS FACTORAL, MK-8835-005)",
+      "drug": "ERTUGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02142309",
+      "condition": "Type 2 Diabetes",
+      "title": "Glycemic Durability After Metformin Failure",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT00968812",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "CANagliflozin Treatment And Trial Analysis-Sulfonylurea (CANTATA-SU) SGLT2 Add-on to Metformin Versus Glimepiride",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01081834",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "The CANTATA-M (CANagliflozin Treatment and Trial Analysis - Monotherapy) Trial",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01106625",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "The CANTATA-MSU Trial (CANagliflozin Treatment And Trial Analysis - Metformin and SUlphonylurea)",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01106677",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "The CANTATA-D Trial (CANagliflozin Treatment and Trial Analysis - DPP-4 Inhibitor Comparator Trial)",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01106690",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "The CANTATA-MP Trial (CANagliflozin Treatment and Trial Analysis - Metformin and Pioglitazone)",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01137812",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "The CANTATA-D2 Trial (CANagliflozin Treatment And Trial Analysis - DPP-4 Inhibitor Second Comparator Trial)",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02624908",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Canagliflozin-Mealtime Insulin Rescue",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02694263",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Canagliflozin (Invokana™) vs. Standard Dual Therapy Regimen for T2DM During Ramadan",
+      "drug": "CANAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01302145",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Drug to Drug Interaction Study With ASP1941 and Metformin",
+      "drug": "IPRAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02791035",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Correlation Between Change of HbA1c, Urinary Glucose Excretion and Other Factors in Patients Treated With Ipragliflozin",
+      "drug": "IPRAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT01924767",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of Multiple Rising Doses of BI 10773 Tablets",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02471963",
+      "condition": "Diabetes Mellitus Type 2",
+      "title": "Effect of Empagliflozin on Macrovascular and Microvascular Circulation and on Endothelium Function",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02401880",
+      "condition": "Type 2 Diabetes Mellitus",
+      "title": "Effects of Linagliptin in Addition to Empagliflozin on Islet Cell Physiology",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02589626",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "Long-term Safety and Efficacy of Empagliflozin as Add on to GLP-1 RA",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02580591",
+      "condition": "Diabetes Mellitus, Type 1",
+      "title": "Empagliflozin as Adjunctive to Insulin Therapy Over 26 Weeks in Patients With T1DM (EASE-3)",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02686476",
+      "condition": "Non Alcoholic Fatty Liver Disease",
+      "title": "Effect of Empagliflozin on Liver Fat Content in Patients With Type 2 Diabetes",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT04183868",
+      "condition": "Type 2 Diabetes",
+      "title": "Effects of empagliFlozin on myocardIal metabOlic Rate of glucosE Estimated Through 18FDG PET (FIORE Study)",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02728453",
+      "condition": "Diabetes Mellitus Type 2",
+      "title": "SGLT2 Inhibition and Left Ventricular Mass",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02792400",
+      "condition": "Type 2 Diabetes",
+      "title": "The Role of Glucagon in the Effects of Dipeptidyl Peptidase-4 Inhibitors and Sodium-glucose Co-transporter-2 Inhibitors",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02632747",
+      "condition": "Diabetes Mellitus, Type 1",
+      "title": "Empagliflozin and ACEi- Effects on Hyperfiltration: BETWEEN Study",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02874807",
+      "condition": "SIADH",
+      "title": "Effects of the SGLT2-inhibitor Empagliflozin on Patients With SIADH - the SAND Study",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT03157414",
+      "condition": "Diabetes Mellitus",
+      "title": "Empagliflozin in Renal Transplant Recipients",
+      "drug": "EMPAGLIFLOZIN"
+    },
+    {
+      "nct": "NCT02798744",
+      "condition": "Diabetes Mellitus, Type 2",
+      "title": "SGLT-2 Inhibitor Empagliflozin Effects on Appetite and Weight Regulation.",
+      "drug": "EMPAGLIFLOZIN"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "healthy_volunteers": 168,
+    "condition_only": 52,
+    "not_interventional": 162,
+    "drug_not_in_interventions": 9,
+    "started_on_or_after_freeze": 1051
+  },
+  "notes": [],
+  "failures": []
+}

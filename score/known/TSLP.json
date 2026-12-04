@@ -83,7 +83,9 @@
       ],
       "evidence": [
         "NCT02237196; interventional; start 2015-03-03 before 2021-04-22; condition named in title, no descriptor match: 'Cat Allergy'"
-      ]
+      ],
+      "aliases": [],
+      "normalized": true
     },
     {
       "name": "Dermatitis, Atopic",

@@ -135,8 +135,8 @@
       ]
     },
     {
-      "name": "Plaque Psoriasis",
-      "mesh": "",
+      "name": "Psoriasis",
+      "mesh": "D011565",
       "basis": "condition named in title, no descriptor match",
       "start": "2012-12-06",
       "nct": [
@@ -146,7 +146,11 @@
       "evidence": [
         "NCT01722331; interventional; start 2012-12-06 before 2015-12-09; condition named in title, no descriptor match: 'Plaque Psoriasis'",
         "NCT01729754; interventional; start 2013-02-05 before 2015-12-09; condition named in title, no descriptor match: 'Plaque Psoriasis'"
-      ]
+      ],
+      "aliases": [
+        "Plaque Psoriasis"
+      ],
+      "normalized": true
     },
     {
       "name": "Spondylitis, Ankylosing",

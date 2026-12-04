@@ -1,0 +1,119 @@
+{
+  "target": "FcRn",
+  "symbol": "FCGRT",
+  "approved_name": "Fc gamma receptor and transporter",
+  "ensembl": "ENSG00000104870",
+  "uniprot": "P55899",
+  "as_of": "2016-12-30",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:45:32Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 5,
+      "chembl": 5,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/FCGRT-2016-12-30"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "ORILANOLIMAB",
+      "queried": "ORILANOLIMAB",
+      "studies": 5,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "BATOCLIMAB",
+      "queried": "BATOCLIMAB",
+      "studies": 7,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "EFGARTIGIMOD ALFA",
+      "queried": "EFGARTIGIMOD ALFA",
+      "studies": 37,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ROZANOLIXIZUMAB",
+      "queried": "ROZANOLIXIZUMAB",
+      "studies": 24,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "NIPOCALIMAB",
+      "queried": "NIPOCALIMAB",
+      "studies": 23,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Thrombocytopenia",
+      "mesh": "D013921",
+      "basis": "named in title",
+      "start": "2016-03-02",
+      "nct": [
+        "NCT02718716"
+      ],
+      "evidence": [
+        "NCT02718716; interventional; start 2016-03-02 before 2016-12-30; named in title: 'Thrombocytopenia' (D013921)"
+      ]
+    }
+  ],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "healthy_volunteers": 2,
+    "started_on_or_after_freeze": 86,
+    "not_interventional": 6
+  },
+  "notes": [],
+  "failures": []
+}

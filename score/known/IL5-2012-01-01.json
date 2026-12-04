@@ -1,0 +1,233 @@
+{
+  "target": "IL5",
+  "symbol": "IL5",
+  "approved_name": "interleukin 5",
+  "ensembl": "ENSG00000113525",
+  "uniprot": "P05113",
+  "as_of": "2012-01-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:47:05Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 3,
+      "chembl": 3,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL5-2012-01-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "MEPOLIZUMAB",
+      "queried": "MEPOLIZUMAB",
+      "studies": 146,
+      "pages": 1,
+      "counted": 10,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "RESLIZUMAB",
+      "queried": "RESLIZUMAB",
+      "studies": 29,
+      "pages": 1,
+      "counted": 9,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "DEPEMOKIMAB",
+      "queried": "DEPEMOKIMAB",
+      "studies": 19,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Hypereosinophilic Syndrome",
+      "mesh": "D017681",
+      "basis": "named in title",
+      "start": "2001-06",
+      "nct": [
+        "NCT00266565",
+        "NCT00086658",
+        "NCT00097370",
+        "NCT00017862"
+      ],
+      "evidence": [
+        "NCT00266565; interventional; start 2001-12 before 2012-01-01; named in title: 'Hypereosinophilic Syndrome' (D017681)",
+        "NCT00086658; interventional; start 2004-03-23 before 2012-01-01; condition named in title, no specific descriptor: 'Hypereosinophilic Syndrome' (D017681)",
+        "NCT00097370; interventional; start 2004-09-30 before 2012-01-01; named in title: 'Hypereosinophilic Syndrome' (D017681)",
+        "NCT00017862; interventional; start 2001-06 before 2012-01-01; named in title: 'Hypereosinophilic Syndrome' (D017681)"
+      ]
+    },
+    {
+      "name": "Eosinophilic Esophagitis",
+      "mesh": "D057765",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2005-12",
+      "nct": [
+        "NCT00274703"
+      ],
+      "evidence": [
+        "NCT00274703; interventional; start 2005-12 before 2012-01-01; condition named in title, no specific descriptor: 'Oesophagitis, Eosinophilic'"
+      ],
+      "aliases": [
+        "Oesophagitis, Eosinophilic"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Esophagitis",
+      "mesh": "D004941",
+      "basis": "named in title",
+      "start": "2006-09-11",
+      "nct": [
+        "NCT00358449"
+      ],
+      "evidence": [
+        "NCT00358449; interventional; start 2006-09-11 before 2012-01-01; named in title: 'Esophagitis' (D004941)"
+      ]
+    },
+    {
+      "name": "Churg-Strauss Syndrome",
+      "mesh": "D015267",
+      "basis": "named in title",
+      "start": "2007-09",
+      "nct": [
+        "NCT00527566",
+        "NCT00716651"
+      ],
+      "evidence": [
+        "NCT00527566; interventional; start 2007-09 before 2012-01-01; named in title: 'Churg-Strauss Syndrome' (D015267)",
+        "NCT00716651; interventional; start 2008-07 before 2012-01-01; named in title: 'Churg-Strauss Syndrome' (D015267)"
+      ]
+    },
+    {
+      "name": "Eosinophilic Esophagitis",
+      "mesh": "D057765",
+      "basis": "named in title",
+      "start": "2008-03",
+      "nct": [
+        "NCT00538434",
+        "NCT00635089"
+      ],
+      "evidence": [
+        "NCT00538434; interventional; start 2008-03 before 2012-01-01; named in title: 'Eosinophilic Esophagitis' (D057765)",
+        "NCT00635089; interventional; start 2008-07 before 2012-01-01; named in title: 'Eosinophilic Esophagitis' (D057765)"
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2008-04",
+      "nct": [
+        "NCT01000506",
+        "NCT01366521",
+        "NCT00587288"
+      ],
+      "evidence": [
+        "NCT01000506; interventional; start 2009-11-01 before 2012-01-01; named in title: 'Asthma' (D001249)",
+        "NCT01366521; interventional; start 2011-02 before 2012-01-01; named in title: 'Asthma' (D001249)",
+        "NCT00587288; interventional; start 2008-04 before 2012-01-01; named in title: 'Asthma' (D001249)"
+      ]
+    },
+    {
+      "name": "Nasal Polyps",
+      "mesh": "D009298",
+      "basis": "named in title",
+      "start": "2009-05-12",
+      "nct": [
+        "NCT01362244"
+      ],
+      "evidence": [
+        "NCT01362244; interventional; start 2009-05-12 before 2012-01-01; named in title: 'Nasal Polyps' (D009298)"
+      ]
+    },
+    {
+      "name": "Loiasis",
+      "mesh": "D008118",
+      "basis": "named in title",
+      "start": "2010-04",
+      "nct": [
+        "NCT01111305"
+      ],
+      "evidence": [
+        "NCT01111305; interventional; start 2010-04 before 2012-01-01; named in title: 'Loiasis' (D008118)"
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-02",
+      "nct": [
+        "NCT01270464",
+        "NCT01285323",
+        "NCT01287039",
+        "NCT01290887"
+      ],
+      "evidence": [
+        "NCT01270464; interventional; start 2011-02 before 2012-01-01; condition named in title, no specific descriptor: 'Eosinophilic Asthma'",
+        "NCT01285323; interventional; start 2011-03 before 2012-01-01; condition named in title, no specific descriptor: 'Eosinophilic Asthma'",
+        "NCT01287039; interventional; start 2011-04 before 2012-01-01; condition named in title, no specific descriptor: 'Eosinophilic Asthma'",
+        "NCT01290887; interventional; start 2011-06 before 2012-01-01; condition named in title, no specific descriptor: 'Eosinophilic Asthma'"
+      ],
+      "aliases": [
+        "Eosinophilic Asthma"
+      ],
+      "normalized": true
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00292877",
+      "condition": "Asthma",
+      "title": "The Prednisone-sparing Effect of Anti-IL-5 Antibody (SB-240563)",
+      "drug": "MEPOLIZUMAB"
+    },
+    {
+      "nct": "NCT00802438",
+      "condition": "Asthma",
+      "title": "Eosinophilic Airway Inflammation and Mepolizumab",
+      "drug": "MEPOLIZUMAB"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "condition_only": 2,
+    "healthy_volunteers": 1,
+    "started_on_or_after_freeze": 101,
+    "not_interventional": 60
+  },
+  "notes": [],
+  "failures": []
+}

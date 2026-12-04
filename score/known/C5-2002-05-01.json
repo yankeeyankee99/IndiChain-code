@@ -1,0 +1,188 @@
+{
+  "target": "C5",
+  "symbol": "C5",
+  "approved_name": "complement C5",
+  "ensembl": "ENSG00000106804",
+  "uniprot": "P01031",
+  "as_of": "2002-05-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:44:55Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 13,
+      "chembl": 12,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/C5-2002-05-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "POZELIMAB",
+      "queried": "POZELIMAB",
+      "studies": 19,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "OLENDALIZUMAB",
+      "queried": "ALXN-1007",
+      "studies": 4,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "PEXELIZUMAB",
+      "queried": "PEXELIZUMAB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "VILOBELIMAB",
+      "queried": "VILOBELIMAB",
+      "studies": 12,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "ECULIZUMAB",
+      "queried": "ECULIZUMAB",
+      "studies": 157,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ZILUCOPLAN",
+      "queried": "ZILUCOPLAN",
+      "studies": 19,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "NOMACOPAN",
+      "queried": "NOMACOPAN",
+      "studies": 5,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "TESIDOLUMAB",
+      "queried": "LFG-316",
+      "studies": 9,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "RAVULIZUMAB",
+      "queried": "RAVULIZUMAB",
+      "studies": 63,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "AVACINCAPTAD PEGOL",
+      "queried": "AVACINCAPTAD PEGOL",
+      "studies": 14,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "CEMDISIRAN",
+      "queried": "CEMDISIRAN",
+      "studies": 15,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "CROVALIMAB",
+      "queried": "CROVALIMAB",
+      "studies": 10,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 234,
+    "not_interventional": 52
+  },
+  "notes": [],
+  "failures": []
+}

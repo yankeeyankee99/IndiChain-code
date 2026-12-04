@@ -2501,61 +2501,6 @@
     {
      "protocolSection": {
       "identificationModule": {
-       "nctId": "NCT07483099",
-       "briefTitle": "A Study of LY4395089 and Mirikizumab (LY3074828) Given Together and Mirikizumab (Alone) in Adults With Crohn's Disease",
-       "officialTitle": "A Phase 2, Multicenter, Randomized, Open-Label, Active-Controlled Study to Investigate LY4395089/Mirikizumab Co-administration Compared With Mirikizumab in Adults With Moderately to Severely Active Crohn's Disease"
-      },
-      "statusModule": {
-       "overallStatus": "RECRUITING",
-       "startDateStruct": {
-        "date": "2026-05-04"
-       }
-      },
-      "conditionsModule": {
-       "conditions": [
-        "Crohn Disease"
-       ]
-      },
-      "designModule": {
-       "studyType": "INTERVENTIONAL",
-       "phases": [
-        "PHASE2"
-       ],
-       "enrollmentInfo": {
-        "type": "ESTIMATED"
-       }
-      },
-      "armsInterventionsModule": {
-       "interventions": [
-        {
-         "name": "LY4395089"
-        },
-        {
-         "name": "Mirikizumab - Intravenous (IV)"
-        },
-        {
-         "name": "Mirikizumab - Subcutaneous (SC)"
-        }
-       ]
-      },
-      "eligibilityModule": {
-       "healthyVolunteers": false
-      }
-     },
-     "derivedSection": {
-      "conditionBrowseModule": {
-       "meshes": [
-        {
-         "id": "D003424",
-         "term": "Crohn Disease"
-        }
-       ]
-      }
-     }
-    },
-    {
-     "protocolSection": {
-      "identificationModule": {
        "nctId": "NCT07483073",
        "briefTitle": "A Master Protocol (IIBD): A Study of Multiple Drugs in Adults With Ulcerative Colitis or Crohn's Disease",
        "officialTitle": "A Master Protocol for Phase 2, Randomized, Controlled Studies of Multiple Interventions for the Treatment of Adults With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease"
@@ -2605,6 +2550,61 @@
          "id": "D003093",
          "term": "Colitis, Ulcerative"
         },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07483099",
+       "briefTitle": "A Study of LY4395089 and Mirikizumab (LY3074828) Given Together and Mirikizumab (Alone) in Adults With Crohn's Disease",
+       "officialTitle": "A Phase 2, Multicenter, Randomized, Open-Label, Active-Controlled Study to Investigate LY4395089/Mirikizumab Co-administration Compared With Mirikizumab in Adults With Moderately to Severely Active Crohn's Disease"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-05-04"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE2"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "LY4395089"
+        },
+        {
+         "name": "Mirikizumab - Intravenous (IV)"
+        },
+        {
+         "name": "Mirikizumab - Subcutaneous (SC)"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
         {
          "id": "D003424",
          "term": "Crohn Disease"

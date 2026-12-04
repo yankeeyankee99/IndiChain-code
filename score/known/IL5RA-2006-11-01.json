@@ -1,0 +1,57 @@
+{
+  "target": "IL5RA",
+  "symbol": "IL5RA",
+  "approved_name": "interleukin 5 receptor subunit alpha",
+  "ensembl": "ENSG00000091181",
+  "uniprot": "Q01344",
+  "as_of": "2006-11-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:47:13Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 1,
+      "chembl": 1,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL5RA-2006-11-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "BENRALIZUMAB",
+      "queried": "BENRALIZUMAB",
+      "studies": 121,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 75,
+    "not_interventional": 46
+  },
+  "notes": [],
+  "failures": []
+}

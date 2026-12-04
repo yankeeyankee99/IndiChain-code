@@ -199,8 +199,8 @@
       ]
     },
     {
-      "name": "Plaque Psoriasis",
-      "mesh": "",
+      "name": "Psoriasis",
+      "mesh": "D011565",
       "basis": "condition named in title, no descriptor match",
       "start": "2007-02",
       "nct": [
@@ -210,7 +210,11 @@
       "evidence": [
         "NCT01777191; interventional; start 2013-03 before 2015-04-13; condition named in title, no descriptor match: 'Plaque Psoriasis'",
         "NCT00669916; interventional; start 2007-02 before 2015-04-13; condition named in title, no descriptor match: 'Plaque Psoriasis'"
-      ]
+      ],
+      "aliases": [
+        "Plaque Psoriasis"
+      ],
+      "normalized": true
     },
     {
       "name": "Uveitis",
@@ -249,8 +253,8 @@
       ]
     },
     {
-      "name": "Chronic Plaque Psoriasis",
-      "mesh": "",
+      "name": "Psoriasis",
+      "mesh": "D011565",
       "basis": "condition named in title, no descriptor match",
       "start": "2008-09-10",
       "nct": [
@@ -258,7 +262,11 @@
       ],
       "evidence": [
         "NCT00770965; interventional; start 2008-09-10 before 2015-04-13; condition named in title, no descriptor match: 'Chronic Plaque Psoriasis'"
-      ]
+      ],
+      "aliases": [
+        "Chronic Plaque Psoriasis"
+      ],
+      "normalized": true
     },
     {
       "name": "Psoriasis",
@@ -373,8 +381,8 @@
       ]
     },
     {
-      "name": "Behcet Disease",
-      "mesh": "",
+      "name": "Behcet Syndrome",
+      "mesh": "D001528",
       "basis": "condition named in title, no descriptor match",
       "start": "2009-10",
       "nct": [
@@ -382,7 +390,11 @@
       ],
       "evidence": [
         "NCT00995709; interventional; start 2009-10 before 2015-04-13; condition named in title, no descriptor match: 'Behcet Disease'"
-      ]
+      ],
+      "aliases": [
+        "Behcet Disease"
+      ],
+      "normalized": true
     },
     {
       "name": "Multiple Sclerosis, Relapsing-Remitting",
@@ -397,8 +409,8 @@
       ]
     },
     {
-      "name": "Chronic Plaque-type Psoriasis",
-      "mesh": "",
+      "name": "Psoriasis",
+      "mesh": "D011565",
       "basis": "condition named in title, no descriptor match",
       "start": "2010-03",
       "nct": [
@@ -406,11 +418,15 @@
       ],
       "evidence": [
         "NCT01071252; interventional; start 2010-03 before 2015-04-13; condition named in title, no descriptor match: 'Chronic Plaque-type Psoriasis'"
-      ]
+      ],
+      "aliases": [
+        "Chronic Plaque-type Psoriasis"
+      ],
+      "normalized": true
     },
     {
-      "name": "Dry Eye",
-      "mesh": "",
+      "name": "Dry Eye Syndromes",
+      "mesh": "D015352",
       "basis": "condition named in title, no descriptor match",
       "start": "2010-11",
       "nct": [
@@ -418,7 +434,11 @@
       ],
       "evidence": [
         "NCT01250171; interventional; start 2010-11 before 2015-04-13; condition named in title, no descriptor match: 'Dry Eye'"
-      ]
+      ],
+      "aliases": [
+        "Dry Eye"
+      ],
+      "normalized": true
     },
     {
       "name": "Polymyalgia Rheumatica",
@@ -459,8 +479,8 @@
       ]
     },
     {
-      "name": "Moderate to Severe Palmoplantar Psoriasis",
-      "mesh": "",
+      "name": "Psoriasis",
+      "mesh": "D011565",
       "basis": "condition named in title, no descriptor match",
       "start": "2013-06-19",
       "nct": [
@@ -468,7 +488,11 @@
       ],
       "evidence": [
         "NCT01806597; interventional; start 2013-06-19 before 2015-04-13; condition named in title, no descriptor match: 'Moderate to Severe Palmoplantar Psoriasis'"
-      ]
+      ],
+      "aliases": [
+        "Moderate to Severe Palmoplantar Psoriasis"
+      ],
+      "normalized": true
     },
     {
       "name": "Diabetes Mellitus, Type 1",
@@ -483,8 +507,8 @@
       ]
     },
     {
-      "name": "Moderate to Severe Plaque-type Psoriasis",
-      "mesh": "",
+      "name": "Psoriasis",
+      "mesh": "D011565",
       "basis": "condition named in title, no descriptor match",
       "start": "2015-02-08",
       "nct": [
@@ -492,7 +516,11 @@
       ],
       "evidence": [
         "NCT02474069; interventional; start 2015-02-08 before 2015-04-13; condition named in title, no descriptor match: 'Moderate to Severe Plaque-type Psoriasis'"
-      ]
+      ],
+      "aliases": [
+        "Moderate to Severe Plaque-type Psoriasis"
+      ],
+      "normalized": true
     }
   ],
   "condition_only": [

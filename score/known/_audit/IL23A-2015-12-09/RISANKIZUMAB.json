@@ -677,64 +677,6 @@
     {
      "protocolSection": {
       "identificationModule": {
-       "nctId": "NCT02684357",
-       "briefTitle": "BI 655066 Versus Placebo & Active Comparator (Ustekinumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
-       "officialTitle": "BI 655066 Versus Ustekinumab and Placebo Comparators in a Randomized Double Blind trIal for Maintenance Use in Moderate to Severe Plaque Type Psoriasis-2 (UltIMMa-2)"
-      },
-      "statusModule": {
-       "overallStatus": "COMPLETED",
-       "startDateStruct": {
-        "date": "2016-03"
-       }
-      },
-      "conditionsModule": {
-       "conditions": [
-        "Psoriasis"
-       ]
-      },
-      "designModule": {
-       "studyType": "INTERVENTIONAL",
-       "phases": [
-        "PHASE3"
-       ],
-       "enrollmentInfo": {
-        "type": "ACTUAL"
-       }
-      },
-      "armsInterventionsModule": {
-       "interventions": [
-        {
-         "name": "risankizumab"
-        },
-        {
-         "name": "ustekinumab"
-        },
-        {
-         "name": "placebo for risankizumab"
-        },
-        {
-         "name": "placebo for ustekinumab"
-        }
-       ]
-      },
-      "eligibilityModule": {
-       "healthyVolunteers": false
-      }
-     },
-     "derivedSection": {
-      "conditionBrowseModule": {
-       "meshes": [
-        {
-         "id": "D011565",
-         "term": "Psoriasis"
-        }
-       ]
-      }
-     }
-    },
-    {
-     "protocolSection": {
-      "identificationModule": {
        "nctId": "NCT02694523",
        "briefTitle": "BI 655066/ABBV-066 (Risankizumab) Compared to Active Comparator (Adalimumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
        "officialTitle": "BI 655066/ABBV-066 (Risankizumab) Versus Adalimumab in a Randomized, Double Blind, Parallel Group Trial in Moderate to Severe Plaque Psoriasis to Assess Safety and Efficacy After 16 Weeks of Treatment and After Inadequate Adalimumab Treatment Response (IMMvent)"
@@ -793,6 +735,64 @@
         {
          "id": "D017444",
          "term": "Skin Diseases, Papulosquamous"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT02684357",
+       "briefTitle": "BI 655066 Versus Placebo & Active Comparator (Ustekinumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+       "officialTitle": "BI 655066 Versus Ustekinumab and Placebo Comparators in a Randomized Double Blind trIal for Maintenance Use in Moderate to Severe Plaque Type Psoriasis-2 (UltIMMa-2)"
+      },
+      "statusModule": {
+       "overallStatus": "COMPLETED",
+       "startDateStruct": {
+        "date": "2016-03"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Psoriasis"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE3"
+       ],
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "risankizumab"
+        },
+        {
+         "name": "ustekinumab"
+        },
+        {
+         "name": "placebo for risankizumab"
+        },
+        {
+         "name": "placebo for ustekinumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D011565",
+         "term": "Psoriasis"
         }
        ]
       }
@@ -6273,58 +6273,6 @@
     {
      "protocolSection": {
       "identificationModule": {
-       "nctId": "NCT07872449",
-       "briefTitle": "Risankizumab for Refractory Perianal Fistulizing Crohn's Disease",
-       "officialTitle": "Evaluation of Risankizumab for Refractory Perianal Fistulizing Crohn's Disease Using MRI-Based Remission Criteria: A Prospective, Single-Arm, Multicenter Study"
-      },
-      "statusModule": {
-       "overallStatus": "RECRUITING",
-       "startDateStruct": {
-        "date": "2026-10-01"
-       }
-      },
-      "conditionsModule": {
-       "conditions": [
-        "Crohn Disease",
-        "Perianal Fistula",
-        "Perianal Fistula Due to Crohn's Disease",
-        "Perianal Crohn's Disease"
-       ]
-      },
-      "designModule": {
-       "studyType": "INTERVENTIONAL",
-       "phases": [
-        "PHASE4"
-       ],
-       "enrollmentInfo": {
-        "type": "ESTIMATED"
-       }
-      },
-      "armsInterventionsModule": {
-       "interventions": [
-        {
-         "name": "Risankizumab"
-        }
-       ]
-      },
-      "eligibilityModule": {
-       "healthyVolunteers": false
-      }
-     },
-     "derivedSection": {
-      "conditionBrowseModule": {
-       "meshes": [
-        {
-         "id": "D003424",
-         "term": "Crohn Disease"
-        }
-       ]
-      }
-     }
-    },
-    {
-     "protocolSection": {
-      "identificationModule": {
        "nctId": "NCT07824726",
        "briefTitle": "Ex Vivo Comparison Of Combination Versus Single Therapeutic Pathway Inhibition In Human Intestinal Mucosa From Patients With Inflammatory Bowel Disease",
        "officialTitle": "Ex Vivo Comparison Of Combination Versus Single Therapeutic Pathway Inhibition In Human Intestinal Mucosa From Patients With Inflammatory Bowel Disease"
@@ -6376,6 +6324,58 @@
          "id": "D015212",
          "term": "Inflammatory Bowel Diseases"
         },
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07872449",
+       "briefTitle": "Risankizumab for Refractory Perianal Fistulizing Crohn's Disease",
+       "officialTitle": "Evaluation of Risankizumab for Refractory Perianal Fistulizing Crohn's Disease Using MRI-Based Remission Criteria: A Prospective, Single-Arm, Multicenter Study"
+      },
+      "statusModule": {
+       "overallStatus": "RECRUITING",
+       "startDateStruct": {
+        "date": "2026-10-01"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease",
+        "Perianal Fistula",
+        "Perianal Fistula Due to Crohn's Disease",
+        "Perianal Crohn's Disease"
+       ]
+      },
+      "designModule": {
+       "studyType": "INTERVENTIONAL",
+       "phases": [
+        "PHASE4"
+       ],
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Risankizumab"
+        }
+       ]
+      },
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
         {
          "id": "D003424",
          "term": "Crohn Disease"

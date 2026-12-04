@@ -1,0 +1,1527 @@
+{
+  "target": "IGF-1R",
+  "symbol": "IGF1R",
+  "approved_name": "insulin like growth factor 1 receptor",
+  "ensembl": "ENSG00000140443",
+  "uniprot": "P08069",
+  "as_of": "2013-07-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:46:19Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 20,
+      "chembl": 20,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IGF1R-2013-07-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "MASOPROCOL",
+      "queried": "MASOPROCOL",
+      "studies": 9,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "VELIGROTUG",
+      "queried": "VELIGROTUG",
+      "studies": 5,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "CONTELTINIB",
+      "queried": "CONTELTINIB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1_2"
+    },
+    {
+      "name": "PL-225B",
+      "queried": "PL-225B",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "BIIB-022",
+      "queried": "BIIB-022",
+      "studies": 3,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "TEPROTUMUMAB",
+      "queried": "TEPROTUMUMAB",
+      "studies": 25,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "AXL-1717",
+      "queried": "AXL-1717",
+      "studies": 5,
+      "pages": 1,
+      "counted": 3,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "FIGITUMUMAB",
+      "queried": "FIGITUMUMAB",
+      "studies": 20,
+      "pages": 1,
+      "counted": 9,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "KW-2450",
+      "queried": "KW-2450",
+      "studies": 2,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1_2"
+    },
+    {
+      "name": "ISTIRATUMAB",
+      "queried": "ISTIRATUMAB",
+      "studies": 3,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "DALOTUZUMAB",
+      "queried": "DALOTUZUMAB",
+      "studies": 23,
+      "pages": 1,
+      "counted": 16,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "AEW-541",
+      "queried": "NVP-AEW541",
+      "studies": 0,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "BMS-754807",
+      "queried": "BMS-754807",
+      "studies": 7,
+      "pages": 1,
+      "counted": 4,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "MECASERMIN",
+      "queried": "MECASERMIN",
+      "studies": 37,
+      "pages": 1,
+      "counted": 14,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "LINSITINIB",
+      "queried": "LINSITINIB",
+      "studies": 27,
+      "pages": 1,
+      "counted": 15,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "MECASERMIN RINFABATE",
+      "queried": "MECASERMIN RINFABATE",
+      "studies": 271,
+      "pages": 2,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "UNKNOWN"
+    },
+    {
+      "name": "ROBATUMUMAB",
+      "queried": "ROBATUMUMAB",
+      "studies": 4,
+      "pages": 1,
+      "counted": 3,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "XL-228",
+      "queried": "XL-228",
+      "studies": 2,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "CIXUTUMUMAB",
+      "queried": "CIXUTUMUMAB",
+      "studies": 44,
+      "pages": 1,
+      "counted": 29,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "GANITUMAB",
+      "queried": "GANITUMAB",
+      "studies": 30,
+      "pages": 1,
+      "counted": 18,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Laron Syndrome",
+      "mesh": "D046150",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "1991-05-20",
+      "nct": [
+        "NCT00571727"
+      ],
+      "evidence": [
+        "NCT00571727; interventional; start 1991-05-20 before 2013-07-01; condition named in title, no specific descriptor: 'Growth Hormone Insensitivity Syndrome'"
+      ],
+      "aliases": [
+        "Growth Hormone Insensitivity Syndrome"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Multiple Sclerosis",
+      "mesh": "D009103",
+      "basis": "named in title",
+      "start": "1997-07",
+      "nct": [
+        "NCT00001669"
+      ],
+      "evidence": [
+        "NCT00001669; interventional; start 1997-07 before 2013-07-01; named in title: 'Multiple Sclerosis' (D009103)"
+      ]
+    },
+    {
+      "name": "Multiple Myeloma",
+      "mesh": "D009101",
+      "basis": "named in title",
+      "start": "2003-12",
+      "nct": [
+        "NCT01536145",
+        "NCT00701103"
+      ],
+      "evidence": [
+        "NCT01536145; interventional; start 2003-12 before 2013-07-01; named in title: 'Multiple Myeloma' (D009101)",
+        "NCT00701103; interventional; start 2006-01-12 before 2013-07-01; named in title: 'Multiple Myeloma' (D009101)"
+      ]
+    },
+    {
+      "name": "Laron Syndrome",
+      "mesh": "D046150",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2004-03",
+      "nct": [
+        "NCT00125164",
+        "NCT00125190",
+        "NCT00572156"
+      ],
+      "evidence": [
+        "NCT00125164; interventional; start 2004-03 before 2013-07-01; condition named in title, no specific descriptor: 'Insulin-Like Growth Factor-1 Deficiency'",
+        "NCT00125190; interventional; start 2005-07 before 2013-07-01; condition named in title, no specific descriptor: 'Insulin-Like Growth Factor-1 Deficiency'",
+        "NCT00572156; interventional; start 2007-12 before 2013-07-01; condition named in title, no specific descriptor: 'Insulin-like Growth Factor-1 Deficiency'"
+      ],
+      "aliases": [
+        "Insulin-Like Growth Factor-1 Deficiency"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Advanced Non-Hematologic Malignancies",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2005-03",
+      "nct": [
+        "NCT01653158"
+      ],
+      "evidence": [
+        "NCT01653158; interventional; start 2005-03 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Non-Hematologic Malignancies'"
+      ]
+    },
+    {
+      "name": "Prostate Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2005-06",
+      "nct": [
+        "NCT00313534",
+        "NCT00678015",
+        "NCT00683475",
+        "NCT00769795"
+      ],
+      "evidence": [
+        "NCT00313534; interventional; start 2005-06 before 2013-07-01; condition named in title, no specific descriptor: 'Prostate Cancer'",
+        "NCT00678015; interventional; start 2008-05 before 2013-07-01; condition named in title, no specific descriptor: 'Prostate Cancer'",
+        "NCT00683475; interventional; start 2008-08 before 2013-07-01; condition named in title, no specific descriptor: 'Prostate Cancer'",
+        "NCT00769795; interventional; start 2008-10 before 2013-07-01; condition named in title, no specific descriptor: 'Prostate Cancer'"
+      ]
+    },
+    {
+      "name": "Lymphoma, Non-Hodgkin",
+      "mesh": "D008228",
+      "basis": "named in title",
+      "start": "2005-10",
+      "nct": [
+        "NCT00562380"
+      ],
+      "evidence": [
+        "NCT00562380; interventional; start 2005-10 before 2013-07-01; named in title: 'Lymphoma, Non-Hodgkin' (D008228)"
+      ]
+    },
+    {
+      "name": "Growth Disorders",
+      "mesh": "D006130",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2005-11",
+      "nct": [
+        "NCT00330668"
+      ],
+      "evidence": [
+        "NCT00330668; interventional; start 2005-11 before 2013-07-01; condition named in title, no specific descriptor: 'Growth Disorders' (D006130)"
+      ]
+    },
+    {
+      "name": "Prostatic Neoplasms",
+      "mesh": "D011471",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2006-05",
+      "nct": [
+        "NCT00313781"
+      ],
+      "evidence": [
+        "NCT00313781; interventional; start 2006-05 before 2013-07-01; condition named in title, no specific descriptor: 'Prostatic Neoplasms' (D011471)"
+      ]
+    },
+    {
+      "name": "Advanced Solid Tumors",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2006-08-07",
+      "nct": [
+        "NCT00729833",
+        "NCT00635778",
+        "NCT00974896"
+      ],
+      "evidence": [
+        "NCT00729833; interventional; start 2008-09 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Solid Tumors'",
+        "NCT00635778; interventional; start 2006-08-07 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Solid Tumors'",
+        "NCT00974896; interventional; start 2006-12 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Solid Tumors'"
+      ]
+    },
+    {
+      "name": "Breast Neoplasms",
+      "mesh": "D001943",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-02",
+      "nct": [
+        "NCT00372996",
+        "NCT01605396"
+      ],
+      "evidence": [
+        "NCT00372996; interventional; start 2007-02 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Neoplasms' (D001943)",
+        "NCT01605396; interventional; start 2012-07-04 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Neoplasms' (D001943)"
+      ]
+    },
+    {
+      "name": "Leukemia, Myeloid",
+      "mesh": "D007951",
+      "basis": "named in title",
+      "start": "2007-05",
+      "nct": [
+        "NCT00464113"
+      ],
+      "evidence": [
+        "NCT00464113; interventional; start 2007-05 before 2013-07-01; named in title: 'Leukemia, Myeloid' (D007951)"
+      ]
+    },
+    {
+      "name": "Adenocarcinoma of the Pancreas",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-06",
+      "nct": [
+        "NCT00630552",
+        "NCT01231347"
+      ],
+      "evidence": [
+        "NCT00630552; interventional; start 2007-06 before 2013-07-01; condition named in title, no specific descriptor: 'Adenocarcinoma of the Pancreas'",
+        "NCT01231347; interventional; start 2011-04-07 before 2013-07-01; condition named in title, no specific descriptor: 'Adenocarcinoma of the Pancreas'"
+      ]
+    },
+    {
+      "name": "Colorectal Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-06",
+      "nct": [
+        "NCT00925015",
+        "NCT01016860",
+        "NCT00551213",
+        "NCT00503685"
+      ],
+      "evidence": [
+        "NCT00925015; interventional; start 2009-06-17 before 2013-07-01; condition named in title, no specific descriptor: 'Colorectal Cancer'",
+        "NCT01016860; interventional; start 2009-12 before 2013-07-01; condition named in title, no specific descriptor: 'Colorectal Cancer'",
+        "NCT00551213; interventional; start 2007-11-21 before 2013-07-01; condition named in title, no specific descriptor: 'Colorectal Cancer'",
+        "NCT00503685; interventional; start 2007-06 before 2013-07-01; condition named in title, no specific descriptor: 'Colorectal Cancer'"
+      ]
+    },
+    {
+      "name": "Adenocarcinoma of the Prostate",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-08",
+      "nct": [
+        "NCT00520481"
+      ],
+      "evidence": [
+        "NCT00520481; interventional; start 2007-08 before 2013-07-01; condition named in title, no specific descriptor: 'Adenocarcinoma of the Prostate'"
+      ]
+    },
+    {
+      "name": "Myotonic Dystrophy",
+      "mesh": "D009223",
+      "basis": "named in title",
+      "start": "2007-12",
+      "nct": [
+        "NCT00577577"
+      ],
+      "evidence": [
+        "NCT00577577; interventional; start 2007-12 before 2013-07-01; named in title: 'Myotonic Dystrophy' (D009223)"
+      ]
+    },
+    {
+      "name": "Metastatic Colorectal Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-12-24",
+      "nct": [
+        "NCT00614393",
+        "NCT01175291",
+        "NCT01154335",
+        "NCT00788957",
+        "NCT00813605"
+      ],
+      "evidence": [
+        "NCT00614393; interventional; start 2007-12-24 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Colorectal Cancer'",
+        "NCT01175291; interventional; start 2010-09 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Colorectal Cancer'",
+        "NCT01154335; interventional; start 2010-07 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Colorectal Cancer'",
+        "NCT00788957; interventional; start 2008-10-27 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Colorectal Cancer'",
+        "NCT00813605; interventional; start 2009-03 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Colorectal Cancer'"
+      ]
+    },
+    {
+      "name": "Neuroectodermal Tumors, Primitive, Peripheral",
+      "mesh": "D018241",
+      "basis": "named in title",
+      "start": "2008-01",
+      "nct": [
+        "NCT00609141"
+      ],
+      "evidence": [
+        "NCT00609141; interventional; start 2008-01 before 2013-07-01; named in title: 'Neuroectodermal Tumors, Primitive, Peripheral' (D018241)"
+      ]
+    },
+    {
+      "name": "Neuroendocrine Tumors",
+      "mesh": "D018358",
+      "basis": "named in title",
+      "start": "2008-01",
+      "nct": [
+        "NCT00610129",
+        "NCT01024387"
+      ],
+      "evidence": [
+        "NCT00610129; interventional; start 2008-01 before 2013-07-01; named in title: 'Neuroendocrine Tumors' (D018358)",
+        "NCT01024387; interventional; start 2010-03 before 2013-07-01; named in title: 'Neuroendocrine Tumors' (D018358)"
+      ]
+    },
+    {
+      "name": "Sarcoma, Ewing",
+      "mesh": "D012512",
+      "basis": "named in title",
+      "start": "2008-02-01",
+      "nct": [
+        "NCT00617890"
+      ],
+      "evidence": [
+        "NCT00617890; interventional; start 2008-02-01 before 2013-07-01; named in title: 'Sarcoma, Ewing' (D012512)"
+      ]
+    },
+    {
+      "name": "Ewing's Sarcoma Family of Tumors",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-03",
+      "nct": [
+        "NCT00560235"
+      ],
+      "evidence": [
+        "NCT00560235; interventional; start 2008-03 before 2013-07-01; condition named in title, no specific descriptor: \"Ewing's Sarcoma Family of Tumors\""
+      ]
+    },
+    {
+      "name": "Localized Unresectable Adult Primary Liver Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-03",
+      "nct": [
+        "NCT00639509"
+      ],
+      "evidence": [
+        "NCT00639509; interventional; start 2008-03 before 2013-07-01; condition named in title, no specific descriptor: 'Localized Unresectable Adult Primary Liver Cancer'"
+      ]
+    },
+    {
+      "name": "Stage IV Pancreatic Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-03",
+      "nct": [
+        "NCT00617708"
+      ],
+      "evidence": [
+        "NCT00617708; interventional; start 2008-03 before 2013-07-01; condition named in title, no specific descriptor: 'Stage IV Pancreatic Cancer'"
+      ]
+    },
+    {
+      "name": "Metastatic Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-03-27",
+      "nct": [
+        "NCT00626106"
+      ],
+      "evidence": [
+        "NCT00626106; interventional; start 2008-03-27 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Cancer'"
+      ]
+    },
+    {
+      "name": "Carcinoma, Squamous Cell",
+      "mesh": "D002294",
+      "basis": "named in title",
+      "start": "2008-04",
+      "nct": [
+        "NCT01561456",
+        "NCT00596830"
+      ],
+      "evidence": [
+        "NCT01561456; interventional; start 2011-12 before 2013-07-01; named in title: 'Carcinoma, Squamous Cell' (D002294)",
+        "NCT00596830; interventional; start 2008-04 before 2013-07-01; named in title: 'Carcinoma, Squamous Cell' (D002294)"
+      ]
+    },
+    {
+      "name": "Solid Tumors",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-04",
+      "nct": [
+        "NCT01431547",
+        "NCT00569036",
+        "NCT00960063"
+      ],
+      "evidence": [
+        "NCT01431547; interventional; start 2012-02 before 2013-07-01; condition named in title, no specific descriptor: 'Solid Tumors'",
+        "NCT00569036; interventional; start 2008-04 before 2013-07-01; condition named in title, no specific descriptor: 'Solid Tumors'",
+        "NCT00960063; interventional; start 2009-11-11 before 2013-07-01; condition named in title, no specific descriptor: 'Solid Tumors'"
+      ]
+    },
+    {
+      "name": "Cystic Fibrosis",
+      "mesh": "D003550",
+      "basis": "named in title",
+      "start": "2008-06",
+      "nct": [
+        "NCT00566241"
+      ],
+      "evidence": [
+        "NCT00566241; interventional; start 2008-06 before 2013-07-01; named in title: 'Cystic Fibrosis' (D003550)"
+      ]
+    },
+    {
+      "name": "Sarcoma",
+      "mesh": "D012509",
+      "basis": "named in title",
+      "start": "2008-06",
+      "nct": [
+        "NCT00927966",
+        "NCT00720174",
+        "NCT00668148",
+        "NCT01614795"
+      ],
+      "evidence": [
+        "NCT00927966; interventional; start 2009-07 before 2013-07-01; named in title: 'Sarcoma' (D012509)",
+        "NCT00720174; interventional; start 2008-06 before 2013-07-01; named in title: 'Sarcoma' (D012509)",
+        "NCT00668148; interventional; start 2008-07 before 2013-07-01; named in title: 'Sarcoma' (D012509)",
+        "NCT01614795; interventional; start 2012-06-18 before 2013-07-01; named in title: 'Sarcoma' (D012509)"
+      ]
+    },
+    {
+      "name": "Stage IV Breast Cancer AJCC v6 and v7",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-07-30",
+      "nct": [
+        "NCT00684983",
+        "NCT00699491"
+      ],
+      "evidence": [
+        "NCT00684983; interventional; start 2008-07-30 before 2013-07-01; condition named in title, no specific descriptor: 'Stage IV Breast Cancer AJCC v6 and v7'",
+        "NCT00699491; interventional; start 2008-10-31 before 2013-07-01; condition named in title, no specific descriptor: 'Stage IV Breast Cancer AJCC v6 and v7'"
+      ]
+    },
+    {
+      "name": "Metastatic Breast Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-08",
+      "nct": [
+        "NCT00728949"
+      ],
+      "evidence": [
+        "NCT00728949; interventional; start 2008-08 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Breast Cancer'"
+      ]
+    },
+    {
+      "name": "Breast Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-09-30",
+      "nct": [
+        "NCT00678626",
+        "NCT01199367",
+        "NCT00759785",
+        "NCT00903006",
+        "NCT01220570",
+        "NCT01234857",
+        "NCT00788333",
+        "NCT01225172",
+        "NCT01013506"
+      ],
+      "evidence": [
+        "NCT00678626; interventional; start 2009-04 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT01199367; interventional; start 2010-12 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT00759785; interventional; start 2008-09-30 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT00903006; interventional; start 2009-11 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT01220570; interventional; start 2010-09 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT01234857; interventional; start 2010-09-17 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT00788333; interventional; start 2009-07 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT01225172; interventional; start 2010-12-31 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'",
+        "NCT01013506; interventional; start 2009-08 before 2013-07-01; condition named in title, no specific descriptor: 'Breast Cancer'"
+      ]
+    },
+    {
+      "name": "Stage IIIA Non-small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-10",
+      "nct": [
+        "NCT00778167"
+      ],
+      "evidence": [
+        "NCT00778167; interventional; start 2008-10 before 2013-07-01; condition named in title, no specific descriptor: 'Stage IIIA Non-small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Pancreatic Adenocarcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-11-13",
+      "nct": [
+        "NCT00769483"
+      ],
+      "evidence": [
+        "NCT00769483; interventional; start 2008-11-13 before 2013-07-01; condition named in title, no specific descriptor: 'Pancreatic Adenocarcinoma'"
+      ]
+    },
+    {
+      "name": "Recurrent Adrenocortical Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-12",
+      "nct": [
+        "NCT00778817"
+      ],
+      "evidence": [
+        "NCT00778817; interventional; start 2008-12 before 2013-07-01; condition named in title, no specific descriptor: 'Recurrent Adrenocortical Carcinoma'"
+      ]
+    },
+    {
+      "name": "Extensive-stage Small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-12-02",
+      "nct": [
+        "NCT00791154"
+      ],
+      "evidence": [
+        "NCT00791154; interventional; start 2008-12-02 before 2013-07-01; condition named in title, no specific descriptor: 'Extensive-stage Small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Advanced Squamous Non-Small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-01",
+      "nct": [
+        "NCT00807612"
+      ],
+      "evidence": [
+        "NCT00807612; interventional; start 2009-01 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Squamous Non-Small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Ovarian Neoplasms",
+      "mesh": "D010051",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-01",
+      "nct": [
+        "NCT00718523",
+        "NCT00719212"
+      ],
+      "evidence": [
+        "NCT00718523; interventional; start 2009-01 before 2013-07-01; condition named in title, no specific descriptor: 'Ovarian Neoplasms' (D010051)",
+        "NCT00719212; interventional; start 2009-01 before 2013-07-01; condition named in title, no specific descriptor: 'Ovarian Neoplasms' (D010051)"
+      ]
+    },
+    {
+      "name": "Non Small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-03",
+      "nct": [
+        "NCT01466647",
+        "NCT00799240",
+        "NCT01221077",
+        "NCT00870870"
+      ],
+      "evidence": [
+        "NCT01466647; interventional; start 2011-01 before 2013-07-01; condition named in title, no specific descriptor: 'Non Small Cell Lung Cancer'",
+        "NCT00799240; interventional; start 2009-06 before 2013-07-01; condition named in title, no specific descriptor: 'Non Small Cell Lung Cancer'",
+        "NCT01221077; interventional; start 2011-04-08 before 2013-07-01; condition named in title, no specific descriptor: 'Non Small Cell Lung Cancer'",
+        "NCT00870870; interventional; start 2009-03 before 2013-07-01; condition named in title, no specific descriptor: 'Non-Small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Metastatic Solid Tumors",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-04",
+      "nct": [
+        "NCT00793897"
+      ],
+      "evidence": [
+        "NCT00793897; interventional; start 2009-04 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Solid Tumors'"
+      ]
+    },
+    {
+      "name": "Solid Tumor",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-06",
+      "nct": [
+        "NCT00921336"
+      ],
+      "evidence": [
+        "NCT00921336; interventional; start 2009-06 before 2013-07-01; condition named in title, no specific descriptor: 'Solid Tumor'"
+      ]
+    },
+    {
+      "name": "Extensive Stage Small Cell Lung Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-07-16",
+      "nct": [
+        "NCT00887159"
+      ],
+      "evidence": [
+        "NCT00887159; interventional; start 2009-07-16 before 2013-07-01; condition named in title, no specific descriptor: 'Extensive Stage Small Cell Lung Carcinoma'"
+      ]
+    },
+    {
+      "name": "Advanced Adult Hepatocellular Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-08",
+      "nct": [
+        "NCT01008566"
+      ],
+      "evidence": [
+        "NCT01008566; interventional; start 2009-08 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Adult Hepatocellular Carcinoma'"
+      ]
+    },
+    {
+      "name": "Ovarian Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-08-05",
+      "nct": [
+        "NCT00889382"
+      ],
+      "evidence": [
+        "NCT00889382; interventional; start 2009-08-05 before 2013-07-01; condition named in title, no specific descriptor: 'Ovarian Cancer'"
+      ]
+    },
+    {
+      "name": "Stage IIIB Non-small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-09",
+      "nct": [
+        "NCT00986674"
+      ],
+      "evidence": [
+        "NCT00986674; interventional; start 2009-09 before 2013-07-01; condition named in title, no specific descriptor: 'Stage IIIB Non-small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Diabetes Mellitus",
+      "mesh": "D003920",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-10",
+      "nct": [
+        "NCT01020955"
+      ],
+      "evidence": [
+        "NCT01020955; interventional; start 2009-10 before 2013-07-01; condition named in title, no specific descriptor: 'Diabetes'"
+      ],
+      "aliases": [
+        "Diabetes"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Hormone-resistant Prostate Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-10",
+      "nct": [
+        "NCT01533246",
+        "NCT01026623"
+      ],
+      "evidence": [
+        "NCT01533246; interventional; start 2012-02 before 2013-07-01; condition named in title, no specific descriptor: 'Hormone-resistant Prostate Cancer'",
+        "NCT01026623; interventional; start 2009-10 before 2013-07-01; condition named in title, no specific descriptor: 'Hormone-Resistant Prostate Cancer'"
+      ]
+    },
+    {
+      "name": "Tumors",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-11",
+      "nct": [
+        "NCT01567384",
+        "NCT01007032"
+      ],
+      "evidence": [
+        "NCT01567384; interventional; start 2012-05 before 2013-07-01; condition named in title, no specific descriptor: 'Tumors'",
+        "NCT01007032; interventional; start 2009-11 before 2013-07-01; condition named in title, no specific descriptor: 'Tumors'"
+      ]
+    },
+    {
+      "name": "Adrenocortical Carcinoma",
+      "mesh": "D018268",
+      "basis": "named in title",
+      "start": "2009-12-01",
+      "nct": [
+        "NCT00924989"
+      ],
+      "evidence": [
+        "NCT00924989; interventional; start 2009-12-01 before 2013-07-01; named in title: 'Adrenocortical Carcinoma' (D018268)"
+      ]
+    },
+    {
+      "name": "Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-12-16",
+      "nct": [
+        "NCT00869752",
+        "NCT01263782"
+      ],
+      "evidence": [
+        "NCT00869752; interventional; start 2009-12-16 before 2013-07-01; condition named in title, no specific descriptor: 'Lung Cancer'",
+        "NCT01263782; interventional; start 2011-05-17 before 2013-07-01; condition named in title, no specific descriptor: 'Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Rhabdomyosarcoma",
+      "mesh": "D012208",
+      "basis": "named in title",
+      "start": "2010-01",
+      "nct": [
+        "NCT01055314"
+      ],
+      "evidence": [
+        "NCT01055314; interventional; start 2010-01 before 2013-07-01; named in title: 'Rhabdomyosarcoma' (D012208)"
+      ]
+    },
+    {
+      "name": "Recurrent Non-Small Cell Lung Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-03",
+      "nct": [
+        "NCT00955305"
+      ],
+      "evidence": [
+        "NCT00955305; interventional; start 2010-03 before 2013-07-01; condition named in title, no specific descriptor: 'Recurrent Non-Small Cell Lung Carcinoma'"
+      ]
+    },
+    {
+      "name": "TNBC - Triple-Negative Breast Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-03-01",
+      "nct": [
+        "NCT01042379"
+      ],
+      "evidence": [
+        "NCT01042379; interventional; start 2010-03-01 before 2013-07-01; condition named in title, no specific descriptor: 'TNBC - Triple-Negative Breast Cancer'"
+      ]
+    },
+    {
+      "name": "Advanced Solid Tumors, Non-small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-04",
+      "nct": [
+        "NCT01061788"
+      ],
+      "evidence": [
+        "NCT01061788; interventional; start 2010-04 before 2013-07-01; condition named in title, no specific descriptor: 'Advanced Solid Tumors, Non-small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Hormone-sensitive Metastatic Breast Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-05",
+      "nct": [
+        "NCT01205685"
+      ],
+      "evidence": [
+        "NCT01205685; interventional; start 2010-05 before 2013-07-01; condition named in title, no specific descriptor: 'Hormone-sensitive Metastatic Breast Cancer'"
+      ]
+    },
+    {
+      "name": "Mesothelioma",
+      "mesh": "D008654",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-06-02",
+      "nct": [
+        "NCT01160458"
+      ],
+      "evidence": [
+        "NCT01160458; interventional; start 2010-06-02 before 2013-07-01; condition named in title, no specific descriptor: 'Peritoneal Mesothelioma'"
+      ],
+      "aliases": [
+        "Peritoneal Mesothelioma"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Retinopathy of Prematurity",
+      "mesh": "D012178",
+      "basis": "named in title",
+      "start": "2010-06-18",
+      "nct": [
+        "NCT01096784"
+      ],
+      "evidence": [
+        "NCT01096784; interventional; start 2010-06-18 before 2013-07-01; named in title: 'Retinopathy of Prematurity' (D012178)"
+      ]
+    },
+    {
+      "name": "Metastatic Gastroesophageal Junction Adenocarcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-09-21",
+      "nct": [
+        "NCT01142388"
+      ],
+      "evidence": [
+        "NCT01142388; interventional; start 2010-09-21 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Gastroesophageal Junction Adenocarcinoma'"
+      ]
+    },
+    {
+      "name": "Metastatic Digestive System Neuroendocrine Tumor G1",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-10",
+      "nct": [
+        "NCT01204476"
+      ],
+      "evidence": [
+        "NCT01204476; interventional; start 2010-10 before 2013-07-01; condition named in title, no specific descriptor: 'Metastatic Digestive System Neuroendocrine Tumor G1'"
+      ]
+    },
+    {
+      "name": "Muscular Dystrophy, Duchenne",
+      "mesh": "D020388",
+      "basis": "named in title",
+      "start": "2010-11",
+      "nct": [
+        "NCT01207908"
+      ],
+      "evidence": [
+        "NCT01207908; interventional; start 2010-11 before 2013-07-01; named in title: 'Muscular Dystrophy, Duchenne' (D020388)"
+      ]
+    },
+    {
+      "name": "Recurrent Prostate Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-12",
+      "nct": [
+        "NCT01120236"
+      ],
+      "evidence": [
+        "NCT01120236; interventional; start 2010-12 before 2013-07-01; condition named in title, no specific descriptor: 'Recurrent Prostate Carcinoma'"
+      ]
+    },
+    {
+      "name": "Rett Syndrome",
+      "mesh": "D015518",
+      "basis": "named in title",
+      "start": "2010-12",
+      "nct": [
+        "NCT01253317",
+        "NCT01777542"
+      ],
+      "evidence": [
+        "NCT01253317; interventional; start 2010-12 before 2013-07-01; named in title: 'Rett Syndrome' (D015518)",
+        "NCT01777542; interventional; start 2013-01 before 2013-07-01; named in title: 'Rett Syndrome' (D015518)"
+      ]
+    },
+    {
+      "name": "Carcinoma, Hepatocellular",
+      "mesh": "D006528",
+      "basis": "named in title",
+      "start": "2011-01-10",
+      "nct": [
+        "NCT01101906"
+      ],
+      "evidence": [
+        "NCT01101906; interventional; start 2011-01-10 before 2013-07-01; named in title: 'Carcinoma, Hepatocellular' (D006528)"
+      ]
+    },
+    {
+      "name": "Liver Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-03",
+      "nct": [
+        "NCT01334710"
+      ],
+      "evidence": [
+        "NCT01334710; interventional; start 2011-03 before 2013-07-01; condition named in title, no specific descriptor: 'Liver Cancer'"
+      ]
+    },
+    {
+      "name": "Non-Small Cell Lung Cancer (NSCLC) With Nonprogression Following 4 Cycles of Platinum-based Chemotherapy",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-03-04",
+      "nct": [
+        "NCT01186861"
+      ],
+      "evidence": [
+        "NCT01186861; interventional; start 2011-03-04 before 2013-07-01; condition named in title, no specific descriptor: 'Non-Small Cell Lung Cancer (NSCLC) With Nonprogression Following 4 Cycles of Platinum-based Chemotherapy'"
+      ]
+    },
+    {
+      "name": "Ciliary Body and Choroid Melanoma, Medium/Large Size",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-08",
+      "nct": [
+        "NCT01413191"
+      ],
+      "evidence": [
+        "NCT01413191; interventional; start 2011-08 before 2013-07-01; condition named in title, no specific descriptor: 'Ciliary Body and Choroid Melanoma, Medium/Large Size'"
+      ]
+    },
+    {
+      "name": "Anorexia Nervosa",
+      "mesh": "D000856",
+      "basis": "named in title",
+      "start": "2011-10",
+      "nct": [
+        "NCT01406444"
+      ],
+      "evidence": [
+        "NCT01406444; interventional; start 2011-10 before 2013-07-01; named in title: 'Anorexia Nervosa' (D000856)"
+      ]
+    },
+    {
+      "name": "Recurrent Squamous Cell Carcinoma of the Lip and Oral Cavity",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2011-12",
+      "nct": [
+        "NCT01465815"
+      ],
+      "evidence": [
+        "NCT01465815; interventional; start 2011-12 before 2013-07-01; condition named in title, no specific descriptor: 'Recurrent Squamous Cell Carcinoma of the Lip and Oral Cavity'"
+      ]
+    },
+    {
+      "name": "Pancreatic Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-02",
+      "nct": [
+        "NCT01298401",
+        "NCT01473303"
+      ],
+      "evidence": [
+        "NCT01298401; interventional; start 2012-02 before 2013-07-01; condition named in title, no specific descriptor: 'Pancreatic Cancer'",
+        "NCT01473303; interventional; start 2012-08 before 2013-07-01; condition named in title, no specific descriptor: 'Pancreatic Cancer'"
+      ]
+    },
+    {
+      "name": "Phelan-McDermid Syndrome",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-02",
+      "nct": [
+        "NCT01525901"
+      ],
+      "evidence": [
+        "NCT01525901; interventional; start 2012-02 before 2013-07-01; condition named in title, no specific descriptor: 'Phelan-McDermid Syndrome'"
+      ],
+      "aliases": [],
+      "normalized": true
+    },
+    {
+      "name": "Gastrointestinal Stromal Tumors",
+      "mesh": "D046152",
+      "basis": "named in title",
+      "start": "2012-03",
+      "nct": [
+        "NCT01560260"
+      ],
+      "evidence": [
+        "NCT01560260; interventional; start 2012-03 before 2013-07-01; named in title: 'Gastrointestinal Stromal Tumors' (D046152)"
+      ]
+    },
+    {
+      "name": "Adenocarcinoma",
+      "mesh": "D000230",
+      "basis": "named in title",
+      "start": "2012-05-31",
+      "nct": [
+        "NCT01318642"
+      ],
+      "evidence": [
+        "NCT01318642; interventional; start 2012-05-31 before 2013-07-01; named in title: 'Adenocarcinoma' (D000230)"
+      ]
+    },
+    {
+      "name": "Rectal Neoplasms",
+      "mesh": "D012004",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-07-06",
+      "nct": [
+        "NCT01609231"
+      ],
+      "evidence": [
+        "NCT01609231; interventional; start 2012-07-06 before 2013-07-01; condition named in title, no specific descriptor: 'Rectal Neoplasms' (D012004)"
+      ]
+    },
+    {
+      "name": "Astrocytoma",
+      "mesh": "D001254",
+      "basis": "named in title",
+      "start": "2012-12",
+      "nct": [
+        "NCT01721577"
+      ],
+      "evidence": [
+        "NCT01721577; interventional; start 2012-12 before 2013-07-01; named in title: 'Astrocytoma' (D001254)"
+      ]
+    },
+    {
+      "name": "Squamous Cell Carcinoma of Head and Neck",
+      "mesh": "D000077195",
+      "basis": "named in title",
+      "start": "2013-06",
+      "nct": [
+        "NCT01427205"
+      ],
+      "evidence": [
+        "NCT01427205; interventional; start 2013-06 before 2013-07-01; named in title: 'Squamous Cell Carcinoma of Head and Neck' (D000077195)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT01062620",
+      "condition": "Solid Tumors",
+      "title": "A Dose Escalating Clinical Trial of the IGF-1 Receptor Inhibitor AXL1717 in Patients With Advanced Cancer",
+      "drug": "AXL-1717"
+    },
+    {
+      "nct": "NCT01725555",
+      "condition": "Solid Tumors",
+      "title": "A Study to Assess the Effect of Food on the Bioavailability of the IGF-1R Inhibitor AXL1717 in Patients With Advanced Malignant Tumors",
+      "drug": "AXL-1717"
+    },
+    {
+      "nct": "NCT00147537",
+      "condition": "Carcinoma, Non-Small-Cell Lung",
+      "title": "Combination Study Of CP-751,871 With Paclitaxel And Carboplatin In Advanced Lung Cancer",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00474760",
+      "condition": "Sarcoma, Ewing's",
+      "title": "Study Of Anti-IGF-IR CP-751,871 In Patients With Solid Tumors",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00560573",
+      "condition": "Carcinoma, Non-Small-Cell Lung",
+      "title": "Study Of CP-751,871 In Combination With Cisplatin And Gemcitabine In Chemotherapy-Naïve Patients With Advanced Non-Small Cell Lung Cancer",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00603538",
+      "condition": "Carcinoma, Non-Small-Cell Lung",
+      "title": "Study of CP-751,871 in Combination With Carboplatin and Paclitaxel in Advanced Lung Cancer",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00673049",
+      "condition": "Carcinoma, Large Cell",
+      "title": "Trial Of CP-751, 871 And Erlotinib In Refractory Lung Cancer",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00872404",
+      "condition": "Head and Neck Cancer",
+      "title": "A Study of CP-751,871 in Patients With Recurrent Squamous Head and Neck Carcinoma",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00976508",
+      "condition": "Colorectal Neoplasms",
+      "title": "Figitumumab Combined With Pegvisomant For Advanced Solid Tumors",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00977561",
+      "condition": "Small Cell Lung Carcinoma",
+      "title": "A Study Of Cisplatin (Or Carboplatin) And Etoposide With Or Without Figitumumab (CP-751,871) In Patients With Extensive-Stage Small Cell Lung Cancer",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT00907504",
+      "condition": "Carcinoma, Non-Small-Cell Lung",
+      "title": "Study Of The Effect Of CP-751,871 In Combination With Gemcitabine And Cisplatin In Patients With Advanced Non-Small Cell Lung Cancer",
+      "drug": "FIGITUMUMAB"
+    },
+    {
+      "nct": "NCT01733004",
+      "condition": "Hepatocellular Carcinoma",
+      "title": "A Phase 1 Study of MM-141 in Patients With Advanced Solid Tumors",
+      "drug": "ISTIRATUMAB"
+    },
+    {
+      "nct": "NCT00654420",
+      "condition": "Carcinoma, Non-small-cell Lung",
+      "title": "A Study Evaluating Dalotuzumab (MK-0646) in Combination With Erlotinib for Participants With Non-Small Cell Lung Cancer (MK-0646-007)",
+      "drug": "DALOTUZUMAB"
+    },
+    {
+      "nct": "NCT00730379",
+      "condition": "Neoplasms",
+      "title": "A Combination Study With Ridaforolimus (MK8669) and Dalotuzumab (MK0646) in Patients With Advanced Cancer (8669-004)",
+      "drug": "DALOTUZUMAB"
+    },
+    {
+      "nct": "NCT00694356",
+      "condition": "Neoplasm",
+      "title": "Study of Dalotuzumab (MK-0646) in Adults With Solid Tumors (MK-0646-009)",
+      "drug": "DALOTUZUMAB"
+    },
+    {
+      "nct": "NCT00729742",
+      "condition": "Carcinoma, Non-small Cell Lung",
+      "title": "Phase I Imaging Study Evaluating Dalotuzumab (MK0646) in Combination With Erlotinib for Patients With Non-Small Cell Lung Cancer (MK-0646-008)",
+      "drug": "DALOTUZUMAB"
+    },
+    {
+      "nct": "NCT01243762",
+      "condition": "Neoplasms Malignant",
+      "title": "A Study of Dalotuzumab + MK-2206, Dalotuzumab + MK-0752, and Dalotuzumab + Ridaforolimus Combination Therapies in Participants With Advanced Cancer (MK-0646-027)",
+      "drug": "DALOTUZUMAB"
+    },
+    {
+      "nct": "NCT00898716",
+      "condition": "Neoplasms",
+      "title": "Multiple Ascending Dose Study of BMS-754807 in Patients With Solid Tumors in Japan",
+      "drug": "BMS-754807"
+    },
+    {
+      "nct": "NCT00908024",
+      "condition": "Colorectal Cancer",
+      "title": "Combination Study of BMS-754807 and Erbitux® in Subjects With Advanced or Metastatic Solid Tumors",
+      "drug": "BMS-754807"
+    },
+    {
+      "nct": "NCT00516386",
+      "condition": "Anorexia Nervosa",
+      "title": "Safety Profile of Insulin Like Growth Factor-1 (IGF-I) Administration in Adolescents",
+      "drug": "MECASERMIN"
+    },
+    {
+      "nct": "NCT01329744",
+      "condition": "HIV Lipodystrophy",
+      "title": "Effects of IGF-I in HIV Metabolic Disease",
+      "drug": "MECASERMIN"
+    },
+    {
+      "nct": "NCT01438086",
+      "condition": "Heart Failure",
+      "title": "Evaluation of the Safety and Efficacy of Using Insulin-like Growth Factor-1 in Patients With a Heart Attack",
+      "drug": "MECASERMIN"
+    },
+    {
+      "nct": "NCT00514007",
+      "condition": "Advanced Solid Tumors",
+      "title": "Study of Continuous OSI-906 Dosing",
+      "drug": "LINSITINIB"
+    },
+    {
+      "nct": "NCT00514306",
+      "condition": "Advanced Solid Tumors",
+      "title": "Study of Intermittent OSI-906 Dosing",
+      "drug": "LINSITINIB"
+    },
+    {
+      "nct": "NCT00739453",
+      "condition": "Advanced Solid Tumors",
+      "title": "A Phase 1 Dose-escalation Study of OSI-906 and Erlotinib (Tarceva®)",
+      "drug": "LINSITINIB"
+    },
+    {
+      "nct": "NCT01533181",
+      "condition": "Recurrent Small Cell Lung Carcinoma",
+      "title": "Linsitinib or Topotecan Hydrochloride in Treating Patients With Relapsed Small Cell Lung Cancer",
+      "drug": "LINSITINIB"
+    },
+    {
+      "nct": "NCT01529684",
+      "condition": "Advanced Solid Tumors",
+      "title": "A Study to Look at How a Single Oral Dose of 14C-OSI-906 is Absorbed, Broken Down and Eliminated in the Body",
+      "drug": "LINSITINIB"
+    },
+    {
+      "nct": "NCT00954512",
+      "condition": "Neoplasms",
+      "title": "Study of Robatumumab (SCH 717454, MK-7454) in Combination With Different Treatment Regimens in Participants With Advanced Solid Tumors (P04722, MK-7454-004)",
+      "drug": "ROBATUMUMAB"
+    },
+    {
+      "nct": "NCT00526838",
+      "condition": "Cancer",
+      "title": "Study of XL228 Administered Intravenously to Subjects With Advanced Malignancies",
+      "drug": "XL-228"
+    },
+    {
+      "nct": "NCT00617734",
+      "condition": "Head and Neck Cancer",
+      "title": "Study of IMC-A12, Alone or in Combination With Cetuximab, in Participants With Recurrent or Metastatic Squamous Cell Carcinoma (MSCC) of the Head and Neck",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT00678769",
+      "condition": "Malignant Neoplasm",
+      "title": "Cixutumumab and Temsirolimus in Treating Patients With Locally Advanced or Metastatic Cancer",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT00831844",
+      "condition": "Adult Rhabdomyosarcoma",
+      "title": "Cixutumumab in Treating Patients With Relapsed or Refractory Solid Tumors",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT00906373",
+      "condition": "Hepatocellular Carcinoma",
+      "title": "A Study of IMC-A12 in Combination With Sorafenib in Participants With Advanced Cancer of the Liver",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT01061749",
+      "condition": "Adult Solid Neoplasm",
+      "title": "Selumetinib and Cixutumumab in Treating Patients With Advanced Solid Malignancies",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT01232452",
+      "condition": "Non-Small-Cell Lung Carcinoma",
+      "title": "A Study in Non-Small Cell Lung Cancer",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT00957853",
+      "condition": "Head and Neck Squamous Cell Carcinoma",
+      "title": "Preoperative Treatment With Cetuximab and/or IMC-A12",
+      "drug": "CIXUTUMUMAB"
+    },
+    {
+      "nct": "NCT00891930",
+      "condition": "Metastatic Colorectal Cancer",
+      "title": "Study to Evaluate Mechanisms of Acquired Resistance to Panitumumab",
+      "drug": "GANITUMAB"
+    },
+    {
+      "nct": "NCT01122199",
+      "condition": "Neoplasm Metastases",
+      "title": "Study of RAD001 + AMG479 for Patients With Advanced Solid Tumors",
+      "drug": "GANITUMAB"
+    },
+    {
+      "nct": "NCT01327612",
+      "condition": "Advanced Solid Tumors",
+      "title": "Open Label Extension Study of Conatumumab and Ganitumab (AMG 479)",
+      "drug": "GANITUMAB"
+    },
+    {
+      "nct": "NCT01562899",
+      "condition": "Metastatic Pancreatic Adenocarcinoma",
+      "title": "A Study of MEK162 and AMG 479 in Patients With Selected Solid Tumors",
+      "drug": "GANITUMAB"
+    },
+    {
+      "nct": "NCT01479179",
+      "condition": "Breast Cancer",
+      "title": "Trastuzumab in Combination With AMG 479 in HER-2 Overexpressing MBC Progressing on Trastuzumab",
+      "drug": "GANITUMAB"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "drug_not_in_interventions": 91,
+    "started_on_or_after_freeze": 127,
+    "not_interventional": 69,
+    "condition_only": 41,
+    "healthy_volunteers": 24,
+    "no_start_date": 4
+  },
+  "notes": [],
+  "failures": []
+}

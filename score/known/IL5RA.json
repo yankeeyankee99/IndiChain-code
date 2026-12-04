@@ -1,47 +1,194 @@
 {
   "target": "IL5RA",
+  "symbol": "IL5RA",
+  "approved_name": "interleukin 5 receptor subunit alpha",
+  "ensembl": "ENSG00000091181",
+  "uniprot": "Q01344",
   "as_of": "2017-04-15",
-  "source": "ClinicalTrials.gov，查阅日 2026-11-05。药物为本瑞利珠单抗（benralizumab，MEDI-563，KHK4563）。纳入研究开始日早于 2017-04-15 的患者试验。嗜酸粒细胞性肉芽肿性多血管炎 NCT03010436 的开始日就是冻结日，不计入。健康受试者试验不计入。针对 IL-5 配体的药物不计入。",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:26:46Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 1,
+      "chembl": 1,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL5RA-2017-04-15"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "BENRALIZUMAB",
+      "queried": "BENRALIZUMAB",
+      "studies": 121,
+      "pages": 1,
+      "counted": 16,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
   "known": [
     {
       "name": "Asthma",
-      "aliases": [
-        "asthma",
-        "哮喘"
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2008-11-14",
+      "nct": [
+        "NCT00783289",
+        "NCT01238861",
+        "NCT01928771",
+        "NCT01947946",
+        "NCT02075255",
+        "NCT02258542",
+        "NCT02322775",
+        "NCT02808819",
+        "NCT02814643",
+        "NCT02821416",
+        "NCT02869438"
       ],
-      "nct": "NCT00783289",
-      "start": "2008-11-14"
+      "evidence": [
+        "NCT00783289; interventional; start 2008-11-14 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT01238861; interventional; start 2010-12 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT01928771; interventional; start 2013-09-19 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT01947946; interventional; start 2013-11 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT02075255; interventional; start 2014-04-28 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT02258542; interventional; start 2014-11-19 before 2017-04-15; condition named in title, no specific descriptor: 'Asthma' (D001249)",
+        "NCT02322775; interventional; start 2015-02-02 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT02808819; interventional; start 2016-06-30 before 2017-04-15; condition named in title, no specific descriptor: 'Asthma' (D001249)",
+        "NCT02814643; interventional; start 2016-07-01 before 2017-04-15; named in title: 'Asthma' (D001249)",
+        "NCT02821416; interventional; start 2016-10-11 before 2017-04-15; condition named in title, no specific descriptor: 'Asthma' (D001249)",
+        "NCT02869438; interventional; start 2016-11-09 before 2017-04-15; named in title: 'Asthma' (D001249)"
+      ]
     },
     {
       "name": "Pulmonary Disease, Chronic Obstructive",
-      "aliases": [
-        "chronic obstructive pulmonary disease",
-        "COPD",
-        "慢性阻塞性肺疾病"
+      "mesh": "D029424",
+      "basis": "named in title",
+      "start": "2010-11",
+      "nct": [
+        "NCT01227278",
+        "NCT02138916",
+        "NCT02155660"
       ],
-      "nct": "NCT01227278",
-      "start": "2010-11"
+      "evidence": [
+        "NCT01227278; interventional; start 2010-11 before 2017-04-15; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)",
+        "NCT02138916; interventional; start 2014-06-13 before 2017-04-15; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)",
+        "NCT02155660; interventional; start 2014-06-25 before 2017-04-15; named in title: 'Pulmonary Disease, Chronic Obstructive' (D029424)"
+      ]
     },
     {
-      "name": "Hypereosinophilic Syndrome",
-      "aliases": [
-        "hypereosinophilic syndrome",
-        "HES",
-        "hypereosinophilia"
+      "name": "Eosinophilia",
+      "mesh": "D004802",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-05-19",
+      "nct": [
+        "NCT02130882"
       ],
-      "nct": "NCT02130882",
-      "start": "2014-05-19"
+      "evidence": [
+        "NCT02130882; interventional; start 2014-05-19 before 2017-04-15; condition named in title, no specific descriptor: 'Hypereosinophilia'"
+      ],
+      "aliases": [
+        "Hypereosinophilia"
+      ],
+      "normalized": true
     },
     {
-      "name": "Eosinophilic Chronic Rhinosinusitis",
-      "aliases": [
-        "eosinophilic chronic rhinosinusitis",
-        "ECRS"
+      "name": "Sinusitis",
+      "mesh": "D012852",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-06",
+      "nct": [
+        "NCT02772419"
       ],
-      "nct": "NCT02772419",
-      "start": "2016-06"
+      "evidence": [
+        "NCT02772419; interventional; start 2016-06 before 2017-04-15; condition named in title, no specific descriptor: 'Eosinophilic Chronic Rhinosinusitis'"
+      ],
+      "aliases": [
+        "Eosinophilic Chronic Rhinosinusitis"
+      ],
+      "normalized": true
     }
   ],
-  "audit_complete": true,
-  "audit_method": "manual review, recorded in `source`"
+  "condition_only": [
+    {
+      "nct": "NCT00768079",
+      "condition": "Asthma",
+      "title": "A Phase 2 Study to Evaluate the Safety and Efficacy of Intravenously Administered Benralizumab (MEDI-563).",
+      "drug": "BENRALIZUMAB"
+    },
+    {
+      "nct": "NCT01914757",
+      "condition": "Asthma",
+      "title": "Efficacy and Safety Study of Benralizumab in Adults and Adolescents Inadequately Controlled on Inhaled Corticosteroid Plus Long-acting β2 Agonist",
+      "drug": "BENRALIZUMAB"
+    },
+    {
+      "nct": "NCT02417961",
+      "condition": "Asthma",
+      "title": "Study to Assess Functionality, Reliability, and Performance of a Pre-filled Syringe With Benralizumab Administered at Home",
+      "drug": "BENRALIZUMAB"
+    },
+    {
+      "nct": "NCT02918071",
+      "condition": "Asthma",
+      "title": "Study to Assess Functionality, Reliability, and Performance of a Single-Use Auto-Injector With Benralizumab Administered at Home",
+      "drug": "BENRALIZUMAB"
+    }
+  ],
+  "compare": {
+    "manual": "score/known/IL5RA.json.manual-bak",
+    "audit_only": [],
+    "manual_only": [],
+    "shared": 4,
+    "shared_rows": [
+      {
+        "manual": "Asthma",
+        "audit": "Asthma",
+        "start": "2008-11-14"
+      },
+      {
+        "manual": "Pulmonary Disease, Chronic Obstructive",
+        "audit": "Pulmonary Disease, Chronic Obstructive",
+        "start": "2010-11"
+      },
+      {
+        "manual": "Hypereosinophilic Syndrome",
+        "audit": "Hypereosinophilia",
+        "start": "2014-05-19"
+      },
+      {
+        "manual": "Eosinophilic Chronic Rhinosinusitis",
+        "audit": "Eosinophilic Chronic Rhinosinusitis",
+        "start": "2016-06"
+      }
+    ],
+    "audit_count": 4,
+    "manual_count": 4
+  },
+  "excluded": {
+    "healthy_volunteers": 3,
+    "condition_only": 4,
+    "started_on_or_after_freeze": 52,
+    "not_interventional": 46
+  },
+  "notes": [],
+  "failures": []
 }

@@ -1,0 +1,153 @@
+{
+  "target": "NR1H4",
+  "symbol": "NR1H4",
+  "approved_name": "nuclear receptor subfamily 1 group H member 4",
+  "ensembl": "ENSG00000012504",
+  "uniprot": "Q96RI1",
+  "as_of": "2007-10-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T20:05:38Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 9,
+      "chembl": 9,
+      "seed": 0,
+      "excluded": 2,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/NR1H4-2007-10-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "purpose": "primary purpose is TREATMENT or PREVENTION (not basic science, supportive care, diagnostic, or other)",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "PX-102",
+      "queried": "PX-102",
+      "studies": 2,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "TUROFEXORATE ISOPROPYL",
+      "queried": "FXR-450",
+      "studies": 2,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "CILOFEXOR",
+      "queried": "CILOFEXOR",
+      "studies": 11,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "OBETICHOLIC ACID",
+      "queried": "OBETICHOLIC ACID",
+      "studies": 45,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "WITHDRAWAL"
+    },
+    {
+      "name": "TROPIFEXOR",
+      "queried": "TROPIFEXOR",
+      "studies": 8,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "NIDUFEXOR",
+      "queried": "NIDUFEXOR",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "TERN-101",
+      "queried": "TERN-101",
+      "studies": 2,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "URSODIOL",
+      "reason": "ursodeoxycholic acid has little FXR agonist activity; it is a bile-acid replacement for cholestasis, not a drug developed against FXR (NR1H4), so its PBC trials do not establish prior use of FXR as a target"
+    },
+    {
+      "name": "CHENODIOL",
+      "reason": "chenodeoxycholic acid is a weak FXR ligand used as a bile-acid replacement, not a drug developed against FXR"
+    }
+  ],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Diabetes Mellitus, Type II",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-07",
+      "nct": [
+        "NCT00501592"
+      ],
+      "evidence": [
+        "NCT00501592; interventional; start 2007-07 before 2007-10-01; condition named in title, no specific descriptor: 'Diabetes Mellitus, Type II'"
+      ]
+    }
+  ],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 56,
+    "not_treatment_purpose": 10,
+    "not_interventional": 4
+  },
+  "notes": [],
+  "failures": []
+}

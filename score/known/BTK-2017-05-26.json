@@ -1,0 +1,1724 @@
+{
+  "target": "BTK",
+  "symbol": "BTK",
+  "approved_name": "Bruton tyrosine kinase",
+  "ensembl": "ENSG00000010671",
+  "uniprot": "Q06187",
+  "as_of": "2017-05-26",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T20:05:24Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 24,
+      "chembl": 24,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/BTK-2017-05-26"
+  },
+  "rules": {
+    "design": "interventional",
+    "purpose": "primary purpose is TREATMENT or PREVENTION (not basic science, supportive care, diagnostic, or other)",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "VECABRUTINIB",
+      "queried": "VECABRUTINIB",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1_2"
+    },
+    {
+      "name": "TOLEBRUTINIB",
+      "queried": "TOLEBRUTINIB",
+      "studies": 13,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PREAPPROVAL"
+    },
+    {
+      "name": "PIRTOBRUTINIB",
+      "queried": "PIRTOBRUTINIB",
+      "studies": 89,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ACALABRUTINIB",
+      "queried": "ACALABRUTINIB",
+      "studies": 195,
+      "pages": 1,
+      "counted": 22,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "ELSUBRUTINIB",
+      "queried": "ELSUBRUTINIB",
+      "studies": 4,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "ZANUBRUTINIB",
+      "queried": "ZANUBRUTINIB",
+      "studies": 242,
+      "pages": 2,
+      "counted": 7,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "SPEBRUTINIB",
+      "queried": "SPEBRUTINIB",
+      "studies": 6,
+      "pages": 1,
+      "counted": 5,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "ABIVERTINIB",
+      "queried": "ABIVERTINIB",
+      "studies": 13,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "ORELABRUTINIB",
+      "queried": "ORELABRUTINIB",
+      "studies": 118,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "MSC-2364447",
+      "queried": "MSC-2364447",
+      "studies": 0,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "POSELTINIB",
+      "queried": "POSELTINIB",
+      "studies": 4,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "EDRALBRUTINIB",
+      "queried": "SHR-1459",
+      "studies": 11,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "BMS-986142",
+      "queried": "BMS-986142",
+      "studies": 7,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "RITLECITINIB",
+      "queried": "RITLECITINIB",
+      "studies": 35,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "RILZABRUTINIB",
+      "queried": "RILZABRUTINIB",
+      "studies": 23,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "IBRUTINIB",
+      "queried": "IBRUTINIB",
+      "studies": 434,
+      "pages": 3,
+      "counted": 153,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "EVOBRUTINIB",
+      "queried": "EVOBRUTINIB",
+      "studies": 21,
+      "pages": 1,
+      "counted": 4,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "FENEBRUTINIB",
+      "queried": "FENEBRUTINIB",
+      "studies": 18,
+      "pages": 1,
+      "counted": 4,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "BRANEBRUTINIB",
+      "queried": "BRANEBRUTINIB",
+      "studies": 8,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "TIRABRUTINIB",
+      "queried": "TIRABRUTINIB",
+      "studies": 17,
+      "pages": 1,
+      "counted": 6,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Lymphoma, B-Cell",
+      "mesh": "D016393",
+      "basis": "named in title",
+      "start": "2009-02",
+      "nct": [
+        "NCT03189524",
+        "NCT01766583",
+        "NCT00849654",
+        "NCT02055924",
+        "NCT02272686"
+      ],
+      "evidence": [
+        "NCT03189524; interventional; start 2016-07-05 before 2017-05-26; named in title: 'Lymphoma, B-Cell' (D016393)",
+        "NCT01766583; interventional; start 2013-02 before 2017-05-26; named in title: 'Lymphoma, B-Cell' (D016393)",
+        "NCT00849654; interventional; start 2009-02 before 2017-05-26; named in title: 'Lymphoma, B-Cell' (D016393)",
+        "NCT02055924; interventional; start 2014-05-26 before 2017-05-26; named in title: 'Lymphoma, B-Cell' (D016393)",
+        "NCT02272686; interventional; start 2016-06-03 before 2017-05-26; named in title: 'Lymphoma, B-Cell' (D016393)"
+      ]
+    },
+    {
+      "name": "B-cell Chronic Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2010-05",
+      "nct": [
+        "NCT01105247",
+        "NCT01292135"
+      ],
+      "evidence": [
+        "NCT01105247; interventional; start 2010-05 before 2017-05-26; condition named in title, no specific descriptor: 'B-cell Chronic Lymphocytic Leukemia'",
+        "NCT01292135; interventional; start 2011-02 before 2017-05-26; condition named in title, no specific descriptor: 'B-cell Chronic Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "mesh": "D015451",
+      "basis": "named in title",
+      "start": "2010-06",
+      "nct": [
+        "NCT01109069",
+        "NCT01589302",
+        "NCT02332980",
+        "NCT02406742",
+        "NCT02912754"
+      ],
+      "evidence": [
+        "NCT01109069; interventional; start 2010-06 before 2017-05-26; named in title: 'Leukemia, Lymphocytic, Chronic, B-Cell' (D015451)",
+        "NCT01589302; interventional; start 2012-05-21 before 2017-05-26; named in title: 'Leukemia, Lymphocytic, Chronic, B-Cell' (D015451)",
+        "NCT02332980; interventional; start 2015-02-19 before 2017-05-26; named in title: 'Leukemia, Lymphocytic, Chronic, B-Cell' (D015451)",
+        "NCT02406742; interventional; start 2015-07-27 before 2017-05-26; condition named in title, no specific descriptor: 'Leukemia, Lymphocytic, Chronic, B-Cell' (D015451)",
+        "NCT02912754; interventional; start 2017-03 before 2017-05-26; condition named in title, no specific descriptor: 'Leukemia, Lymphocytic, Chronic, B-Cell' (D015451)"
+      ]
+    },
+    {
+      "name": "Lymphoma, Mantle-Cell",
+      "mesh": "D020522",
+      "basis": "named in title",
+      "start": "2011-02",
+      "nct": [
+        "NCT02213926",
+        "NCT02717624",
+        "NCT02735876",
+        "NCT03206970",
+        "NCT01236391",
+        "NCT01599949",
+        "NCT01646021",
+        "NCT01776840",
+        "NCT01880567",
+        "NCT02169180",
+        "NCT02159755",
+        "NCT02268851",
+        "NCT02242097",
+        "NCT02460276",
+        "NCT02269085",
+        "NCT02427620",
+        "NCT02446236",
+        "NCT02471391",
+        "NCT02356458",
+        "NCT02558816",
+        "NCT02682641",
+        "NCT02858258",
+        "NCT02736617"
+      ],
+      "evidence": [
+        "NCT02213926; interventional; start 2015-03-02 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02717624; interventional; start 2016-04-20 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02735876; interventional; start 2016-05 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT03206970; interventional; start 2017-03-02 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT01236391; interventional; start 2011-02 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT01599949; interventional; start 2012-08 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT01646021; interventional; start 2012-12-10 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT01776840; interventional; start 2013-05-16 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT01880567; interventional; start 2013-07-15 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02169180; interventional; start 2014-08 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02159755; interventional; start 2014-08-13 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02268851; interventional; start 2014-11 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02242097; interventional; start 2015-01-12 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02460276; interventional; start 2015-04 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02269085; interventional; start 2015-04-20 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02427620; interventional; start 2015-06-03 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02446236; interventional; start 2015-06-18 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02471391; interventional; start 2015-07-22 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02356458; interventional; start 2015-08-31 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02558816; interventional; start 2015-10-14 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02682641; interventional; start 2016-05-18 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02858258; interventional; start 2016-07 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)",
+        "NCT02736617; interventional; start 2016-07-05 before 2017-05-26; named in title: 'Lymphoma, Mantle-Cell' (D020522)"
+      ]
+    },
+    {
+      "name": "Lymphoma, Large B-Cell, Diffuse",
+      "mesh": "D016403",
+      "basis": "named in title",
+      "start": "2011-05",
+      "nct": [
+        "NCT02112526",
+        "NCT02031419",
+        "NCT01325701",
+        "NCT01855750",
+        "NCT02077166",
+        "NCT02219737",
+        "NCT02692248",
+        "NCT02780830",
+        "NCT02743546",
+        "NCT02874404",
+        "NCT02955628",
+        "NCT02760485",
+        "NCT03129828"
+      ],
+      "evidence": [
+        "NCT02112526; interventional; start 2014-08-07 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02031419; interventional; start 2013-12-18 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT01325701; interventional; start 2011-05 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT01855750; interventional; start 2013-09-03 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02077166; interventional; start 2014-03-13 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02219737; interventional; start 2014-09-12 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02692248; interventional; start 2016-04-07 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02780830; interventional; start 2016-06 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02743546; interventional; start 2016-07-20 before 2017-05-26; condition named in title, no specific descriptor: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02874404; interventional; start 2016-10-07 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02955628; interventional; start 2016-12-13 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT02760485; interventional; start 2016-12-29 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)",
+        "NCT03129828; interventional; start 2017-03-17 before 2017-05-26; named in title: 'Lymphoma, Large B-Cell, Diffuse' (D016403)"
+      ]
+    },
+    {
+      "name": "Leukemia",
+      "mesh": "D007938",
+      "basis": "named in title",
+      "start": "2012-01-05",
+      "nct": [
+        "NCT02337829",
+        "NCT01500733",
+        "NCT01520519",
+        "NCT01578707",
+        "NCT01752426",
+        "NCT02251548",
+        "NCT02388048",
+        "NCT02910583"
+      ],
+      "evidence": [
+        "NCT02337829; interventional; start 2015-01-12 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT01500733; interventional; start 2012-01-05 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT01520519; interventional; start 2012-02-27 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT01578707; interventional; start 2012-06 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT01752426; interventional; start 2012-12-17 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT02251548; interventional; start 2014-10 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT02388048; interventional; start 2015-10 before 2017-05-26; named in title: 'Leukemia' (D007938)",
+        "NCT02910583; interventional; start 2016-09-28 before 2017-05-26; named in title: 'Leukemia' (D007938)"
+      ]
+    },
+    {
+      "name": "Multiple Myeloma",
+      "mesh": "D009101",
+      "basis": "named in title",
+      "start": "2012-03",
+      "nct": [
+        "NCT02211014",
+        "NCT01478581",
+        "NCT01962792",
+        "NCT02548962",
+        "NCT02902965",
+        "NCT03015792"
+      ],
+      "evidence": [
+        "NCT02211014; interventional; start 2015-02 before 2017-05-26; named in title: 'Multiple Myeloma' (D009101)",
+        "NCT01478581; interventional; start 2012-03 before 2017-05-26; named in title: 'Multiple Myeloma' (D009101)",
+        "NCT01962792; interventional; start 2013-12 before 2017-05-26; named in title: 'Multiple Myeloma' (D009101)",
+        "NCT02548962; interventional; start 2016-03 before 2017-05-26; named in title: 'Multiple Myeloma' (D009101)",
+        "NCT02902965; interventional; start 2016-09-20 before 2017-05-26; named in title: 'Multiple Myeloma' (D009101)",
+        "NCT03015792; interventional; start 2017-03-10 before 2017-05-26; named in title: 'Multiple Myeloma' (D009101)"
+      ]
+    },
+    {
+      "name": "Waldenstrom Macroglobulinemia",
+      "mesh": "D008258",
+      "basis": "named in title",
+      "start": "2012-05",
+      "nct": [
+        "NCT01614821",
+        "NCT02604511"
+      ],
+      "evidence": [
+        "NCT01614821; interventional; start 2012-05 before 2017-05-26; named in title: 'Waldenstrom Macroglobulinemia' (D008258)",
+        "NCT02604511; interventional; start 2016-01 before 2017-05-26; named in title: 'Waldenstrom Macroglobulinemia' (D008258)"
+      ]
+    },
+    {
+      "name": "Chronic Lymphocytic Leukaemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-08-17",
+      "nct": [
+        "NCT01659255"
+      ],
+      "evidence": [
+        "NCT01659255; interventional; start 2012-08-17 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukaemia'"
+      ]
+    },
+    {
+      "name": "Neoplasms",
+      "mesh": "D009369",
+      "basis": "named in title",
+      "start": "2012-09-12",
+      "nct": [
+        "NCT01704963"
+      ],
+      "evidence": [
+        "NCT01704963; interventional; start 2012-09-12 before 2017-05-26; named in title: 'Neoplasms' (D009369)"
+      ]
+    },
+    {
+      "name": "Chronic Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-09-19",
+      "nct": [
+        "NCT02157324",
+        "NCT02296918",
+        "NCT02475681",
+        "NCT02477696",
+        "NCT02717611",
+        "NCT02970318",
+        "NCT01611090",
+        "NCT01722487",
+        "NCT01973387",
+        "NCT01724346",
+        "NCT02048813",
+        "NCT02200848",
+        "NCT02863718",
+        "NCT02264574",
+        "NCT02301156",
+        "NCT02315768",
+        "NCT02537613",
+        "NCT02514083",
+        "NCT02518555",
+        "NCT02689141",
+        "NCT02629809",
+        "NCT02611908",
+        "NCT02801578",
+        "NCT02677948",
+        "NCT02950051",
+        "NCT02968563",
+        "NCT02983617"
+      ],
+      "evidence": [
+        "NCT02157324; interventional; start 2014-08-18 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02296918; interventional; start 2014-12-22 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02475681; interventional; start 2015-06-26 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02477696; interventional; start 2015-07-28 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02717611; interventional; start 2016-03-08 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02970318; interventional; start 2017-02-02 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT01611090; interventional; start 2012-09-19 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT01722487; interventional; start 2013-03 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT01973387; interventional; start 2013-10-28 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT01724346; interventional; start 2013-12-03 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02048813; interventional; start 2014-03-10 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02200848; interventional; start 2014-04 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02863718; interventional; start 2014-04-30 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02264574; interventional; start 2014-10-06 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02301156; interventional; start 2015-01-27 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02315768; interventional; start 2015-08-26 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02537613; interventional; start 2015-12 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02514083; interventional; start 2015-12-09 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02518555; interventional; start 2016-01-12 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02689141; interventional; start 2016-02-04 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02629809; interventional; start 2016-03-18 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02611908; interventional; start 2016-06 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02801578; interventional; start 2016-07-06 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02677948; interventional; start 2016-10 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02950051; interventional; start 2016-12-13 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02968563; interventional; start 2016-12-13 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'",
+        "NCT02983617; interventional; start 2017-04-06 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Hepatic Impairment",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-12",
+      "nct": [
+        "NCT01767948"
+      ],
+      "evidence": [
+        "NCT01767948; interventional; start 2012-12 before 2017-05-26; condition named in title, no specific descriptor: 'Hepatic Impairment'"
+      ]
+    },
+    {
+      "name": "Leukemia Lymphocytic Chronic B-Cell",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2012-12",
+      "nct": [
+        "NCT01744626",
+        "NCT01732861"
+      ],
+      "evidence": [
+        "NCT01744626; interventional; start 2012-12 before 2017-05-26; condition named in title, no specific descriptor: 'Leukemia Lymphocytic Chronic B-Cell'",
+        "NCT01732861; interventional; start 2012-12-28 before 2017-05-26; condition named in title, no specific descriptor: 'Leukemia Lymphocytic Chronic B-Cell'"
+      ]
+    },
+    {
+      "name": "Chronic Lymphocytic Leukemia With 17p Deletion",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-01",
+      "nct": [
+        "NCT01744691"
+      ],
+      "evidence": [
+        "NCT01744691; interventional; start 2013-01 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leukemia With 17p Deletion'"
+      ]
+    },
+    {
+      "name": "Lymphoma, Follicular",
+      "mesh": "D008224",
+      "basis": "named in title",
+      "start": "2013-04-02",
+      "nct": [
+        "NCT02914938",
+        "NCT01849263",
+        "NCT01779791",
+        "NCT01980654",
+        "NCT02451111",
+        "NCT02532257",
+        "NCT02966730",
+        "NCT02927964",
+        "NCT02947347",
+        "NCT02956382"
+      ],
+      "evidence": [
+        "NCT02914938; interventional; start 2016-10 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT01849263; interventional; start 2013-04-02 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT01779791; interventional; start 2013-04-17 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT01980654; interventional; start 2013-12 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT02451111; interventional; start 2015-11-06 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT02532257; interventional; start 2016-04-11 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT02966730; interventional; start 2016-11 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT02927964; interventional; start 2016-11-07 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT02947347; interventional; start 2017-01-23 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)",
+        "NCT02956382; interventional; start 2017-03-01 before 2017-05-26; named in title: 'Lymphoma, Follicular' (D008224)"
+      ]
+    },
+    {
+      "name": "Refractory B-Cell Prolymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-04-26",
+      "nct": [
+        "NCT01886859"
+      ],
+      "evidence": [
+        "NCT01886859; interventional; start 2013-04-26 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory B-Cell Prolymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Leukemia, Hairy Cell",
+      "mesh": "D007943",
+      "basis": "named in title",
+      "start": "2013-04-30",
+      "nct": [
+        "NCT01841723"
+      ],
+      "evidence": [
+        "NCT01841723; interventional; start 2013-04-30 before 2017-05-26; named in title: 'Leukemia, Hairy Cell' (D007943)"
+      ]
+    },
+    {
+      "name": "Ann Arbor Stage II Grade 1 Non-Contiguous Follicular Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-06-26",
+      "nct": [
+        "NCT01829568"
+      ],
+      "evidence": [
+        "NCT01829568; interventional; start 2013-06-26 before 2017-05-26; condition named in title, no specific descriptor: 'Ann Arbor Stage II Grade 1 Non-Contiguous Follicular Lymphoma'"
+      ]
+    },
+    {
+      "name": "Refractory Diffuse Large B-Cell Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-09-24",
+      "nct": [
+        "NCT01955499"
+      ],
+      "evidence": [
+        "NCT01955499; interventional; start 2013-09-24 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Diffuse Large B-Cell Lymphoma'"
+      ]
+    },
+    {
+      "name": "Arthritis, Rheumatoid",
+      "mesh": "D001172",
+      "basis": "named in title",
+      "start": "2013-10",
+      "nct": [
+        "NCT02387762",
+        "NCT01975610",
+        "NCT02638948",
+        "NCT02784106",
+        "NCT02833350",
+        "NCT02983227"
+      ],
+      "evidence": [
+        "NCT02387762; interventional; start 2015-04 before 2017-05-26; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT01975610; interventional; start 2013-10 before 2017-05-26; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT02638948; interventional; start 2016-02-16 before 2017-05-26; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT02784106; interventional; start 2016-07-31 before 2017-05-26; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT02833350; interventional; start 2016-09-09 before 2017-05-26; named in title: 'Arthritis, Rheumatoid' (D001172)",
+        "NCT02983227; interventional; start 2016-11-30 before 2017-05-26; named in title: 'Arthritis, Rheumatoid' (D001172)"
+      ]
+    },
+    {
+      "name": "Marginal Zone Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-12",
+      "nct": [
+        "NCT01980628"
+      ],
+      "evidence": [
+        "NCT01980628; interventional; start 2013-12 before 2017-05-26; condition named in title, no specific descriptor: 'Marginal Zone Lymphoma'"
+      ]
+    },
+    {
+      "name": "Recurrent Chronic Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-12-06",
+      "nct": [
+        "NCT02007044"
+      ],
+      "evidence": [
+        "NCT02007044; interventional; start 2013-12-06 before 2017-05-26; condition named in title, no specific descriptor: 'Recurrent Chronic Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Lymphocytic Leukemia, Chronic, Diffuse Large B-Cell Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2013-12-16",
+      "nct": [
+        "NCT01991184"
+      ],
+      "evidence": [
+        "NCT01991184; interventional; start 2013-12-16 before 2017-05-26; condition named in title, no specific descriptor: 'Lymphocytic Leukemia, Chronic, Diffuse Large B-Cell Lymphoma'"
+      ]
+    },
+    {
+      "name": "Stage III Chronic Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-01-15",
+      "nct": [
+        "NCT01886872",
+        "NCT02649387"
+      ],
+      "evidence": [
+        "NCT01886872; interventional; start 2014-01-15 before 2017-05-26; condition named in title, no specific descriptor: 'Stage III Chronic Lymphocytic Leukemia'",
+        "NCT02649387; interventional; start 2016-02-08 before 2017-05-26; condition named in title, no specific descriptor: 'Stage III Chronic Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Leukemia, Prolymphocytic",
+      "mesh": "D015463",
+      "basis": "named in title",
+      "start": "2014-01-30",
+      "nct": [
+        "NCT02029443"
+      ],
+      "evidence": [
+        "NCT02029443; interventional; start 2014-01-30 before 2017-05-26; named in title: 'Leukemia, Prolymphocytic' (D015463)"
+      ]
+    },
+    {
+      "name": "Lymphoma",
+      "mesh": "D008223",
+      "basis": "named in title",
+      "start": "2014-01-31",
+      "nct": [
+        "NCT01974440",
+        "NCT02142049",
+        "NCT02436707",
+        "NCT02756247",
+        "NCT02733042"
+      ],
+      "evidence": [
+        "NCT01974440; interventional; start 2014-01-31 before 2017-05-26; named in title: 'Lymphoma' (D008223)",
+        "NCT02142049; interventional; start 2014-05 before 2017-05-26; named in title: 'Lymphoma' (D008223)",
+        "NCT02436707; interventional; start 2015-10-27 before 2017-05-26; named in title: 'Lymphoma' (D008223)",
+        "NCT02756247; interventional; start 2016-05-09 before 2017-05-26; named in title: 'Lymphoma' (D008223)",
+        "NCT02733042; interventional; start 2016-05-11 before 2017-05-26; named in title: 'Lymphoma' (D008223)"
+      ]
+    },
+    {
+      "name": "Extranodal Marginal Zone B-cell Lymphoma of Mucosa-associated Lymphoid Tissue",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-03-26",
+      "nct": [
+        "NCT01479842"
+      ],
+      "evidence": [
+        "NCT01479842; interventional; start 2014-03-26 before 2017-05-26; condition named in title, no specific descriptor: 'Extranodal Marginal Zone B-cell Lymphoma of Mucosa-associated Lymphoid Tissue'"
+      ]
+    },
+    {
+      "name": "Adult B Acute Lymphoblastic Leukemia With t(9;22)(q34;q11.2); BCR-ABL1",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-04",
+      "nct": [
+        "NCT02129062"
+      ],
+      "evidence": [
+        "NCT02129062; interventional; start 2014-04 before 2017-05-26; condition named in title, no specific descriptor: 'Adult B Acute Lymphoblastic Leukemia With t(9;22)(q34;q11.2); BCR-ABL1'"
+      ]
+    },
+    {
+      "name": "Refractory Chronic Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-05-20",
+      "nct": [
+        "NCT02160015",
+        "NCT02420912",
+        "NCT02427451",
+        "NCT02614508",
+        "NCT02756897",
+        "NCT02869633"
+      ],
+      "evidence": [
+        "NCT02160015; interventional; start 2014-05-20 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Chronic Lymphocytic Leukemia'",
+        "NCT02420912; interventional; start 2015-06-19 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Chronic Lymphocytic Leukemia'",
+        "NCT02427451; interventional; start 2015-08-03 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Chronic Lymphocytic Leukemia'",
+        "NCT02614508; interventional; start 2016-01 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Chronic Lymphocytic Leukemia'",
+        "NCT02756897; interventional; start 2016-07-07 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Chronic Lymphocytic Leukemia'",
+        "NCT02869633; interventional; start 2016-11 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Chronic Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Waldenström's Macroglobulinemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-07-07",
+      "nct": [
+        "NCT03053440",
+        "NCT02165397"
+      ],
+      "evidence": [
+        "NCT03053440; interventional; start 2017-01-25 before 2017-05-26; condition named in title, no specific descriptor: \"Waldenström's Macroglobulinemia\"",
+        "NCT02165397; interventional; start 2014-07-07 before 2017-05-26; condition named in title, no specific descriptor: \"Waldenström's Macroglobulinemia\""
+      ]
+    },
+    {
+      "name": "Graft Versus Host Disease",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-07-14",
+      "nct": [
+        "NCT02195869"
+      ],
+      "evidence": [
+        "NCT02195869; interventional; start 2014-07-14 before 2017-05-26; condition named in title, no specific descriptor: 'Graft Versus Host Disease'"
+      ]
+    },
+    {
+      "name": "Primary Central Nervous System Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-08-14",
+      "nct": [
+        "NCT02203526"
+      ],
+      "evidence": [
+        "NCT02203526; interventional; start 2014-08-14 before 2017-05-26; condition named in title, no specific descriptor: 'Primary Central Nervous System Lymphoma'"
+      ]
+    },
+    {
+      "name": "Lymphoma, Non-Hodgkin",
+      "mesh": "D008228",
+      "basis": "named in title",
+      "start": "2014-09",
+      "nct": [
+        "NCT02180711",
+        "NCT02109224",
+        "NCT02207062",
+        "NCT02662296",
+        "NCT02703272",
+        "NCT02954406"
+      ],
+      "evidence": [
+        "NCT02180711; interventional; start 2014-12-29 before 2017-05-26; named in title: 'Lymphoma, Non-Hodgkin' (D008228)",
+        "NCT02109224; interventional; start 2014-09 before 2017-05-26; named in title: 'Lymphoma, Non-Hodgkin' (D008228)",
+        "NCT02207062; interventional; start 2014-10 before 2017-05-26; named in title: 'Lymphoma, Non-Hodgkin' (D008228)",
+        "NCT02662296; interventional; start 2016-03 before 2017-05-26; named in title: 'Lymphoma, Non-Hodgkin' (D008228)",
+        "NCT02703272; interventional; start 2016-07-01 before 2017-05-26; named in title: 'Lymphoma, Non-Hodgkin' (D008228)",
+        "NCT02954406; interventional; start 2017-03-05 before 2017-05-26; named in title: 'Lymphoma, Non-Hodgkin' (D008228)"
+      ]
+    },
+    {
+      "name": "Non-Small Cell Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-09",
+      "nct": [
+        "NCT02274337",
+        "NCT02448251"
+      ],
+      "evidence": [
+        "NCT02274337; interventional; start 2014-09 before 2017-05-26; condition named in title, no specific descriptor: 'Non-Small Cell Lung Cancer'",
+        "NCT02448251; interventional; start 2015-05 before 2017-05-26; condition named in title, no specific descriptor: 'Non Small Cell Lung Cancer'"
+      ]
+    },
+    {
+      "name": "B-cell Malignancies",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-09-04",
+      "nct": [
+        "NCT02343120",
+        "NCT02457598"
+      ],
+      "evidence": [
+        "NCT02343120; interventional; start 2014-09-04 before 2017-05-26; condition named in title, no specific descriptor: 'B-cell Malignancies'",
+        "NCT02457598; interventional; start 2015-06-16 before 2017-05-26; condition named in title, no specific descriptor: 'B-cell Malignancies'"
+      ]
+    },
+    {
+      "name": "Waldenström Macroglobulinemia (WM)",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-09-11",
+      "nct": [
+        "NCT02180724"
+      ],
+      "evidence": [
+        "NCT02180724; interventional; start 2014-09-11 before 2017-05-26; condition named in title, no specific descriptor: 'Waldenström Macroglobulinemia (WM)'"
+      ]
+    },
+    {
+      "name": "Adult Patients With Newly Diagnosed or Relapsed or Refractory Primary Central Nervous System Lymphoma (PCNSL)",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-12-08",
+      "nct": [
+        "NCT02315326"
+      ],
+      "evidence": [
+        "NCT02315326; interventional; start 2014-12-08 before 2017-05-26; condition named in title, no specific descriptor: 'Adult Patients With Newly Diagnosed or Relapsed or Refractory Primary Central Nervous System Lymphoma (PCNSL)'"
+      ]
+    },
+    {
+      "name": "Lymphoma, T-Cell",
+      "mesh": "D016399",
+      "basis": "named in title",
+      "start": "2015-01",
+      "nct": [
+        "NCT02309580"
+      ],
+      "evidence": [
+        "NCT02309580; interventional; start 2015-01 before 2017-05-26; named in title: 'Lymphoma, T-Cell' (D016399)"
+      ]
+    },
+    {
+      "name": "Chronic Lymphocytic Leucemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-01-16",
+      "nct": [
+        "NCT02345863"
+      ],
+      "evidence": [
+        "NCT02345863; interventional; start 2015-01-16 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocytic Leucemia'"
+      ]
+    },
+    {
+      "name": "Leukemia, Myeloid, Acute",
+      "mesh": "D015470",
+      "basis": "named in title",
+      "start": "2015-02",
+      "nct": [
+        "NCT02351037",
+        "NCT02635074"
+      ],
+      "evidence": [
+        "NCT02351037; interventional; start 2015-02 before 2017-05-26; named in title: 'Leukemia, Myeloid, Acute' (D015470)",
+        "NCT02635074; interventional; start 2016-11 before 2017-05-26; named in title: 'Leukemia, Myeloid, Acute' (D015470)"
+      ]
+    },
+    {
+      "name": "Mastocytosis, Systemic",
+      "mesh": "D034721",
+      "basis": "named in title",
+      "start": "2015-03",
+      "nct": [
+        "NCT02415608"
+      ],
+      "evidence": [
+        "NCT02415608; interventional; start 2015-03 before 2017-05-26; named in title: 'Mastocytosis, Systemic' (D034721)"
+      ]
+    },
+    {
+      "name": "Chronic Lymphocyte Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-03-02",
+      "nct": [
+        "NCT02232386"
+      ],
+      "evidence": [
+        "NCT02232386; interventional; start 2015-03-02 before 2017-05-26; condition named in title, no specific descriptor: 'Chronic Lymphocyte Leukemia'"
+      ]
+    },
+    {
+      "name": "Hematologic Neoplasms",
+      "mesh": "D019337",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-03-11",
+      "nct": [
+        "NCT02329847"
+      ],
+      "evidence": [
+        "NCT02329847; interventional; start 2015-03-11 before 2017-05-26; condition named in title, no specific descriptor: 'Hematologic Neoplasms' (D019337)"
+      ]
+    },
+    {
+      "name": "Lung Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-03-31",
+      "nct": [
+        "NCT02321540"
+      ],
+      "evidence": [
+        "NCT02321540; interventional; start 2015-03-31 before 2017-05-26; condition named in title, no specific descriptor: 'Lung Cancer'"
+      ]
+    },
+    {
+      "name": "Metastatic Urothelial Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-04",
+      "nct": [
+        "NCT02351739"
+      ],
+      "evidence": [
+        "NCT02351739; interventional; start 2015-04 before 2017-05-26; condition named in title, no specific descriptor: 'Metastatic Urothelial Carcinoma'"
+      ]
+    },
+    {
+      "name": "Diffuse Large B-Cell Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-05",
+      "nct": [
+        "NCT02401048"
+      ],
+      "evidence": [
+        "NCT02401048; interventional; start 2015-05 before 2017-05-26; condition named in title, no specific descriptor: 'Diffuse Large B-Cell Lymphoma'"
+      ]
+    },
+    {
+      "name": "Hematologic Malignancy",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-05",
+      "nct": [
+        "NCT02352558"
+      ],
+      "evidence": [
+        "NCT02352558; interventional; start 2015-05 before 2017-05-26; condition named in title, no specific descriptor: 'Hematologic Malignancy'"
+      ]
+    },
+    {
+      "name": "Metastatic Pancreatic Adenocarcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-05",
+      "nct": [
+        "NCT02436668",
+        "NCT02562898"
+      ],
+      "evidence": [
+        "NCT02436668; interventional; start 2015-05 before 2017-05-26; condition named in title, no specific descriptor: 'Metastatic Pancreatic Adenocarcinoma'",
+        "NCT02562898; interventional; start 2015-10-12 before 2017-05-26; condition named in title, no specific descriptor: 'Metastatic Pancreatic Adenocarcinoma'"
+      ]
+    },
+    {
+      "name": "Metastatic Pancreatic Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-05",
+      "nct": [
+        "NCT02362048",
+        "NCT02570711"
+      ],
+      "evidence": [
+        "NCT02362048; interventional; start 2015-05 before 2017-05-26; condition named in title, no specific descriptor: 'Metastatic Pancreatic Cancer'",
+        "NCT02570711; interventional; start 2015-10-13 before 2017-05-26; condition named in title, no specific descriptor: 'Metastatic Pancreatic Cancer'"
+      ]
+    },
+    {
+      "name": "Squamous Cell Carcinoma of Head and Neck",
+      "mesh": "D000077195",
+      "basis": "named in title",
+      "start": "2015-05",
+      "nct": [
+        "NCT02454179"
+      ],
+      "evidence": [
+        "NCT02454179; interventional; start 2015-05 before 2017-05-26; named in title: 'Squamous Cell Carcinoma of Head and Neck' (D000077195)"
+      ]
+    },
+    {
+      "name": "Recurrent Adult Diffuse Large Cell Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-06-09",
+      "nct": [
+        "NCT02303392"
+      ],
+      "evidence": [
+        "NCT02303392; interventional; start 2015-06-09 before 2017-05-26; condition named in title, no specific descriptor: 'Recurrent Adult Diffuse Large Cell Lymphoma'"
+      ]
+    },
+    {
+      "name": "Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-07-03",
+      "nct": [
+        "NCT02556892"
+      ],
+      "evidence": [
+        "NCT02556892; interventional; start 2015-07-03 before 2017-05-26; condition named in title, no specific descriptor: 'Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Intraocular Lymphoma",
+      "mesh": "D064090",
+      "basis": "named in title",
+      "start": "2015-09",
+      "nct": [
+        "NCT02542514"
+      ],
+      "evidence": [
+        "NCT02542514; interventional; start 2015-09 before 2017-05-26; named in title: 'Intraocular Lymphoma' (D064090)"
+      ]
+    },
+    {
+      "name": "Relapsed/Refractory B-cell Malignancies",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-09-10",
+      "nct": [
+        "NCT02457559"
+      ],
+      "evidence": [
+        "NCT02457559; interventional; start 2015-09-10 before 2017-05-26; condition named in title, no specific descriptor: 'Relapsed/Refractory B-cell Malignancies'"
+      ]
+    },
+    {
+      "name": "Neuroendocrine Tumors",
+      "mesh": "D018358",
+      "basis": "named in title",
+      "start": "2015-10-09",
+      "nct": [
+        "NCT02575300"
+      ],
+      "evidence": [
+        "NCT02575300; interventional; start 2015-10-09 before 2017-05-26; named in title: 'Neuroendocrine Tumors' (D018358)"
+      ]
+    },
+    {
+      "name": "Ovarian Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2015-11",
+      "nct": [
+        "NCT02537444"
+      ],
+      "evidence": [
+        "NCT02537444; interventional; start 2015-11 before 2017-05-26; condition named in title, no specific descriptor: 'Ovarian Cancer'"
+      ]
+    },
+    {
+      "name": "Lupus Erythematosus, Systemic",
+      "mesh": "D008180",
+      "basis": "named in title",
+      "start": "2015-11-30",
+      "nct": [
+        "NCT02537028",
+        "NCT02975336",
+        "NCT02908100"
+      ],
+      "evidence": [
+        "NCT02537028; interventional; start 2015-11-30 before 2017-05-26; named in title: 'Lupus Erythematosus, Systemic' (D008180)",
+        "NCT02975336; interventional; start 2017-01-04 before 2017-05-26; named in title: 'Lupus Erythematosus, Systemic' (D008180)",
+        "NCT02908100; interventional; start 2017-01-19 before 2017-05-26; named in title: 'Lupus Erythematosus, Systemic' (D008180)"
+      ]
+    },
+    {
+      "name": "B-cell Lymphoid Malignancies",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-01-13",
+      "nct": [
+        "NCT02569476"
+      ],
+      "evidence": [
+        "NCT02569476; interventional; start 2016-01-13 before 2017-05-26; condition named in title, no specific descriptor: 'B-cell Lymphoid Malignancies'"
+      ]
+    },
+    {
+      "name": "Pemphigus",
+      "mesh": "D010392",
+      "basis": "named in title",
+      "start": "2016-01-22",
+      "nct": [
+        "NCT02704429"
+      ],
+      "evidence": [
+        "NCT02704429; interventional; start 2016-01-22 before 2017-05-26; named in title: 'Pemphigus' (D010392)"
+      ]
+    },
+    {
+      "name": "Glioblastoma",
+      "mesh": "D005909",
+      "basis": "named in title",
+      "start": "2016-01-25",
+      "nct": [
+        "NCT02586857"
+      ],
+      "evidence": [
+        "NCT02586857; interventional; start 2016-01-25 before 2017-05-26; named in title: 'Glioblastoma' (D005909)"
+      ]
+    },
+    {
+      "name": "Indolent Non-Hodgkin Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-04",
+      "nct": [
+        "NCT02689869"
+      ],
+      "evidence": [
+        "NCT02689869; interventional; start 2016-04 before 2017-05-26; condition named in title, no specific descriptor: 'Indolent Non-Hodgkin Lymphoma'"
+      ]
+    },
+    {
+      "name": "Epstein-Barr Virus-positive Diffuse Large B-cell Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-05-01",
+      "nct": [
+        "NCT02670616"
+      ],
+      "evidence": [
+        "NCT02670616; interventional; start 2016-05-01 before 2017-05-26; condition named in title, no specific descriptor: 'Epstein-Barr Virus-positive Diffuse Large B-cell Lymphoma'"
+      ]
+    },
+    {
+      "name": "Previously Treated Myelodysplastic Syndrome",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-05-17",
+      "nct": [
+        "NCT02553941"
+      ],
+      "evidence": [
+        "NCT02553941; interventional; start 2016-05-17 before 2017-05-26; condition named in title, no specific descriptor: 'Previously Treated Myelodysplastic Syndrome'"
+      ]
+    },
+    {
+      "name": "Refractory Hodgkin Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-06",
+      "nct": [
+        "NCT02824029",
+        "NCT02744612"
+      ],
+      "evidence": [
+        "NCT02824029; interventional; start 2016-06 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Hodgkin Lymphoma'",
+        "NCT02744612; interventional; start 2016-07-01 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Hodgkin Lymphoma'"
+      ]
+    },
+    {
+      "name": "Prostate Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-07",
+      "nct": [
+        "NCT02643667"
+      ],
+      "evidence": [
+        "NCT02643667; interventional; start 2016-07 before 2017-05-26; condition named in title, no specific descriptor: 'Prostate Cancer'"
+      ]
+    },
+    {
+      "name": "Lymphoma, B-Cell, Marginal Zone",
+      "mesh": "D018442",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-07-08",
+      "nct": [
+        "NCT03093831"
+      ],
+      "evidence": [
+        "NCT03093831; interventional; start 2016-07-08 before 2017-05-26; condition named in title, no specific descriptor: 'Lymphoma, B-Cell, Marginal Zone' (D018442)"
+      ]
+    },
+    {
+      "name": "Nodular Lymphocyte-Predominant Hodgkin's Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-08",
+      "nct": [
+        "NCT02626884"
+      ],
+      "evidence": [
+        "NCT02626884; interventional; start 2016-08 before 2017-05-26; condition named in title, no specific descriptor: \"Nodular Lymphocyte-Predominant Hodgkin's Lymphoma\""
+      ]
+    },
+    {
+      "name": "Acute Lymphoblastic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-09-28",
+      "nct": [
+        "NCT02815059"
+      ],
+      "evidence": [
+        "NCT02815059; interventional; start 2016-09-28 before 2017-05-26; condition named in title, no specific descriptor: 'Acute Lymphoblastic Leukemia'"
+      ]
+    },
+    {
+      "name": "Central Nervous System Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-10",
+      "nct": [
+        "NCT02623010"
+      ],
+      "evidence": [
+        "NCT02623010; interventional; start 2016-10 before 2017-05-26; condition named in title, no specific descriptor: 'Central Nervous System Lymphoma'"
+      ]
+    },
+    {
+      "name": "Refractory Diffuse Large B-Cell Lymphoma Activated B-Cell Type",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-10-12",
+      "nct": [
+        "NCT02443077"
+      ],
+      "evidence": [
+        "NCT02443077; interventional; start 2016-10-12 before 2017-05-26; condition named in title, no specific descriptor: 'Refractory Diffuse Large B-Cell Lymphoma Activated B-Cell Type'"
+      ]
+    },
+    {
+      "name": "Sjögren's Syndrome",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-10-18",
+      "nct": [
+        "NCT02843659"
+      ],
+      "evidence": [
+        "NCT02843659; interventional; start 2016-10-18 before 2017-05-26; condition named in title, no specific descriptor: \"Sjögren's Syndrome\""
+      ]
+    },
+    {
+      "name": "Hepatitis B, Chronic",
+      "mesh": "D019694",
+      "basis": "named in title",
+      "start": "2016-11-01",
+      "nct": [
+        "NCT02991638"
+      ],
+      "evidence": [
+        "NCT02991638; interventional; start 2016-11-01 before 2017-05-26; named in title: 'Hepatitis B, Chronic' (D019694)"
+      ]
+    },
+    {
+      "name": "Metastatic Renal Cell Cancer",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-11-15",
+      "nct": [
+        "NCT02899078"
+      ],
+      "evidence": [
+        "NCT02899078; interventional; start 2016-11-15 before 2017-05-26; condition named in title, no specific descriptor: 'Metastatic Renal Cell Cancer'"
+      ]
+    },
+    {
+      "name": "Lung Cancer, Nonsmall Cell, Stage I",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-12",
+      "nct": [
+        "NCT02950038"
+      ],
+      "evidence": [
+        "NCT02950038; interventional; start 2016-12 before 2017-05-26; condition named in title, no specific descriptor: 'Lung Cancer, Nonsmall Cell, Stage I'"
+      ]
+    },
+    {
+      "name": "Melanoma",
+      "mesh": "D008545",
+      "basis": "named in title",
+      "start": "2016-12-16",
+      "nct": [
+        "NCT02581930",
+        "NCT03021460"
+      ],
+      "evidence": [
+        "NCT02581930; interventional; start 2016-12-16 before 2017-05-26; named in title: 'Melanoma' (D008545)",
+        "NCT03021460; interventional; start 2017-01-31 before 2017-05-26; named in title: 'Melanoma' (D008545)"
+      ]
+    },
+    {
+      "name": "Classical Hodgkin Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2016-12-20",
+      "nct": [
+        "NCT02940301"
+      ],
+      "evidence": [
+        "NCT02940301; interventional; start 2016-12-20 before 2017-05-26; condition named in title, no specific descriptor: 'Classical Hodgkin Lymphoma'"
+      ]
+    },
+    {
+      "name": "B-Cell Lymphoma, Unclassifiable, With Features Intermediate Between Diffuse Large B-Cell Lymphoma and Classical Hodgkin Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-01-12",
+      "nct": [
+        "NCT02950220"
+      ],
+      "evidence": [
+        "NCT02950220; interventional; start 2017-01-12 before 2017-05-26; condition named in title, no specific descriptor: 'B-Cell Lymphoma, Unclassifiable, With Features Intermediate Between Diffuse Large B-Cell Lymphoma and Classical Hodgkin Lymphoma'"
+      ]
+    },
+    {
+      "name": "AIHA - Warm Autoimmune Hemolytic Anemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-02-21",
+      "nct": [
+        "NCT03827603"
+      ],
+      "evidence": [
+        "NCT03827603; interventional; start 2017-02-21 before 2017-05-26; condition named in title, no specific descriptor: 'AIHA - Warm Autoimmune Hemolytic Anemia'"
+      ]
+    },
+    {
+      "name": "Relapsing-remitting Multiple Sclerosis",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-03-07",
+      "nct": [
+        "NCT02975349"
+      ],
+      "evidence": [
+        "NCT02975349; interventional; start 2017-03-07 before 2017-05-26; condition named in title, no specific descriptor: 'Relapsing-remitting Multiple Sclerosis'"
+      ]
+    },
+    {
+      "name": "Relapsed or Refractory Chronic Lymphocytic Leukemia",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-03-09",
+      "nct": [
+        "NCT03206918"
+      ],
+      "evidence": [
+        "NCT03206918; interventional; start 2017-03-09 before 2017-05-26; condition named in title, no specific descriptor: 'Relapsed or Refractory Chronic Lymphocytic Leukemia'"
+      ]
+    },
+    {
+      "name": "Anaphylaxis Food",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2017-04-10",
+      "nct": [
+        "NCT03149315"
+      ],
+      "evidence": [
+        "NCT03149315; interventional; start 2017-04-10 before 2017-05-26; condition named in title, no specific descriptor: 'Anaphylaxis Food'"
+      ]
+    },
+    {
+      "name": "Sjogren's Syndrome",
+      "mesh": "D012859",
+      "basis": "named in title",
+      "start": "2017-05-01",
+      "nct": [
+        "NCT03100942"
+      ],
+      "evidence": [
+        "NCT03100942; interventional; start 2017-05-01 before 2017-05-26; named in title: \"Sjogren's Syndrome\" (D012859)"
+      ]
+    },
+    {
+      "name": "Graft vs Host Disease",
+      "mesh": "D006086",
+      "basis": "named in title",
+      "start": "2017-05-11",
+      "nct": [
+        "NCT02959944"
+      ],
+      "evidence": [
+        "NCT02959944; interventional; start 2017-05-11 before 2017-05-26; named in title: 'Graft vs Host Disease' (D006086)"
+      ]
+    },
+    {
+      "name": "Smoldering Multiple Myeloma",
+      "mesh": "D000075122",
+      "basis": "named in title",
+      "start": "2017-05-18",
+      "nct": [
+        "NCT02943473"
+      ],
+      "evidence": [
+        "NCT02943473; interventional; start 2017-05-18 before 2017-05-26; named in title: 'Smoldering Multiple Myeloma' (D000075122)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT03037645",
+      "condition": "Chronic Lymphocytic Leukemia",
+      "title": "Safety, PK, PD, and Antitumor Activity of Vecabrutinib (SNS-062) in B Lymphoid Cancers",
+      "drug": "VECABRUTINIB"
+    },
+    {
+      "nct": "NCT02328014",
+      "condition": "Non-Hodgkins Lymphoma",
+      "title": "Acalabrutinib (ACP-196) in Combination With ACP-319, for Treatment of B-Cell Malignancies",
+      "drug": "ACALABRUTINIB"
+    },
+    {
+      "nct": "NCT02362035",
+      "condition": "Follicular Lymphoma (FL)",
+      "title": "ACP-196 (Acalabrutinib) in Combination With Pembrolizumab, for Treatment of Hematologic Malignancies",
+      "drug": "ACALABRUTINIB"
+    },
+    {
+      "nct": "NCT02448303",
+      "condition": "Carcinoma, Non-Small-Cell Lung",
+      "title": "Pembrolizumab Alone and In Combination With Acalabrutinib (ACP-196) in Subjects With Advanced Non-small Cell Lung Cancer",
+      "drug": "ACALABRUTINIB"
+    },
+    {
+      "nct": "NCT02972840",
+      "condition": "Lymphoma, Mantle Cell",
+      "title": "A Study of BR Alone Versus in Combination With Acalabrutinib in Subjects With Previously Untreated MCL",
+      "drug": "ACALABRUTINIB"
+    },
+    {
+      "nct": "NCT02795182",
+      "condition": "Lymphoma",
+      "title": "Zanubrutinib (BGB-3111) in Combination With Tislelizumab (BGB-A317) in Participants With B-cell Malignancies",
+      "drug": "ZANUBRUTINIB"
+    },
+    {
+      "nct": "NCT02330367",
+      "condition": "Metastatic Non-small Cell Lung Cancer",
+      "title": "Safety, Pharmacokinetic and Preliminary Efficacy Study of AC0010 in Patients With EGFR T790M Positive NSCLC",
+      "drug": "ABIVERTINIB"
+    },
+    {
+      "nct": "NCT03053219",
+      "condition": "Carcinoma，Non-Small-Cell Lung",
+      "title": "Preliminary Evaluation of Safety and Efficacy by [14C] AC0010 Trail and Subsequent AC0010 Treatment",
+      "drug": "ABIVERTINIB"
+    },
+    {
+      "nct": "NCT03001609",
+      "condition": "Carcinoma, Non-Small-Cell Lung",
+      "title": "Study to Investigate the Absorption, Metabolism and Excretion of [14C] AC0010 in Patients With Advanced NSCLC",
+      "drug": "ABIVERTINIB"
+    },
+    {
+      "nct": "NCT03060850",
+      "condition": "B-cell Lymphoma",
+      "title": "A Phase I Study of AC0010 in Patients With CLL/ SLL, MCL, DLBCL and Other NHL",
+      "drug": "ABIVERTINIB"
+    },
+    {
+      "nct": "NCT03300115",
+      "condition": "Metastatic Non-small Cell Lung Cancer",
+      "title": "Clinical Trial of the Efficacy and Safety of AC0010 in the Treatment of EGFR T790M Patients With Advanded NSCLC",
+      "drug": "ABIVERTINIB"
+    },
+    {
+      "nct": "NCT01217749",
+      "condition": "B-cell Chronic Lymphocytic Leukemia",
+      "title": "Efficacy and Safety Study of PCI-32765 Combine With Ofatumumab in CLL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT01644253",
+      "condition": "Chronic Lymphocytic Leukemia",
+      "title": "Phase 1b Safety and Efficacy Study of TRU-016",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT01804686",
+      "condition": "Chronic Lymphocytic Leukemia",
+      "title": "A Long-term Extension Study of PCI-32765 (Ibrutinib)",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02006485",
+      "condition": "Chronic Lymphocytic Leukemia",
+      "title": "Ublituximab in Combination With TGR-1202 +/- Ibrutinib or Bendamustine in Patients With B-cell Malignancies",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02013128",
+      "condition": "Chronic Lymphocytic Leukemia",
+      "title": "Ublituximab + Ibrutinib in Select B-cell Malignancies",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02403271",
+      "condition": "Non-Small Cell Lung Cancer",
+      "title": "A Multi-Center Study of Ibrutinib in Combination With MEDI4736 in Subjects With Relapsed or Refractory Solid Tumors",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02419560",
+      "condition": "Lymphoma, Mantle-Cell",
+      "title": "Optimal Dose Finding Study ABT-199 and Ibrutinib in MCL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02381080",
+      "condition": "B-Cell Chronic Lymphocytic Leukemia",
+      "title": "Interaction Study of Ibrutinib and Cytochrome P450 (CYP) 3A Inhibitors in Participants With B-cell Malignancy",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02666898",
+      "condition": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "title": "Phase II Trial GA101 Inbrutinib B CLL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02599324",
+      "condition": "Metastatic Renal Cell Carcinoma",
+      "title": "Study to Evaluate Ibrutinib Combination Therapy in Patients With Selected Gastrointestinal and Genitourinary Tumors",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02636322",
+      "condition": "Diffuse Large B-Cell Lymphoma Unclassifiable",
+      "title": "Smart Start: A Phase II Study of Rituximab, Lenalidomide, and Ibrutinib",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02787369",
+      "condition": "Recurrent Chronic Lymphoid Leukemia",
+      "title": "ACY-1215 in Combination With BCR Pathway Inhibitors in Relapsed CLL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02759016",
+      "condition": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "title": "Intravenous BI 836826 in Combination With Ibrutinib in Relapsed/Refractory CLL Patients Who Have Been Pre-treated With at Least One Prior Line of Systemic Therapy, and Who Are Eligible for Treatment With Ibrutinib",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02884453",
+      "condition": "Gastrooesophageal Cancer",
+      "title": "Proof-of-concept Study of Ibrutinib in c-MYC and HER2 Amplified Oesophagogastric Carcinoma",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02670317",
+      "condition": "Lymphoma, B-Cell",
+      "title": "Phase II Study About Combination CHOP-21, Obinutuzumab and Ibrutinib in Untreated Young High Risk DLBCL Patients.",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02758665",
+      "condition": "Leukemia, Lymphocytic, Chronic",
+      "title": "Trial of Ibrutinib Plus Venetoclax Plus Obinutuzumab in Patients With CLL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02914327",
+      "condition": "Cancer",
+      "title": "Safety and Activity of SNX-5422 Plus Ibrutinib in CLL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT02973399",
+      "condition": "Cancer",
+      "title": "Efficacy and Safety of SNX-5422 Added to an Established Dose of Ibrutinib in CLL",
+      "drug": "IBRUTINIB"
+    },
+    {
+      "nct": "NCT03229200",
+      "condition": "Lymphoma, B-Cell",
+      "title": "Extended Treatment Protocol for Subjects Continuing to Benefit From Ibrutinib.",
+      "drug": "IBRUTINIB"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "condition_only": 30,
+    "started_on_or_after_freeze": 736,
+    "not_interventional": 89,
+    "not_treatment_purpose": 63,
+    "healthy_volunteers": 27,
+    "drug_not_in_interventions": 8
+  },
+  "notes": [],
+  "failures": []
+}

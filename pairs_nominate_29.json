@@ -3,7 +3,7 @@
   "frozen_at": "2026-12-01",
   "gateway": "tokenhub.tencentmaas.com",
   "model": "deepseek-v4-pro-0813",
-  "note": "Known-only denominator. Kv1.3 (2026-04-30, IgA nephropathy) is reported separately, not in the denominator. IL17A-HS freeze date 2015-04-13 per user ruling; A-tier freeze dates re-derived from ClinicalTrials.gov first interventional patient trial, pending independent audit. Bench-3 added (c5-nmosd/cd19-igg4rd/il5-copd) per user ruling 2026-12-02.",
+  "note": "Known-only denominator. Kv1.3 (2026-04-30, IgA nephropathy) is reported separately, not in the denominator. IL17A-HS freeze date 2015-04-13 per user ruling; A-tier freeze dates re-derived from ClinicalTrials.gov first interventional patient trial, pending independent audit. Bench-3 added (c5-nmosd/cd19-igg4rd/il5-copd) per user ruling 2026-12-02. Freeze-date fix 2026-12-03 (任意药最早): btk-csu 2019-10-24->2017-05-26; il13-ad 2015-05-01->2015-01-23; il23a-pso 2012-04-01->2010-10-25; il17a-pso 2010-04-01->2009-07-01; nr1h4-pbc 2008-01-17->2007-10-01.",
   "pairs": [
     {
       "slug": "pcsk9-hc",
@@ -250,7 +250,7 @@
       "target": "BTK",
       "disease": "Chronic Spontaneous Urticaria",
       "mesh": "D014581",
-      "as_of": "2019-10-24",
+      "as_of": "2017-05-26",
       "aliases": [
         "chronic spontaneous urticaria",
         "csu",
@@ -295,7 +295,7 @@
       "target": "IL13",
       "disease": "Dermatitis, Atopic",
       "mesh": "D003876",
-      "as_of": "2015-05-01",
+      "as_of": "2015-01-23",
       "aliases": [
         "atopic dermatitis",
         "ad",
@@ -323,7 +323,7 @@
       "target": "IL23A",
       "disease": "Psoriasis",
       "mesh": "D011565",
-      "as_of": "2012-04-01",
+      "as_of": "2010-10-25",
       "aliases": [
         "psoriasis",
         "plaque psoriasis",
@@ -366,7 +366,7 @@
       "target": "IL17A",
       "disease": "Psoriasis",
       "mesh": "D011565",
-      "as_of": "2010-04-01",
+      "as_of": "2008-09-10",
       "aliases": [
         "psoriasis",
         "plaque psoriasis"
@@ -405,7 +405,7 @@
       "target": "NR1H4",
       "disease": "Liver Cirrhosis, Biliary",
       "mesh": "D008103",
-      "as_of": "2008-01-17",
+      "as_of": "2007-10-01",
       "aliases": [
         "primary biliary cholangitis",
         "primary biliary cirrhosis",

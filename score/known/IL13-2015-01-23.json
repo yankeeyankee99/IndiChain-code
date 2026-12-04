@@ -1,0 +1,308 @@
+{
+  "target": "IL13",
+  "symbol": "IL13",
+  "approved_name": "interleukin 13",
+  "ensembl": "ENSG00000169194",
+  "uniprot": "P35225",
+  "as_of": "2015-01-23",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T20:05:31Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 7,
+      "chembl": 8,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IL13-2015-01-23"
+  },
+  "rules": {
+    "design": "interventional",
+    "purpose": "primary purpose is TREATMENT or PREVENTION (not basic science, supportive care, diagnostic, or other)",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "LEBRIKIZUMAB",
+      "queried": "LEBRIKIZUMAB",
+      "studies": 58,
+      "pages": 1,
+      "counted": 13,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "ANRUKINZUMAB",
+      "queried": "ANRUKINZUMAB",
+      "studies": 4,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "CNTO-5825",
+      "queried": "CNTO-5825",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_1"
+    },
+    {
+      "name": "QAX-576",
+      "queried": "QAX-576",
+      "studies": 15,
+      "pages": 1,
+      "counted": 8,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "ROMILKIMAB",
+      "queried": "ROMILKIMAB",
+      "studies": 1,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    },
+    {
+      "name": "CENDAKIMAB",
+      "queried": "CENDAKIMAB",
+      "studies": 9,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_3"
+    },
+    {
+      "name": "TRALOKINUMAB",
+      "queried": "TRALOKINUMAB",
+      "studies": 47,
+      "pages": 1,
+      "counted": 8,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Hodgkin's Lymphoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2006-05",
+      "nct": [
+        "NCT00441818"
+      ],
+      "evidence": [
+        "NCT00441818; interventional; start 2006-05 before 2015-01-23; condition named in title, no specific descriptor: \"Hodgkin's Lymphoma\""
+      ]
+    },
+    {
+      "name": "Asthma",
+      "mesh": "D001249",
+      "basis": "named in title",
+      "start": "2006-09-29",
+      "nct": [
+        "NCT00781443",
+        "NCT00930163",
+        "NCT00971035",
+        "NCT01545453",
+        "NCT01545440",
+        "NCT01867125",
+        "NCT01868061",
+        "NCT01875003",
+        "NCT01987492",
+        "NCT02104674",
+        "NCT02099656",
+        "NCT00425061",
+        "NCT00598104",
+        "NCT00940160",
+        "NCT01130064",
+        "NCT00974675",
+        "NCT00640016",
+        "NCT01402986",
+        "NCT01592396",
+        "NCT02161757"
+      ],
+      "evidence": [
+        "NCT00781443; interventional; start 2008-12 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00930163; interventional; start 2009-07 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00971035; interventional; start 2009-11 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01545453; interventional; start 2012-03 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01545440; interventional; start 2012-03 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01867125; interventional; start 2013-07-25 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01868061; interventional; start 2013-07-31 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01875003; interventional; start 2013-08-13 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01987492; interventional; start 2014-02-21 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT02104674; interventional; start 2014-06-07 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT02099656; interventional; start 2014-11-06 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00425061; interventional; start 2007-02 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00598104; interventional; start 2008-01 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00940160; interventional; start 2009-07 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01130064; interventional; start 2010-05 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00974675; interventional; start 2006-09-29 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT00640016; interventional; start 2008-01 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01402986; interventional; start 2011-08 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT01592396; interventional; start 2012-06 before 2015-01-23; named in title: 'Asthma' (D001249)",
+        "NCT02161757; interventional; start 2014-06-13 before 2015-01-23; named in title: 'Asthma' (D001249)"
+      ]
+    },
+    {
+      "name": "Pulmonary Fibrosis",
+      "mesh": "D011658",
+      "basis": "named in title",
+      "start": "2007-12",
+      "nct": [
+        "NCT00581997"
+      ],
+      "evidence": [
+        "NCT00581997; interventional; start 2007-12 before 2015-01-23; named in title: 'Pulmonary Fibrosis' (D011658)"
+      ]
+    },
+    {
+      "name": "Recurrence",
+      "mesh": "D012008",
+      "basis": "named in title",
+      "start": "2009-06",
+      "nct": [
+        "NCT00987545"
+      ],
+      "evidence": [
+        "NCT00987545; interventional; start 2009-06 before 2015-01-23; named in title: 'Recurrence' (D012008)"
+      ]
+    },
+    {
+      "name": "Eosinophilic Esophagitis",
+      "mesh": "D057765",
+      "basis": "named in title",
+      "start": "2009-11",
+      "nct": [
+        "NCT01022970",
+        "NCT02098473"
+      ],
+      "evidence": [
+        "NCT01022970; interventional; start 2009-11 before 2015-01-23; named in title: 'Eosinophilic Esophagitis' (D057765)",
+        "NCT02098473; interventional; start 2014-08-31 before 2015-01-23; named in title: 'Eosinophilic Esophagitis' (D057765)"
+      ]
+    },
+    {
+      "name": "Idiopathic Pulmonary Fibrosis",
+      "mesh": "D054990",
+      "basis": "named in title",
+      "start": "2010-12",
+      "nct": [
+        "NCT01872689",
+        "NCT01266135",
+        "NCT01629667"
+      ],
+      "evidence": [
+        "NCT01872689; interventional; start 2013-10-13 before 2015-01-23; named in title: 'Idiopathic Pulmonary Fibrosis' (D054990)",
+        "NCT01266135; interventional; start 2010-12 before 2015-01-23; named in title: 'Idiopathic Pulmonary Fibrosis' (D054990)",
+        "NCT01629667; interventional; start 2012-10 before 2015-01-23; named in title: 'Idiopathic Pulmonary Fibrosis' (D054990)"
+      ]
+    },
+    {
+      "name": "Colitis, Ulcerative",
+      "mesh": "D003093",
+      "basis": "named in title",
+      "start": "2011-03",
+      "nct": [
+        "NCT01284062",
+        "NCT01482884"
+      ],
+      "evidence": [
+        "NCT01284062; interventional; start 2011-03 before 2015-01-23; named in title: 'Colitis, Ulcerative' (D003093)",
+        "NCT01482884; interventional; start 2012-03 before 2015-01-23; named in title: 'Colitis, Ulcerative' (D003093)"
+      ]
+    },
+    {
+      "name": "Crohn Disease",
+      "mesh": "D003424",
+      "basis": "named in title",
+      "start": "2011-06",
+      "nct": [
+        "NCT01355614"
+      ],
+      "evidence": [
+        "NCT01355614; interventional; start 2011-06 before 2015-01-23; named in title: 'Crohn Disease' (D003424)"
+      ]
+    },
+    {
+      "name": "Uncontrolled Asthma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2014-10-30",
+      "nct": [
+        "NCT02194699"
+      ],
+      "evidence": [
+        "NCT02194699; interventional; start 2014-10-30 before 2015-01-23; condition named in title, no specific descriptor: 'Uncontrolled Asthma'"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00584584",
+      "condition": "Allergic Rhinitis",
+      "title": "An Exploratory Study of the Effects of a Single Dose of QAX576 (an Interleukin-13 Monoclonal Antibody) on Simulated Hayfever",
+      "drug": "QAX-576"
+    },
+    {
+      "nct": "NCT00873860",
+      "condition": "Asthma",
+      "title": "Study to Evaluate the Safety and Efficacy of CAT-354",
+      "drug": "TRALOKINUMAB"
+    },
+    {
+      "nct": "NCT02036580",
+      "condition": "Idiopathic Pulmonary Fibrosis",
+      "title": "D2212C00002 J-Phase II Study",
+      "drug": "TRALOKINUMAB"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "healthy_volunteers": 6,
+    "started_on_or_after_freeze": 62,
+    "not_interventional": 12,
+    "not_treatment_purpose": 13,
+    "condition_only": 3,
+    "drug_not_in_interventions": 2
+  },
+  "notes": [],
+  "failures": []
+}

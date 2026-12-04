@@ -1,0 +1,70 @@
+{
+  "target": "C5AR1",
+  "symbol": "C5AR1",
+  "approved_name": "complement C5a receptor 1",
+  "ensembl": "ENSG00000197405",
+  "uniprot": "P21730",
+  "as_of": "2011-09-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:45:02Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 2,
+      "chembl": 2,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/C5AR1-2011-09-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "AVACOPAN",
+      "queried": "AVACOPAN",
+      "studies": 26,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "AVDORALIMAB",
+      "queried": "AVDORALIMAB",
+      "studies": 4,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_2"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "healthy_volunteers": 1,
+    "started_on_or_after_freeze": 26,
+    "not_interventional": 3
+  },
+  "notes": [],
+  "failures": []
+}

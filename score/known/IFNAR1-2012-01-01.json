@@ -1,0 +1,119 @@
+{
+  "target": "IFNAR1",
+  "symbol": "IFNAR1",
+  "approved_name": "interferon alpha and beta receptor subunit 1",
+  "ensembl": "ENSG00000142166",
+  "uniprot": "P17181",
+  "as_of": "2012-01-01",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T11:18:07Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 12,
+      "chembl": 12,
+      "seed": 0,
+      "excluded": 11,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/IFNAR1-2012-01-01"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "ANIFROLUMAB",
+      "queried": "ANIFROLUMAB",
+      "studies": 52,
+      "pages": 1,
+      "counted": 1,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    }
+  ],
+  "excluded_drugs": [
+    {
+      "name": "INTERFERON BETA-1B",
+      "reason": "interferon beta is the IFNAR1 ligand, not a drug developed against IFNAR1; only anifrolumab targets IFNAR1"
+    },
+    {
+      "name": "INTERFERON ALFA-2B",
+      "reason": "interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "INTERFERON ALFA-N3",
+      "reason": "interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "INTERFERON ALFACON-1",
+      "reason": "interferon alfa (consensus) is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "PEGINTERFERON BETA-1A",
+      "reason": "pegylated interferon beta is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "PEGINTERFERON ALFA-2A",
+      "reason": "pegylated interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "PEGINTERFERON ALFA-2B",
+      "reason": "pegylated interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "ALBINTERFERON ALFA-2B",
+      "reason": "albumin-fused interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "ROPEGINTERFERON ALFA-2B",
+      "reason": "pegylated interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "INTERFERON ALFA-2A",
+      "reason": "interferon alfa is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    },
+    {
+      "name": "INTERFERON BETA-1A",
+      "reason": "interferon beta is the IFNAR1 ligand, not a drug developed against IFNAR1"
+    }
+  ],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Scleroderma, Systemic",
+      "mesh": "D012595",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2009-09",
+      "nct": [
+        "NCT00930683"
+      ],
+      "evidence": [
+        "NCT00930683; interventional; start 2009-09 before 2012-01-01; condition named in title, no specific descriptor: 'Scleroderma'"
+      ],
+      "aliases": [
+        "Scleroderma"
+      ],
+      "normalized": true
+    }
+  ],
+  "condition_only": [],
+  "compare": {},
+  "excluded": {
+    "started_on_or_after_freeze": 35,
+    "not_interventional": 16
+  },
+  "notes": [],
+  "failures": []
+}

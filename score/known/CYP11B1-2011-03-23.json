@@ -1,0 +1,208 @@
+{
+  "target": "CYP11B1",
+  "symbol": "CYP11B1",
+  "approved_name": "cytochrome P450 family 11 subfamily B member 1",
+  "ensembl": "ENSG00000160882",
+  "uniprot": "P15538",
+  "as_of": "2011-03-23",
+  "audit_complete": true,
+  "method": "score/audit/run_audit.py",
+  "generated": "2026-12-02T10:45:25Z",
+  "sources": {
+    "drugs": {
+      "opentargets": 5,
+      "chembl": 4,
+      "seed": 0,
+      "excluded": 0,
+      "chembl_error": ""
+    },
+    "trials": "clinicaltrials.gov/api/v2",
+    "raw": "score/known/_audit/CYP11B1-2011-03-23"
+  },
+  "rules": {
+    "design": "interventional",
+    "start": "strictly before the freeze date; a trial starting on it is after it",
+    "population": "not a healthy-volunteer study",
+    "attribution": "drug named among interventions; disease named in the trial title"
+  },
+  "drugs": [
+    {
+      "name": "MITOTANE",
+      "queried": "MITOTANE",
+      "studies": 23,
+      "pages": 1,
+      "counted": 3,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "OSILODROSTAT",
+      "queried": "OSILODROSTAT",
+      "studies": 23,
+      "pages": 1,
+      "counted": 4,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    },
+    {
+      "name": "METYRAPONE",
+      "queried": "METYRAPONE",
+      "studies": 27,
+      "pages": 1,
+      "counted": 2,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "PHASE_4"
+    },
+    {
+      "name": "LEVOKETOCONAZOLE",
+      "queried": "LEVOKETOCONAZOLE",
+      "studies": 6,
+      "pages": 1,
+      "counted": 0,
+      "sources": [
+        "opentargets",
+        "chembl"
+      ],
+      "stage": "APPROVAL"
+    }
+  ],
+  "excluded_drugs": [],
+  "adjudication": {
+    "file": "",
+    "applied": [],
+    "skipped": []
+  },
+  "known": [
+    {
+      "name": "Adrenocortical Carcinoma",
+      "mesh": "D018268",
+      "basis": "named in title",
+      "start": "1993-08",
+      "nct": [
+        "NCT00001339",
+        "NCT00094497"
+      ],
+      "evidence": [
+        "NCT00001339; interventional; start 1993-08 before 2011-03-23; named in title: 'Adrenocortical Carcinoma' (D018268)",
+        "NCT00094497; interventional; start 2004-06 before 2011-03-23; named in title: 'Adrenocortical Carcinoma' (D018268)"
+      ]
+    },
+    {
+      "name": "Cocaine-Related Disorders",
+      "mesh": "D019970",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2001-11",
+      "nct": [
+        "NCT00033098"
+      ],
+      "evidence": [
+        "NCT00033098; interventional; start 2001-11 before 2011-03-23; condition named in title, no specific descriptor: 'Cocaine-Related Disorders' (D019970)"
+      ]
+    },
+    {
+      "name": "Cocaine-Related Disorders",
+      "mesh": "D019970",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2007-12",
+      "nct": [
+        "NCT00567814"
+      ],
+      "evidence": [
+        "NCT00567814; interventional; start 2007-12 before 2011-03-23; condition named in title, no specific descriptor: 'Cocaine Dependence'"
+      ],
+      "aliases": [
+        "Cocaine Dependence"
+      ],
+      "normalized": true
+    },
+    {
+      "name": "Hyperaldosteronism",
+      "mesh": "D006929",
+      "basis": "named in title",
+      "start": "2008-06",
+      "nct": [
+        "NCT00732771"
+      ],
+      "evidence": [
+        "NCT00732771; interventional; start 2008-06 before 2011-03-23; named in title: 'Hyperaldosteronism' (D006929)"
+      ]
+    },
+    {
+      "name": "Essential Hypertension",
+      "mesh": "D000075222",
+      "basis": "named in title",
+      "start": "2008-09-11",
+      "nct": [
+        "NCT00758524"
+      ],
+      "evidence": [
+        "NCT00758524; interventional; start 2008-09-11 before 2011-03-23; named in title: 'Essential Hypertension' (D000075222)"
+      ]
+    },
+    {
+      "name": "Recurrent Adrenocortical Carcinoma",
+      "mesh": "",
+      "basis": "condition named in title, no specific descriptor",
+      "start": "2008-12",
+      "nct": [
+        "NCT00778817"
+      ],
+      "evidence": [
+        "NCT00778817; interventional; start 2008-12 before 2011-03-23; condition named in title, no specific descriptor: 'Recurrent Adrenocortical Carcinoma'"
+      ]
+    },
+    {
+      "name": "Hypertension",
+      "mesh": "D006973",
+      "basis": "named in title",
+      "start": "2008-12-22",
+      "nct": [
+        "NCT00817635",
+        "NCT00817414"
+      ],
+      "evidence": [
+        "NCT00817635; interventional; start 2008-12-22 before 2011-03-23; named in title: 'Hypertension' (D006973)",
+        "NCT00817414; interventional; start 2009-01-14 before 2011-03-23; named in title: 'Hypertension' (D006973)"
+      ]
+    }
+  ],
+  "condition_only": [
+    {
+      "nct": "NCT00304070",
+      "condition": "Stage I Adrenal Cortical Carcinoma AJCC v7",
+      "title": "Cisplatin-Based Chemotherapy and/or Surgery in Treating Young Patients With Adrenocortical Tumor",
+      "drug": "MITOTANE"
+    },
+    {
+      "nct": "NCT00777244",
+      "condition": "Adrenocortical Carcinoma",
+      "title": "Efficacy of Adjuvant Mitotane Treatment (ADIUVO)",
+      "drug": "MITOTANE"
+    },
+    {
+      "nct": "NCT00125554",
+      "condition": "Major Depressive Disorder",
+      "title": "Metyrapone as Additive Treatment in Major Depression",
+      "drug": "METYRAPONE"
+    }
+  ],
+  "compare": {},
+  "excluded": {
+    "not_interventional": 10,
+    "drug_not_in_interventions": 1,
+    "condition_only": 3,
+    "started_on_or_after_freeze": 53,
+    "healthy_volunteers": 2
+  },
+  "notes": [],
+  "failures": []
+}

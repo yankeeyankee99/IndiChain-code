@@ -254,8 +254,8 @@
       ]
     },
     {
-      "name": "Sleep Apnea",
-      "mesh": "",
+      "name": "Sleep Apnea Syndromes",
+      "mesh": "D012891",
       "basis": "condition named in title, no descriptor match",
       "start": "2018-08-15",
       "nct": [
@@ -263,11 +263,15 @@
       ],
       "evidence": [
         "NCT03675022; interventional; start 2018-08-15 before 2020-10-28; condition named in title, no descriptor match: 'Sleep Apnea'"
-      ]
+      ],
+      "aliases": [
+        "Sleep Apnea"
+      ],
+      "normalized": true
     },
     {
-      "name": "Peanut Allergy",
-      "mesh": "",
+      "name": "Peanut Hypersensitivity",
+      "mesh": "D021183",
       "basis": "condition named in title, no descriptor match",
       "start": "2018-10-03",
       "nct": [
@@ -277,7 +281,11 @@
       "evidence": [
         "NCT03682770; interventional; start 2018-10-03 before 2020-10-28; condition named in title, no descriptor match: 'Peanut Allergy'",
         "NCT03793608; interventional; start 2019-03-12 before 2020-10-28; condition named in title, no descriptor match: 'Peanut Allergy'"
-      ]
+      ],
+      "aliases": [
+        "Peanut Allergy"
+      ],
+      "normalized": true
     },
     {
       "name": "Chronic Urticaria",
@@ -320,8 +328,8 @@
       ]
     },
     {
-      "name": "Chronic Hand Eczema",
-      "mesh": "",
+      "name": "Eczema",
+      "mesh": "D004485",
       "basis": "condition named in title, no descriptor match",
       "start": "2019-07-15",
       "nct": [
@@ -329,7 +337,11 @@
       ],
       "evidence": [
         "NCT03861455; interventional; start 2019-07-15 before 2020-10-28; condition named in title, no descriptor match: 'Chronic Hand Eczema'"
-      ]
+      ],
+      "aliases": [
+        "Chronic Hand Eczema"
+      ],
+      "normalized": true
     },
     {
       "name": "Prostate Cancer",
@@ -356,8 +368,8 @@
       ]
     },
     {
-      "name": "Atopic Keratoconjunctivitis",
-      "mesh": "",
+      "name": "Keratoconjunctivitis",
+      "mesh": "D007637",
       "basis": "condition named in title, no descriptor match",
       "start": "2020-02-10",
       "nct": [
@@ -365,7 +377,11 @@
       ],
       "evidence": [
         "NCT04296864; interventional; start 2020-02-10 before 2020-10-28; condition named in title, no descriptor match: 'Atopic Keratoconjunctivitis'"
-      ]
+      ],
+      "aliases": [
+        "Atopic Keratoconjunctivitis"
+      ],
+      "normalized": true
     },
     {
       "name": "Scleroderma, Localized",
@@ -392,8 +408,8 @@
       ]
     },
     {
-      "name": "Hand Eczema",
-      "mesh": "",
+      "name": "Eczema",
+      "mesh": "D004485",
       "basis": "condition named in title, no descriptor match",
       "start": "2020-08-01",
       "nct": [
@@ -401,7 +417,11 @@
       ],
       "evidence": [
         "NCT04512339; interventional; start 2020-08-01 before 2020-10-28; condition named in title, no descriptor match: 'Hand Eczema'"
-      ]
+      ],
+      "aliases": [
+        "Hand Eczema"
+      ],
+      "normalized": true
     },
     {
       "name": "Pruritus",

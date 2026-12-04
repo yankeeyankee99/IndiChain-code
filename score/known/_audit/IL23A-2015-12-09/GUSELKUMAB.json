@@ -3109,6 +3109,53 @@
     {
      "protocolSection": {
       "identificationModule": {
+       "nctId": "NCT05049798",
+       "briefTitle": "A Study of Guselkumab and Interleukin-17 (IL-17) Inhibitor Therapies in Participants With Psoriatic Arthritis in Routine Clinical Practice",
+       "officialTitle": "Assessment of Guselkumab (Tremfya) and IL-17 Inhibitor Therapies in Patients With Psoriatic Arthritis in Routine Clinical Practice; A Prospective, Observational Cohort Study"
+      },
+      "statusModule": {
+       "overallStatus": "ACTIVE_NOT_RECRUITING",
+       "startDateStruct": {
+        "date": "2021-08-25"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Arthritis, Psoriatic"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ACTUAL"
+       }
+      },
+      "armsInterventionsModule": {
+       "interventions": [
+        {
+         "name": "Guselkumab"
+        },
+        {
+         "name": "IL-17i"
+        }
+       ]
+      },
+      "eligibilityModule": {}
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D015535",
+         "term": "Arthritis, Psoriatic"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
        "nctId": "NCT04914429",
        "briefTitle": "A Study of Guselkumab (TREMFYA) in Chinese Participants With Moderate to Severe Plaque Psoriasis",
        "officialTitle": "A Phase 4, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Multicenter Study to Evaluate the Efficacy and Safety of Guselkumab (TREMFYA) in Chinese Participants With Moderate to Severe Plaque Psoriasis"
@@ -3153,53 +3200,6 @@
         {
          "id": "D011565",
          "term": "Psoriasis"
-        }
-       ]
-      }
-     }
-    },
-    {
-     "protocolSection": {
-      "identificationModule": {
-       "nctId": "NCT05049798",
-       "briefTitle": "A Study of Guselkumab and Interleukin-17 (IL-17) Inhibitor Therapies in Participants With Psoriatic Arthritis in Routine Clinical Practice",
-       "officialTitle": "Assessment of Guselkumab (Tremfya) and IL-17 Inhibitor Therapies in Patients With Psoriatic Arthritis in Routine Clinical Practice; A Prospective, Observational Cohort Study"
-      },
-      "statusModule": {
-       "overallStatus": "ACTIVE_NOT_RECRUITING",
-       "startDateStruct": {
-        "date": "2021-08-25"
-       }
-      },
-      "conditionsModule": {
-       "conditions": [
-        "Arthritis, Psoriatic"
-       ]
-      },
-      "designModule": {
-       "studyType": "OBSERVATIONAL",
-       "enrollmentInfo": {
-        "type": "ACTUAL"
-       }
-      },
-      "armsInterventionsModule": {
-       "interventions": [
-        {
-         "name": "Guselkumab"
-        },
-        {
-         "name": "IL-17i"
-        }
-       ]
-      },
-      "eligibilityModule": {}
-     },
-     "derivedSection": {
-      "conditionBrowseModule": {
-       "meshes": [
-        {
-         "id": "D015535",
-         "term": "Arthritis, Psoriatic"
         }
        ]
       }
@@ -7466,51 +7466,6 @@
     {
      "protocolSection": {
       "identificationModule": {
-       "nctId": "NCT07746765",
-       "briefTitle": "A Study of Continued Use of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Real World Setting",
-       "officialTitle": "Real-world Observational Study of Guselkumab Persistence in Patients With Crohn's Disease and Ulcerative Colitis"
-      },
-      "statusModule": {
-       "overallStatus": "NOT_YET_RECRUITING",
-       "startDateStruct": {
-        "date": "2026-11-12"
-       }
-      },
-      "conditionsModule": {
-       "conditions": [
-        "Crohn Disease",
-        "Colitis, Ulcerative"
-       ]
-      },
-      "designModule": {
-       "studyType": "OBSERVATIONAL",
-       "enrollmentInfo": {
-        "type": "ESTIMATED"
-       }
-      },
-      "armsInterventionsModule": {},
-      "eligibilityModule": {
-       "healthyVolunteers": false
-      }
-     },
-     "derivedSection": {
-      "conditionBrowseModule": {
-       "meshes": [
-        {
-         "id": "D003424",
-         "term": "Crohn Disease"
-        },
-        {
-         "id": "D003093",
-         "term": "Colitis, Ulcerative"
-        }
-       ]
-      }
-     }
-    },
-    {
-     "protocolSection": {
-      "identificationModule": {
        "nctId": "NCT07848737",
        "briefTitle": "A Real-World Study of Guselkumab Persistence and Effectiveness in Participants With Crohn's Disease or Ulcerative Colitis",
        "officialTitle": "Guselkumab: A Real Life Non-Interventional, Persistence and Effectiveness Study in Patients With Crohn's Disease or Ulcerative Colitis"
@@ -7548,6 +7503,51 @@
         {
          "id": "D003424",
          "term": "Crohn Disease"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "protocolSection": {
+      "identificationModule": {
+       "nctId": "NCT07746765",
+       "briefTitle": "A Study of Continued Use of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Real World Setting",
+       "officialTitle": "Real-world Observational Study of Guselkumab Persistence in Patients With Crohn's Disease and Ulcerative Colitis"
+      },
+      "statusModule": {
+       "overallStatus": "NOT_YET_RECRUITING",
+       "startDateStruct": {
+        "date": "2026-11-30"
+       }
+      },
+      "conditionsModule": {
+       "conditions": [
+        "Crohn Disease",
+        "Colitis, Ulcerative"
+       ]
+      },
+      "designModule": {
+       "studyType": "OBSERVATIONAL",
+       "enrollmentInfo": {
+        "type": "ESTIMATED"
+       }
+      },
+      "armsInterventionsModule": {},
+      "eligibilityModule": {
+       "healthyVolunteers": false
+      }
+     },
+     "derivedSection": {
+      "conditionBrowseModule": {
+       "meshes": [
+        {
+         "id": "D003424",
+         "term": "Crohn Disease"
+        },
+        {
+         "id": "D003093",
+         "term": "Colitis, Ulcerative"
         }
        ]
       }
