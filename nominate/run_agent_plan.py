@@ -604,13 +604,17 @@ def _ct_study(study: dict) -> dict:
     proto = study.get("protocolSection") or {}
     ident = proto.get("identificationModule") or {}
     status = proto.get("statusModule") or {}
+    design = proto.get("designModule") or {}
     arms = proto.get("armsInterventionsModule") or {}
     conds = proto.get("conditionsModule") or {}
+    eligibility = proto.get("eligibilityModule") or {}
     interventions = [
         item.get("name")
         for item in (arms.get("interventions") or [])
         if item.get("name")
     ]
+    design_info = design.get("designInfo") or {}
+    outcomes_module = proto.get("outcomesModule") or {}
     return {
         "nct_id": ident.get("nctId") or "",
         "title": ident.get("briefTitle") or "",
@@ -618,6 +622,14 @@ def _ct_study(study: dict) -> dict:
         "status": status.get("overallStatus") or "",
         "interventions": interventions,
         "conditions": list(conds.get("conditions") or []),
+        "study_type": design.get("studyType") or "",
+        "healthy_volunteers": eligibility.get("healthyVolunteers"),
+        "primary_purpose": design_info.get("primaryPurpose") or "",
+        "primary_outcomes": [
+            o.get("measure") or ""
+            for o in (outcomes_module.get("primaryOutcomes") or [])
+            if isinstance(o, dict) and o.get("measure")
+        ],
     }
 
 
@@ -808,7 +820,8 @@ def clinical_trials(as_of: str, condition: str = "", intervention: str = "") -> 
         "filter.advanced": f"AREA[StartDate]RANGE[MIN,{end}]",
         "pageSize": "20",
         "countTotal": "true",
-        "fields": "NCTId,BriefTitle,StartDate,OverallStatus,InterventionName,Condition",
+        "fields": "NCTId,BriefTitle,StartDate,OverallStatus,InterventionName,"
+        "Condition,StudyType,HealthyVolunteers,DesignModule,OutcomesModule",
     }
     if condition:
         params["query.cond"] = condition

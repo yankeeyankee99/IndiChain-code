@@ -95,11 +95,53 @@ def _in_title(trial: dict, disease: str, conditions: list[str] = ()) -> bool:
     return any(acronym in have for acronym in _acronyms(disease, list(conditions)))
 
 
+# A MeSH heading that names only a disease class, not a specific disease. When
+# the title's disease is recorded under such a heading ("Syndrome" for
+# "Hypereosinophilic Syndrome"), the heading must not displace the specific
+# condition name, so the audit keeps the specific name instead.
+GENERIC_MESH_TERMS = {
+    "syndrome", "disease", "diseases", "disorder", "disorders",
+    "pathologic processes", "pathological processes",
+    "signs and symptoms", "agents", "agent",
+    "abnormality", "abnormalities", "condition", "conditions",
+}
+
+
+def _norm_term(term: str) -> str:
+    return " ".join(_words(term))
+
+
+def _prefix_overlap(title: str, condition: str) -> bool:
+    """A title word and the condition share a specific, non-generic stem.
+
+    "hypereosinophilia" (condition) and "hypereosinophilic" (title) share
+    "hypereosinophil", so the condition can stand for the title's disease even
+    though the two words differ in their suffix. A short generic stem is not
+    specific enough to count, so unrelated words that only share a few letters
+    do not match. Generic words such as "disease" or "syndrome" never count,
+    so a title that merely shares "disease" with a condition does not match.
+    """
+    title_words = _words(title)
+    for cond_word in _words(condition):
+        cond_stem = _stem(cond_word)
+        if cond_stem in GENERIC_MESH_TERMS or _norm_term(cond_word) in GENERIC_MESH_TERMS:
+            continue
+        for title_word in title_words:
+            title_stem = _stem(title_word)
+            if title_stem in GENERIC_MESH_TERMS or _norm_term(title_word) in GENERIC_MESH_TERMS:
+                continue
+            short, long = sorted((cond_stem, title_stem), key=len)
+            if len(short) >= 6 and long.startswith(short):
+                return True
+    return False
+
+
 def judge(trial: dict, freeze: str, drug_names: list[str]) -> dict:
     """Return {counts, reason, disease, evidence}. counts is True only when all tests pass."""
     freeze_day = day_level(freeze)
     start = day_level(trial.get("start"))
     conditions = [c.strip() for c in (trial.get("conditions") or []) if c.strip()]
+    primary_purpose = (trial.get("primary_purpose") or "").strip().upper()
     base = {
         "nct": trial.get("nct") or "",
         "mesh": "",
@@ -113,10 +155,17 @@ def judge(trial: dict, freeze: str, drug_names: list[str]) -> dict:
         ],
         "study_type": trial.get("study_type") or "",
         "phase": trial.get("phase") or "",
+        "primary_purpose": trial.get("primary_purpose") or "",
+        "primary_outcomes": trial.get("primary_outcomes") or [],
     }
 
     if (trial.get("study_type") or "").upper() != INTERVENTIONAL:
         return {**base, "counts": False, "reason": "not_interventional", "disease": ""}
+    if primary_purpose and primary_purpose not in ("TREATMENT", "PREVENTION"):
+        # A study whose stated purpose is not treatment or prevention (for
+        # example BASIC_SCIENCE, SUPPORTIVE_CARE, DIAGNOSTIC) does not establish
+        # that the disease is an indication the drug was developed to treat.
+        return {**base, "counts": False, "reason": "not_treatment_purpose", "disease": ""}
     if not start:
         return {**base, "counts": False, "reason": "no_start_date", "disease": ""}
     if not freeze_day:
@@ -136,12 +185,24 @@ def judge(trial: dict, freeze: str, drug_names: list[str]) -> dict:
     titled_mesh = [
         m for m in meshes if len(m["term"]) >= 5 and _in_title(trial, m["term"], conditions)
     ]
-    if titled_mesh:
-        pick = max(titled_mesh, key=lambda m: len(m["term"]))
+    # A specific heading is preferred; a heading that is only a disease class
+    # ("Syndrome", "Disease") is not specific enough to name the disease, so it
+    # must not displace the condition the title actually names.
+    specific_mesh = [
+        m for m in titled_mesh if _norm_term(m["term"]) not in GENERIC_MESH_TERMS
+    ]
+    if specific_mesh:
+        pick = max(specific_mesh, key=lambda m: len(m["term"]))
         disease, mesh, basis = pick["term"], pick.get("id") or "", "named in title"
     else:
+        # No specific heading: keep the condition whose words are all in the
+        # title (inflection and acronym allowed), preferring the most complete
+        # name. When a condition differs from the title only by suffix, it still
+        # stands for the title's disease, so the specific condition is kept.
         titled_condition = [
-            c for c in conditions if len(c) >= 5 and _in_title(trial, c, conditions)
+            c for c in conditions
+            if len(c) >= 5
+            and (_in_title(trial, c, conditions) or _prefix_overlap(trial.get("title") or "", c))
         ]
         if not titled_condition:
             # A disease that is only in the condition field does not make the pair known.
@@ -152,7 +213,7 @@ def judge(trial: dict, freeze: str, drug_names: list[str]) -> dict:
         )
         disease = condition
         mesh = (match or {}).get("id") or ""
-        basis = "condition named in title, no descriptor match"
+        basis = "condition named in title, no specific descriptor"
 
     evidence = (
         f"{base['nct']}; {base['study_type'].lower()}; start {trial['start']} "

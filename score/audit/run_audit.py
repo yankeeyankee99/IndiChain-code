@@ -242,6 +242,7 @@ def audit(
         },
         "rules": {
             "design": "interventional",
+            "purpose": "primary purpose is TREATMENT or PREVENTION (not basic science, supportive care, diagnostic, or other)",
             "start": "strictly before the freeze date; a trial starting on it is after it",
             "population": "not a healthy-volunteer study",
             "attribution": "drug named among interventions; disease named in the trial title",

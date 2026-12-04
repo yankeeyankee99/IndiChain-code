@@ -175,7 +175,33 @@ def test_judge_rules() -> None:
         names,
     )
     assert bare["counts"] is True and bare["mesh"] == ""
-    assert bare["basis"] == "condition named in title, no descriptor match"
+    assert bare["basis"] == "condition named in title, no specific descriptor"
+
+    # A title whose disease is only recorded under a generic heading must not
+    # collapse to that heading; the specific condition name is kept instead.
+    # This mirrors NCT02130882: the title says "Hypereosinophilic Syndrome",
+    # the registry records the specific condition "Hypereosinophilia" (suffix
+    # differs), and the only descriptor is the generic "Syndrome".
+    generic_mesh = judge.judge(
+        ctgov.normalize(
+            study(
+                "NCT21",
+                "2016-01-01",
+                ["Hypereosinophilia"],
+                ["Brensocatib"],
+                title="Safety and Efficacy in Subjects With Hypereosinophilic Syndrome",
+                meshes=[("D013577", "Syndrome"), ("D004802", "Eosinophilia")],
+            )
+        ),
+        freeze,
+        names,
+    )
+    assert generic_mesh["counts"] is True
+    assert generic_mesh["disease"] == "Hypereosinophilia"
+    # The generic "Syndrome" heading must not leak in as the disease name or
+    # its descriptor; the specific condition keeps no descriptor here.
+    assert generic_mesh["mesh"] == ""
+    assert generic_mesh["basis"] == "condition named in title, no specific descriptor"
 
     # The title uses a synonym that is not the MeSH term: the condition string still matches.
     synonym = judge.judge(
@@ -243,7 +269,7 @@ def test_judge_rules() -> None:
             names,
         )
         assert row["counts"] is True, row
-        assert row["basis"] == "condition named in title, no descriptor match"
+        assert row["basis"] == "condition named in title, no specific descriptor"
 
     # An acronym for different words does not stand in for this disease.
     other = judge.judge(

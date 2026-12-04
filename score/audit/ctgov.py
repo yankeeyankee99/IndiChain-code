@@ -21,7 +21,7 @@ BASE = "https://clinicaltrials.gov/api/v2/studies"
 FIELDS = (
     "NCTId,BriefTitle,OfficialTitle,StartDate,Phase,OverallStatus,Condition,"
     "InterventionName,StudyType,HealthyVolunteers,EnrollmentType,"
-    "ConditionMeshId,ConditionMeshTerm"
+    "ConditionMeshId,ConditionMeshTerm,DesignModule,OutcomesModule"
 )
 PAGE_SIZE = 200
 MAX_PAGES = 100
@@ -105,6 +105,8 @@ def normalize(study: dict) -> dict:
     arms = protocol.get("armsInterventionsModule") or {}
     eligibility = protocol.get("eligibilityModule") or {}
     browse = (study.get("derivedSection") or {}).get("conditionBrowseModule") or {}
+    design_info = design.get("designInfo") or {}
+    outcomes_module = protocol.get("outcomesModule") or {}
     start = status.get("startDateStruct") or {}
     names = []
     for row in arms.get("interventions") or []:
@@ -126,6 +128,12 @@ def normalize(study: dict) -> dict:
         ],
         "interventions": names,
         "healthy_volunteers": eligibility.get("healthyVolunteers"),
+        "primary_purpose": design_info.get("primaryPurpose") or "",
+        "primary_outcomes": [
+            o.get("measure") or ""
+            for o in (outcomes_module.get("primaryOutcomes") or [])
+            if isinstance(o, dict) and o.get("measure")
+        ],
     }
 
 

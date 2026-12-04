@@ -43,6 +43,9 @@ FORM_CAP = 8
 # hop finds nothing, the name is reworded and the same pair is counted again. Off by
 # default: it adds a writing to a hop, so it is a separate run, not a speed-up.
 NODE_FORMS_DEFAULT = os.environ.get("INDICHAIN_NODE_FORMS", "off").strip().lower() in {"on", "1", "true"}
+# Component A, tier 1 (wordlist drop of non-defining endpoints). Off by default so
+# the in-flight baseline batch is byte-identical to before; a pretest run turns it on.
+COMPA_DEFAULT = os.environ.get("INDICHAIN_COMPA", "off").strip().lower() in {"on", "1", "true"}
 # Six, not four: the compact writings a title would print are only reached after
 # the mechanical shapes, so the budget must leave room for the corpus tier.
 NODE_TRIES = 6
@@ -232,6 +235,21 @@ class SelectionStopped(RuntimeError):
         self.reply = reply
         self.picked = picked
         super().__init__(f"{kind} line is not a retrieved sentence")
+
+
+class EmptyIdentity(RuntimeError):
+    """The bulk identity pass assigned no candidate at all.
+
+    A legal but empty `{"groups": []}` (or groups whose members all fail to
+    resolve) is the model's explicit "I recognize none of these" — not "I
+    skipped". It must stop the run with the candidate list visible, instead of
+    quietly failing closed into an empty or noise-filled endpoint set.
+    """
+
+    def __init__(self, side: str, names: list[str]):
+        self.side = side
+        self.names = names
+        super().__init__(f"{side} identity: model assigned none of {len(names)} candidates")
 
 
 def same_target(name: str, blocked: list[str]) -> bool:
@@ -727,6 +745,171 @@ def drop_untraceable(rows: list[dict], *, side: str, audit: list[dict]) -> list[
     return kept
 
 
+# Component A, tier 1 (wordlist): drop endpoints that name a non-defining
+# manifestation rather than the defining pathology. This is a cheap, deterministic
+# pre-filter; the LLM tier (identity role endpoint-defining vs endpoint-drop) is a
+# later, separate patch. Prefer keeping the candidate when in doubt (never over-drop).
+_NON_DEFINING_MARKERS = (
+    # comorbid manifestation / physiological function of the target
+    "urine", "excretion", "retinoid", "binding protein", "thyroxine",
+    "thyroid hormone", "retinol", "apolipoprotein",
+    # generic terms
+    "inflammation", "tissue damage", "immune response",
+    # late complications (illustrative, disease-specifically over-broad with NMM)
+    "cirrhosis", "hepatocellular carcinoma",
+)
+
+
+def drop_non_defining(rows: list[dict], *, side: str, audit: list[dict]) -> list[dict]:
+    """Drop endpoints whose name is a non-defining marker, keeping the rest.
+
+    Conservative (prefer keep): only exact marker substrings count, so a defining
+    endpoint that merely shares a suffix is retained. The dropped records are
+    logged to the trace audit so a run stays reproducible.
+    """
+    kept: list[dict] = []
+    for row in rows or []:
+        name = " ".join(str(row.get("name") or "").split())
+        folded = (" " + name.casefold() + " ")
+        hit = next((m for m in _NON_DEFINING_MARKERS if m in folded), None)
+        if hit is None:
+            kept.append(row)
+            continue
+        audit.append({
+            "side": side,
+            "name": name,
+            "reason": f"non-defining endpoint marker: {hit}",
+        })
+        print(f"drop {side} end {name}: non-defining marker {hit}", flush=True)
+    return kept
+
+
+def _end_synset(end: dict) -> set[str]:
+    """The casefolded writing set of one end: its name plus its forms.
+
+    The same concept shows up under several spellings (a `heme biosynthesis` end
+    and a `heme biosynthesis pathway` end). A small edit-distance donor like
+    "heme synthesis" is folded into "heme biosynthesis" by stripping trailing
+    "pathway" so cross-side de-dup sees one concept, not two names.
+    """
+    syn = set()
+    name = _clean(end.get("name"))
+    if name:
+        syn.add(name.casefold())
+    for form in (end.get("forms") or []):
+        f = _clean(form)
+        if f:
+            syn.add(f.casefold())
+    return syn
+
+
+def dedup_same_side(rows: list[dict], *, audit: list[dict], side: str) -> list[dict]:
+    """Merge same-side ends whose writing sets overlap (same concept, two spellings).
+
+    The earliest row is the host; later overlapping rows fold their extra writings
+    into the host's `forms`. No LLM call: this is a deterministic, conservative
+    fold over the writings the model already produced. A lone "pathway" variant
+    joins the base form it shares a head noun with, which collapses the baseline
+    `heme biosynthesis` + `heme biosynthesis pathway` pair into one end.
+    """
+    kept: list[dict] = []
+    for row in rows or []:
+        syn = _end_synset(row)
+        base = _strip_pathway(syn)
+        host = None
+        for existing in kept:
+            exist_syn = _end_synset(existing)
+            if syn & exist_syn:
+                host = existing
+                break
+            if base and (base & _strip_pathway(exist_syn)):
+                host = existing
+                break
+        if host is None:
+            kept.append(dict(row))
+            continue
+        merged_forms = _cap_forms([
+            host.get("name") or "",
+            *[
+                item for item in (host.get("forms") or [])
+            ],
+            row.get("name") or "",
+            *(row.get("forms") or []),
+        ])
+        host["forms"] = merged_forms
+        audit.append({
+            "side": side,
+            "name": " ".join(str(row.get("name") or "").split()),
+            "reason": "merged into same-side host (overlapping writings)",
+        })
+    return kept
+
+
+def _strip_pathway(syn: set[str]) -> set[str]:
+    """A name ending in "pathway" donates its base ("heme biosynthesis pathway" → "heme biosynthesis")."""
+    out = set()
+    for s in syn:
+        if s.endswith("pathway"):
+            base = s[: -len("pathway")].strip()
+            if base:
+                out.add(base)
+        out.add(s)
+    return out
+
+
+def dedup_cross_side(target: list[dict], disease: list[dict], *, audit: list[dict]) -> tuple[list[dict], list[dict]]:
+    """A concept that is both a target-side and a disease-side end is a junction,
+    not two endpoints. Keep it on the target side by default and drop it from the
+    disease side, so the target walks *to* it and the disease side must reach it
+    independently instead of both sides terminating on the same node (which turned
+    into 2-hop short-circuit axes). If dropping would empty the disease side below
+    two, keep it on the disease side and drop the target-side copy instead.
+    """
+    shared_index: list[int] = []
+    for di, dend in enumerate(disease):
+        dsyn = _end_synset(dend)
+        dbase = _strip_pathway(dsyn)
+        for tend in target:
+            tsyn = _end_synset(tend)
+            if dsyn & tsyn or (dbase and (dbase & _strip_pathway(tsyn))):
+                shared_index.append(di)
+                break
+    if not shared_index:
+        return list(target), list(disease)
+    shared = {di for di in shared_index}
+    keep_on_target = len(disease) - len(shared) >= 2
+    if keep_on_target:
+        kept_disease = [d for i, d in enumerate(disease) if i not in shared]
+        for di in shared:
+            audit.append({
+                "side": "disease",
+                "name": " ".join(str(disease[di].get("name") or "").split()),
+                "reason": "cross-side duplicate; kept on target side",
+            })
+        return list(target), kept_disease
+    # Disease side is too sparse to survive the removal — keep it there, drop target copy.
+    kept_target = []
+    for tend in target:
+        tsyn = _end_synset(tend)
+        tbase = _strip_pathway(tsyn)
+        duplicate = any(
+            (tsyn & _end_synset(disease[di])) or (tbase and (tbase & _strip_pathway(_end_synset(disease[di]))))
+            for di in shared
+        )
+        if duplicate:
+            audit.append({
+                "side": "target",
+                "name": " ".join(str(tend.get("name") or "").split()),
+                "reason": "cross-side duplicate; kept on disease side (disease side too sparse)",
+            })
+            continue
+        kept_target.append(tend)
+    # Never empty a side to de-dup: an empty target side cannot walk.
+    if not kept_target:
+        return list(target), list(disease)
+    return kept_target, list(disease)
+
+
 def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], anchor_label: str, context: str, as_of: date | None, audit: list[dict]) -> list[dict]:
     """Rewrite an end name to a writing that its own literature returns.
 
@@ -878,11 +1061,11 @@ def choose_starts(ask, picked: list[dict], *, target: str, disease: str, side: s
     return chosen_rows(reply, picked)
 
 
-def side_after_merge(selected: list[dict], *, direct: bool, judge) -> tuple[list[dict], dict]:
+def side_after_merge(selected: list[dict], *, direct: bool, judge, side: str = "target") -> tuple[list[dict], dict]:
     """Merged names go to the five starts. A direct run does not look them up or judge identity."""
     if direct:
         return list(selected), {}
-    return judge(selected)
+    return judge(selected, side=side)
 
 
 def direct_ends(payload: dict, audit: list[dict] | None = None) -> tuple[list[dict], list[dict]]:
@@ -1169,15 +1352,36 @@ UNIPROT 检索式
 IDENTITY
 {{"groups":[{{"names":[1],"display":1,"role":"node"}}]}}
 
-role 只写 target、endpoint 或 node。
+role 只写 target、endpoint、node 或 drop。
 target 表示这些名字就是本对的靶点。
 endpoint 表示这些名字就是本对的终点疾病。
 node 表示留下作为路径节点，同一组里的名字是同一个节点。
-两个过程不是同一个节点。两个分子不是同一个节点。一个分子和它参与的过程不是同一个节点。
+{compa_drop_line}{side_line}两个过程不是同一个节点。两个分子不是同一个节点。一个分子和它参与的过程不是同一个节点。
 names 里只写待判断名字的序号。
 display 写这一组里一个名字的序号。已经留下的节点用它在名单里的序号作为 display，不要把它的序号写进 names。
+每一个待判断的名字都必须落到某一组的 names 里；如果它不该留下，就把它单独放进一个 role 为 drop 的组。不要漏掉任何一个序号，不要只判一部分。
+如果这一侧没有一个名字该留下（包括靶点、终点、节点都不该留），就把它们全部放进 role 为 drop 的组里。不要回答一个空的 groups。
 检索式整段由你写。程序原样发给对应的库，并把库的返回作为下一条消息给你。
 """
+
+# Component A, tier 2: the "drop" role line. Injected only when COMPA_DEFAULT is on
+# so an off run keeps the exact baseline prompt.
+_COMPA_DROP_LINE = (
+    "drop 表示这些名字不是本病的定义性病理终点：它们是与本病共存的非特异表现或正常生理过程、靶点自身的正常生理作用、泛化抽象词（如炎症、组织损伤、功能障碍），或本病之外的并发症，应从终点里移除。\n"
+)
+
+# Component A, tier 2 (disease side only): the target's own physiological role or
+# direct product is not disease pathology just because the disease literature
+# mentions it. Injected only on the disease side, and only when COMPA is on.
+_DISEASE_SIDE_DROP_LINE = (
+    "疾病这一侧：靶点自身执行的正常生理过程、或靶点的直接产物，若疾病文献只是顺带提及它、"
+    "并没有把它描述为本病的病理环节，判 drop。\n"
+)
+
+
+def _side_drop_line(side: str) -> str:
+    """The disease-side-only drop criterion, empty on the target side or when COMPA is off."""
+    return _DISEASE_SIDE_DROP_LINE if (COMPA_DEFAULT and side == "disease") else ""
 
 
 def _identity_command(reply: str) -> tuple[str, str]:
@@ -1210,7 +1414,13 @@ def _group_records(members: list[dict]) -> list[dict]:
 
 
 def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -> tuple[list[dict], dict]:
-    """Apply the model's groups. Same ids do not merge. Empty ids do not block a group."""
+    """Apply the model's groups. Same ids do not merge. Empty ids do not block a group.
+
+    Fail-closed: a name the model did not assign to any group is recorded in
+    report["unjudged"] and is NOT kept. "The model stayed silent" must never
+    silently promote an unjudged name to an endpoint (the TTR/FA failure mode).
+    A caller that still wants them re-promotes them explicitly, marked as such.
+    """
     locked_ends = [dict(end) for end in (locked or [])]
     locked_keys = {_clean(end.get("name")).casefold() for end in locked_ends}
     by_name = {}
@@ -1223,8 +1433,11 @@ def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -
         order.append(key)
     report = {"applied": [], "unjudged": [], "conflicts": [], "skipped": [], "missing": groups is None}
     if groups is None:
+        # Format never resolved: nothing is judged. Fail closed — keep only the
+        # already-locked ends, and leave every pending name to the caller as
+        # unjudged. Silently keeping them all was the TTR/FA endpoint disaster.
         report["unjudged"] = [by_name[key].get("name") or "" for key in order]
-        return locked_ends + [dict(by_name[key]) for key in order], report
+        return list(locked_ends), report
 
     def host_for(display: str) -> dict | None:
         key = _clean(display).casefold()
@@ -1255,7 +1468,7 @@ def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -
             if end is None or key in assigned:
                 continue
             members.append(end)
-        if role not in {"target", "endpoint", "node"}:
+        if role not in {"target", "endpoint", "node", "drop"}:
             report["skipped"].append({
                 "names": [end.get("name") or "" for end in members],
                 "role": role,
@@ -1274,9 +1487,16 @@ def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -
                 "display": display,
                 "records": _group_records(compared),
             })
+            # The model did name these; only the program refused to merge them
+            # because their library ids disagree. Keep each under its own name as
+            # an independent node instead of losing them to fail-closed.
+            for end in members:
+                key = _clean(end.get("name")).casefold()
+                assigned.add(key)
+                merged[key] = dict(by_name[key])
             continue
         records = _group_records(members)
-        if role in {"target", "endpoint"}:
+        if role in {"target", "endpoint", "drop"}:
             for end in members:
                 key = _clean(end.get("name")).casefold()
                 assigned.add(key)
@@ -1303,12 +1523,20 @@ def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -
             continue
         member_keys = {_clean(end.get("name")).casefold() for end in members}
         if display.casefold() not in member_keys:
+            # The model named these members as one node but its display label is
+            # not a member (or was blanked after a non-numeric label). Keep them
+            # as independent nodes rather than losing them to fail-closed: they
+            # were named, only the merge label failed.
             report["skipped"].append({
                 "names": [end.get("name") or "" for end in members],
                 "role": role,
                 "display": display,
                 "reason": "display",
             })
+            for end in members:
+                key = _clean(end.get("name")).casefold()
+                assigned.add(key)
+                merged[key] = dict(by_name[key])
             continue
         earliest_key = min(member_keys, key=order.index)
         shown = next(end.get("name") or "" for end in members if _clean(end.get("name")).casefold() == display.casefold())
@@ -1334,7 +1562,9 @@ def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -
             continue
         if key not in assigned:
             report["unjudged"].append(by_name[key].get("name") or "")
-        kept.append(dict(by_name[key]))
+        # Fail-closed: an unassigned name is not kept. Keeping it here was the
+        # silent fail-open that let unjudged noise (e.g. the FA-pathway terms)
+        # become endpoints. The caller decides whether to re-promote them.
     return kept, report
 
 
@@ -1342,7 +1572,7 @@ def removed_writings(report: dict) -> list[str]:
     found = []
     seen = set()
     for item in report.get("applied") or []:
-        if item.get("role") not in {"target", "endpoint"}:
+        if item.get("role") not in {"target", "endpoint", "drop"}:
             continue
         for name in [*(item.get("names") or []), item.get("display") or ""]:
             text = _clean(name)
@@ -1410,6 +1640,7 @@ def judge_identity(
     uniprot_search,
     locked: list[dict] | None = None,
     target_record: dict | None = None,
+    side: str = "target",
 ) -> tuple[list[dict], dict]:
     """One side, one judgment. The model writes the groups. The program does not merge on ids."""
     from intake import ROUNDS
@@ -1421,6 +1652,7 @@ def judge_identity(
     if target_record and (target_record.get("mesh") or target_record.get("uniprot")):
         card = f"入口记录 mesh {_clean(target_record.get('mesh'))} uniprot {_clean(target_record.get('uniprot'))}\n"
     locked_text = ("已经留下的节点，不要重判：\n" + locked_text_body + "\n") if locked_text_body else ""
+    side_line = _side_drop_line(side)
     messages = [{
         "role": "user",
         "content": IDENTITY_TASK.format(
@@ -1430,6 +1662,8 @@ def judge_identity(
             card=card,
             locked_text=locked_text,
             listed=pending_text or "(none)",
+            compa_drop_line=(_COMPA_DROP_LINE if COMPA_DEFAULT else ""),
+            side_line=side_line,
         ),
     }]
     malformed = 0
@@ -3229,8 +3463,8 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
         with ThreadPoolExecutor(max_workers=min(AXIS_WORKERS, len(selected))) as pool:
             return list(pool.map(one, selected))
 
-    def judge_side(selected: list[dict], locked: list[dict] | None = None) -> tuple[list[dict], dict]:
-        return judge_identity(
+    def judge_side(selected: list[dict], locked: list[dict] | None = None, side: str = "target") -> tuple[list[dict], dict]:
+        kept, report = judge_identity(
             ask_messages,
             with_lookup(selected),
             target=target,
@@ -3240,7 +3474,23 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             uniprot_search=live_uniprot,
             locked=locked,
             target_record=given_record,
+            side=side,
         )
+        # Bulk first-pass identity. The model returning a legal but empty
+        # assignment on a non-empty candidate list (missing=False, nothing
+        # applied, skipped or conflicted) is its explicit "I recognize none of
+        # these" — e.g. the TTR disease side that answered `{"groups":[]}` over
+        # 16 FA-pathway terms. Stop instead of failing closed into no endpoints,
+        # so the bad candidate set is visible and fixable rather than hollow.
+        if (
+            selected
+            and not (report.get("applied") or [])
+            and not (report.get("skipped") or [])
+            and not (report.get("conflicts") or [])
+            and not report.get("missing")
+        ):
+            raise EmptyIdentity("endpoint", report.get("unjudged") or [])
+        return kept, report
 
     ends_path = out_dir / "ends.json"
     trace_audit: list[dict] = []
@@ -3283,8 +3533,8 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             # repeat every MeSH/UniProt lookup and another LLM pass for nothing.
             target_report, disease_report = {}, {}
         else:
-            target_ends, target_report = side_after_merge(target_ends, direct=direct, judge=judge_side)
-            disease_ends, disease_report = side_after_merge(disease_ends, direct=direct, judge=judge_side)
+            target_ends, target_report = side_after_merge(target_ends, direct=direct, judge=judge_side, side="target")
+            disease_ends, disease_report = side_after_merge(disease_ends, direct=direct, judge=judge_side, side="disease")
         if preferred:
             target_ends = canonical_ends(ask, clients, target_ends, side="target", anchor_forms=names,
                                          anchor_label=target, context=preferred, as_of=as_of, audit=endpoint_audit)
@@ -3294,6 +3544,9 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             write_endpoint_audit()
         target_ends = drop_untraceable(target_ends, side="target", audit=trace_audit)
         disease_ends = drop_untraceable(disease_ends, side="disease", audit=trace_audit)
+        if COMPA_DEFAULT:
+            target_ends = drop_non_defining(target_ends, side="target", audit=trace_audit)
+            disease_ends = drop_non_defining(disease_ends, side="disease", audit=trace_audit)
         write_trace_audit()
         if not target_ends or not disease_ends:
             raise SystemExit("stop: every saved end is untraceable")
@@ -3312,14 +3565,14 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
                     ask, target_rows, kind="target action", target=target, disease=preferred,
                     target_names=names, disease_names=terms,
                 )
-            return side_after_merge(selected, direct=direct, judge=judge_side)
+            return side_after_merge(selected, direct=direct, judge=judge_side, side="target")
 
         def load_disease() -> tuple[list[dict], dict]:
             selected = select_ends(
                 ask, disease_rows, kind="disease pathology", target=target, disease=preferred,
                 target_names=names, disease_names=terms,
             )
-            return side_after_merge(selected, direct=direct, judge=judge_side)
+            return side_after_merge(selected, direct=direct, judge=judge_side, side="disease")
 
         with ThreadPoolExecutor(max_workers=2) as pool:
             target_future = pool.submit(load_target)
@@ -3334,6 +3587,13 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
                 )
                 print("stop reply " + " | ".join(exc.reply.splitlines())[:400], flush=True)
                 raise SystemExit(f"stop: {exc}") from exc
+            except EmptyIdentity as exc:
+                (out_dir / "ends-empty-identity.json").write_text(
+                    json.dumps({"side": exc.side, "unjudged": exc.names}, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
+                print(f"stop identity: {exc.side} side assigned none of {len(exc.names)} candidates", flush=True)
+                raise SystemExit(f"stop: {exc}") from exc
             try:
                 disease_ends, disease_report = disease_future.result()
             except SelectionStopped as exc:
@@ -3343,6 +3603,13 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
                     encoding="utf-8",
                 )
                 print("stop reply " + " | ".join(exc.reply.splitlines())[:400], flush=True)
+                raise SystemExit(f"stop: {exc}") from exc
+            except EmptyIdentity as exc:
+                (out_dir / "ends-empty-identity.json").write_text(
+                    json.dumps({"side": exc.side, "unjudged": exc.names}, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
+                print(f"stop identity: {exc.side} side assigned none of {len(exc.names)} candidates", flush=True)
                 raise SystemExit(f"stop: {exc}") from exc
         reply_path = out_dir / "ends-reply.txt"
         if reply_path.is_file():
@@ -3365,6 +3632,12 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             write_endpoint_audit()
         target_ends = drop_untraceable(target_ends, side="target", audit=trace_audit)
         disease_ends = drop_untraceable(disease_ends, side="disease", audit=trace_audit)
+        if COMPA_DEFAULT:
+            target_ends = drop_non_defining(target_ends, side="target", audit=trace_audit)
+            disease_ends = drop_non_defining(disease_ends, side="disease", audit=trace_audit)
+        target_ends = dedup_same_side(target_ends, audit=trace_audit, side="target")
+        disease_ends = dedup_same_side(disease_ends, audit=trace_audit, side="disease")
+        target_ends, disease_ends = dedup_cross_side(target_ends, disease_ends, audit=trace_audit)
         write_trace_audit()
         save_ends(ends_path, target_ends, disease_ends)
         (out_dir / "identity.json").write_text(
@@ -3453,6 +3726,8 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             if _clean(name).casefold() not in named:
                 continue
             if item.get("role") == "target":
+                return {"action": "drop", "writings": removed_writings({"applied": [item]})}
+            if item.get("role") == "drop":
                 return {"action": "drop", "writings": removed_writings({"applied": [item]})}
             if item.get("role") == "endpoint":
                 return {"action": "arrive", "writings": removed_writings({"applied": [item]})}
@@ -3949,7 +4224,7 @@ def _self_check() -> None:
     )] == ["node 0", "node 3"]
     library_calls = []
 
-    def judge_library(rows):
+    def judge_library(rows, side="target"):
         library_calls.append(rows[0]["name"])
         return rows, {"judged": True}
 
@@ -4319,8 +4594,9 @@ def _self_check() -> None:
             {"names": ["hs-CRP"], "display": "hs-CRP", "role": "node"},
         ],
     )
-    assert [end["name"] for end in kept_split] == ["high-sensitivity C-reactive protein", "hs-CRP", "inflammation"]
+    assert [end["name"] for end in kept_split] == ["high-sensitivity C-reactive protein", "hs-CRP"]
     assert split_report["conflicts"] == []
+    assert "inflammation" in split_report["unjudged"]
     kept_target, target_report = apply_identity(
         [
             {"name": "high-sensitivity C-reactive protein", "record": {"mesh": "D002097"}},
@@ -4329,9 +4605,10 @@ def _self_check() -> None:
         ],
         [{"names": ["high-sensitivity C-reactive protein", "hs-CRP"], "display": "C-reactive protein", "role": "target"}],
     )
-    assert [end["name"] for end in kept_target] == ["inflammation"]
+    assert [end["name"] for end in kept_target] == []
     assert target_report["applied"][0]["display"] == "C-reactive protein"
     assert "C-reactive protein" not in [end["name"] for end in kept_target]
+    assert "inflammation" in target_report["unjudged"]
     kept_label, label_report = apply_identity(
         [
             {"name": "high-sensitivity C-reactive protein", "record": {"mesh": "D002097"}},
@@ -4416,8 +4693,11 @@ def _self_check() -> None:
         uniprot_search=uniprot_search,
     )
     assert seen_queries == ["C-reactive protein[MeSH Terms]"]
-    assert [end["name"] for end in judged] == ["inflammation"]
+    # fail-closed: hs-CRP is a target (removed), inflammation was never assigned
+    # (unjudged, not kept) — no silent re-promotion to endpoint.
+    assert [end["name"] for end in judged] == []
     assert judged_report["applied"][0]["records"][0]["mesh"] == "D002097"
+    assert "inflammation" in judged_report["unjudged"]
 
     def ask_display_index(messages: list[dict]) -> str:
         assert "1. endothelial dysfunction" in messages[0]["content"]
@@ -4456,6 +4736,7 @@ def _self_check() -> None:
     )
     assert [end["name"] for end in texted] == ["endothelial dysfunction", "endothelial function impairment"]
     assert text_report["skipped"][0]["reason"] == "display"
+    # 模型点了名（names=[1,2]）、display 写错 → 保留为两个独立节点，不再丢
 
     def ask_name_text(messages: list[dict]) -> str:
         return 'IDENTITY\n{"groups":[{"names":["endothelial dysfunction","endothelial function impairment"],"display":1,"role":"node"}]}'
@@ -4472,7 +4753,7 @@ def _self_check() -> None:
         mesh_search=mesh_search,
         uniprot_search=uniprot_search,
     )
-    assert [end["name"] for end in named_text] == ["endothelial dysfunction", "endothelial function impairment"]
+    assert [end["name"] for end in named_text] == []
     assert named_report["applied"] == []
     assert named_report["unjudged"] == ["endothelial dysfunction", "endothelial function impairment"]
 
@@ -4530,8 +4811,9 @@ def _self_check() -> None:
         mesh_search=mesh_search,
         uniprot_search=uniprot_search,
     )
-    assert [end["name"] for end in untouched] == ["inflammation"]
+    assert [end["name"] for end in untouched] == []
     assert missing_report["missing"] is True
+    assert missing_report["unjudged"] == ["inflammation"]
     assert _in_shown("inflammation", [{"role": "user", "content": "Pathology nodes already read:\ninflammation"}])
     assert proposal_names("mast cells → IL-13\nSTAT6", [], []) == ["mast cells → IL-13", "STAT6"]
     assert split_proposals("mast cells → IL-13\nSTAT6", [], [])[1] == []

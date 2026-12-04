@@ -501,6 +501,13 @@ def stage_merge(batch: Path) -> None:
     print(f"merge wrote {out}", flush=True)
 
 
+def stage_exclude(batch: Path) -> None:
+    sys.path.insert(0, str(ROOT / "nominate"))
+    import exclude_known
+
+    exclude_known.exclude_known_batch(batch)
+
+
 def stage_mesh(batch: Path) -> None:
     payload = _mesh_tools().write_scopes(batch)
     ready = [row["name"] for row in payload["diseases"] if row.get("status") == "matched"]
@@ -631,7 +638,7 @@ def main() -> None:
     parser.add_argument("--batch", default="", help="existing campaign directory")
     parser.add_argument(
         "--stage",
-        choices=("context", "nominate", "merge", "mesh", "chain", "verify", "audit", "score"),
+        choices=("context", "nominate", "merge", "exclude", "mesh", "chain", "verify", "audit", "score"),
         default="score",
     )
     parser.add_argument("--run", type=int, default=None, help="one round 1-5; omit to run all five rounds")
@@ -675,6 +682,8 @@ def main() -> None:
             stage_nominate(batch, args.run, source)
     elif args.stage == "merge":
         stage_merge(batch)
+    elif args.stage == "exclude":
+        stage_exclude(batch)
     elif args.stage == "mesh":
         stage_mesh(batch)
     elif args.stage == "chain":

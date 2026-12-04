@@ -171,6 +171,7 @@ def build_manifest(*, target: str, mesh: str, as_of, opening_mode: str,
         "cache": cache_settings,
         "switches": {
             "node_forms": node_forms,
+            "compa": "on" if os.environ.get("INDICHAIN_COMPA", "off").strip().lower() in {"on", "1", "true"} else "off",
             "llm_timeout": int(os.environ.get("INDICHAIN_LLM_TIMEOUT") or 900),
             "retry_delay": int(os.environ.get("INDICHAIN_RETRY_DELAY") or 90),
         },
