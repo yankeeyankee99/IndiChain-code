@@ -1,6 +1,6 @@
 # IndiChain
 
-IndiChain nominates indications for a specified molecular target and keeps each mechanistic step inspectable. A freeze date limits literature retrieval and clinical-trial lookup. Nomination derives one shared mechanism space (actions, processes, and products), divided by structural branch, then runs five rounds that read the same lists from different starting points: target-dependent cell state, molecular and intercellular process, cell functions and tissue outputs, tissue and organ consequence, and one gap round that reads the first four. Released molecules, cell-state changes, and structural or functional tissue outputs are equally eligible in every round. One semantic consolidation groups the cards and selects five indications. Mechanism search stores literature sentences and labels each step supported or co-occurrence.
+IndiChain nominates indications for a specified molecular target and keeps each mechanistic step inspectable. A freeze date limits literature retrieval and clinical-trial lookup. Nomination derives one shared mechanism space (actions, processes, and products), divided by structural branch, then runs five rounds that read the same lists from different starting points: target-dependent cell state, molecular and intercellular process, cell functions and tissue outputs, tissue and organ consequence, and one gap round that reads the first four. Released molecules, cell-state changes, and structural or functional tissue outputs are equally eligible in every round. One semantic consolidation groups the cards and selects five indications. An optional exclusion step then drops indications already known for the target, using an audited known set built from the target and freeze date alone. Mechanism search stores literature sentences and labels each step supported or co-occurrence.
 
 ## Run
 
@@ -27,3 +27,7 @@ Nomination prompts are `nominate/prompt4_lists.md`, `nominate/prompt4.md`, and `
 - `chain/axis_live.py` builds and labels a mechanism chain.
 - `score/audit/` rebuilds a known set from the target and the freeze date alone.
 - `score/` reads stored outputs.
+
+## Releases
+
+See `CHANGELOG.md`. The current manuscript snapshot is tag `v1.1.0`.
