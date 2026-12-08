@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.1.2 - drop-routing fix
+
+The version that produced the run records deposited in the run-archive record.
+`v1.1.1` differs from it in `chain/axis_live.py` and its regression test only.
+
+### Mechanism chain
+- `chain/axis_live.py`: a group returned with `role="drop"` is now applied
+  before the id-consistency branch. A drop of many heterogeneous writings
+  (their MeSH/UniProt identifiers necessarily conflict) previously entered the
+  conflict branch and was inverted into "keep as independent nodes", the
+  opposite of what the reply asked for. A drop needs no id consistency: a drop
+  of a hundred different terms is still a drop. Found on the PCSK9 re-run.
+- `chain/axis_live.py`: the drop instruction now separates a disease's core
+  clinical consequences and downstream pathology (kept) from unrelated
+  complications (dropped), as a second drop line beside the target-side one;
+  the category list reads "unrelated complications".
+- `chain/test_componentA2.py`: added `test_drop_group_survives_id_conflict`
+  (drop group with conflicting ids must be removed, not kept) and extended
+  `test_drop_line_has_no_benchmark_names` to the new drop line and to the
+  disease-side ban list.
+
 ## v1.1.1 - Zenodo archiving release
 
 No change to the pipeline. Adds `CITATION.cff` and `.zenodo.json` so that the

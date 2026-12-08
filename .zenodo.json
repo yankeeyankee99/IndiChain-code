@@ -48,6 +48,6 @@
   "upload_type": "software",
   "access_right": "open",
   "language": "eng",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "notes": "Kai Yan and Mao-hua Yang contributed equally to the study. Per-pair run archives and scoring output are deposited in a separate Zenodo record."
 }

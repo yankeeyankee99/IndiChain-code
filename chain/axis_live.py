@@ -1367,7 +1367,8 @@ display 写这一组里一个名字的序号。已经留下的节点用它在名
 # Component A, tier 2: the "drop" role line. Injected only when COMPA_DEFAULT is on
 # so an off run keeps the exact baseline prompt.
 _COMPA_DROP_LINE = (
-    "drop 表示这些名字不是本病的定义性病理终点：它们是与本病共存的非特异表现或正常生理过程、靶点自身的正常生理作用、泛化抽象词（如炎症、组织损伤、功能障碍），或本病之外的并发症，应从终点里移除。\n"
+    "drop 表示这些名字不是本病的定义性病理终点：它们是与本病共存的非特异表现或正常生理过程、靶点自身的正常生理作用、泛化抽象词（如炎症、组织损伤、功能障碍）、与本病无因果关联的无关疾病或无关并发症，应从终点里移除。\n"
+    "注意：由本病直接导致的核心临床后果或下游病理（例如某一代谢病导致的相应靶器官病变）仍是本病的病理终点，不要判 drop。\n"
 )
 
 # Component A, tier 2 (disease side only): the target's own physiological role or
@@ -1376,6 +1377,7 @@ _COMPA_DROP_LINE = (
 _DISEASE_SIDE_DROP_LINE = (
     "疾病这一侧：靶点自身执行的正常生理过程、或靶点的直接产物，若疾病文献只是顺带提及它、"
     "并没有把它描述为本病的病理环节，判 drop。\n"
+    "但本病直接导致的临床后果或下游病理，是本病的病理终点，保留为 node 或 endpoint，不要判 drop。\n"
 )
 
 
@@ -1478,25 +1480,38 @@ def apply_identity(ends: list[dict], groups, locked: list[dict] | None = None) -
             continue
         if not members:
             continue
+        # drop needs no id-consistency: a drop of a hundred heterogeneous terms is
+        # still a drop. Routing it through the conflict branch (whose fallback
+        # keeps each member as an independent node) would invert the model's
+        # explicit "remove these" into "keep these". Route drop first.
+        if role == "drop":
+            records = _group_records(members)
+            for end in members:
+                key = _clean(end.get("name")).casefold()
+                assigned.add(key)
+                removed.add(key)
+            report["applied"].append({"names": [end.get("name") or "" for end in members], "display": display, "role": role, "records": records})
+            continue
         host = host_for(display) if role == "node" else None
         compared = ([host] if host else []) + members
         if len(compared) >= 2 and _id_conflict(compared):
+            # The model grouped distinct entities (their library ids disagree)
+            # into one node/target/endpoint. They must not merge, but the model
+            # did name them, so keep each as an independent node instead of
+            # losing them to fail-closed. (A drop group never reaches here.)
             report["conflicts"].append({
                 "names": [end.get("name") or "" for end in members],
                 "role": role,
                 "display": display,
                 "records": _group_records(compared),
             })
-            # The model did name these; only the program refused to merge them
-            # because their library ids disagree. Keep each under its own name as
-            # an independent node instead of losing them to fail-closed.
             for end in members:
                 key = _clean(end.get("name")).casefold()
                 assigned.add(key)
                 merged[key] = dict(by_name[key])
             continue
         records = _group_records(members)
-        if role in {"target", "endpoint", "drop"}:
+        if role in {"target", "endpoint"}:
             for end in members:
                 key = _clean(end.get("name")).casefold()
                 assigned.add(key)

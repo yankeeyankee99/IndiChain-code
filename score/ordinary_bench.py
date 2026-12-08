@@ -18,8 +18,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-ROOT = Path("/root/ordinary-118/out")
-ENV = Path("/root/ordinary-rest/env.txt")
+ROOT = Path("out")
+ENV = Path("env.txt")
 MODEL = "deepseek-v4-pro"
 CODING = "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions"
 WORKERS = 8

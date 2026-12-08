@@ -23,6 +23,7 @@ Usage
 from __future__ import annotations
 
 import json
+import os
 import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -31,7 +32,8 @@ from pathlib import Path
 import bench_percent as bp
 from bench_percent import PAIRS, Papers, identifiers, indichain_sentences, judge_sentence, on_or_before, parse_chain
 
-ROOT = Path(r"C:/Users/YK/Desktop/INDICATOR/投稿文件无open/dry-lab-data")
+# Supplied at run time; falls back to a relative path.
+ROOT = Path(os.environ.get("INDICHAIN_DRYLAB", "data/dry-lab-data"))
 MECH = ROOT / "IndiChain-mechanism"
 
 CONTROLS = {

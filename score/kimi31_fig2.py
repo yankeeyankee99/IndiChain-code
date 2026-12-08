@@ -8,6 +8,7 @@ kimi-k3-1-pro-261024, temperature 1, thinking enabled. Does not write the key.
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -37,9 +38,11 @@ from bench_percent import (  # noqa: E402
     write_report_docx,
 )
 
-ROOT = Path(r"c:\Users\YK\Desktop\INDICATOR\投稿文件整理\干实验数据\验证对照\11.17Kimi K3.1")
-BASELINE = Path(r"c:\Users\YK\Desktop\INDICATOR\10.29调整推理过程\打分api普通模型\11.8deepseek\percent.json")
-ENV = Path(r"c:\Users\YK\Desktop\INDICATOR\10.29调整推理过程\nominate\.env.txt")
+# Paths come from the environment, with a relative fallback, so the
+# archive carries no machine-specific layout.
+ROOT = Path(os.environ.get("INDICHAIN_FIG2_ROOT", "data/fig2"))
+BASELINE = Path(os.environ.get("INDICHAIN_FIG2_BASELINE", "data/baseline_percent.json"))
+ENV = Path(os.environ.get("INDICHAIN_FIG2_ENV", ".env.txt"))
 MODEL = "kimi-k3-1-pro-261024"
 CODING = "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions"
 WORKERS = 4

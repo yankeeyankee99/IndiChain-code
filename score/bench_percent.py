@@ -1171,7 +1171,7 @@ def _check() -> None:
     )
     assert len(bare) == 1
     assert identifiers(bare[0]["source"])[1] == "19136636"
-    assert identifiers("see https://pubmed.ncbi.nlm.nih.gov/39870185/?utm_source=chatgpt.com")[1] == "39870185"
+    assert identifiers("see https://pubmed.ncbi.nlm.nih.gov/39870185/?utm_source=referral")[1] == "39870185"
     shown = {
         "axes": [{"hops": [
             {"left": "A", "right": "B", "sentences": [

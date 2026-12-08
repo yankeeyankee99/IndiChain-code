@@ -60,14 +60,17 @@ def test_unknown_role_still_skipped():
 
 def test_drop_line_has_no_benchmark_names():
     """回归：drop 说明不得点名任何 benchmark 配对（防止把测试集答案写进方法提示词）。"""
-    line = A._COMPA_DROP_LINE
+    line = A._COMPA_DROP_LINE + A._DISEASE_SIDE_DROP_LINE
     banned = ["TTR", "transthyretin", "甲状腺素", "retinol", "胆汁性胆管炎",
-              "PBC", "ALAS1", "C5", "IL13", "IL17A", "BTK", "SGLT2", "NR1H4"]
+              "PBC", "ALAS1", "C5", "IL13", "IL17A", "BTK", "SGLT2", "NR1H4",
+              "高胆固醇", "动脉粥样硬化", "冠心病", "LDL", "PCSK9", "卟啉", "胆固醇"]
     hits = [b for b in banned if b.casefold() in line.casefold()]
     assert not hits, f"drop line leaks benchmark names: {hits}"
     # 四个类别仍要在，否则模型不知道 drop 什么
-    for kw in ["定义性病理终点", "正常生理", "泛化", "并发症"]:
+    for kw in ["定义性病理终点", "正常生理", "泛化", "无关并发症"]:
         assert kw in line, f"drop line lost category: {kw}"
+    # 新语义：本病的核心临床后果/下游病理应保留
+    assert "核心临床后果" in line or "临床后果" in line, line
 
 
 # ---- fail-closed 与空身份（第 1/2 条改动） ----
@@ -117,6 +120,33 @@ def test_identity_task_demands_exhaustive():
     task = A.IDENTITY_TASK
     assert "不要漏掉任何一个序号" in task, task
     assert "不要回答一个空的 groups" in task, task
+
+
+def test_drop_group_survives_id_conflict():
+    """回归（关键）：drop 组即使成员 id 各异，也必须被删，不能被 conflict 分支反转保留。
+
+    这源自 PCSK9 复测发现的 bug：模型把几百个异构词（Aortic stenosis、
+    Hypercholesterolemia、Angina、Metabolic disorder…）一次性判成 role=drop，
+    成员 MeSH/UniProt id 互相冲突，旧代码先把它们送进 conflict（保留独立节点），
+    把模型的"删掉"反转为"保留"。
+    """
+    ends = [
+        {"name": "Aortic stenosis", "record": {"mesh": "D001024"}},
+        {"name": "Metabolic disorder", "record": {"mesh": ""}},
+        {"name": "Inflammation", "record": {"mesh": "D007249"}},
+    ]
+    groups = [
+        {"names": ["Aortic stenosis", "Metabolic disorder", "Inflammation"],
+         "display": "Aortic stenosis", "role": "drop"},
+    ]
+    kept, report = A.apply_identity(ends, groups)
+    assert kept == [], kept
+    # 全部进 applied（role=drop），不是 conflicts
+    assert (report.get("conflicts") or []) == [], report
+    applied = report.get("applied") or []
+    assert len(applied) == 1 and applied[0]["role"] == "drop", report
+    removed = A.removed_writings(report)
+    assert "Aortic stenosis" in removed and "Inflammation" in removed, removed
 
 
 # ---- 第 3 条：疾病侧 drop 措辞 ----
