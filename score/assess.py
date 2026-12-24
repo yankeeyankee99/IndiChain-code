@@ -20,6 +20,7 @@ import socket
 import time
 import urllib.parse
 import urllib.request
+from functools import lru_cache
 from pathlib import Path
 
 socket.setdefaulttimeout(12)
@@ -43,10 +44,108 @@ DOI = re.compile(r"10\.\d{4,9}/[-._;()/:A-Z0-9]+", re.I)
 PMID = re.compile(r"\b(\d{7,8})\b")
 
 
+_UK_US = (
+    ("haem", "hem"),
+    ("oesoph", "esoph"),
+    ("leukaem", "leukem"),
+    ("anaem", "anem"),
+    ("tumour", "tumor"),
+    ("oedema", "edema"),
+    ("diarrhoe", "diarrhe"),
+    ("paediatr", "pediatr"),
+    ("generalised", "generalized"),
+    ("localised", "localized"),
+    ("ischaem", "ischem"),
+)
+
+_NLM_MESH_ENTRY_TERMS: dict[str, tuple[str, ...]] = {
+    "D001249": ("Bronchial asthma",),
+    "D003093": ("Ulcerative colitis",),
+    "D003424": ("Crohn's disease", "Crohn disease"),
+    "D003876": ("Atopic eczema",),
+    "D006333": (
+        "HFrEF",
+        "HFpEF",
+        "Heart failure with reduced ejection fraction",
+        "Heart failure with preserved ejection fraction",
+    ),
+    "D006457": ("Paroxysmal nocturnal hemoglobinuria", "Marchiafava-Micheli syndrome"),
+    "D012595": ("Systemic sclerosis",),
+    "D015451": ("Chronic lymphocytic leukemia", "B-cell chronic lymphocytic leukemia", "CLL"),
+    "D016403": ("Diffuse large B-cell lymphoma", "DLBCL"),
+    "D029424": ("COPD", "Chronic obstructive airway disease", "Chronic obstructive lung disease"),
+    "D051436": ("End-stage renal disease", "Chronic renal failure"),
+    "D054143": ("Heart failure with reduced ejection fraction", "HFrEF"),
+}
+
+
 def norm(text: str) -> str:
     text = unicodedata.normalize("NFKD", text or "")
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     return re.sub(r"[^a-z0-9]+", " ", text.casefold()).strip()
+
+
+def _norm_med(text: str) -> str:
+    s = norm(text)
+    for uk, us in _UK_US:
+        s = s.replace(uk, us)
+    s = re.sub(r"\btype ii\b", "type 2", s)
+    s = re.sub(r"\btype i\b", "type 1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _strip_possessive(normed: str) -> str:
+    return re.sub(r"\b([a-z]{3,}) s\b", r"\1", normed)
+
+
+def _uninvert_mesh(label: str) -> list[str]:
+    out = [label]
+    if "," in label:
+        parts = [p.strip() for p in label.split(",") if p.strip()]
+        if len(parts) == 2:
+            out.append(f"{parts[1]} {parts[0]}")
+        elif len(parts) == 3:
+            out.append(f"{parts[2]} {parts[1]} {parts[0]}")
+            out.append(f"{parts[1]} {parts[2]} {parts[0]}")
+        elif len(parts) == 4:
+            out.append(f"{parts[3]} {parts[2]} {parts[1]} {parts[0]}")
+            out.append(f"{parts[2]} {parts[1]} {parts[0]}")
+    return out
+
+
+@lru_cache(maxsize=1)
+def _ontology_mesh_synonyms() -> dict[str, tuple[str, ...]]:
+    root = Path(__file__).resolve().parents[1]
+    ont_path = None
+    for rel in ("chain/resources/official_ontology.json", "04_chain/resources/official_ontology.json"):
+        cand = root / rel
+        if cand.is_file():
+            ont_path = cand
+            break
+    if ont_path is None:
+        return {}
+    try:
+        ont = json.loads(ont_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    syns: dict[str, set[str]] = {}
+    for sec in ("diseases", "clinical_diseases_mesh"):
+        for mid, rec in (ont.get(sec) or {}).items():
+            bucket = syns.setdefault(mid, set())
+            for fld in ("preferred_label", "natural_name"):
+                if rec.get(fld):
+                    bucket.add(str(rec[fld]))
+            for fld in ("entry_terms", "synonyms", "aliases"):
+                for item in rec.get(fld) or ():
+                    bucket.add(str(item))
+    for term, rec in (ont.get("mesh_term_index") or {}).items():
+        mid = rec.get("mesh_id")
+        if mid:
+            bucket = syns.setdefault(mid, set())
+            bucket.add(str(term))
+            if rec.get("label"):
+                bucket.add(str(rec["label"]))
+    return {k: tuple(sorted(v)) for k, v in syns.items()}
 
 
 def load_known(path: Path | None) -> dict:
@@ -59,13 +158,20 @@ def load_known(path: Path | None) -> dict:
 
 def known_names(known: dict) -> set[str]:
     found = set()
+    ont_syns = _ontology_mesh_synonyms()
     for row in known.get("known") or []:
-        found.add(norm(row.get("name") or ""))
-        for alias in row.get("aliases") or []:
-            found.add(norm(alias))
-        mesh = str(row.get("mesh") or "")
+        raw_terms = [row.get("name") or "", *(row.get("aliases") or [])]
+        mesh = str(row.get("mesh") or "").strip()
         if mesh:
             found.add(mesh)
+            raw_terms.extend(ont_syns.get(mesh, ()))
+            raw_terms.extend(_NLM_MESH_ENTRY_TERMS.get(mesh, ()))
+        for term in raw_terms:
+            for variant in _uninvert_mesh(term):
+                nv = _norm_med(variant)
+                if nv:
+                    found.add(nv)
+                    found.add(_strip_possessive(nv))
     found.discard("")
     return found
 
@@ -167,23 +273,25 @@ def pad(rows: list[dict]) -> list[dict]:
 def is_known(row: dict, names: set[str]) -> bool:
     """Known when this name is a stored disease, or a qualified form of one.
 
-    A stored alias inside a longer disease phrase counts. The ceiling is phrase
-    containment; a synonym that contains no stored wording must be stored as an
-    alias. MeSH descendants are not added.
+    Matches by MeSH ID, un-inverted MeSH descriptor phrasing, official MeSH
+    entry terms, or UK/US spelling-normalized phrase containment. MeSH
+    descendants are not added unless they contain a registered parent phrase
+    or canonical entry term.
     """
     if row.get("empty") or not row.get("name"):
         return True
     if row.get("mesh") and row["mesh"] in names:
         return True
-    text = norm(row["name"])
-    if text in names:
-        return True
-    padded = f" {text} "
-    for name in names:
-        if len(name) < 4 or (name[:1] == "D" and name[1:].isdigit()):
-            continue
-        if f" {name} " in padded:
+    text = _norm_med(row["name"])
+    for cand in (text, _strip_possessive(text)):
+        if cand in names:
             return True
+        padded = f" {cand} "
+        for name in names:
+            if len(name) < 4 or (name[:1] == "D" and name[1:].isdigit()):
+                continue
+            if f" {name} " in padded:
+                return True
     return False
 
 
@@ -534,6 +642,24 @@ def _self_check() -> None:
     # was approved, so a nomination of Psoriasis does not score for generalized pustular.
     fine = {"known": [{"name": "Generalized Pustular Psoriasis"}]}
     assert not is_known({"name": "Psoriasis"}, known_names(fine))
+    # Comma-inverted MeSH headings and NLM entry terms must match natural clinical phrasing.
+    inverted = {
+        "known": [
+            {"name": "Hemoglobinuria, Paroxysmal", "mesh": "D006457"},
+            {"name": "Dermatitis, Atopic", "mesh": "D003876"},
+            {"name": "Arthritis, Rheumatoid", "mesh": "D001172"},
+            {"name": "Pulmonary Disease, Chronic Obstructive", "mesh": "D029424"},
+            {"name": "Crohn Disease", "mesh": "D003424"},
+        ]
+    }
+    inv_names = known_names(inverted)
+    assert is_known({"name": "Paroxysmal nocturnal hemoglobinuria"}, inv_names)
+    assert is_known({"name": "Paroxysmal nocturnal haemoglobinuria"}, inv_names)
+    assert is_known({"name": "Atopic dermatitis"}, inv_names)
+    assert is_known({"name": "Rheumatoid arthritis"}, inv_names)
+    assert is_known({"name": "Chronic obstructive pulmonary disease"}, inv_names)
+    assert is_known({"name": "COPD with eosinophilic phenotype"}, inv_names)
+    assert is_known({"name": "Crohn's disease"}, inv_names)
     empty = score_nominate(Path("missing-nominate-dir"), {"missing": True, "known": []})
     assert empty["items"]["indication_novelty"]["status"] == "unread"
     incomplete = score_nominate(Path("missing-nominate-dir"), {"missing": False, "audit_complete": False, "known": []})

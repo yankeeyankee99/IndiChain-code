@@ -47,9 +47,9 @@ pytest tests nominate score
 Citation metadata is in `CITATION.cff` (GitHub shows it under "Cite this repository"). Each archived release carries its own version DOI; the concept DOI resolves to the latest version.
 
 ```text
-Yan, K., Yang, M., Pang, L., Li, D., Cao, Y., Wei, Z., Wang, D. & Guo, W.
+Yan, K., Yang, M., Pang, L., Zhu, R., Li, D., Cao, Y., Wei, Z., Wang, D. & Guo, W.
 IndiChain: a target-first framework for therapeutic indication exploration
-through mechanistic evidence chains (v1.2.0). Zenodo.
+through mechanistic evidence chains (v1.2.1). Zenodo.
 https://doi.org/10.5281/zenodo.24831017
 ```
 
@@ -59,4 +59,4 @@ The per-pair run archives, campaign records, and scoring output are deposited in
 
 ## Releases
 
-See `CHANGELOG.md`. Tag `v1.2.0` is the unified release reproducing all nomination and mechanism-chain results in the manuscript.
+See `CHANGELOG.md`. Tag `v1.2.1` is the unified release reproducing all nomination and mechanism-chain results in the manuscript.

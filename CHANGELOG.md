@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.1 - MeSH comma-inversion and official entry-term matching in known-indication filtering
+
+### Nomination and scoring (`score/assess.py`, `nominate/exclude_known.py`, `tests/test_known_matching.py`)
+- Fixed MeSH comma-inverted descriptor matching (`"Head, Qualifier"` -> `"Qualifier Head"`, e.g. `Hemoglobinuria, Paroxysmal` [`D006457`], `Dermatitis, Atopic` [`D003876`], `Arthritis, Rheumatoid` [`D001172`], `Colitis, Ulcerative` [`D003093`], `Pulmonary Disease, Chronic Obstructive` [`D029424`]), official MeSH entry-term and synonym resolution via `chain/resources/official_ontology.json` and NLM entry terms, possessive normalization, and British/American medical spelling normalization in `score/assess.py` (`known_names()` and `is_known()`), shared by both `nominate/exclude_known.py` and `score/bench_percent.py`.
+- Added offline regression suite `tests/test_known_matching.py` and expanded `score/assess.py` `self-check`.
+
 ## v1.2.0 - unified DAG mechanism-chain engine and organ-compartment barriers
 
 Code release reproducing all 27 retrospective nomination campaigns, all 22

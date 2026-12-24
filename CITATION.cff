@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: 1.2.1
 message: "If you use IndiChain in your work, please cite this software record and the accompanying article."
 title: "IndiChain: a target-first framework for therapeutic indication exploration through mechanistic evidence chains"
 abstract: >-
@@ -14,7 +14,7 @@ type: software
 license: Apache-2.0
 repository-code: "https://github.com/yankeeyankee99/IndiChain-code"
 url: "https://github.com/yankeeyankee99/IndiChain-code"
-version: 1.2.0
+version: 1.2.1
 date-released: 2026-12-24
 doi: 10.5281/zenodo.24831017
 keywords:
@@ -34,7 +34,10 @@ authors:
     affiliation: "Cyclon Therapeutics, Shanghai, China"
   - family-names: Pang
     given-names: Long
-    affiliation: "DP Technology, Beijing, China"
+    affiliation: "DP Technology, Shanghai 200030, China"
+  - family-names: Zhu
+    given-names: Rui-ling
+    affiliation: "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
   - family-names: Li
     given-names: Dong-lin
     affiliation: "China Pharmaceutical University, Nanjing, Jiangsu 211198, China"
