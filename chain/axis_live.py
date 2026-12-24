@@ -18,7 +18,7 @@ from pathlib import Path
 from threading import Lock, Semaphore, Thread
 from urllib.error import HTTPError
 
-from libraries import LiveClients, Paper
+from libraries import LiveClients, Paper, paper_from_payload, paper_payload
 from endpoint_check import corpus_forms, literature_forms, mesh_forms, model_forms, node_readable, readable, shape_forms
 from intersect import INTERSECTION_MIN, opening_plan, pair_count
 from llm import name_problem
@@ -36,6 +36,11 @@ END_CAP = 5
 MID_CAP = 6
 BRANCH_CAP = 2
 SENTENCE_CAP = 5
+# Component A fix (soft budget): an end is attested by checking candidates up to
+# this cap instead of hard-stopping at END_CAP. The cap exceeds the catalog size
+# so a semantic pick below sees a full field of qualified ends; it only bounds the
+# cost of a degenerate candidate list (e.g. dozens of nodes).
+END_CATALOG_BUDGET = int(os.environ.get("INDICHAIN_END_BUDGET", "20"))
 # ponytail: a MeSH descriptor can have dozens of entry terms. Eight writings keep the PubMed OR inside one query.
 # Upgrade: page the remaining writings when a hop's first eight miss the sentence.
 FORM_CAP = 8
@@ -53,6 +58,15 @@ NODE_BUDGET = 80
 # ponytail: five concurrent PubMed harvests returned 429. Upgrade: raise if retries stay ahead of 429.
 AXIS_WORKERS = 4
 _pubmed_slots = Semaphore(AXIS_WORKERS)
+# Gold replay: a dict of query -> list[paper_payload]. When set, pubmed_papers
+# serves these frozen results instead of calling PubMed, so a gold regression is
+# 100% offline and 100% deterministic. Empty dict means "no override".
+_gold_retrieval: dict | None = None
+# Gold collect: when on (INDICHAIN_GOLD_COLLECT=on), pubmed_papers records every
+# query it answers into _gold_log, which run() dumps to out_dir/gold-retrieval.json.
+# This never changes a verdict; it only archives what PubMed actually returned.
+_gold_log: list = []
+_gold_collect = os.environ.get("INDICHAIN_GOLD_COLLECT", "off").strip().lower() in {"on", "1", "true"}
 _branch_slots = Semaphore(MODEL_WORKERS)
 _pubmed_cache: dict = {}
 _pubmed_cache_lock = Lock()
@@ -641,7 +655,7 @@ def ask_messages(messages: list[dict]) -> str:
     # Defaults are unchanged; the knobs only make the next ablation measurable.
     delay = int(os.environ.get("INDICHAIN_RETRY_DELAY") or (20 if priority else 90))
     timeout = int(os.environ.get("INDICHAIN_LLM_TIMEOUT") or 900)
-    for _ in range(12):
+    for _ in range(40):
         try:
             with model_slots:
                 return _deepseek("", model=MODEL_PRO, timeout=timeout, messages=messages)
@@ -760,28 +774,36 @@ _NON_DEFINING_MARKERS = (
 )
 
 
-def drop_non_defining(rows: list[dict], *, side: str, audit: list[dict]) -> list[dict]:
-    """Drop endpoints whose name is a non-defining marker, keeping the rest.
+def flag_non_defining(rows: list[dict], *, side: str, audit: list[dict]) -> list[dict]:
+    """Flag endpoints a wordlist suspects of being non-defining, and keep them all.
 
-    Conservative (prefer keep): only exact marker substrings count, so a defining
-    endpoint that merely shares a suffix is retained. The dropped records are
-    logged to the trace audit so a run stays reproducible.
+    Fail-open: the wordlist only signs a name as "possible non-defining"; it never
+    deletes. A static list cannot know that "inflammation" is pathology for one
+    disease and comorbid noise for another, so it must not be the judge. The record
+    keeps flowing to the semantic pick (choose_starts), which is the LLM, and the
+    flag is only a cheap hint to it. Deletion is the model's call, never a word's.
+
+    Idempotent: a resume path may run this twice over the same rows; the flag is
+    not duplicated and the audit stays one entry per name.
     """
-    kept: list[dict] = []
     for row in rows or []:
         name = " ".join(str(row.get("name") or "").split())
         folded = (" " + name.casefold() + " ")
         hit = next((m for m in _NON_DEFINING_MARKERS if m in folded), None)
         if hit is None:
-            kept.append(row)
             continue
+        suspects = row.setdefault("_suspect", [])
+        if hit in suspects:
+            continue
+        suspects.append(hit)
         audit.append({
             "side": side,
             "name": name,
-            "reason": f"non-defining endpoint marker: {hit}",
+            "decision": "suspect",
+            "reason": f"wordlist marks possible non-defining: {hit}",
         })
-        print(f"drop {side} end {name}: non-defining marker {hit}", flush=True)
-    return kept
+        print(f"flag {side} end {name}: possible non-defining ({hit})", flush=True)
+    return list(rows)
 
 
 def _end_synset(end: dict) -> set[str]:
@@ -910,7 +932,7 @@ def dedup_cross_side(target: list[dict], disease: list[dict], *, audit: list[dic
     return kept_target, list(disease)
 
 
-def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], anchor_label: str, context: str, as_of: date | None, audit: list[dict]) -> list[dict]:
+def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], anchor_label: str, context: str, as_of: date | None, audit: list[dict], budget: int | None = None) -> list[dict]:
     """Rewrite an end name to a writing that its own literature returns.
 
     An end is a retrieval key: the walk reaches it only through a sentence that
@@ -923,25 +945,38 @@ def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], a
     """
     kept: list[dict] = []
     seen: set[str] = set()
+    limit = END_CATALOG_BUDGET if budget is None else budget
+    examined = 0
     for row in rows or []:
         name = " ".join(str(row.get("name") or "").split())
-        # The caller keeps kept[:END_CAP]. Once that many ends are attested,
-        # later candidates cannot enter the catalog at all, so searching their
-        # writings is pure cost (and pure exposure to a transient PubMed 500).
-        # The first END_CAP kept rows are byte-for-byte the same as a full scan.
-        if len(kept) >= END_CAP:
-            if name:
-                audit.append({
-                    "side": side, "name": name, "decision": "drop",
-                    "reason": "END_CAP reached; not examined, cannot enter the catalog",
-                })
-            continue
         if not name:
             continue
         if row.get("verify"):
+            # A resume row already carries its attestation; keep it as-is. It does
+            # not consume the attestation budget.
             kept.append(row)
             seen.add(name.casefold())
             continue
+        # Attestation is a gate, not a selection: a writing is accepted only when
+        # its own literature returns it, and the caller picks the catalog AFTER all
+        # candidates are attested. The soft budget bounds how many candidates are
+        # attested (not how many pass) so a degenerate list cannot turn the run
+        # into unbounded PubMed calls; the caller extends the budget if too few
+        # survive.
+        if limit is not None and examined >= limit:
+            # Fewer than END_CAP passed so far and candidates remain: extend the
+            # budget to keep attesting until the catalog can be filled or the list
+            # is exhausted. Once END_CAP are attested, the rest are unexamined, not
+            # dropped — the semantic pick below chooses from what passed.
+            if len(kept) < END_CAP:
+                limit += END_CATALOG_BUDGET
+            else:
+                audit.append({
+                    "side": side, "name": name, "decision": "unexamined",
+                    "reason": "catalog budget reached; not examined",
+                })
+                continue
+        examined += 1
         source = _end_text(row)
         tried: list[dict] = []
         chosen = ""
@@ -956,7 +991,8 @@ def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], a
             if folded in asked:
                 return False
             asked.add(folded)
-            if not readable(tier, name, form):
+            verbatim = folded == name.casefold()
+            if not verbatim and not readable(tier, name, form):
                 tried.append({"form": form, "tier": tier, "reason": "not the same concept or not a term"})
                 return False
             # A transient 5xx from NCBI or Bohrium is "this writing returned no
@@ -977,7 +1013,9 @@ def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], a
             return True
 
         try:
-            hit = any(attempt(form, "shape") for form in shape_forms(name))
+            hit = attempt(name, "shape")
+            if not hit:
+                hit = any(attempt(form, "shape") for form in shape_forms(name))
             if not hit:
                 hit = any(attempt(form, "mesh") for form in mesh_forms(clients, name)[:FORM_CAP])
             if not hit:
@@ -1027,7 +1065,13 @@ def canonical_ends(chat, clients, rows, *, side: str, anchor_forms: list[str], a
                 "tried": tried,
             },
         })
-    return kept[:END_CAP]
+    return kept
+
+
+def _suspect_note(row: dict) -> str:
+    """A visible hint to the semantic pick for a wordlist-flagged name, else empty."""
+    suspects = row.get("_suspect") or []
+    return "" if not suspects else "  [wordlist-flagged: " + ", ".join(suspects) + "]"
 
 
 def choose_starts(ask, picked: list[dict], *, target: str, disease: str, side: str = "target") -> list[dict]:
@@ -1036,8 +1080,13 @@ def choose_starts(ask, picked: list[dict], *, target: str, disease: str, side: s
         return list(picked)
     if side == "disease":
         role = (
-            "These merged nodes are on the disease side.\n"
-            f"Keep at most {END_CAP} that the sentences name as pathology of this disease.\n"
+            "These merged nodes are on the disease side: the pathology this disease\n"
+            "causes, or the clinical outcome that follows it.\n"
+            f"Keep at most {END_CAP} that the sentences name as this pathology or outcome.\n"
+            "This is the destination of the chain: a node the disease reaches, not a\n"
+            "risk factor that causes the disease.\n"
+            "Do not keep an upstream cause, exposure, or serum measurement that leads\n"
+            "to the disease by itself; keep what the disease leads to.\n"
         )
     else:
         role = (
@@ -1052,10 +1101,14 @@ def choose_starts(ask, picked: list[dict], *, target: str, disease: str, side: s
         f"Target: {target}\nDisease: {disease}\n"
         "This chain starts at the target and its destination is the disease.\n"
         + role
+        + "A line tagged [wordlist-flagged] was flagged by a cheap wordlist as a\n"
+        + "possible non-defining term. Keep it only when its sentence clearly names\n"
+        + "the pathology of this disease or a first step from the target; if the\n"
+        + "sentence does not, leave it out.\n"
         + "Fewer is correct. Do not add a line to reach that number.\n"
         "One line is one number from the list. Do not write the name.\n\n"
         + "\n\n".join(
-            f"{i}. {row['name']}\nSentence: {_end_text(row)}" for i, row in enumerate(picked, 1)
+            f"{i}. {row['name']}{_suspect_note(row)}\nSentence: {_end_text(row)}" for i, row in enumerate(picked, 1)
         )
     )
     return chosen_rows(reply, picked)
@@ -1119,9 +1172,21 @@ def with_filter(query: str, extra: str = "") -> str:
 
 
 def pubmed_papers(clients, left: str, right: str, as_of: date | None, left_forms: list[str] | None = None, right_forms: list[str] | None = None, extra: str = "") -> list[Paper]:
-    """One PubMed query, reused for this client. Concurrent harvests stay at AXIS_WORKERS."""
+    """One PubMed query, reused for this client. Concurrent harvests stay at AXIS_WORKERS.
+
+    Gold replay: when _gold_retrieval is set, the answer is served from the frozen
+    results (keyed by query) and PubMed is never called, so a gold regression is
+    offline and deterministic. Gold collect: when _gold_collect is on, every query
+    actually answered by PubMed is archived to _gold_log (see run()); this only
+    records, it never changes what is returned.
+    """
     query = with_filter(pair_query_forms(left_forms or [left], right_forms or [right]), extra)
     key = (id(clients), query, as_of, HOP_FETCH)
+    if _gold_retrieval is not None:
+        payloads = _gold_retrieval.get(query)
+        if payloads is None:
+            return []
+        return [paper_from_payload(pl) for pl in payloads]
     with _pubmed_cache_lock:
         cached = _pubmed_cache.get(key)
     if cached is not None:
@@ -1139,6 +1204,8 @@ def pubmed_papers(clients, left: str, right: str, as_of: date | None, left_forms
             raise
         with _pubmed_cache_lock:
             _pubmed_cache[key] = papers
+        if _gold_collect:
+            _gold_log.append({"query": query, "papers": [paper_payload(pp) for pp in papers]})
         return papers
 
 
@@ -3511,9 +3578,29 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
     trace_audit: list[dict] = []
     endpoint_audit: list[dict] = []
 
+    def _tier_summary() -> dict:
+        """Tally each writing tier's accept/reject across the whole endpoint pass.
+
+        Attestation is a gate: an accepted tier ends the search for that name, so
+        the first tier that returns a pre-freeze sentence is what a name is
+        credited to. Rejects record why a tier failed. This summary makes it
+        visible which tiers actually attest endpoints and which spin empty, so a
+        tier that never fires can be diagnosed instead of silently wasted.
+        """
+        by_tier: dict[str, dict[str, int]] = {}
+        decisions: dict[str, int] = {}
+        for row in endpoint_audit:
+            decisions[row.get("decision", "?")] = decisions.get(row.get("decision", "?"), 0) + 1
+            for attempted in row.get("tried") or []:
+                tier = attempted.get("tier") or "?"
+                slot = by_tier.setdefault(tier, {"accept": 0, "reject": 0})
+                slot["accept" if attempted.get("reason") == "accepted" else "reject"] += 1
+        return {"decisions": decisions, "tiers": by_tier}
+
     def write_endpoint_audit() -> None:
         (out_dir / "endpoint-verify.json").write_text(
-            json.dumps({"rows": endpoint_audit}, ensure_ascii=False, indent=2),
+            json.dumps({"rows": endpoint_audit, "summary": _tier_summary()},
+                       ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
 
@@ -3560,8 +3647,8 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
         target_ends = drop_untraceable(target_ends, side="target", audit=trace_audit)
         disease_ends = drop_untraceable(disease_ends, side="disease", audit=trace_audit)
         if COMPA_DEFAULT:
-            target_ends = drop_non_defining(target_ends, side="target", audit=trace_audit)
-            disease_ends = drop_non_defining(disease_ends, side="disease", audit=trace_audit)
+            target_ends = flag_non_defining(target_ends, side="target", audit=trace_audit)
+            disease_ends = flag_non_defining(disease_ends, side="disease", audit=trace_audit)
         write_trace_audit()
         if not target_ends or not disease_ends:
             raise SystemExit("stop: every saved end is untraceable")
@@ -3571,22 +3658,45 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
         if partial_path.is_file():
             resumed_target = saved_target_ends(json.loads(partial_path.read_text(encoding="utf-8")))
 
+        select_target_path = out_dir / "select-target.json"
+        judged_target_path = out_dir / "judged-target.json"
+
         def load_target() -> tuple[list[dict], dict]:
+            if judged_target_path.is_file():
+                data = json.loads(judged_target_path.read_text(encoding="utf-8"))
+                print(f"resume judged target {len(data.get('end') or [])}", flush=True)
+                return data.get("end") or [], data.get("report") or {}
             if resumed_target:
                 print(f"resume target ends {len(resumed_target)}", flush=True)
                 selected = resumed_target
+            elif select_target_path.is_file():
+                selected = json.loads(select_target_path.read_text(encoding="utf-8"))
+                print(f"resume select target {len(selected)}", flush=True)
             else:
                 selected = select_ends(
                     ask, target_rows, kind="target action", target=target, disease=preferred,
                     target_names=names, disease_names=terms,
                 )
+                select_target_path.write_text(json.dumps(selected, ensure_ascii=False, indent=2), encoding="utf-8")
             return side_after_merge(selected, direct=direct, judge=judge_side, side="target")
 
+        select_disease_path = out_dir / "select-disease.json"
+        judged_disease_path = out_dir / "judged-disease.json"
+
         def load_disease() -> tuple[list[dict], dict]:
-            selected = select_ends(
-                ask, disease_rows, kind="disease pathology", target=target, disease=preferred,
-                target_names=names, disease_names=terms,
-            )
+            if judged_disease_path.is_file():
+                data = json.loads(judged_disease_path.read_text(encoding="utf-8"))
+                print(f"resume judged disease {len(data.get('end') or [])}", flush=True)
+                return data.get("end") or [], data.get("report") or {}
+            if select_disease_path.is_file():
+                selected = json.loads(select_disease_path.read_text(encoding="utf-8"))
+                print(f"resume select disease {len(selected)}", flush=True)
+            else:
+                selected = select_ends(
+                    ask, disease_rows, kind="disease pathology", target=target, disease=preferred,
+                    target_names=names, disease_names=terms,
+                )
+                select_disease_path.write_text(json.dumps(selected, ensure_ascii=False, indent=2), encoding="utf-8")
             return side_after_merge(selected, direct=direct, judge=judge_side, side="disease")
 
         with ThreadPoolExecutor(max_workers=2) as pool:
@@ -3594,6 +3704,10 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
             disease_future = pool.submit(load_disease)
             try:
                 target_ends, target_report = target_future.result()
+                (out_dir / "judged-target.json").write_text(
+                    json.dumps({"end": target_ends, "report": target_report, "side": "target"}, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
             except SelectionStopped as exc:
                 (out_dir / "ends-reply.txt").write_text(exc.reply, encoding="utf-8")
                 (out_dir / "ends-partial.json").write_text(
@@ -3611,6 +3725,10 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
                 raise SystemExit(f"stop: {exc}") from exc
             try:
                 disease_ends, disease_report = disease_future.result()
+                (out_dir / "judged-disease.json").write_text(
+                    json.dumps({"end": disease_ends, "report": disease_report, "side": "disease"}, ensure_ascii=False, indent=2),
+                    encoding="utf-8",
+                )
             except SelectionStopped as exc:
                 (out_dir / "ends-reply.txt").write_text(exc.reply, encoding="utf-8")
                 (out_dir / "ends-partial.json").write_text(
@@ -3648,22 +3766,41 @@ def run(out_dir: Path, *, target: str, mesh: str, as_of: date | None, ask=ask_mo
         target_ends = drop_untraceable(target_ends, side="target", audit=trace_audit)
         disease_ends = drop_untraceable(disease_ends, side="disease", audit=trace_audit)
         if COMPA_DEFAULT:
-            target_ends = drop_non_defining(target_ends, side="target", audit=trace_audit)
-            disease_ends = drop_non_defining(disease_ends, side="disease", audit=trace_audit)
+            target_ends = flag_non_defining(target_ends, side="target", audit=trace_audit)
+            disease_ends = flag_non_defining(disease_ends, side="disease", audit=trace_audit)
         target_ends = dedup_same_side(target_ends, audit=trace_audit, side="target")
         disease_ends = dedup_same_side(disease_ends, audit=trace_audit, side="disease")
         target_ends, disease_ends = dedup_cross_side(target_ends, disease_ends, audit=trace_audit)
         write_trace_audit()
+        # Semantic pick of the catalog: attestation above only qualified each name
+        # against the literature; it did not choose the five. The model picks the
+        # final ends, so a name is dropped for not being pathology / a first step,
+        # never for its position in the candidate list. Three guarantees: no
+        # position bias, no hard cap excluding a correct concept, and fewer-than-
+        # five is a correct answer.
+        target_ends = choose_starts(ask, target_ends, target=target, disease=preferred)
+        disease_ends = choose_starts(ask, disease_ends, target=target, disease=preferred, side="disease")
+        for _end in (*target_ends, *disease_ends):
+            _end.pop("_suspect", None)
         save_ends(ends_path, target_ends, disease_ends)
         (out_dir / "identity.json").write_text(
             json.dumps({"target": target_report, "disease": disease_report}, ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
         print(f"ends target {len(target_ends)} disease {len(disease_ends)}", flush=True)
+        if _gold_collect and _gold_log:
+            # The retrieval fixture is the frozen world canonical_ends read: query
+            # -> paper list. A later gold replay feeds it back through
+            # _gold_retrieval so the same inputs produce byte-identical verdicts.
+            (out_dir / "gold-retrieval.json").write_text(
+                json.dumps({"queries": _gold_log}, ensure_ascii=False, indent=2),
+                encoding="utf-8",
+            )
+            print(f"gold retrieval log {len(_gold_log)} queries", flush=True)
         clock.mark("endpoints")
         if not disease_ends:
             raise SystemExit("stop: disease ends are empty")
-        starts = choose_starts(ask, target_ends, target=target, disease=preferred)
+        starts = target_ends
         print(f"starts {len(starts)}", flush=True)
         if direct:
             disease_direct = choose_starts(

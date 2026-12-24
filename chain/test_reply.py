@@ -13,7 +13,7 @@ falls back to "nothing merged" as before.
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'chain'))
 import axis_live as A  # noqa: E402
 
 ROWS = [
@@ -93,9 +93,10 @@ print("ok  a malformed reply is retried with the format reminder and the merge l
 # --- retries are bounded, then the old fallback applies ---------------------
 ask, seen = scripted("嗯。", "还是嗯。", "继续嗯。", MERGE)
 merged, report = identity(ask)
-assert sorted(end["name"] for end in merged) == [
+assert merged == [], merged
+assert sorted(report.get("unjudged") or []) == [
     "endothelial dysfunction", "endothelial function impairment"
-], merged
+], report
 assert report["missing"] is True
 assert report["applied"] == []
 assert report["malformed"] == A.REPLY_RETRIES + 1, report

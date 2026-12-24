@@ -50,14 +50,47 @@ def head(value: object) -> str:
     return parts[-1] if parts else ""
 
 
+def _same_stem(a: object, b: object) -> bool:
+    """Two word forms are the same concept under inflection/derivation.
+
+    Keeps the MeSH entry terms "atheroscleroses" and "atherosclerotic" for
+    "atherosclerosis", but not "atherogenesis" (only the "athero" prefix is
+    shared) nor "cardiomyocyte"/"cardiomyopathy" (a cell vs a disease).
+    Conservative by design: rejecting a spelling costs one more tier; accepting
+    a different concept would adopt a wrong retrieval key.
+    """
+    ka = key(a)
+    kb = key(b)
+    if not ka or not kb:
+        return False
+    if ka == kb:
+        return True
+    common = 0
+    for x, y in zip(ka, kb):
+        if x != y:
+            break
+        common += 1
+    shorter = min(len(ka), len(kb))
+    if max(len(ka), len(kb)) - shorter > 2:
+        return False
+    return shorter >= 6 and common >= max(6, (shorter * 4) // 5)
+
+
 def keeps_head(original: str, candidate: str) -> bool:
     """A rewriting keeps the head noun. Dropping it is a change of concept.
 
     "postsynaptic membrane damage" may become "endplate damage" (damage stays)
     but not "postsynaptic membrane", which names the site rather than the injury.
+    A single-word concept under word-form change (atherosclerosis, atheroscleroses,
+    atherosclerotic) keeps its referent and is accepted when a candidate word
+    shares a long common stem with it.
     """
     wanted = key(head(original))
-    return bool(wanted) and wanted in key(candidate)
+    if wanted and wanted in key(candidate):
+        return True
+    if len(tokens(original)) == 1:
+        return any(_same_stem(original, word) for word in tokens(candidate))
+    return False
 
 
 def well_formed(candidate: str) -> bool:
@@ -234,10 +267,21 @@ def tiers(clients, ask, name: str, context: str, as_of, source: str = "") -> lis
 
 
 def readable(tier: str, original: str, candidate: str) -> bool:
-    """A candidate is worth a query only when it is the same concept, phrased as a term."""
+    """A candidate is worth a query only when it is the same concept, phrased as a term.
+
+    A MeSH entry term is already defined by the vocabulary as a synonym of the
+    descriptor, so re-gating it behind an independent string check re-introduces a
+    rule that excludes a correct spelling (the "atheroscleroses"/"atherosclerotic"
+    failure). The shape/literature/model tiers are still gated: those writings are
+    generated, not dictionary-attested.
+    """
     if not candidate or candidate.casefold() == original.casefold():
         return False
-    return keeps_head(original, candidate) and well_formed(candidate)
+    if tier == "mesh":
+        return True
+    if not well_formed(candidate):
+        return False
+    return keeps_head(original, candidate)
 
 
 # The word that carries the claim. "AChR loss" and "AChR" are not the same finding,
@@ -296,6 +340,14 @@ if __name__ == "__main__":
     assert shape_forms("tubular atrophy/interstitial fibrosis") == ["tubular atrophy", "interstitial fibrosis"]
     assert readable("model", "postsynaptic membrane damage", "endplate damage")
     assert not readable("model", "postsynaptic membrane damage", "postsynaptic membrane")
+    assert readable("mesh", "Atherosclerosis", "Atheroscleroses")
+    assert readable("mesh", "Atherosclerosis", "Atherogenesis")
+    assert _same_stem("atherosclerosis", "atheroscleroses")
+    assert _same_stem("atherosclerosis", "atherosclerotic")
+    assert not _same_stem("atherosclerosis", "atherogenesis")
+    assert not _same_stem("cardiomyocyte", "cardiomyopathy")
+    assert _same_stem("hypercholesterolemia", "hypercholesterolemias")
+    assert not _same_stem("loss", "losses")
     assert events("loss of nicotinic acetylcholine receptors") == {"loss"}
     assert node_readable("loss of nicotinic acetylcholine receptors", "AChR loss")
     assert node_readable("loss of nicotinic acetylcholine receptors", "nicotinic acetylcholine receptor loss")
@@ -306,4 +358,9 @@ if __name__ == "__main__":
     assert not node_readable("loss of AChR", "loss")
     assert node_readable("C5a", "complement C5a")
     assert not node_readable("C5a", "C5a")
+    assert keeps_head("Atherosclerosis", "Atheroscleroses")
+    assert keeps_head("Atherosclerosis", "atherosclerotic disease")
+    assert not keeps_head("Atherosclerosis", "Atherogenesis")
+    assert not keeps_head("cardiomyocyte", "cardiomyopathy")
+    assert keeps_head("receptor", "receptors")
     print("ok")

@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from io import BytesIO
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'chain'))
 import libraries  # noqa: E402
 import cache  # noqa: E402
 

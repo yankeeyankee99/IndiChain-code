@@ -20,8 +20,6 @@ from libraries import (
     paper_from_payload,
     _http_json,
 )
-from store import add_record, latest_papers_payload, open_store
-from c20_reviews import harvest_disease_reviews
 
 SOURCES = ("pubmed", "epmc", "bohrium")
 TARGET_PAPER_KEEP = 200

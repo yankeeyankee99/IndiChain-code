@@ -1,3 +1,6 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'chain'))
 """Offline regression tests for date completion and checkpoint evidence retention."""
 from datetime import date
 from pathlib import Path

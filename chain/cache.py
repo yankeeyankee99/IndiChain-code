@@ -2,8 +2,8 @@
 
 A hit returns exactly the bytes the network returned the first time, so nothing
 downstream changes: every caller still parses the same JSON and applies the same
-judgement. Negative results (an empty esearch result, a UniProt miss) are ordinary
-successful responses and are cached like any other.
+judgement. Positive bibliographic records are cached permanently; negative (0-hit)
+search responses carry a 24-hour TTL so transient empty responses automatically heal.
 
 The cache is deliberately bypassable and never fatal. Any storage error degrades
 to a plain network call, because a cache failure must not lose a long run.
@@ -22,6 +22,7 @@ READ = "read"
 WRITE = "write"
 ON = "on"
 _MODES = {OFF, READ, WRITE, ON}
+NEGATIVE_TTL_SECONDS = 86400
 
 _STATE: dict = {
     "mode": ON,
@@ -49,9 +50,31 @@ def key_for(url: str, data: bytes | None) -> str:
     return digest.hexdigest()
 
 
+def _is_zero_hit_payload(body: bytes) -> bool:
+    if not body or len(body) > 4096:
+        return False
+    return any(
+        marker in body
+        for marker in (
+            b'"count":"0"',
+            b'"count": "0"',
+            b'"hitCount":0',
+            b'"hitCount": 0',
+            b'"total":0',
+            b'"total": 0',
+            b'"list":[]',
+        )
+    )
+
+
 def _connect(path: Path):
     path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(path), check_same_thread=False, timeout=30)
+    try:
+        conn.execute("PRAGMA journal_mode=WAL")
+        conn.execute("PRAGMA synchronous=NORMAL")
+    except Exception:
+        pass
     conn.execute(
         """CREATE TABLE IF NOT EXISTS responses (
             key TEXT PRIMARY KEY,
@@ -74,6 +97,12 @@ def configure(*, mode: str | None = None, path: str | Path | None = None) -> dic
         else _default_path()
     )
     with _LOCK:
+        if _STATE["conn"] is not None and (_STATE["path"] != str(chosen_path) or chosen == OFF):
+            try:
+                _STATE["conn"].close()
+            except Exception:
+                pass
+            _STATE["conn"] = None
         _STATE["mode"] = chosen
         _STATE["path"] = str(chosen_path)
         # A configure() call starts a new run's accounting.
@@ -102,22 +131,40 @@ def settings() -> dict:
         }
 
 
-def cached_body(url: str, data: bytes | None) -> bytes | None:
+def cached_body(url: str, data: bytes | None, *, ttl_seconds: int | None = None) -> bytes | None:
     with _LOCK:
         mode = _STATE["mode"]
         conn = _STATE["conn"]
     if mode not in {READ, ON} or conn is None:
         return None
     try:
+        k = key_for(url, data)
         with _LOCK:
-            row = conn.execute("SELECT body FROM responses WHERE key = ?", (key_for(url, data),)).fetchone()
+            row = conn.execute("SELECT created_at, body FROM responses WHERE key = ?", (k,)).fetchone()
             if row is None:
                 _STATE["misses"] += 1
                 return None
-            conn.execute("UPDATE responses SET hits = hits + 1 WHERE key = ?", (key_for(url, data),))
+            created_raw, body_blob = row[0], bytes(row[1])
+            eff_ttl = ttl_seconds if ttl_seconds is not None else (
+                NEGATIVE_TTL_SECONDS if _is_zero_hit_payload(body_blob) else None
+            )
+            if eff_ttl is not None and created_raw:
+                try:
+                    created_dt = datetime.fromisoformat(str(created_raw))
+                    if created_dt.tzinfo is None:
+                        created_dt = created_dt.replace(tzinfo=timezone.utc)
+                    age = (datetime.now(timezone.utc) - created_dt).total_seconds()
+                    if age > eff_ttl:
+                        conn.execute("DELETE FROM responses WHERE key = ?", (k,))
+                        conn.commit()
+                        _STATE["misses"] += 1
+                        return None
+                except Exception:
+                    pass
+            conn.execute("UPDATE responses SET hits = hits + 1 WHERE key = ?", (k,))
             conn.commit()
             _STATE["hits"] += 1
-        return bytes(row[0])
+        return body_blob
     except Exception:
         with _LOCK:
             _STATE["errors"] += 1
@@ -131,10 +178,13 @@ def store_body(url: str, data: bytes | None, body: bytes) -> None:
     if mode not in {WRITE, ON} or conn is None or not body:
         return
     try:
+        k = key_for(url, data)
+        now_iso = datetime.now(timezone.utc).isoformat(timespec="seconds")
         with _LOCK:
             conn.execute(
-                "INSERT OR IGNORE INTO responses(key, created_at, body) VALUES (?, ?, ?)",
-                (key_for(url, data), datetime.now(timezone.utc).isoformat(timespec="seconds"), sqlite3.Binary(body)),
+                "INSERT OR REPLACE INTO responses(key, created_at, hits, body) "
+                "VALUES (?, ?, COALESCE((SELECT hits FROM responses WHERE key = ?), 0), ?)",
+                (k, now_iso, k, sqlite3.Binary(body)),
             )
             conn.commit()
             _STATE["writes"] += 1

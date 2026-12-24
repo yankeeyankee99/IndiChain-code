@@ -1,5 +1,38 @@
 # Changelog
 
+## v1.2.0 - unified DAG mechanism-chain engine and organ-compartment barriers
+
+Code release reproducing all 27 retrospective nomination campaigns, all 22
+recovered retrospective mechanism-chain runs, and the prospective `Kv1.3–IgAN`
+mechanism-chain exploration reported in the manuscript.
+
+### Mechanism chain (`chain/dag_live.py`, `chain/engine/`)
+- Added the unified shared-evidence directed acyclic graph (DAG) mechanism-chain
+  builder (`chain/dag_live.py`, `chain/engine/dag.py`, `chain/engine/retriever.py`,
+  `chain/engine/gates.py`, `chain/engine/ontology.py`, `chain/engine/llm_client.py`,
+  `chain/engine/render.py`) alongside `chain/resources/official_ontology.json`.
+- Deterministic verification against official PubMed and Europe PMC abstract
+  records enforces unique bibliographic resolution, contiguous verbatim passage
+  matching, and strict pre-cutoff publication date compliance (`100.0%` pre-cutoff
+  compliance and `99.2%` mean verbatim matching across the seven audited pairs).
+- Dual-mode proposal grounding switch: `--mode benchmark` (default, restricting
+  opening node proposals strictly to entities attested in pre-cutoff opening
+  sentences for retrospective benchmark evaluation) and `--mode discovery`
+  (allowing cross-compartment mechanistic bridge proposals subject to identical
+  verbatim abstract verification for prospective unapproved targets).
+- Target-agnostic MeSH organ-compartment barriers (including CNS brain-parenchyma
+  filtering for non-neural diseases), non-oncology tumour/cancer-cell-line
+  context stripping, generic high-frequency glue-term demotion, and multi-branch
+  disease-pathology landmark termination ensuring every assembled chain closes at
+  the prespecified MeSH disease descriptor.
+- Added comprehensive offline regression suites under `tests/test_dag_engine.py`,
+  `tests/test_v33_*.py`, and `tests/test_v34_*.py`.
+
+### Nomination and scoring (`nominate/`, `score/`, `run.py`)
+- Retained unchanged from `v1.1.2` (stratified five-round frontier nomination,
+  semantic consolidation, audited known-indication exclusion, and three-metric
+  evaluation scorer `score/bench_percent.py`).
+
 ## v1.1.2 - drop-routing fix
 
 The version that produced the run records deposited in the run-archive record.

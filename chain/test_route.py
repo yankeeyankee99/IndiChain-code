@@ -11,7 +11,7 @@ no abstract contains.
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'chain'))
 import axis_live as A
 
 TARGET_NAMES = ["C5"]

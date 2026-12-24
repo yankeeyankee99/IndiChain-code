@@ -11,3 +11,5 @@ batch-*/
 data/
 *.log
 .gateway.txt
+.pytest_cache/
+*.sqlite

@@ -2,18 +2,21 @@
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date
 from http.client import IncompleteRead, RemoteDisconnected
+from io import BytesIO
 import json
 import os
 from pathlib import Path
 import re
 import ssl
+from threading import Lock as _NcbiLock
 import time
 from typing import Iterable
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
@@ -23,6 +26,19 @@ try:
     os.environ.setdefault("SSL_CERT_FILE", certifi.where())
 except ImportError:
     pass
+
+_STDLIB_URLOPEN = urlopen
+try:
+    import urllib3 as _urllib3
+    _KEEPALIVE_POOL = _urllib3.PoolManager(
+        num_pools=16,
+        maxsize=24,
+        retries=False,
+        cert_reqs="CERT_REQUIRED",
+        ca_certs=os.environ.get("SSL_CERT_FILE") or None,
+    )
+except Exception:
+    _KEEPALIVE_POOL = None
 
 
 @dataclass
@@ -38,6 +54,9 @@ class Paper:
     reject_log: list[dict] | None = None
     date_provenance: dict | None = None
     source_date: dict = field(default_factory=dict)
+    journal: str = ""
+    pub_type: str = ""
+    study_level: str = ""
 
     def log_reject(self, stage: str, reason: str, detail: dict | None = None) -> None:
         if self.reject_log is None:
@@ -46,6 +65,48 @@ class Paper:
                                 "title": self.title, "doi": self.doi, "pmid": self.pmid,
                                 "date": self.published.isoformat() if self.published else "",
                                 **(detail or {})})
+
+
+def classify_pub_type(raw_types: Iterable[str]) -> str:
+    """Objective publication genre derived strictly from NLM / Europe PMC bibliographic metadata."""
+    joined = " | ".join(str(t or "").casefold() for t in raw_types if t)
+    if any(k in joined for k in ("clinical trial", "randomized controlled trial", "controlled clinical trial")):
+        return "Clinical Trial"
+    if any(k in joined for k in ("observational study", "multicenter study", "case reports", "clinical study")):
+        return "Clinical Study"
+    if any(k in joined for k in ("meta-analysis", "systematic review")):
+        return "Meta-Analysis"
+    if any(k in joined for k in ("review", "practice guideline", "guideline")):
+        return "Review"
+    return "Original Research"
+
+
+def classify_study_level(mesh_terms: Iterable[str], pub_type: str, title: str = "", text: str = "") -> str:
+    """Objective experimental system / species tier from official PubMed MeSH headings + abstract indicators."""
+    if pub_type in ("Clinical Trial", "Clinical Study", "Meta-Analysis"):
+        return "Human/Clinical"
+    m_low = {str(m or "").strip().casefold() for m in mesh_terms if m}
+    blob = f"{title} {text}".casefold()
+
+    has_human_mesh = "humans" in m_low
+    has_animal_mesh = bool(m_low & {"animals", "mice", "rats", "disease models, animal", "rabbits", "dogs", "swine", "primates"})
+    has_cell_mesh = bool(m_low & {"cells, cultured", "cell line", "cell line, tumor", "hek293 cells", "jurkat cells", "hela cells"})
+
+    has_human_kw = any(k in blob for k in ("patients with", "patient cohort", "biopsy specimens", "renal biopsy", "clinical trial", "serum samples from patients", "healthy controls"))
+    has_animal_kw = any(k in blob for k in ("in vivo", "mouse model", "murine model", "rat model", "knockout mice", "transgenic mice", "c57bl/6", "balb/c", "ddY mice"))
+    has_cell_kw = any(k in blob for k in ("in vitro", "cultured cells", "cell line", "transfected", "hek293", "jurkat", "hela", "primary human", "pbmc"))
+
+    if (has_human_mesh and has_human_kw) or (has_human_kw and not has_animal_mesh and not has_animal_kw):
+        return "Human/Clinical"
+    if has_human_mesh and has_animal_mesh:
+        return "Human + Animal"
+    if has_animal_mesh or has_animal_kw:
+        return "Animal In Vivo"
+    if has_cell_mesh or has_cell_kw:
+        return "In Vitro Cell"
+    if has_human_mesh:
+        return "Human Sample"
+    return "Mechanistic"
 
 
 def take_qualified(
@@ -91,7 +152,7 @@ def take_qualified(
 
 def paper_payload(paper: Paper) -> dict:
     """Bibliographic identity and its source trail survive every replay."""
-    return {
+    out = {
         "paper_id": paper.paper_id,
         "title": paper.title,
         "text": paper.text,
@@ -103,6 +164,13 @@ def paper_payload(paper: Paper) -> dict:
         "date_provenance": paper.date_provenance,
         "source_date": paper.source_date,
     }
+    if paper.journal:
+        out["journal"] = paper.journal
+    if paper.pub_type:
+        out["pub_type"] = paper.pub_type
+    if paper.study_level:
+        out["study_level"] = paper.study_level
+    return out
 
 
 def paper_from_payload(row: dict) -> Paper:
@@ -121,6 +189,9 @@ def paper_from_payload(row: dict) -> Paper:
         bohrium_id=str(row.get("bohrium_id") or ""),
         date_provenance=dict(provenance) if isinstance(provenance, dict) else None,
         source_date=dict(source_date) if isinstance(source_date, dict) else {},
+        journal=str(row.get("journal") or ""),
+        pub_type=str(row.get("pub_type") or ""),
+        study_level=str(row.get("study_level") or ""),
     )
 
 
@@ -175,6 +246,82 @@ def _parse_day(value: object) -> date | None:
     return publication_day(value)
 
 
+def resolve_ncbi_api_key() -> str:
+    key = (os.environ.get("NCBI_API_KEY") or "").strip().strip('"').strip("'")
+    if key:
+        return key
+    for cand in (Path.home() / ".env", Path.home() / "env.txt", Path(".env")):
+        try:
+            if not cand.is_file():
+                continue
+            for line in cand.read_text(encoding="utf-8-sig", errors="ignore").splitlines():
+                s = line.strip()
+                if s.startswith("export "):
+                    s = s[7:].strip()
+                if s.startswith("NCBI_API_KEY="):
+                    val = s.split("=", 1)[1].strip().strip('"').strip("'")
+                    if val:
+                        return val
+        except Exception:
+            continue
+    return ""
+
+
+_NCBI_WIRE_LOCK = _NcbiLock()
+_NCBI_NEXT_TS = 0.0
+
+
+def _pace_ncbi_wire(url: str) -> None:
+    if "eutils.ncbi.nlm.nih.gov/" not in url:
+        return
+    global _NCBI_NEXT_TS
+    env_iv = (os.environ.get("INDICHAIN_NCBI_INTERVAL") or "").strip()
+    interval = float(env_iv) if env_iv else (0.115 if resolve_ncbi_api_key() else 0.36)
+    with _NCBI_WIRE_LOCK:
+        now = time.monotonic()
+        if now < _NCBI_NEXT_TS:
+            time.sleep(_NCBI_NEXT_TS - now)
+            now = time.monotonic()
+        _NCBI_NEXT_TS = now + interval
+
+
+def _inject_ncbi_wire_key(url: str) -> str:
+    if "eutils.ncbi.nlm.nih.gov/entrez/eutils/" not in url or "api_key=" in url:
+        return url
+    key = resolve_ncbi_api_key()
+    if not key:
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}api_key={quote(key, safe='')}"
+
+
+def _is_valid_wire_body(url: str, body: bytes) -> bool:
+    """Schema & integrity gate before SQLite cache write: never persist truncated XML/JSON or API error payloads."""
+    if not body:
+        return False
+    lead = body.lstrip()
+    u_low = url.lower()
+    if "retmode=xml" in u_low or ("eutils.ncbi.nlm.nih.gov" in u_low and lead.startswith(b"<")):
+        try:
+            root = ElementTree.fromstring(body)
+            if root.tag.lower() == "html":
+                return False
+        except ElementTree.ParseError:
+            return False
+        return True
+    if "retmode=json" in u_low or "format=json" in u_low or "open.bohrium.com" in u_low or lead.startswith((b"{", b"[")):
+        try:
+            obj = json.loads(body.decode("utf-8"))
+        except Exception:
+            return False
+        if isinstance(obj, dict):
+            es = obj.get("esearchresult")
+            if isinstance(es, dict) and es.get("ERROR"):
+                return False
+            if "eutils.ncbi.nlm.nih.gov" in u_low and obj.get("error"):
+                return False
+        return True
+    return True
 
 
 def _http_body(
@@ -183,6 +330,7 @@ def _http_body(
     data: bytes | None = None,
     headers: dict[str, str] | None = None,
     timeout: int = 60,
+    max_attempts: int = 6,
 ) -> bytes:
     # Every outbound call in this package goes through here: MeSH, UniProt,
     # PubMed, Europe PMC, Bohrium and the model gateway. A hit returns the exact
@@ -191,19 +339,35 @@ def _http_body(
     from cache import cached_body, store_body
 
     hit = cached_body(url, data)
-    if hit is not None:
+    if hit is not None and _is_valid_wire_body(url, hit):
         return hit
-    req = Request(url, data=data, headers=headers or {"User-Agent": "Indicator3"})
+    wire_url = _inject_ncbi_wire_key(url)
+    req_headers = headers or {"User-Agent": "Indicator3"}
+    req = Request(wire_url, data=data, headers=req_headers)
     last: Exception | None = None
-    # A whole batch runs for hours; a gateway hiccup must not end it. Retry
-    # server-side failures with exponential backoff that outlasts a short-lived
-    # 5xx window instead of the old fixed 1.5/3/4.5 s. Client errors (4xx other
-    # than 429) still fail fast: retrying them cannot help.
-    for attempt in range(6):
+    for attempt in range(max(1, max_attempts)):
         try:
-            with urlopen(req, timeout=timeout) as resp:
-                body = resp.read()
-            store_body(url, data, body)
+            _pace_ncbi_wire(wire_url)
+            if urlopen is _STDLIB_URLOPEN and _KEEPALIVE_POOL is not None:
+                method = "POST" if data is not None else "GET"
+                try:
+                    u_resp = _KEEPALIVE_POOL.request(
+                        method,
+                        wire_url,
+                        body=data,
+                        headers=req_headers,
+                        timeout=_urllib3.Timeout(connect=min(10.0, float(timeout)), read=float(timeout)),
+                    )
+                except Exception as u_exc:
+                    raise URLError(str(u_exc)) from u_exc
+                if u_resp.status >= 400:
+                    raise HTTPError(wire_url, int(u_resp.status), f"HTTP {u_resp.status}", u_resp.headers, BytesIO(u_resp.data or b""))
+                body = bytes(u_resp.data or b"")
+            else:
+                with urlopen(req, timeout=timeout) as resp:
+                    body = resp.read()
+            if _is_valid_wire_body(url, body):
+                store_body(url, data, body)
             return body
         except HTTPError as exc:
             if exc.code < 500 and exc.code != 429:
@@ -229,8 +393,9 @@ def _http_json(
     data: bytes | None = None,
     headers: dict[str, str] | None = None,
     timeout: int = 60,
+    max_attempts: int = 6,
 ) -> object:
-    return json.loads(_http_body(url, data=data, headers=headers, timeout=timeout).decode("utf-8"))
+    return json.loads(_http_body(url, data=data, headers=headers, timeout=timeout, max_attempts=max_attempts).decode("utf-8"))
 
 
 def epmc_search_params(query: str, *, as_of: date | None, page: int) -> dict[str, object]:
@@ -405,7 +570,6 @@ def uniprot_aliases(row: dict, query_name: str) -> list[str]:
         for short in alt.get("shortNames") or []:
             if short.get("value"):
                 extra.append(short["value"])
-    # The query string is not a record name. Callers add a scope name only after it matches.
     return list(dict.fromkeys(n for n in [*genes, rec or "", *extra] if n))
 
 
@@ -429,13 +593,24 @@ class LiveClients:
             f'protein_name:"{name}" AND organism_id:9606 AND reviewed:true',
             f"gene:{name} AND organism_id:9606",
         )
-        if re.fullmatch(r"[A-NR-Z][0-9][A-Z0-9]{3}[0-9]", name):
+        if re.fullmatch(r"(?:[OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9](?:[A-Z][A-Z0-9]{2}[0-9]){1,2})", name):
             queries = (f"accession:{name}",) + queries
         row = None
         for query in queries:
             q = urlencode({"query": query, "format": "json", "size": 2})
-            payload = _http_json(f"https://rest.uniprot.org/uniprotkb/search?{q}")
-            row = uniprot_one(payload.get("results") or [])
+            payload = _http_json(f"https://rest.uniprot.org/uniprotkb/search?{q}", timeout=20, max_attempts=3)
+            results = payload.get("results") or []
+            row = uniprot_one(results)
+            if row is None and isinstance(results, list) and len(results) > 1:
+                exact_primary = [
+                    r for r in results
+                    if isinstance(r, dict)
+                    and any(
+                        str((g.get("geneName") or {}).get("value") or "").casefold() == name.casefold()
+                        for g in (r.get("genes") or [])
+                    )
+                ]
+                row = uniprot_one(exact_primary)
             if row is not None:
                 break
         if row is None:
@@ -465,8 +640,6 @@ class LiveClients:
             if source == "bohrium":
                 return self._bohrium(query, as_of, keep=keep)
         except HTTPError as exc:
-            # ponytail: harvest turns a 5xx/429 into an empty source so the others still store.
-            # strict=True is the link search: the caller must see source_unavailable, not zero hits.
             if exc.code < 500 and exc.code != 429:
                 raise
             if strict:
@@ -474,16 +647,50 @@ class LiveClients:
             return []
         raise ValueError(source)
 
+    def pubmed_hit_count(self, query: str, as_of: date | None = None) -> int:
+        """Fast cached PubMed document count (`retmax=1`) for background generality & co-occurrence affinity."""
+        if not query:
+            return 0
+        params: dict[str, object] = {
+            "db": "pubmed",
+            "term": query,
+            "retmode": "json",
+            "retmax": 1,
+        }
+        if as_of is not None:
+            params["datetype"] = "pdat"
+            params["mindate"] = "1800/01/01"
+            params["maxdate"] = as_of.strftime("%Y/%m/%d")
+        try:
+            payload = _http_json(
+                f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?{urlencode(params)}",
+                timeout=15,
+                max_attempts=3,
+            )
+            cnt = ((payload if isinstance(payload, dict) else {}).get("esearchresult") or {}).get("count")
+            return int(str(cnt or "0"))
+        except Exception:
+            return 0
+
+    def last_pubmed_count(self, query: str, as_of: date | None) -> int | None:
+        counts = getattr(self, "_pubmed_counts", None)
+        if not isinstance(counts, dict):
+            return None
+        return counts.get((query, as_of.isoformat() if as_of else ""))
+
     def _pubmed(self, query: str, as_of: date | None, *, keep: int = 50, strict: bool = False) -> list[Paper]:
         papers: list[Paper] = []
         retstart = 0
+        page_size = min(max(keep, 20), 60)
+        if not hasattr(self, "_pubmed_counts"):
+            self._pubmed_counts = {}
         while len(papers) < keep:
             params = {
                 "db": "pubmed",
                 "term": query,
                 "retmode": "json",
                 "sort": "relevance",
-                "retmax": 50,
+                "retmax": page_size,
                 "retstart": retstart,
             }
             if as_of is not None:
@@ -491,18 +698,33 @@ class LiveClients:
                 params["mindate"] = "1800/01/01"
                 params["maxdate"] = as_of.strftime("%Y/%m/%d")
             try:
-                search = _http_json(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?{urlencode(params)}")
-                ids = (search.get("esearchresult") or {}).get("idlist") or []
+                search = _http_json(
+                    f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?{urlencode(params)}",
+                    timeout=20,
+                    max_attempts=3,
+                )
+                es_res = search.get("esearchresult") or {}
+                if retstart == 0:
+                    try:
+                        self._pubmed_counts[(query, as_of.isoformat() if as_of else "")] = int(str(es_res.get("count") or "0"))
+                    except ValueError:
+                        pass
+                ids = es_res.get("idlist") or []
                 if not ids:
                     break
-                summary = _http_json(
-                    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?"
-                    + urlencode({"db": "pubmed", "retmode": "json", "id": ",".join(ids)})
-                )
+                with ThreadPoolExecutor(max_workers=2) as sub_pool:
+                    f_sum = sub_pool.submit(
+                        _http_json,
+                        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?"
+                        + urlencode({"db": "pubmed", "retmode": "json", "id": ",".join(ids)}),
+                        timeout=20,
+                        max_attempts=3,
+                    )
+                    f_rec = sub_pool.submit(self._pubmed_fetch_records, ids)
+                    summary = f_sum.result()
+                    abstracts, xml_meta = f_rec.result()
                 result = summary.get("result") or {}
-                abstracts = self._pubmed_abstracts(ids)
             except HTTPError as exc:
-                # ponytail: harvest keeps papers so far after a 5xx/429. A strict link search raises.
                 if exc.code < 500 and exc.code != 429:
                     raise
                 if strict:
@@ -517,45 +739,86 @@ class LiveClients:
                     or publication_day(row.get("pubdate"))
                 )
                 title = str(row.get("title") or pmid)
+                text = abstracts.get(pmid) or ""
+                x_info = xml_meta.get(pmid) or {}
+                journal = str(row.get("source") or x_info.get("journal") or "").strip()
+                raw_pts = [*(row.get("pubtype") or []), *(x_info.get("pubtypes") or [])]
+                ptype = classify_pub_type(raw_pts)
+                slevel = classify_study_level(x_info.get("mesh") or (), ptype, title, text)
                 page.append(
-                    Paper(pmid, title, abstracts.get(pmid) or "", published, "pubmed",
-                          summary_doi(row), pmid)
+                    Paper(
+                        pmid,
+                        title,
+                        text,
+                        published,
+                        "pubmed",
+                        summary_doi(row),
+                        pmid,
+                        journal=journal,
+                        pub_type=ptype,
+                        study_level=slevel,
+                    )
                 )
             extra = take_qualified(page, as_of=as_of, keep=keep - len(papers), can_page=True)
             papers.extend(extra)
-            if len(ids) < 50:
+            if len(ids) < page_size or (retstart == 0 and len(papers) >= max(5, int(keep * 0.75))) or retstart >= page_size:
                 break
-            retstart += 50
+            retstart += page_size
         return papers[:keep]
 
-    def _pubmed_abstracts(self, ids: list[str]) -> dict[str, str]:
+    def _pubmed_fetch_records(self, ids: list[str]) -> tuple[dict[str, str], dict[str, dict]]:
         if not ids:
-            return {}
+            return {}, {}
         url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?" + urlencode(
             {"db": "pubmed", "rettype": "abstract", "retmode": "xml", "id": ",".join(ids)}
         )
         try:
-            raw = _http_body(url, headers={"User-Agent": "Indicator3"})
+            raw = _http_body(url, headers={"User-Agent": "Indicator3"}, timeout=25, max_attempts=3)
         except HTTPError as exc:
-            # ponytail: NCBI 400 on a 50-id XML batch leaves those abstracts empty. Upgrade: API key + 3 rps.
             if exc.code != 400:
                 raise
-            return {}
-        root = ElementTree.fromstring(raw)
-        out: dict[str, str] = {}
+            return {}, {}
+        try:
+            root = ElementTree.fromstring(raw)
+        except ElementTree.ParseError:
+            return {}, {}
+        out_abs: dict[str, str] = {}
+        out_meta: dict[str, dict] = {}
         for article in root.findall(".//PubmedArticle"):
             pmid_el = article.find(".//PMID")
-            parts = [el.text or "" for el in article.findall(".//AbstractText")]
-            if pmid_el is not None and pmid_el.text and any(parts):
-                out[pmid_el.text] = " ".join(p for p in parts if p)
-        return out
+            if pmid_el is None or not pmid_el.text:
+                continue
+            pid = pmid_el.text.strip()
+            parts = ["".join(el.itertext()).strip() for el in article.findall(".//AbstractText")]
+            if any(parts):
+                out_abs[pid] = " ".join(p for p in parts if p)
+            j_el = (
+                article.find(".//Journal/ISOAbbreviation")
+                or article.find(".//MedlineJournalInfo/MedlineTA")
+                or article.find(".//Journal/Title")
+            )
+            pubtypes = [el.text.strip() for el in article.findall(".//PublicationType") if el.text and el.text.strip()]
+            mesh_terms = [el.text.strip() for el in article.findall(".//MeshHeading/DescriptorName") if el.text and el.text.strip()]
+            out_meta[pid] = {
+                "journal": (j_el.text or "").strip().rstrip(".") if j_el is not None and j_el.text else "",
+                "pubtypes": pubtypes,
+                "mesh": mesh_terms,
+            }
+        return out_abs, out_meta
+
+    def _pubmed_abstracts(self, ids: list[str]) -> dict[str, str]:
+        return self._pubmed_fetch_records(ids)[0]
 
     def _epmc(self, query: str, as_of: date | None, *, keep: int = 50) -> list[Paper]:
         papers: list[Paper] = []
         page = 1
         while len(papers) < keep:
             params = urlencode(epmc_search_params(query, as_of=as_of, page=page))
-            payload = _http_json(f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{params}")
+            payload = _http_json(
+                f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{params}",
+                timeout=20,
+                max_attempts=3,
+            )
             hits = (payload.get("resultList") or {}).get("result") or []
             if not hits:
                 break
@@ -566,8 +829,28 @@ class LiveClients:
                     continue
                 published = _parse_day(row.get("firstPublicationDate") or row.get("pubYear"))
                 text = str(row.get("abstractText") or "")
-                batch.append(Paper(pmid, str(row.get("title") or pmid), text, published, "epmc",
-                                   str(row.get("doi") or ""), pmid))
+                title = str(row.get("title") or pmid)
+                j_info = (row.get("journalInfo") or {}).get("journal") or {}
+                journal = str(j_info.get("medlineAbbreviation") or j_info.get("isoabbreviation") or row.get("journalTitle") or "").strip()
+                pt_raw = (row.get("pubTypeList") or {}).get("pubType") or [str(row.get("pubType") or "")]
+                if isinstance(pt_raw, str):
+                    pt_raw = [pt_raw]
+                ptype = classify_pub_type(pt_raw)
+                slevel = classify_study_level((), ptype, title, text)
+                batch.append(
+                    Paper(
+                        pmid,
+                        title,
+                        text,
+                        published,
+                        "epmc",
+                        str(row.get("doi") or ""),
+                        pmid,
+                        journal=journal,
+                        pub_type=ptype,
+                        study_level=slevel,
+                    )
+                )
             extra = take_qualified(batch, as_of=as_of, keep=keep - len(papers), can_page=True)
             papers.extend(extra)
             if len(hits) < 50:
@@ -605,6 +888,8 @@ class LiveClients:
                     "Content-Type": "application/json",
                     "User-Agent": "Indicator3",
                 },
+                timeout=20,
+                max_attempts=3,
             )
             raw = bohrium_records(payload)
             if not raw:
@@ -624,6 +909,9 @@ class LiveClients:
                 doi = bohrium_cite_id({"doi": item.get("doi") or ""})
                 if not str(doi).lower().startswith("10."):
                     doi = ""
+                journal = str(item.get("publicationEnName") or item.get("journal") or item.get("venue") or "").strip()
+                ptype = classify_pub_type([str(item.get("docType") or "")])
+                slevel = classify_study_level((), ptype, title, text)
                 batch.append(
                     self._with_reject_log(Paper(
                         pid,
@@ -635,6 +923,9 @@ class LiveClients:
                         str(item.get("pmid") or ""),
                         str(item.get("paperId") or ""),
                         source_date=source_date,
+                        journal=journal,
+                        pub_type=ptype,
+                        study_level=slevel,
                     ))
                 )
             from date_resolver import DateResolver
@@ -655,7 +946,7 @@ class LiveClients:
         q = urlencode(
             {"query": mesh_preferred_query(mesh_id), "format": "JSON"}
         )
-        payload = _http_json(f"{MESH_SPARQL}?{q}")
+        payload = _http_json(f"{MESH_SPARQL}?{q}", timeout=20, max_attempts=3)
         label = mesh_label(payload)
         if not label:
             raise RuntimeError(f"MeSH returned no preferred name for {mesh_id!r}")
@@ -665,14 +956,14 @@ class LiveClients:
         q = urlencode(
             {"query": mesh_terms_query(mesh_id), "format": "JSON"}
         )
-        return mesh_term_labels(_http_json(f"{MESH_SPARQL}?{q}"))
+        return mesh_term_labels(_http_json(f"{MESH_SPARQL}?{q}", timeout=20, max_attempts=3))
 
     def mesh_trees(self, mesh_id: str) -> list[str]:
         ui = " ".join(str(mesh_id).split())
         if not ui:
             return []
         q = urlencode({"query": mesh_tree_query(ui), "format": "JSON"})
-        return mesh_tree_numbers(_http_json(f"{MESH_SPARQL}?{q}"))
+        return mesh_tree_numbers(_http_json(f"{MESH_SPARQL}?{q}", timeout=20, max_attempts=3))
 
     def mesh_concept(self, name: str) -> dict:
         """The descriptor for this string when MeSH has exactly one hit. Failure is no concept."""
@@ -682,13 +973,17 @@ class LiveClients:
         try:
             params = {"db": "mesh", "term": f'"{text}"[MeSH Terms]', "retmode": "json", "retmax": 2}
             found = mesh_uid(_http_json(
-                "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urlencode(params)
+                "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urlencode(params),
+                timeout=15,
+                max_attempts=3,
             ))
             if not found:
                 return {}
             summary = _http_json(
                 "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?"
-                + urlencode({"db": "mesh", "retmode": "json", "id": found})
+                + urlencode({"db": "mesh", "retmode": "json", "id": found}),
+                timeout=15,
+                max_attempts=3,
             )
             return mesh_summary_record((summary.get("result") or {}).get(found) or {})
         except Exception:
